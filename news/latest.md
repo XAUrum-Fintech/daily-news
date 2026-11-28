@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-28T16:00Z
+# Gold & Silver for Indian buyers · 2026-11-28T20:00Z
 
 > Experts see no sub-₹1 lakh gold for now as Friday's rebound holds
 
@@ -10,16 +10,6 @@ MCX gold fell nearly 13% in November but rebounded 7.1% from its ₹1,17,906 low
 - Lenders are asking gold-loan borrowers for extra collateral or part repayment as prices push loans above RBI limits.
 - Indian brokerage forecasts for gold in 2027 range from Rs 1,46,000 to Rs 1,80,000 per 10 g, Univest reports.
 
-
-## Today's brief
-
-**Gold, silver keep Friday's rebound as loan stress grows**
-
-MCX gold held at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg after Friday's rebound, spot gold near $3,653.
-
-- Friday's rebound was driven by calmer equities and short covering, though Fed hike bets still cap gains after Waller's warnings.
-- Lenders are asking gold-loan borrowers for more collateral or part repayment as falling prices push loans above RBI limits.
-- Next up: ISM manufacturing PMI on Monday at 20:30 IST, ahead of US jobs on Dec 4 and the Fed's Dec 8-9 meeting.
 
 
 ## Trending
