@@ -1,6 +1,6 @@
 {
   "schema": "customs-tracker.v4",
-  "generated_at": "2026-11-27T16:09:10Z",
+  "generated_at": "2026-11-28T15:55:27Z",
   "duty_rate": 0.15,
   "row_count": 76,
   "source_notes": "Tariff values: CBIC 'Fixation of Tariff Value' notifications amending 36/2001-Customs (N.T.). Exchange rates: ICEGATE ERAM notifications. London fix: LBMA gold PM / silver price.",
@@ -2079,9 +2079,9 @@
       "silver_value_inr_kg": 121671.3,
       "silver_duty_inr_kg": 18250.7,
       "silver_duty_change_inr_kg": -2865.34,
-      "source_url": null,
-      "source_kind": null,
-      "notice_url": null,
+      "source_url": "https://www.caalley.com/cus26/csnt97-2026.pdf",
+      "source_kind": "notice",
+      "notice_url": "https://www.caalley.com/cus26/csnt97-2026.pdf",
       "duty_rate": 0.15
     }
   ]
