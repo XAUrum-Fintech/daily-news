@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-11-28T13:00Z",
-  "generated_at": "2026-11-28T13:25:54Z",
+  "edition_id": "2026-11-28T16:00Z",
+  "generated_at": "2026-11-28T16:06:06Z",
   "window": {
-    "from": "2026-11-28T11:00:00Z",
-    "to": "2026-11-28T13:00:00Z"
+    "from": "2026-11-28T14:00:00Z",
+    "to": "2026-11-28T16:00:00Z"
   },
   "insights": {
-    "headline": "Gold and silver hold Friday's rebound; gold-loan stress grows as lenders demand top-ups",
-    "summary": "Spot gold held near $3,653 and silver near $43.50 after Friday's sharp rebound, with MCX gold at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg. Lenders are demanding extra collateral from gold-loan borrowers as falling prices push loans above RBI limits, while J.P. Morgan sees gold at $4,600 by late 2027 — though Fed hike bets still cap the rally.",
+    "headline": "Experts see no sub-₹1 lakh gold for now as Friday's rebound holds",
+    "summary": "MCX gold fell nearly 13% in November but rebounded 7.1% from its ₹1,17,906 low to ₹1,26,251, and experts do not expect it to test ₹1,00,000 per 10 g in the near term. Spot gold held near $3,653 and silver near $43.50 after Friday's sharp rebound, with MCX gold at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg, while lenders keep demanding extra collateral from gold-loan borrowers.",
     "points": [
+      "MCX gold fell nearly 13% in November, hitting ₹1,17,906 per 10 g on November 26 before rebounding 7.1% to ₹1,26,251.",
+      "Experts do not expect gold to test ₹1,00,000 per 10 g in the near term, Mint reports, citing central-bank buying and ETF inflows.",
       "Spot gold held near $3,653 after Friday's roughly 3% jump; silver near $43.50 after a roughly 6% surge.",
-      "MCX December gold closed Friday at Rs 1,25,350 per 10 g; silver at Rs 1,52,843 per kg.",
       "Lenders are asking gold-loan borrowers for extra collateral or part repayment as prices push loans above RBI limits.",
-      "Silver's rebound ran at about twice gold's pace, pulling the gold-silver ratio down to about 83.",
-      "J.P. Morgan's Tang sees gold at $4,600 by Q4 2027 once the Fed turns neutral; near-term hike bets still cap gains."
+      "Indian brokerage forecasts for gold in 2027 range from Rs 1,46,000 to Rs 1,80,000 per 10 g, Univest reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -50,8 +50,9 @@
   "trending": [
     {
       "title": "The rebound holds — for now",
-      "summary": "Friday's sharp rebound in gold and silver held into Saturday, with spot gold near $3,653 and silver near $43.50, but Fed hike expectations still cap further gains.",
+      "summary": "Friday's sharp rebound held into Saturday, spot gold near $3,653 and silver near $43.50, and experts see no test of Rs 1,00,000 per 10 g soon — though Fed hike bets still cap gains.",
       "item_ids": [
+        "9abec95ca2c8ebcb",
         "2d1555f1ee712e2a",
         "3d2bc22ace7863af",
         "414cd19841b18684"
@@ -67,11 +68,12 @@
     },
     {
       "title": "Silver outruns gold",
-      "summary": "Silver's rebound ran at about twice gold's pace, the gold-silver ratio fell to about 83, and Indian silver imports surged in October as buyers returned.",
+      "summary": "Silver's rebound ran at about twice gold's pace, the gold-silver ratio fell to about 81.5, and Indian silver imports surged in October as buyers returned.",
       "item_ids": [
         "c9ee4609f94bd3fa",
         "193a82451ab75f81",
-        "da267e53c0091543"
+        "da267e53c0091543",
+        "7b385e31237320f0"
       ]
     },
     {
@@ -92,6 +94,31 @@
     }
   ],
   "items": [
+    {
+      "id": "9abec95ca2c8ebcb",
+      "title": "Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views",
+      "summary": "MCX gold fell nearly 13% in November before rebounding 7.1% from its ₹1,17,906 low on November 26 to an intraday high of ₹1,26,251 on November 27, Mint reports. Experts do not expect gold to test ₹1,00,000 per 10 g in the near term, citing central-bank buying, ETF inflows and physical demand as support, though a stronger dollar and Fed hike bets keep pressure on.",
+      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-precious-metal-fall-below-1-00-000-per-10-grams-in-the-near-term-experts-views-11795874325765.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-11-28T14:48:12Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9abec95ca2c8ebcb.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 1
+    },
     {
       "id": "2d1555f1ee712e2a",
       "title": "Gold, silver surge up to 1 pc despite Fed rate hike fears",
@@ -116,7 +143,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "4ab38813987cb7d5",
@@ -141,34 +168,6 @@
       "metals": [
         "gold"
       ],
-      "rank": 2
-    },
-    {
-      "id": "7ab4633bef19a014",
-      "title": "Gold, silver prices stage stunning comeback after 15-month low: Can the rally sustain? Key levels, trading strategy",
-      "summary": "Gold and silver staged a Friday comeback from multi-month lows, with spot gold up 3% to $3,672 an ounce and silver up 6.6% to $44.28, on bargain hunting and a Thanksgiving lull in tech selling. Mint notes the rupee slipped 60 paise to 92.98 per dollar, supporting domestic prices, while markets price a 92% chance of a December Fed hike. MCX gold ended the week up over 3% and silver nearly 5%.",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-stage-stunning-comeback-after-15-month-low-can-the-rally-sustain-key-levels-trading-strategy-11795851316845.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "livemint",
-      "published_at": "2026-11-28T07:50:03Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "rupee",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [],
       "rank": 3
     },
     {
@@ -432,6 +431,32 @@
       "rank": 13
     },
     {
+      "id": "7b385e31237320f0",
+      "title": "Gold vs Silver Returns in 2027: Prices, Ratio and Risks",
+      "summary": "MCX gold traded at Rs 1,26,060 per 10 g and silver at Rs 1,54,593 per kg on Friday afternoon, up 3.1% and 6.0% on the day, Univest reports, with the gold-silver ratio at 81.5. Indian brokerage forecasts for gold in 2027 range from Rs 1,46,000 to Rs 1,80,000 per 10 g, while views on silver are split after both metals fell sharply from their October 30 levels.",
+      "url": "https://univest.in/blogs/gold-vs-silver-returns-in-2027-mcx-gold-rs-126060-silver-rs-154593-gold-silver-ratio-brokerage-forecasts-levels-27-november-2026",
+      "source": "Univest",
+      "source_domain": "univest.in",
+      "publisher_id": "univest",
+      "published_at": "2026-11-27T10:03:22Z",
+      "image_url": "https://i0.wp.com/univest.in/blogs-2/wp-content/uploads/2026/11/gold-vs-silver-returns-in-2027-which-mcx-metal-looks-better-placed-after-a-sharp.webp",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 14
+    },
+    {
       "id": "b69e9dfa9d6029c4",
       "title": "Gold and Silver Price Forecast: Silver Leads Rebound as Ratio Falls",
       "summary": "FXEmpire's technical read has gold testing $3,700 resistance after rebounding from the $3,400-$3,500 support zone, with a break above opening the $3,900-$4,000 zone; silver needs to clear $49 to extend toward $58, and the gold-to-silver ratio falling from 89.70 suggests silver is leading the recovery - though high rates may still cap gains.",
@@ -454,7 +479,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "06c10346bc303225",
@@ -480,7 +505,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "cb7410d7481bbd5e",
@@ -504,7 +529,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "c02a20d31a5b67d5",
@@ -528,7 +553,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "8a54e07c2c2ac116",
@@ -552,7 +577,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "90b4caee07bb0b9e",
@@ -577,7 +602,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "1e5c4df106a0b3bb",
@@ -603,7 +628,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "5493a5753707042c",
@@ -627,7 +652,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "37fa969f48a5f76f",
@@ -653,7 +678,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "3830d1afb430074a",
@@ -679,7 +704,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "b3c335de45d07bb9",
@@ -703,7 +728,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "d7f69d1e3c0fbd97",
@@ -728,7 +753,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 25
+      "rank": 26
     }
   ]
 }
