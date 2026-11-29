@@ -1,30 +1,30 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-11-29T08:00Z",
-  "generated_at": "2026-11-29T08:08:02Z",
+  "edition_id": "2026-11-29T10:00Z",
+  "generated_at": "2026-11-29T10:05:36Z",
   "window": {
-    "from": "2026-11-29T06:00:00Z",
-    "to": "2026-11-29T08:00:00Z"
+    "from": "2026-11-29T09:00:00Z",
+    "to": "2026-11-29T10:00:00Z"
   },
   "insights": {
     "headline": "Rebound holds into the weekend as India's silver buyers return",
-    "summary": "MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg after Friday's sharp rebound, with spot gold above $3,650 and silver near $43.60. India's silver imports nearly tripled in October as import rules eased, while the RBI stepped up scrutiny of the ₹23 lakh crore gold-loan market; SEBI said foreign investors may trade physically settled commodity derivatives from June 2027. The RBI now holds 84% of its gold reserves in India, and traders watch Chicago PMI on Monday, ISM manufacturing on December 1, RBI policy and US jobs on December 4, and the Fed's December 8-9 meeting.",
+    "summary": "MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg after Friday's sharp rebound, with spot gold above $3,650 and silver near $43.60. India's silver imports nearly tripled in October as import rules eased, while the RBI stepped up scrutiny of the ₹23 lakh crore gold-loan market and SBI Research called a 50 bps December rate hike; SEBI said foreign investors may trade physically settled commodity derivatives from June 2027. Traders watch ISM manufacturing on December 1, RBI policy and US jobs on December 4, and the Fed's December 8-9 meeting.",
     "points": [
       "Spot gold held above $3,650 after Friday's 3% rebound; MCX gold stood at Rs 1,25,350 per 10 g.",
       "India's silver imports nearly tripled in October to Rs 18,634 crore as import rules eased; silver ETFs took in Rs 3,092 crore.",
       "The RBI stepped up scrutiny of the ₹23 lakh crore gold-loan market as the 30% slide erodes collateral; gold-loan NPAs nearly doubled to 0.30% by August.",
-      "The RBI now stores 84% of its gold reserves in India after bringing 60 tonnes home.",
+      "SBI Research now calls a 50 bps RBI rate hike in December as inflation nears 6%, with bond yields likely to rise at first.",
       "Traders watch Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, and the Fed's Dec 8-9 meeting."
     ],
     "brief": {
       "schema": "orob-brief.v1",
-      "brief_id": "2026-11-29-1338",
+      "brief_id": "2026-11-29-1535",
       "date": "2026-11-29",
-      "generated_at": "2026-11-29T08:08:02Z",
+      "generated_at": "2026-11-29T10:05:36Z",
       "slot": "midday",
       "expires_at": "2026-11-29T13:00:00Z",
-      "headline": "Gold holds Friday's rebound as Fed meeting looms",
-      "summary": "MCX gold stood at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg at Friday's close, with spot gold above $3,650.",
+      "headline": "Gold steadies after Friday's rebound; RBI hike in focus",
+      "summary": "MCX gold ended Friday at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg; SBI Research sees a 50 bps RBI hike.",
       "bullets": [
         {
           "text": "Falling Treasury yields, bargain hunting and renewed Chinese buying drove Friday's rebound, Kitco reports, while Fed hike bets cap gains.",
@@ -34,18 +34,15 @@
           ]
         },
         {
-          "text": "Wedding-season demand supported Indian spot gold on Friday, and October silver imports nearly tripled as import rules eased.",
+          "text": "Silver buyers are back in India and October silver imports nearly tripled as import rules eased, Kitco and FX Empire report.",
           "item_ids": [
-            "1e5c4df106a0b3bb",
-            "48bcc6c7b90bd61c"
+            "48bcc6c7b90bd61c",
+            "da267e53c0091543"
           ]
         },
         {
           "text": "Watch this week: ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, then the Fed's Dec 8-9 meeting and its 2027 guidance.",
-          "item_ids": [
-            "9ef07aa64d42bd8f",
-            "3d2bc22ace7863af"
-          ]
+          "item_ids": []
         }
       ]
     }
@@ -69,11 +66,11 @@
       ]
     },
     {
-      "title": "Central banks split on gold",
-      "summary": "Russia sold 72 tonnes of gold in ten months to fund its budget, while renewed Chinese physical demand helped Friday's rebound.",
+      "title": "RBI hike bets build",
+      "summary": "SBI Research now calls a 50 bps RBI hike in December as inflation nears 6%, and the RBI has stepped up scrutiny of the gold-loan market.",
       "item_ids": [
-        "126c4b3bed212685",
-        "3d2bc22ace7863af"
+        "d63b6d938f9fd3b8",
+        "5c8953aaeb55f84e"
       ]
     },
     {
@@ -123,6 +120,31 @@
       "rank": 1
     },
     {
+      "id": "d63b6d938f9fd3b8",
+      "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+      "summary": "SBI Research says a 50 bps RBI rate hike in December now looks certain, with inflation near 6% and a 25 bps move an outlier, and expects the RBI to lift its inflation forecasts for 2027; bond yields may jump at first as markets read it as the start of a hiking cycle.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-11-29T09:34:44Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "rbi",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 2
+    },
+    {
       "breaking": false,
       "category": "policy",
       "id": "5c8953aaeb55f84e",
@@ -133,7 +155,7 @@
       ],
       "published_at": "2026-11-29T05:57:00Z",
       "publisher_id": "mint",
-      "rank": 2,
+      "rank": 3,
       "source": "Mint",
       "source_domain": "livemint.com",
       "summary": "The RBI has stepped up scrutiny of India’s ₹23 lakh crore gold-loan market after gold’s 30% slide from its January peak eroded the value of pledged jewellery, with lenders checking whether loans have breached loan-to-value limits. Gold-loan NPAs nearly doubled to 0.30% by August, and Crisil expects gold-loan growth to slow to 40% in FY27 from 78% in FY26.",
@@ -144,33 +166,6 @@
       ],
       "title": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
       "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html"
-    },
-    {
-      "id": "9ef07aa64d42bd8f",
-      "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views",
-      "summary": "MCX gold fell nearly 13% in November to ₹1,17,906 per 10 g on November 26 before rebounding 7.1% to ₹1,26,251, Mint reports, ending the week up about 2.8% near ₹1,25,198. Experts say the Fed's December 8-9 meeting matters most for its guidance on the 2027 policy path: further hikes would weigh on gold, while a pause or cut could support prices.",
-      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-11-29T07:31:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9ef07aa64d42bd8f.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 3
     },
     {
       "id": "48bcc6c7b90bd61c",
@@ -222,31 +217,27 @@
       "rank": 5
     },
     {
-      "id": "79adb249f0ed23c8",
-      "title": "COMEX Gold Surges 4% to $3,708, MCX Gold Crosses ₹1.26 Lakh; COMEX Silver Futures Jumps 10%",
-      "summary": "COMEX gold futures jumped 4% to $3,708.40 on Friday, extending the rebound from a 52-week low, while MCX gold rose 3.2% to an intraday high of ₹1,26,251 per 10 g. COMEX silver futures surged over 10% to $44.24 an ounce as risk appetite returned across Asian markets and Chinese stocks rallied.",
-      "url": "https://www.indiainfoline.com/news/gold/comex-gold-surges-4-to-3708-mcx-gold-crosses-1-26-lakh-comex-silver-futures-jumps-10",
-      "source": "India Infoline",
-      "source_domain": "indiainfoline.com",
-      "publisher_id": "india-infoline",
-      "published_at": "2026-11-27T10:33:40Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/79adb249f0ed23c8.jpg",
+      "id": "665cf930e401e8e9",
+      "title": "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch",
+      "summary": "Gold, silver and platinum advanced as precious-metals demand strengthened with improving risk appetite, Mint reports, citing FX Empire: gold is testing the $3,630-$3,650 resistance zone with $3,780-$3,800 above, while the gold-silver ratio fell below 84 and silver faces resistance at $44.50-$45.00; two-year US yields topped 4.69%.",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-and-platinum-prices-rise-as-demand-for-precious-metals-strengthens-key-levels-to-watch-11795876887313.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-11-28T14:57:37Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/11/28/1600x900/logo/platinum_1795877388518_4Vld_1795877412488_r1AY_4c317e78-5f53-4868-9a87-c7a0d81071f7_HWPZ.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",
         "silver",
-        "mcx",
-        "comex"
+        "global"
       ],
-      "category": "mcx",
+      "category": "global",
       "metals": [
         "gold",
         "silver"
       ],
       "breaking": false,
-      "related_urls": [
-        "https://invezz.com/news/2026/11/27/gold-price-today-jumps-4-percent-rebound-52-week-low/"
-      ],
       "rank": 6
     },
     {
@@ -330,81 +321,6 @@
       "rank": 9
     },
     {
-      "id": "c9ee4609f94bd3fa",
-      "title": "Silver Takes the Lead After the Miners' Reversal",
-      "summary": "Silver is leading the rebound after mining stocks turned first, with the GDXJ posting its biggest intraday rebound since April 2020. December silver futures recovered to about $43.52 after touching $37.96 on Wednesday, and the gold-silver ratio fell from about 90 to 83. The author views it as a corrective upswing within a medium-term decline.",
-      "url": "https://www.fxstreet.com/analysis/silver-takes-the-lead-after-the-miners-reversal-202611271711",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-11-27T17:11:29Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/Silver5.png",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "breaking": false,
-      "related_urls": [
-        "https://www.investorideas.com/news/2026/mining/11272-silver-takes-the-lead-after-the-miners-reversal.asp"
-      ],
-      "metals": [
-        "silver"
-      ],
-      "rank": 10
-    },
-    {
-      "id": "193a82451ab75f81",
-      "title": "Silver's Rebound Is Twice as Fast as Gold's. Is It Real?",
-      "summary": "Silver's rebound is running at about twice gold's pace, with silver up about 5.5% on Friday against gold's roughly 2%, pushing the gold-silver ratio down to about 83 from about 87 at Tuesday's close. The piece attributes the move to short covering and calmer stock markets, and asks whether the faster rebound is real.",
-      "url": "https://goldsilver.com/industry-news/goldsilver-news/silver-rebound-outpaces-gold-ratio-falls/",
-      "source": "GoldSilver",
-      "source_domain": "goldsilver.com",
-      "publisher_id": "goldsilver",
-      "published_at": "2026-11-27T16:47:28Z",
-      "image_url": "https://goldsilver.com/wp-content/uploads/2026/11/silver-rebound.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "breaking": false,
-      "related_urls": [],
-      "metals": [
-        "silver"
-      ],
-      "rank": 11
-    },
-    {
-      "id": "b69e9dfa9d6029c4",
-      "title": "Gold and Silver Price Forecast: Silver Leads Rebound as Ratio Falls",
-      "summary": "FXEmpire's technical read has gold testing $3,700 resistance after rebounding from the $3,400-$3,500 support zone, with a break above opening the $3,900-$4,000 zone; silver needs to clear $49 to extend toward $58, and the gold-to-silver ratio falling from 89.70 suggests silver is leading the recovery - though high rates may still cap gains.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-silver-leads-rebound-as-ratio-falls-1647648",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-11-27T09:45:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 12
-    },
-    {
       "id": "cb7410d7481bbd5e",
       "title": "Gold's $3,750 ceiling: Analyst says a hawkish Fed \"would cap Gold rallies\"",
       "summary": "Gold is back above $3,600 and heading for a weekly gain after bouncing from a 15-month low near $3,425, FXStreet reports, but analysts say a hawkish Fed would cap rallies below $3,750; $3,500 must hold for the recovery to last, with the Fed's Dec 8-9 meeting the key test.",
@@ -426,7 +342,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 13
+      "rank": 10
     },
     {
       "id": "8a54e07c2c2ac116",
@@ -450,7 +366,57 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 14
+      "rank": 11
+    },
+    {
+      "id": "c9ee4609f94bd3fa",
+      "title": "Silver Takes the Lead After the Miners' Reversal",
+      "summary": "Silver is leading the rebound after mining stocks turned first, with the GDXJ posting its biggest intraday rebound since April 2020. December silver futures recovered to about $43.52 after touching $37.96 on Wednesday, and the gold-silver ratio fell from about 90 to 83. The author views it as a corrective upswing within a medium-term decline.",
+      "url": "https://www.fxstreet.com/analysis/silver-takes-the-lead-after-the-miners-reversal-202611271711",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-11-27T17:11:29Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/Silver5.png",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "gold",
+        "global"
+      ],
+      "category": "global",
+      "breaking": false,
+      "related_urls": [
+        "https://www.investorideas.com/news/2026/mining/11272-silver-takes-the-lead-after-the-miners-reversal.asp"
+      ],
+      "metals": [
+        "silver"
+      ],
+      "rank": 12
+    },
+    {
+      "id": "193a82451ab75f81",
+      "title": "Silver's Rebound Is Twice as Fast as Gold's. Is It Real?",
+      "summary": "Silver's rebound is running at about twice gold's pace, with silver up about 5.5% on Friday against gold's roughly 2%, pushing the gold-silver ratio down to about 83 from about 87 at Tuesday's close. The piece attributes the move to short covering and calmer stock markets, and asks whether the faster rebound is real.",
+      "url": "https://goldsilver.com/industry-news/goldsilver-news/silver-rebound-outpaces-gold-ratio-falls/",
+      "source": "GoldSilver",
+      "source_domain": "goldsilver.com",
+      "publisher_id": "goldsilver",
+      "published_at": "2026-11-27T16:47:28Z",
+      "image_url": "https://goldsilver.com/wp-content/uploads/2026/11/silver-rebound.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "gold",
+        "global"
+      ],
+      "category": "global",
+      "breaking": false,
+      "related_urls": [],
+      "metals": [
+        "silver"
+      ],
+      "rank": 13
     },
     {
       "id": "e6b4a7cfea8a86b0",
@@ -475,32 +441,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 15
-    },
-    {
-      "id": "126c4b3bed212685",
-      "title": "India Now Stores 84% of Its Gold Reserves Domestically: RBI Brings Back 60 Tonnes From Overseas Vaults",
-      "summary": "RBI's half-yearly report shows it moved 60.08 tonnes of gold from overseas vaults to India between April and September, taking domestic holdings to 740.13 tonnes — 84% of its 880.52-tonne total — without adding to overall reserves.",
-      "url": "https://www.jagranjosh.com/general-knowledge/india-now-stores-84-of-its-gold-reserves-domestically-rbi-brings-back-60-tonnes-from-overseas-vaults-what-is-the-total-value-check-details-1820014211-1",
-      "source": "Jagran Josh",
-      "source_domain": "jagranjosh.com",
-      "publisher_id": "jagran-josh",
-      "published_at": "2026-11-27T10:13:49Z",
-      "image_url": "https://img.jagranjosh.com/images/2026/11/27/template/image/Gold-reserves-in-India-1795774224814.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "central-banks",
-        "rbi"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 16
+      "rank": 14
     },
     {
       "id": "9b7a3c5a0c638478",
@@ -523,7 +464,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 15
     },
     {
       "id": "90b4caee07bb0b9e",
@@ -548,33 +489,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 18
-    },
-    {
-      "id": "1e5c4df106a0b3bb",
-      "title": "Spot gold up as futures rebound from 1-year low; wedding demand lends support",
-      "summary": "Spot gold in India rose on Friday as MCX December gold touched ₹1,25,912 per 10 g, up 3%, and COMEX gold reached $3,683, with wedding-season demand and recycled-gold buying supporting prices. Informist notes jewellers offered no discounts as demand rose, though traders expect Fed hike bets to limit further gains.",
-      "url": "https://www.informistmedia.com/CommodityWire/65566/gold-prices-Spot-gold-up-as-futures-rebound-from-1-year-low-wedding-demand-lends-support",
-      "source": "Informist Media",
-      "source_domain": "informistmedia.com",
-      "publisher_id": "informist-media",
-      "published_at": "2026-11-27T09:21:46Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "mcx",
-        "comex",
-        "jewellery"
-      ],
-      "category": "festive",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 19
+      "rank": 16
     }
   ]
 }
