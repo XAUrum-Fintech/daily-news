@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-29T03:00Z
+# Gold & Silver for Indian buyers · 2026-11-29T04:00Z
 
 > Rebound holds into the weekend as India's silver buyers return
 
@@ -22,11 +22,11 @@ MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg, with
 
 ## Trending
 
-- **The rebound holds — for now**: Gold and silver ended a volatile week with a sharp Friday rebound, but Fed rate-hike bets still cap the recovery. (stories 4, 12, 16)
+- **The rebound holds — for now**: Gold and silver ended a volatile week with a sharp Friday rebound, but Fed rate-hike bets still cap the recovery. (stories 4, 12)
 - **Silver outruns gold**: Silver led the rebound and India's buying is back: October imports nearly tripled as rules eased, and the gold-silver ratio fell below 84. (stories 2, 11, 5)
-- **Central banks split on gold**: Russia sold 72 tonnes of gold in ten months to fund its budget, while China's net gold imports via Hong Kong hit their highest since April. (stories 8, 16)
-- **RBI brings its gold home**: The RBI now keeps 84% of its gold reserves in India after repatriating 60 tonnes, even as forex reserves fell to $700.90 billion. (stories 10, 19)
-- **What caps the rally**: Hot October core PCE at 3.3% keeps December hike bets alive, with analysts warning a hawkish Fed would cap rallies below $3,750. (stories 12, 17, 9)
+- **Central banks split on gold**: Russia sold 72 tonnes of gold in ten months to fund its budget, while renewed Chinese physical demand helped Friday's rebound. (stories 8, 4)
+- **RBI brings its gold home**: The RBI now keeps 84% of its gold reserves in India after repatriating 60 tonnes, even as forex reserves fell to $700.90 billion. (stories 10, 18)
+- **What caps the rally**: Hot October core PCE at 3.3% keeps December hike bets alive, with analysts warning a hawkish Fed would cap rallies below $3,750. (stories 12, 16, 9)
 
 ## Stories
 
@@ -60,15 +60,13 @@ MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg, with
    SEBI will let foreign portfolio investors trade physically settled non-agricultural commodity derivatives from June 1, 2027, to deepen institutional participation and liquidity, BusinessLine reports. FPIs can currently use only cash-settled contracts; under the new framework they must square off or roll over positions before the delivery period begins.
 15. [Gold and Silver Price Forecast: Silver Leads Rebound as Ratio Falls](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-silver-leads-rebound-as-ratio-falls-1647648) — *FXEmpire*, 2026-11-27T09:45:00Z
    FXEmpire's technical read has gold testing $3,700 resistance after rebounding from the $3,400-$3,500 support zone, with a break above opening the $3,900-$4,000 zone; silver needs to clear $49 to extend toward $58, and the gold-to-silver ratio falling from 89.70 suggests silver is leading the recovery - though high rates may still cap gains.
-16. [Gold rebounds from one-year low as AI jitters ease](https://www.reuters.com/world/india/gold-rebounds-one-year-low-ai-jitters-ease-2026-11-27/) — *Reuters*, 2026-11-27T03:28:00Z
-   Spot gold rose 1.6% to $3,622.91 on Friday, rebounding from its lowest since September 2025 as a US holiday lull calmed AI-driven market jitters, Reuters reports; bullion is up 2.7% on the week, silver climbed 4.6% to $43.40, and China's net gold imports via Hong Kong hit their highest since April.
-17. [Gold's $3,750 ceiling: Analyst says a hawkish Fed "would cap Gold rallies"](https://www.fxstreet.com/analysis/golds-3-750-ceiling-analyst-says-a-hawkish-fed-would-cap-gold-rallies-202611271242) — *FXStreet*, 2026-11-27T12:42:01Z
+16. [Gold's $3,750 ceiling: Analyst says a hawkish Fed "would cap Gold rallies"](https://www.fxstreet.com/analysis/golds-3-750-ceiling-analyst-says-a-hawkish-fed-would-cap-gold-rallies-202611271242) — *FXStreet*, 2026-11-27T12:42:01Z
    Gold is back above $3,600 and heading for a weekly gain after bouncing from a 15-month low near $3,425, FXStreet reports, but analysts say a hawkish Fed would cap rallies below $3,750; $3,500 must hold for the recovery to last, with the Fed's Dec 8-9 meeting the key test.
-18. [Gold's $2.15 Billion ETF Exodus Highlights the Cost of Higher Rates](https://www.investing.com/analysis/golds-215-billion-etf-exodus-highlights-the-cost-of-higher-rates-200692463) — *Investing.com*, 2026-11-27T18:56:00Z
+17. [Gold's $2.15 Billion ETF Exodus Highlights the Cost of Higher Rates](https://www.investing.com/analysis/golds-215-billion-etf-exodus-highlights-the-cost-of-higher-rates-200692463) — *Investing.com*, 2026-11-27T18:56:00Z
    Gold ETFs recorded net outflows of $2.15 billion last week, World Gold Council data shows, as higher interest rates raised the cost of holding non-yielding bullion, with investors rotating toward yield-bearing assets.
-19. [India's forex reserves fall $4.44 billion to $700.90 billion, says RBI](https://www.thehindubusinessline.com/markets/forex/indias-forex-reserves-fall-by-444-billion-to-70090-billion-rbi-data-shows/article71750664.ece) — *The Hindu BusinessLine*, 2026-11-27T12:40:42Z
+18. [India's forex reserves fall $4.44 billion to $700.90 billion, says RBI](https://www.thehindubusinessline.com/markets/forex/indias-forex-reserves-fall-by-444-billion-to-70090-billion-rbi-data-shows/article71750664.ece) — *The Hindu BusinessLine*, 2026-11-27T12:40:42Z
    India's forex reserves fell $4.44 billion to $700.90 billion in the week ended November 20, RBI data shows, with gold reserves down $4.10 billion to $94.52 billion as lower bullion prices cut their value; foreign currency assets eased $266 million to $583.19 billion.
-20. [IBJA warns against purchasing gold from unregistered refiners: What buyers should know](https://www.moneycontrol.com/news/business/personal-finance/ibja-warns-against-buying-gold-from-unregistered-refiners-what-investors-should-know-14090160.html) — *Moneycontrol*, 2026-11-27T06:15:00Z
+19. [IBJA warns against purchasing gold from unregistered refiners: What buyers should know](https://www.moneycontrol.com/news/business/personal-finance/ibja-warns-against-buying-gold-from-unregistered-refiners-what-investors-should-know-14090160.html) — *Moneycontrol*, 2026-11-27T06:15:00Z
    The India Bullion and Jewellers Association has advised buyers to source gold only from BIS- and NABL-registered refiners and to take a GST-paid bill, Moneycontrol reports, amid reports of suspected adulteration. Buyers should verify the hallmark unique identification number on the BIS Care app, and can complain to BIS if purity is in doubt.
-21. [Spot gold up as futures rebound from 1-year low; wedding demand lends support](https://www.informistmedia.com/CommodityWire/65566/gold-prices-Spot-gold-up-as-futures-rebound-from-1-year-low-wedding-demand-lends-support) — *Informist Media*, 2026-11-27T09:21:46Z
+20. [Spot gold up as futures rebound from 1-year low; wedding demand lends support](https://www.informistmedia.com/CommodityWire/65566/gold-prices-Spot-gold-up-as-futures-rebound-from-1-year-low-wedding-demand-lends-support) — *Informist Media*, 2026-11-27T09:21:46Z
    Spot gold in India rose on Friday as MCX December gold touched ₹1,25,912 per 10 g, up 3%, and COMEX gold reached $3,683, with wedding-season demand and recycled-gold buying supporting prices. Informist notes jewellers offered no discounts as demand rose, though traders expect Fed hike bets to limit further gains.
