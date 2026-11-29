@@ -1,22 +1,53 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-11-28T22:00Z",
-  "generated_at": "2026-11-28T22:22:16Z",
+  "edition_id": "2026-11-29T02:00Z",
+  "generated_at": "2026-11-29T02:05:32Z",
   "window": {
-    "from": "2026-11-28T20:00:00Z",
-    "to": "2026-11-28T22:00:00Z"
+    "from": "2026-11-29T00:00:00Z",
+    "to": "2026-11-29T02:00:00Z"
   },
   "insights": {
     "headline": "Rebound holds into the weekend as India's silver buyers return",
-    "summary": "MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg after Friday's sharp rebound, with spot gold above $3,650 and silver near $43.60. India's silver imports nearly tripled in October as import rules eased, while SEBI said foreign investors may trade physically settled commodity derivatives from June 2027. The RBI now holds 84% of its gold reserves in India, and traders watch US jobs data on December 4 and the Fed's December 8-9 meeting.",
+    "summary": "MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg after Friday's sharp rebound, with spot gold above $3,650 and silver near $43.60. India's silver imports nearly tripled in October as import rules eased, while SEBI said foreign investors may trade physically settled commodity derivatives from June 2027. The RBI now holds 84% of its gold reserves in India, and traders watch Chicago PMI on Monday, ISM manufacturing on December 1, RBI policy and US jobs on December 4, and the Fed's December 8-9 meeting.",
     "points": [
       "Spot gold held above $3,650 after Friday's 3% rebound; MCX gold stood at Rs 1,25,350 per 10 g.",
       "India's silver imports nearly tripled in October to Rs 18,634 crore as import rules eased; silver ETFs took in Rs 3,092 crore.",
       "SEBI will allow foreign investors into physically settled commodity derivatives from June 2027.",
       "The RBI now stores 84% of its gold reserves in India after bringing 60 tonnes home.",
-      "Traders watch US jobs data on December 4 and the Fed's December 8-9 meeting for the next move."
+      "Traders watch Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, and the Fed's Dec 8-9 meeting."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-11-29-0735",
+      "date": "2026-11-29",
+      "generated_at": "2026-11-29T02:05:32Z",
+      "slot": "morning",
+      "expires_at": "2026-11-29T08:00:00Z",
+      "headline": "Gold steadies after rebound as Fed hike bets cap gains",
+      "summary": "MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg, with spot gold above $3,650.",
+      "bullets": [
+        {
+          "text": "Gold rose about 3% and silver over 5% on Friday, recovering from 15-month lows as bargain hunting and calmer tech stocks lifted bullion.",
+          "item_ids": [
+            "3d2bc22ace7863af",
+            "414cd19841b18684"
+          ]
+        },
+        {
+          "text": "Falling Treasury yields, bargain hunting and renewed Chinese demand drove the rebound, IANS and Kitco report, while Fed hike bets cap gains.",
+          "item_ids": [
+            "2d1555f1ee712e2a",
+            "3d2bc22ace7863af"
+          ]
+        },
+        {
+          "text": "Watch this week: Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, then the Fed's Dec 8-9 meeting.",
+          "item_ids": [
+            "3d2bc22ace7863af"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -38,10 +69,11 @@
       ]
     },
     {
-      "title": "Gold loans under strain",
-      "summary": "A Rs 23 lakh crore gold loan market is under watch as falling prices erode the value of pledged gold.",
+      "title": "Central banks split on gold",
+      "summary": "Russia sold 72 tonnes of gold in ten months to fund its budget, while China's net gold imports via Hong Kong hit their highest since April.",
       "item_ids": [
-        "d7f69d1e3c0fbd97"
+        "097c068db50832fb",
+        "06c10346bc303225"
       ]
     },
     {
@@ -54,11 +86,10 @@
     },
     {
       "title": "What caps the rally",
-      "summary": "Hot October core PCE at 3.3% keeps December hike bets alive, with analysts split between a $3,750 ceiling and a $3,400 test.",
+      "summary": "Hot October core PCE at 3.3% keeps December hike bets alive, with analysts warning a hawkish Fed would cap rallies below $3,750.",
       "item_ids": [
         "414cd19841b18684",
         "cb7410d7481bbd5e",
-        "c02a20d31a5b67d5",
         "29b79be756130677"
       ]
     }
@@ -496,30 +527,6 @@
       "rank": 17
     },
     {
-      "id": "c02a20d31a5b67d5",
-      "title": "HSBC flags $3,400 as gold's next big test and says it is too early to call a bottom",
-      "summary": "HSBC warns it is too early to call an end to gold's slide, InvestingLive reports, with further equity weakness able to push gold through major support at $3,400 an ounce; the bank sees limits to the selloff, while Saxo's Ole Hansen says gold's slide from its record looks overdone.",
-      "url": "https://investinglive.com/commodities/hsbc-flags-3-400-as-gold-s-next-big-test-and-says-it-is-too-early-to-call-a-bottom/",
-      "source": "InvestingLive",
-      "source_domain": "investinglive.com",
-      "publisher_id": "investinglive",
-      "published_at": "2026-11-27T00:30:06Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/c02a20d31a5b67d5.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 18
-    },
-    {
       "id": "8a54e07c2c2ac116",
       "title": "Gold's $2.15 Billion ETF Exodus Highlights the Cost of Higher Rates",
       "summary": "Gold ETFs recorded net outflows of $2.15 billion last week, World Gold Council data shows, as higher interest rates raised the cost of holding non-yielding bullion, with investors rotating toward yield-bearing assets.",
@@ -541,7 +548,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "90b4caee07bb0b9e",
@@ -566,7 +573,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "867009bac47048b7",
@@ -589,7 +596,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "1e5c4df106a0b3bb",
@@ -615,7 +622,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "b3c335de45d07bb9",
@@ -639,32 +646,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 23
-    },
-    {
-      "id": "d7f69d1e3c0fbd97",
-      "title": "Gold Prices Fall: Is India’s ₹23 Lakh Crore Gold Loan Market at Risk? | The Morning Brief Decode",
-      "summary": "ET’s Morning Brief looks at the strain on India’s ₹23 lakh crore gold-loan market after gold’s sharp fall from its peak, with rising loan-to-value ratios squeezing borrowers and lenders. It examines whether lenders can auction pledged jewellery even without a missed repayment, why the RBI is concerned about repeat borrowers, and how exposed India’s biggest gold-loan companies are.",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-prices-fall-is-indias-23-lakh-crore-gold-loan-market-at-risk-the-morning-brief-decode/videoshow/136206854.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-11-27T01:53:18Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d7f69d1e3c0fbd97.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "mcx",
-        "india",
-        "rbi"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 24
+      "rank": 22
     }
   ]
 }
