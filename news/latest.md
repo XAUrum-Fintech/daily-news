@@ -1,14 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-29T07:00Z
-
-## Today's brief
-
-**Gold steadies after rebound as Fed hike bets cap gains**
-
-MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg, with spot gold above $3,650.
-
-- Gold rose about 3% and silver over 5% on Friday, recovering from 15-month lows as bargain hunting and calmer tech stocks lifted bullion.
-- Falling Treasury yields, bargain hunting and renewed Chinese demand drove the rebound, IANS and Kitco report, while Fed hike bets cap gains.
-- Watch this week: Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, then the Fed's Dec 8-9 meeting.
+# Gold & Silver for Indian buyers · 2026-11-29T08:00Z
 
 > Rebound holds into the weekend as India's silver buyers return
 
@@ -20,20 +10,30 @@ MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg after
 - The RBI now stores 84% of its gold reserves in India after bringing 60 tonnes home.
 - Traders watch Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, and the Fed's Dec 8-9 meeting.
 
+## Today's brief
+
+**Gold holds Friday's rebound as Fed meeting looms**
+
+MCX gold stood at Rs 1,25,350 per 10 g and silver at Rs 1,52,843 per kg at Friday's close, with spot gold above $3,650.
+
+- Falling Treasury yields, bargain hunting and renewed Chinese buying drove Friday's rebound, Kitco reports, while Fed hike bets cap gains.
+- Wedding-season demand supported Indian spot gold on Friday, and October silver imports nearly tripled as import rules eased.
+- Watch this week: ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, then the Fed's Dec 8-9 meeting and its 2027 guidance.
+
 ## Trending
-- **The rebound holds — for now**: Gold and silver ended a volatile week with a sharp Friday rebound, but Fed rate-hike bets still cap the recovery. (stories 1, 7)
-- **Silver outruns gold**: Silver led the rebound and India's buying is back: October imports nearly tripled as rules eased, and the gold-silver ratio fell below 84. (stories 4, 5, 10)
-- **Central banks split on gold**: Russia sold 72 tonnes of gold in ten months to fund its budget, while renewed Chinese physical demand helped Friday's rebound. (stories 16, 1)
-- **Gold loans under the scanner**: The RBI has stepped up scrutiny of the ₹23 lakh crore gold-loan market as the 30% slide in gold prices erodes the value of pledged jewellery, with gold-loan NPAs nearly doubling to 0.30% by August. (stories 2)
-- **What caps the rally**: Hot October core PCE at 3.3% keeps December hike bets alive, with analysts warning a hawkish Fed would cap rallies below $3,750. (stories 7, 13, 9)
+- **The rebound holds — for now**: Gold and silver ended a volatile week with a sharp Friday rebound, but Fed rate-hike bets still cap the recovery. (stories #3d2bc22ace7863af, #414cd19841b18684)
+- **Silver outruns gold**: Silver led the rebound and India's buying is back: October imports nearly tripled as rules eased, and the gold-silver ratio fell below 84. (stories #48bcc6c7b90bd61c, #da267e53c0091543, #c9ee4609f94bd3fa)
+- **Central banks split on gold**: Russia sold 72 tonnes of gold in ten months to fund its budget, while renewed Chinese physical demand helped Friday's rebound. (stories #126c4b3bed212685, #3d2bc22ace7863af)
+- **Gold loans under the scanner**: The RBI has stepped up scrutiny of the ₹23 lakh crore gold-loan market as the 30% slide in gold prices erodes the value of pledged jewellery, with gold-loan NPAs nearly doubling to 0.30% by August. (stories #5c8953aaeb55f84e)
+- **What caps the rally**: Hot October core PCE at 3.3% keeps December hike bets alive, with analysts warning a hawkish Fed would cap rallies below $3,750. (stories #414cd19841b18684, #cb7410d7481bbd5e, #29b79be756130677)
 
 ## Stories
 1. [Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm) — *Kitco*, 2026-11-27T22:32:39Z
    Spot gold climbed above $3,650 late on Friday, up 2.45% at $3,653, while silver surged 5.32% to $43.62, Kitco reports, as a tech-led Wall Street rally and renewed Chinese physical demand extended the rebound from Wednesday's 15-month lows. Gold traded between $3,569.60 and $3,686; traders now watch Monday's Chicago PMI and Friday's US jobs report.
 2. [Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator](https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html) — *Mint*, 2026-11-29T05:57:00Z
    The RBI has stepped up scrutiny of India’s ₹23 lakh crore gold-loan market after gold’s 30% slide from its January peak eroded the value of pledged jewellery, with lenders checking whether loans have breached loan-to-value limits. Gold-loan NPAs nearly doubled to 0.30% by August, and Crisil expects gold-loan growth to slow to 40% in FY27 from 78% in FY26.
-3. [Gold price forecast: Can precious metal fall below ₹1,00,000 per 10 grams in the near-term? Experts' views](https://www.livemint.com/market/commodities/gold-price-forecast-can-precious-metal-fall-below-1-00-000-per-10-grams-in-the-near-term-experts-views-11795874325765.html) — *Mint*, 2026-11-28T14:48:12Z
-   MCX gold fell nearly 13% in November before rebounding 7.1% from its ₹1,17,906 low on November 26 to an intraday high of ₹1,26,251 on November 27, Mint reports. Experts do not expect gold to test ₹1,00,000 per 10 g in the near term, citing central-bank buying, ETF inflows and physical demand as support, though a stronger dollar and Fed hike bets keep pressure on.
+3. [Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views](https://www.livemint.com/market/commodities/gold-price-prediction-another-crash-ahead-what-investors-should-expect-ahead-of-us-fed-meeting-experts-views-11795934849924.html) — *Mint*, 2026-11-29T07:31:00Z
+   MCX gold fell nearly 13% in November to ₹1,17,906 per 10 g on November 26 before rebounding 7.1% to ₹1,26,251, Mint reports, ending the week up about 2.8% near ₹1,25,198. Experts say the Fed's December 8-9 meeting matters most for its guidance on the 2027 policy path: further hikes would weigh on gold, while a pause or cut could support prices.
 4. [Silver buyers in India are back. will they stay?](https://www.kitco.com/opinion/2026-11-27/silver-buyers-india-are-back-will-they-stay) — *Kitco*, 2026-11-27T20:09:09Z
    India's silver imports nearly tripled in October to Rs 18,634 crore, about 32-36 million ounces, after import rules eased, Kitco reports, with silver ETFs taking in Rs 3,092 crore in the month. China exported less silver, but the author cautions the two moves do not yet add up to a supply squeeze; November trade data due around December 15 will show whether the buying lasts.
 5. [Silver Imports Surge in India as Buyers Return, October Data Shows](https://www.fxempire.com/forecasts/article/silver-imports-surge-in-india-as-buyers-return-october-data-shows-1647883) — *FXEmpire*, 2026-11-27T19:13:28Z
