@@ -1,21 +1,21 @@
-# Gold & Silver for Indian buyers · 2026-11-29T20:00Z
+# Gold & Silver for Indian buyers · 2026-11-29T22:00Z
 
 > Gold and silver end the week higher after Friday’s rebound, with US jobs and the Fed next
 
 MCX gold closed the week near Rs 1.25 lakh per 10 g and silver near Rs 1.52 lakh per kg after Friday’s rebound, with spot gold back above $3,650; China buying surged while Indian dealers quoted premiums up to $19 an ounce, and the crash put India’s gold-loan market under RBI scrutiny. The week ahead turns on US jobs data on Dec 4, the RBI policy decision the same day, and the Fed’s Dec 9 meeting.
 
 - MCX gold rose 2.8% last week to about Rs 1.25 lakh per 10 g; silver gained 3.05% to about Rs 1.52 lakh per kg.
-- Spot gold rebounded to about $3,653 after dipping below $3,500 mid-week; silver recovered to about $43.70 from a $38.19 low.
+- Spot gold rebounded to about $3,650 after dipping below $3,500 mid-week; silver recovered to about $43.70 from a $38.19 low.
 - Indian dealers quoted gold premiums up to $19 an ounce as buyers returned; China’s net gold imports via Hong Kong hit their highest since April.
 - China’s October gold imports jumped 174% as Asian buyers absorbed supply, Mint reports.
 - JP Morgan cut its 2027 gold forecast to $4,500 by late 2027, from $5,000, while Bank of America still sees $5,000 by end-2027.
 
 ## Trending
 
-- **Friday’s rebound holds into the weekend**: MCX gold ended the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg after mid-week lows below $3,500 spot. The week ahead hinges on US jobs data and the Fed. (stories ddd5250fac3c0b63, b45c76dd026214f5, 3d2bc22ace7863af)
+- **Friday’s rebound holds into the weekend**: MCX gold ended the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg after mid-week lows below $3,500 spot. The week ahead hinges on US jobs data and the Fed. (stories ddd5250fac3c0b63, b45c76dd026214f5, a1eb5f0d32df27ca)
 - **China keeps buying while the West sells**: October imports jumped 174% and January-October buying hit a record $209 billion, while Indian dealers quoted premiums up to $19 an ounce as buyers returned at lower prices. (stories bbd3ab65de863188, 5f7cf9829152f307)
 - **Gold loans under the scanner**: The RBI stepped up scrutiny of the ₹23 lakh crore gold-loan market after the crash eroded pledged jewellery values; gold-loan NPAs nearly doubled to 0.30% by August, and growth is expected to slow. (stories 5c8953aaeb55f84e)
-- **The week ahead: jobs, RBI, Fed**: US jobs data lands Dec 4, the same day as the RBI policy decision, and the Fed decides Dec 9. JP Morgan sees a gold recovery only once rate rises end. (stories ddd5250fac3c0b63, 6bd14462ac08e998, d63b6d938f9fd3b8)
+- **The week ahead: jobs, RBI, Fed**: US jobs data lands Dec 4, the same day as the RBI policy decision, and the Fed decides Dec 9. JP Morgan sees a gold recovery only once rate rises end. (stories ddd5250fac3c0b63, 6bd14462ac08e998, d63b6d938f9fd3b8, a1eb5f0d32df27ca)
 
 ## Stories
 
@@ -25,10 +25,10 @@ MCX gold closed the week near Rs 1.25 lakh per 10 g and silver near Rs 1.52 lakh
    MCX gold for Dec 4 delivery rebounded more than Rs 7,200 from Tuesday’s low of Rs 1,17,906 to Rs 1,25,680 per 10 g by Friday, and silver surged more than Rs 17,000 from Rs 1,36,712 to Rs 1,54,151 per kg, after spot gold slipped below $3,500 an ounce early in the week.
 3. [Gold demand revives in India, China as price slide sparks bargain buying](https://www.mining.com/web/gold-demand-revives-in-india-china-as-price-slide-sparks-bargain-buying/) — *MINING.COM*, 2026-11-28T00:13:01Z
    Indian domestic gold was around Rs 1,24,800 per 10 g on Friday after falling to Rs 1,17,906 earlier in the week, and dealers quoted premiums of up to $19 an ounce over official prices, versus $17 last week. China bullion traded at a $9 premium and its net gold imports via Hong Kong rose 1.6% in October to the highest since April.
-4. [Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report](https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm) — *Kitco*, 2026-11-27T22:32:39Z
-   Spot gold climbed above $3,650 late on Friday, up 2.45% at $3,653, while silver surged 5.32% to $43.62, Kitco reports, as a tech-led Wall Street rally and renewed Chinese physical demand extended the rebound from Wednesday's 15-month lows. Gold traded between $3,569.60 and $3,686; traders now watch Monday's Chicago PMI and Friday's US jobs report.
-5. [Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates](https://www.livemint.com/market/golds-global-sell-off-meets-chinas-174-buying-surge-what-it-could-mean-for-indian-gold-rates-11795956414632.html) — *Mint*, 2026-11-29T12:58:57Z
+4. [Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates](https://www.livemint.com/market/golds-global-sell-off-meets-chinas-174-buying-surge-what-it-could-mean-for-indian-gold-rates-11795956414632.html) — *Mint*, 2026-11-29T12:58:57Z
    China imported 155.9 tonnes of gold in October, up 174% on a year earlier, even as prices fell, Mint reports, with January-October imports at a record $209 billion per Bloomberg data. Households and investors shifting to bars, coins and ETFs drove the buying, contrasting with Western selling, a demand floor Indian buyers are watching as domestic rates track the global slide.
+5. [Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm](https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-rebound-faces-3689-87-test-as-dollar-holds-firm-1648310) — *FXEmpire*, 2026-11-29T20:25:39Z
+   Spot gold rebounded from a 15-month low near $3,426.80 and now faces a test at $3,689.87, FXEmpire's technical view says, with a firm dollar and high Treasury yields limiting the recovery. A break above $3,689.87 would signal a change in the minor trend, while a failure to hold $3,526.83 would be the next sign of weakness; Friday's US jobs report is the next major test.
 6. [Gold Price Forecast: JP Morgan Sees Smaller 2027 Recovery After Friday Rally](https://www.exchangerates.org.uk/news/47870/2026-11-29-gold-price-forecast-jp-morgan-sees-smaller-2027-recovery-after-friday-rally.html) — *Exchange Rates UK*, 2026-11-29T15:00:00Z
    JP Morgan cut its fourth-quarter 2027 average gold forecast to $4,500 an ounce from $5,000 and its full-year 2027 average to $4,100 from $4,775, while still expecting a recovery as cheaper oil and an end to Fed rate rises take hold. It sees silver clawing back to the mid-$50s, and Bank of America forecasts $5,000 gold by end-2027.
 7. [Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High](https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341) — *FXEmpire*, 2026-11-29T17:20:42Z
