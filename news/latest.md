@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-29T02:00Z
+# Gold & Silver for Indian buyers · 2026-11-29T03:00Z
 
 > Rebound holds into the weekend as India's silver buyers return
 
@@ -72,5 +72,3 @@ MCX gold held near Rs 1,25,350 per 10 g and silver near Rs 1,52,843 per kg, with
    The India Bullion and Jewellers Association has advised buyers to source gold only from BIS- and NABL-registered refiners and to take a GST-paid bill, Moneycontrol reports, amid reports of suspected adulteration. Buyers should verify the hallmark unique identification number on the BIS Care app, and can complain to BIS if purity is in doubt.
 21. [Spot gold up as futures rebound from 1-year low; wedding demand lends support](https://www.informistmedia.com/CommodityWire/65566/gold-prices-Spot-gold-up-as-futures-rebound-from-1-year-low-wedding-demand-lends-support) — *Informist Media*, 2026-11-27T09:21:46Z
    Spot gold in India rose on Friday as MCX December gold touched ₹1,25,912 per 10 g, up 3%, and COMEX gold reached $3,683, with wedding-season demand and recycled-gold buying supporting prices. Informist notes jewellers offered no discounts as demand rose, though traders expect Fed hike bets to limit further gains.
-22. [Rupee rally faces oil test; inflows, positive sentiment provide cushion](https://www.reuters.com/world/india/rupee-rally-faces-oil-test-inflows-positive-sentiment-provide-cushion-2026-11-27/) — *Reuters*, 2026-11-27T03:03:00Z
-   The rupee's November rally, up 2.6% this month and Asia's best, faces a test from Brent crude above $96, though $16 billion of foreign equity inflows in November and improving sentiment towards Indian assets should cushion it, Reuters reports. The currency settled at 92.4450 to the dollar on Thursday, with the dollar index near a 22-month high.
