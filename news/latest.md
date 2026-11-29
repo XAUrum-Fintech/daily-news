@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-29T13:00Z
+# Gold & Silver for Indian buyers · 2026-11-29T14:00Z
 
 > Friday's rebound holds as China's gold buying surges
 
@@ -16,10 +16,15 @@ Spot gold held near $3,653 after Friday's rebound; MCX gold at Rs 1,25,350 per 1
 
 - Watch this week: ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, then the Fed's Dec 8-9 meeting and its 2027 guidance.
 
-- Spot gold held near $3,653 after Friday's rebound; MCX gold stood at Rs 1,25,350 per 10 g.
+
+- Spot gold held near $3,653 after Friday's rebound; FXEmpire notes it is testing $3,630-$3,650 resistance, with MCX gold at Rs 1,25,350 per 10 g.
+
 - China's October gold imports jumped 174% to 155.9 tonnes; January-October imports hit a record $209 billion.
+
 - India's silver imports nearly tripled in October to Rs 18,634 crore as import rules eased; silver ETFs took in Rs 3,092 crore.
+
 - The RBI stepped up scrutiny of the Rs 23 lakh crore gold-loan market as the 30% slide erodes collateral; gold-loan NPAs nearly doubled to 0.30% by August.
+
 - Traders watch Chicago PMI on Monday, ISM manufacturing on Dec 1, RBI policy and US jobs on Dec 4, and the Fed's Dec 8-9 meeting.
 
 
@@ -27,9 +32,9 @@ Spot gold held near $3,653 after Friday's rebound; MCX gold at Rs 1,25,350 per 1
 
 - **China keeps buying while the West sells**: October imports jumped 174% to 155.9 tonnes and January-October buying hit a record $209 billion, a demand floor under a market that fell hard from January's peak. (stories bbd3ab65de863188, 3d2bc22ace7863af)
 
-- **The rebound holds — for now**: Friday's rebound carried spot gold back above $3,650 for the first weekly gain in three weeks, but Fed hike bets and ETF outflows still cap the rally. (stories 3d2bc22ace7863af, 29b79be756130677)
+- **The rebound holds — for now**: Friday's rebound carried spot gold back above $3,650 for the first weekly gain in three weeks, but Fed hike bets and ETF outflows still cap the rally. (stories 3d2bc22ace7863af, 29b79be756130677, 8a54e07c2c2ac116)
 
-- **Silver outruns gold**: Silver's rebound is running about twice gold's pace, and Indian imports nearly tripled in October as buyers returned after import rules eased. (stories 193a82451ab75f81, 48bcc6c7b90bd61c)
+- **Silver outruns gold**: Silver's rebound is running about twice gold's pace, and Indian imports nearly tripled in October as buyers returned after import rules eased. (stories 48bcc6c7b90bd61c, da267e53c0091543)
 
 - **RBI hike bets build**: SBI Research sees a 50 bps December hike as inflation nears 6%, a shift that would lift bond yields first and keep bullion under pressure. (stories d63b6d938f9fd3b8)
 
@@ -71,11 +76,5 @@ Spot gold held near $3,653 after Friday's rebound; MCX gold at Rs 1,25,350 per 1
 11. [Silver Takes the Lead After the Miners' Reversal](https://www.fxstreet.com/analysis/silver-takes-the-lead-after-the-miners-reversal-202611271711) — *FXStreet*, 2026-11-27T17:11:29Z
    Silver is leading the rebound after mining stocks turned first, with the GDXJ posting its biggest intraday rebound since April 2020. December silver futures recovered to about $43.52 after touching $37.96 on Wednesday, and the gold-silver ratio fell from about 90 to 83. The author views it as a corrective upswing within a medium-term decline.
 
-12. [Silver's Rebound Is Twice as Fast as Gold's. Is It Real?](https://goldsilver.com/industry-news/goldsilver-news/silver-rebound-outpaces-gold-ratio-falls/) — *GoldSilver*, 2026-11-27T16:47:28Z
-   Silver's rebound is running at about twice gold's pace, with silver up about 5.5% on Friday against gold's roughly 2%, pushing the gold-silver ratio down to about 83 from about 87 at Tuesday's close. The piece attributes the move to short covering and calmer stock markets, and asks whether the faster rebound is real.
-
-13. [Gold and Silver Jump as Beijing Vows to Support China's Stock Market](https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-china-support-112720261) — *BullionVault*, 2026-11-27T15:51:01Z
-   Gold and silver jumped on Friday after Beijing promised support for China's stock market, BullionVault reports, with London gold peaking at $3,685 and silver trading 15.1% above Wednesday's 15-month lows. Shanghai's CSI300 leapt 4.2% as the State Council urged listed firms to raise dividends and buybacks with ample liquidity guarantees. Both metals sealed their first weekly gains in three.
-
-14. [SEBI allows FPIs to trade in physically settled commodity derivatives from June 2027](https://www.thehindubusinessline.com/markets/commodities/sebi-allows-fpis-to-trade-in-physically-settled-commodity-derivatives-from-june-2027/article71751009.ece) — *The Hindu BusinessLine*, 2026-11-27T13:53:28Z
-   SEBI will let foreign portfolio investors trade physically settled non-agricultural commodity derivatives from June 1, 2027, to deepen institutional participation and liquidity, BusinessLine reports. FPIs can currently use only cash-settled contracts; under the new framework they must square off or roll over positions before the delivery period begins.
+12. [Gold (XAUUSD), Silver, Platinum Forecasts - Gold Rallies Amid Rising Demand For Risk Assets](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rallies-amid-rising-demand-for-risk-assets-1647870) — *FXEmpire*, 2026-11-27T17:55:21Z
+   FXEmpire's technical note has gold testing resistance at $3,630-$3,650 after rallying with US equities, with the next resistance at $3,780-$3,800 and support at $3,600. Silver gained as the gold-silver ratio slipped below 84, facing resistance at $44.50-$45.00, while platinum pushed toward $1,300. The note says gold has not behaved as a safe haven for many months and is likely to stay volatile.
