@@ -1,32 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-11-30T00:27:56Z",
-  "event_count": 49,
+  "generated_at": "2026-11-30T14:05:53Z",
+  "event_count": 48,
   "events": [
-    {
-      "id": "ism-mfg-2026-09-01",
-      "kind": "ism_mfg_pmi",
-      "title": "ISM manufacturing PMI",
-      "status": "released",
-      "scheduled_at": "2026-09-01T10:00:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "pmi",
-          "label": "Manufacturing PMI",
-          "unit": "index",
-          "actual": 54.6,
-          "forecast": null,
-          "previous": 55.6,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The ISM manufacturing PMI was 54.6 in August, down from 55.6 in July.",
-      "forecast_source": null,
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": "2026-09-01T14:00:00Z"
-    },
     {
       "id": "ism-services-2026-09-03",
       "kind": "ism_services_pmi",
