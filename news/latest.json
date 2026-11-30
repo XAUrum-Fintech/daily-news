@@ -1,46 +1,47 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-11-30T07:00Z",
- "generated_at": "2026-11-30T07:12:17Z",
+ "edition_id": "2026-11-30T08:00Z",
+ "generated_at": "2026-11-30T08:07:47Z",
  "window": {
-  "from": "2026-11-30T06:00:00Z",
-  "to": "2026-11-30T07:00:00Z"
+  "from": "2026-11-30T07:00:00Z",
+  "to": "2026-11-30T08:00:00Z"
  },
  "insights": {
-  "headline": "Gold set for third monthly fall as $3,700 caps rebound; US jobs and RBI decision due Friday",
-  "summary": "Spot gold rose 0.6% to $3,674 on Monday but is down 5.4% in November, heading for a third straight monthly decline as a firm dollar and a near-certain December Fed hike cap the rebound from last week's 15-month low. Gold touched $3,704.49 in Asian trade before easing back, while Jefferies' Chris Wood says the sell-off reflects liquidity stress and advises adding to gold. MCX gold hit Rs 1,26,400 per 10 g in Monday morning trade and silver Rs 1,55,178 per kg, and SEBI's new commodity margin rules take effect on December 1.",
+  "headline": "MCX gold slips after early gains as dollar stays firm; silver edges up",
+  "summary": "MCX gold fell Rs 365 to Rs 1,25,837 per 10 g by late morning after an early high of Rs 1,26,400, while silver rose to Rs 1,52,586 per kg; spot gold held near $3,674, down 5.4% in November, with China's central bank buying 26 tonnes in October.",
   "points": [
-   "Spot gold rose 0.6% to $3,674 on Monday and is down 5.4% in November, heading for a third straight monthly decline.",
-   "Jefferies' Chris Wood says the sell-off reflects liquidity stress and sees scope for Fed action, advising investors to add to gold.",
-   "Silver held near $45 in Asian trade after Friday's jump, with MCX silver hitting Rs 1,55,178 per kg on Monday morning.",
-   "MCX gold hit Rs 1,26,400 per 10 g in Monday morning trade; SEBI's new commodity margin rules take effect on December 1.",
+   "MCX gold fell Rs 365 to Rs 1,25,837 per 10 g by late morning after an early high of Rs 1,26,400; silver rose to Rs 1,52,586 per kg.",
+   "Spot gold held near $3,674 on Monday, down 5.4% in November and heading for a third straight monthly decline.",
+   "China's central bank bought 26 tonnes of gold in October, its most since October 2023, with Chinese gold ETFs at a record 310 tonnes.",
+   "Metals Focus sees a 35-million-ounce silver deficit in 2026, a sixth straight year of demand beating supply.",
    "US jobs data lands Friday — 90,000 new jobs expected — with the RBI decision the same day; the Fed decides on December 9."
   ],
   "brief": {
    "schema": "orob-brief.v1",
-   "brief_id": "2026-11-30-1242",
+   "brief_id": "2026-11-30-1337",
    "date": "2026-11-30",
-   "generated_at": "2026-11-30T07:12:17Z",
-   "slot": "morning",
-   "expires_at": "2026-11-30T08:00:00Z",
-   "headline": "Gold capped below $3,700 as Fed hike bets firm",
-   "summary": "MCX gold ended the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg as spot gold stalled near $3,700.",
+   "generated_at": "2026-11-30T08:07:47Z",
+   "slot": "midday",
+   "expires_at": "2026-11-30T13:00:00Z",
+   "headline": "MCX gold slips from early highs; silver edges up",
+   "summary": "MCX gold eased Rs 365 to Rs 1,25,837 per 10 g on a firm dollar while silver rose to Rs 1,52,586 per kg.",
    "bullets": [
     {
-     "text": "Fed hike bets and Middle East tensions supported the dollar, capping gold's rebound just below $3,700, FXStreet reports.",
+     "text": "China's central bank added 26 tonnes in October, most since 2023, but a firm dollar and Fed hike bets capped gold below $3,700.",
      "item_ids": [
+      "ec6abe4ab8a0f58f",
       "0c4ac6b85613af30"
      ]
     },
     {
-     "text": "MCX gold and silver rebounded from Tuesday's lows by Friday, while the crash put India's gold-loan market under RBI scrutiny.",
+     "text": "Silver kept outperforming gold on MCX, while the crash has put India's Rs 23 trillion gold-loan market under RBI scrutiny.",
      "item_ids": [
-      "b45c76dd026214f5",
+      "334dc569f499cb53",
       "5c8953aaeb55f84e"
      ]
     },
     {
-     "text": "US jobs data lands Friday at 19:00 IST and the RBI decides the same day; the Fed follows on Dec 9.",
+     "text": "Watch: ISM manufacturing PMI tomorrow at 20:30 IST; US jobs data lands Friday at 19:00 IST and the RBI decides the same day.",
      "item_ids": [
       "ddd5250fac3c0b63",
       "d63b6d938f9fd3b8"
@@ -61,12 +62,13 @@
   },
   {
    "title": "Silver holds near $45 after Friday's jump",
-   "summary": "Silver held near $45 after Friday's strong rebound, with MCX silver hitting Rs 1,55,178 per kg in Monday trade; a firmer dollar is capping further gains for now.",
+   "summary": "Silver held near $45 in Asian trade and kept outperforming gold on MCX, with December futures up to Rs 1,52,586 per kg by late morning.",
    "item_ids": [
     "947d32543b5451e5",
     "b45c76dd026214f5",
     "37793d7c542ad518",
-    "dc1d235ae317c525"
+    "dc1d235ae317c525",
+    "334dc569f499cb53"
    ]
   },
   {
@@ -86,9 +88,42 @@
     "48a0d3086e03847a",
     "5c8953aaeb55f84e"
    ]
+  },
+  {
+   "title": "China's central bank keeps buying through the slide",
+   "summary": "The People's Bank of China bought 26 tonnes in October, its most since October 2023 and its 24th straight month of buying; Chinese gold ETFs hit a record 310 tonnes.",
+   "item_ids": [
+    "ec6abe4ab8a0f58f"
+   ]
   }
  ],
  "items": [
+  {
+   "id": "334dc569f499cb53",
+   "title": "Gold slips ₹365 on MCX, silver edges up ahead of US jobs data",
+   "summary": "December gold futures fell Rs 365, or 0.29%, to Rs 1,25,837 per 10 g around 11:15 am IST after opening firmer at Rs 1,27,203, while December silver rose Rs 264 to Rs 1,52,586 per kg. COMEX gold rose 0.51% to $3,687 and silver 1.68% to $44.37, with traders awaiting US jobs data this week.",
+   "url": "https://www.nationpress.com/business/gold-dips-silver-edges-up-before-us-jobs-data",
+   "source": "Nation Press",
+   "source_domain": "nationpress.com",
+   "publisher_id": "nation-press",
+   "published_at": "2026-11-30T07:09:09Z",
+   "image_url": "https://nation-press.s3.ap-south-1.amazonaws.com/gold_and_silver_trade_mixed_ahead_of_us_economic_data_banner_7234af18_02af_49ed_a5bb_a7509d2174ac_1195e9dd75.webp",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 1
+  },
   {
    "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
    "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
@@ -115,7 +150,33 @@
     "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362"
    ],
    "id": "d445658403772743",
-   "rank": 1
+   "rank": 2
+  },
+  {
+   "id": "ec6abe4ab8a0f58f",
+   "title": "Gold (XAUUSD) & Silver Price Forecast: China Keeps Buying, Can Gold Clear $3,697?",
+   "summary": "China's central bank bought 26 tonnes of gold in October, its largest monthly purchase since October 2023 and its 24th straight month of buying, the World Gold Council said, while Chinese gold ETFs took in 6.3 tonnes to a record 310 tonnes. Metals Focus sees a 35-million-ounce silver deficit in 2026, a sixth straight year, as spot gold held near $3,674 and silver near $44.37.",
+   "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2026-11-30T06:40:08Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "central-banks",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 3
   },
   {
    "id": "9c9028ead7f44dc5",
@@ -139,7 +200,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 2
+   "rank": 4
   },
   {
    "id": "37793d7c542ad518",
@@ -167,7 +228,7 @@
    "related_urls": [
     "https://www.thedailyjagran.com/business/news/gold-silver-prices-rise-check-24k-22k-gold-rates-in-key-indian-cities-whats-driving-momentum-10338139"
    ],
-   "rank": 3
+   "rank": 5
   },
   {
    "url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
@@ -193,7 +254,7 @@
     "https://www.fxstreet.com/analysis/gold-3-700-appears-to-be-a-tough-nut-to-crack-for-buyers-202611300330"
    ],
    "id": "0c4ac6b85613af30",
-   "rank": 4
+   "rank": 6
   },
   {
    "id": "b45c76dd026214f5",
@@ -217,7 +278,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 5
+   "rank": 7
   },
   {
    "id": "947d32543b5451e5",
@@ -241,7 +302,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 6
+   "rank": 8
   },
   {
    "id": "dc1d235ae317c525",
@@ -266,7 +327,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 7
+   "rank": 9
   },
   {
    "id": "ddd5250fac3c0b63",
@@ -292,7 +353,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 8
+   "rank": 10
   },
   {
    "id": "48a0d3086e03847a",
@@ -316,7 +377,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 9
+   "rank": 11
   },
   {
    "id": "d63b6d938f9fd3b8",
@@ -341,7 +402,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 10
+   "rank": 12
   },
   {
    "breaking": false,
@@ -354,7 +415,7 @@
    ],
    "published_at": "2026-11-29T05:57:00Z",
    "publisher_id": "mint",
-   "rank": 11,
+   "rank": 13,
    "source": "Mint",
    "source_domain": "livemint.com",
    "summary": "The RBI has stepped up scrutiny of India’s ₹23 lakh crore gold-loan market after gold’s 30% slide from its January peak eroded the value of pledged jewellery, with lenders checking whether loans have breached loan-to-value limits. Gold-loan NPAs nearly doubled to 0.30% by August, and Crisil expects gold-loan growth to slow to 40% in FY27 from 78% in FY26.",
