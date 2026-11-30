@@ -1,37 +1,35 @@
-# Gold & Silver for Indian buyers · 2026-11-30T13:00Z
+# Gold & Silver for Indian buyers · 2026-11-30T14:00Z
 
 > MCX gold slips toward ₹1.24 lakh as rupee posts best month in eight years
 
-Gold and silver ETFs fell on Monday as the precious-metals correction deepened, with MCX gold futures slipping to ₹1,24,560 per 10 g while silver edged up to ₹1,52,414 per kg. Spot gold held near $3,670, capped below $3,700 and down 5.4% in November, heading for a third straight monthly fall. The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar on foreign inflows and lower oil, while UBS sees silver reaching $65 an ounce by late 2027.
+MCX gold slipped to ₹1,24,615 per 10 g in afternoon trade and silver to ₹1,52,111 per kg as a stronger rupee and a firm dollar erased the morning gains, while spot gold eased to $3,641 an ounce. Gold is still headed for a third straight monthly fall, with the market split over a 25 or 50 basis point Fed hike in December. The rupee closed at 92.35 per dollar after its best month in eight years, cushioning Indian buyers.
 
-- MCX gold slipped to ₹1,24,560 per 10 g in afternoon trade; silver edged up to ₹1,52,414 per kg.
-- Spot gold held near $3,670, capped below $3,700, and is down 5.4% in November, heading for a third straight monthly fall.
-- The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar on foreign inflows and lower oil.
+- MCX gold slipped to ₹1,24,615 per 10 g in afternoon trade after an intraday low of ₹1,24,469; silver eased to ₹1,52,111 per kg.
+- Spot gold eased to $3,641 an ounce, capped below $3,700, and is down 5.4% in November, heading for a third straight monthly fall.
+- The rupee gained 2.8% in November, its best month since November 2018, closing at 92.35 per dollar on foreign inflows and lower oil.
 - UBS sees silver at $65 an ounce by late 2027, up from $39 on November 25, once investors see the end of Fed rate hikes.
-- US jobs data lands Friday, with the RBI decision the same day; the Fed decides on December 9.
+- Markets are split between a 25 and a 50 bps Fed hike in December; US jobs data lands Friday, with the RBI decision the same day; the Fed decides on December 9.
 
 ## Today's brief
 
-**MCX gold slips from early highs as dollar firms**
-
-MCX gold fell to Rs 1,24,560 per 10 g after an early Rs 1,26,400 high, silver at Rs 1,52,414 per kg, on a firm dollar.
+**MCX gold slips from early highs as dollar firms** — MCX gold fell to Rs 1,24,560 per 10 g after an early Rs 1,26,400 high, silver at Rs 1,52,414 per kg, on a firm dollar.
 
 - Reuters says a firm dollar near a 20-month high and near-certain December Fed hike bets capped the rebound.
 - The rupee's best month in eight years cushioned Indian buyers, while the gold-loan market faces closer RBI scrutiny.
 - Watch: ISM manufacturing PMI tomorrow at 20:30 IST, then US jobs data and the RBI decision on Friday.
 
 ## Trending
-- **Gold heads for third monthly fall as $3,700 caps rebound**: Spot gold is down 5.4% in November, heading for a third straight monthly decline as a firm dollar and Fed hike bets cap the rebound below $3,700. (stories #d4456584, #8232e6a2, #0c4ac6b8, #1807c926)
-- **Silver holds near $44 as UBS calls $65 by late 2027**: Silver held near $44 against a 35-million-ounce supply deficit for 2026, and UBS sees $65 an ounce by late 2027 once investors can see the end of Fed rate hikes. (stories #e804abc6, #947d3254, #94f6079e, #37793d7c)
-- **Rupee's best month in eight years**: The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar as foreign investors bought over $16 billion of Indian equities and oil fell nearly 20%. (stories #6a9c29ff)
-- **Jobs week decides the Fed's December move**: US jobs data lands Friday and the Fed decides December 9, with markets nearly fully expecting a hike; the RBI's December policy call lands the same day. (stories #d4456584, #ddd5250f, #60010a24)
-- **SEBI margin rules land on December 1**: SEBI's revised commodity margin rules take effect December 1, setting minimum initial margins of 6%, 8% or 10% by volatility for gold and silver derivatives. (stories #48a0d308)
+- **Gold heads for third monthly fall as $3,700 caps rebound**: Spot gold is down 5.4% in November, heading for a third straight monthly decline as a firm dollar and Fed hike bets cap the rebound below $3,700. (stories d445658403772743, 8232e6a28a0f7356, 0c4ac6b85613af30, 9dfc972094b110a6)
+- **Silver holds near $44 as UBS calls $65 by late 2027**: Silver held near $44 against a 35-million-ounce supply deficit for 2026, and UBS sees $65 an ounce by late 2027 once investors can see the end of Fed rate hikes. (stories e804abc6ca260b22, 947d32543b5451e5, 94f6079ead84632d, 37793d7c542ad518)
+- **Rupee's best month in eight years**: The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar as foreign investors bought over $16 billion of Indian equities and oil fell nearly 20%. (stories 6a9c29ffc5e4fe9f)
+- **Jobs week decides the Fed's December move**: US jobs data lands Friday and the Fed decides December 9, with markets nearly fully expecting a hike; the RBI's December policy call lands the same day. (stories d445658403772743, ddd5250fac3c0b63, 60010a24e2a9cad2)
+- **SEBI margin rules land on December 1**: SEBI's revised commodity margin rules take effect December 1, setting minimum initial margins of 6%, 8% or 10% by volatility for gold and silver derivatives. (stories 48a0d3086e03847a)
 
 ## Stories
-1. [Gold price tracker, Nov 30: MCX gold slips in red towards ₹1.24 lakh, silver trades 0.5% higher; what's limiting upside?](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/) — *Upstox*, 2026-11-30T08:53:16Z
-   MCX gold fell 0.38% (₹477) to an intraday low of ₹1,24,721 per 10 g as investors booked profits with the dollar elevated, while silver traded 0.5% higher; the tracker flags resistance ahead with US jobs data due Friday.
-2. [Gold and silver ETFs decline amid precious metals selloff: Key things and levels investors should watch](https://www.livemint.com/market/commodities/gold-and-silver-etfs-decline-amid-precious-metals-selloff-key-things-and-levels-investors-should-watch-11796027818453.html) — *Mint*, 2026-11-30T09:21:47Z
-   Gold and silver ETFs fell on Monday as the precious-metals correction deepened, with gold ETFs down 0.8–2.0% and silver ETFs 1.0–1.7%. MCX gold futures slipped to ₹1,24,560 per 10 g while silver edged up to ₹1,52,414 per kg.
+1. [Gold price tracker, Nov 30: MCX gold and silver prices tumble in red; how Titan, Senco Gold shares are trading today](https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/) — *Upstox*, 2026-11-30T13:21:41Z
+   MCX gold fell to an intraday low of ₹1,24,469 per 10 g and silver to ₹1,52,111 per kg in afternoon trade as a stronger rupee and a firm dollar wiped out morning gains; spot gold eased to $3,641 an ounce while COMEX stayed in the green. In Delhi, gold fell ₹800 to ₹1,29,800 per 10 g, silver held at ₹1,63,500 per kg, and the rupee closed at 92.35 per dollar.
+2. [Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained](https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html) — *Mint*, 2026-11-30T04:10:52Z
+   Experts expect a Fed hike at the December 8–9 meeting but are split between 25 and 50 basis points: a 25 bps rise would leave MCX gold capped near ₹1,28,000 per 10 g and silver near ₹1,58,000 per kg, while 50 bps could open ₹1,32,000 and ₹1,65,000. Kotak NEO’s Anindya Banerjee notes gold tested $3,700 this morning, with support at $3,600 and $3,550.
 3. [Gold poised for third monthly decline as focus shifts to US jobs data](https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/) — *Reuters*, 2026-11-30T03:50:00Z
    Spot gold rose 0.6% to $3,673.99 on Monday but is down about 5.4% in November, heading for a third straight monthly decline as a stronger dollar and a hawkish Fed weigh on bullion. Investors await the ADP report on Wednesday and nonfarm payrolls on Friday, with markets nearly fully expecting a Fed hike at the December 8-9 meeting.
 4. [Gold slips ₹365 on MCX, silver edges up ahead of US jobs data](https://www.nationpress.com/business/gold-dips-silver-edges-up-before-us-jobs-data) — *Nation Press*, 2026-11-30T07:09:09Z
