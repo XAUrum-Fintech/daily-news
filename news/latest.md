@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-11-30T12:00Z
+# Gold & Silver for Indian buyers · 2026-11-30T13:00Z
 
 > MCX gold slips toward ₹1.24 lakh as rupee posts best month in eight years
 
@@ -12,13 +12,13 @@ Gold and silver ETFs fell on Monday as the precious-metals correction deepened, 
 
 ## Today's brief
 
-**MCX gold slips from early highs; silver edges up**
+**MCX gold slips from early highs as dollar firms**
 
-MCX gold eased Rs 365 to Rs 1,25,837 per 10 g on a firm dollar while silver rose to Rs 1,52,586 per kg.
+MCX gold fell to Rs 1,24,560 per 10 g after an early Rs 1,26,400 high, silver at Rs 1,52,414 per kg, on a firm dollar.
 
-- China's central bank added 26 tonnes in October, most since 2023, but a firm dollar and Fed hike bets capped gold below $3,700.
-- Silver kept outperforming gold on MCX, while the crash has put India's Rs 23 trillion gold-loan market under RBI scrutiny.
-- Watch: ISM manufacturing PMI tomorrow at 20:30 IST; US jobs data lands Friday at 19:00 IST and the RBI decides the same day.
+- Reuters says a firm dollar near a 20-month high and near-certain December Fed hike bets capped the rebound.
+- The rupee's best month in eight years cushioned Indian buyers, while the gold-loan market faces closer RBI scrutiny.
+- Watch: ISM manufacturing PMI tomorrow at 20:30 IST, then US jobs data and the RBI decision on Friday.
 
 ## Trending
 - **Gold heads for third monthly fall as $3,700 caps rebound**: Spot gold is down 5.4% in November, heading for a third straight monthly decline as a firm dollar and Fed hike bets cap the rebound below $3,700. (stories #d4456584, #8232e6a2, #0c4ac6b8, #1807c926)
