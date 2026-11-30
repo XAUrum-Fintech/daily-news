@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-11-30T14:00Z",
-  "generated_at": "2026-11-30T14:11:53Z",
+  "edition_id": "2026-11-30T16:00Z",
+  "generated_at": "2026-11-30T16:09:25Z",
   "window": {
-    "from": "2026-11-30T12:00:00Z",
-    "to": "2026-11-30T14:00:00Z"
+    "from": "2026-11-30T14:00:00Z",
+    "to": "2026-11-30T16:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold slips toward ₹1.24 lakh as rupee posts best month in eight years",
-    "summary": "MCX gold slipped to ₹1,24,615 per 10 g in afternoon trade and silver to ₹1,52,111 per kg as a stronger rupee and a firm dollar erased the morning gains, while spot gold eased to $3,641 an ounce. Gold is still headed for a third straight monthly fall, with the market split over a 25 or 50 basis point Fed hike in December. The rupee closed at 92.35 per dollar after its best month in eight years, cushioning Indian buyers.",
+    "headline": "Gold slips below $3,650 in US trade; MCX gold near ₹1.24 lakh",
+    "summary": "Spot gold slipped to $3,634.50 in early US trade after touching $3,703 in Asia, while MCX gold hit an intraday low of ₹1,24,469 per 10 g and silver ₹1,52,111 per kg as a firm dollar and near-certain December Fed hike bets capped the rebound; gold is headed for a third straight monthly fall and the rupee just posted its best month in eight years.",
     "points": [
-      "MCX gold slipped to ₹1,24,615 per 10 g in afternoon trade after an intraday low of ₹1,24,469; silver eased to ₹1,52,111 per kg.",
-      "Spot gold eased to $3,641 an ounce, capped below $3,700, and is down 5.4% in November, heading for a third straight monthly fall.",
-      "The rupee gained 2.8% in November, its best month since November 2018, closing at 92.35 per dollar on foreign inflows and lower oil.",
-      "UBS sees silver at $65 an ounce by late 2027, up from $39 on November 25, once investors see the end of Fed rate hikes.",
-      "Markets are split between a 25 and a 50 bps Fed hike in December; US jobs data lands Friday, with the RBI decision the same day; the Fed decides on December 9."
+      "Spot gold slipped below $3,650 to about $3,634.50 in early US trade after touching $3,703 in Asia; silver eased to about $43.05.",
+      "MCX gold hit an intraday low of ₹1,24,469 per 10 g and silver ₹1,52,111 per kg as a stronger rupee erased the morning gains.",
+      "Gold is headed for a third straight monthly fall, down 5.4% in November, with markets nearly fully expecting a Fed hike on December 8-9.",
+      "The rupee gained 2.8% in November, its best month since November 2018, closing at 92.35 per dollar.",
+      "Saxo Bank puts gold's breakout trigger at $3,726 and silver's at $46 ahead of Friday's US payrolls report; the RBI decides the same day."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -56,8 +56,9 @@
       "item_ids": [
         "d445658403772743",
         "8232e6a28a0f7356",
-        "0c4ac6b85613af30",
-        "9dfc972094b110a6"
+        "9dfc972094b110a6",
+        "75fbc8032fa61d17",
+        "86c8b7eba60dd195"
       ]
     },
     {
@@ -65,9 +66,9 @@
       "summary": "Silver held near $44 against a 35-million-ounce supply deficit for 2026, and UBS sees $65 an ounce by late 2027 once investors can see the end of Fed rate hikes.",
       "item_ids": [
         "e804abc6ca260b22",
-        "947d32543b5451e5",
         "94f6079ead84632d",
-        "37793d7c542ad518"
+        "37793d7c542ad518",
+        "7f2b9936d6d988d4"
       ]
     },
     {
@@ -83,7 +84,8 @@
       "item_ids": [
         "d445658403772743",
         "ddd5250fac3c0b63",
-        "60010a24e2a9cad2"
+        "60010a24e2a9cad2",
+        "ddd825c0a08f531e"
       ]
     },
     {
@@ -95,6 +97,32 @@
     }
   ],
   "items": [
+    {
+      "id": "75fbc8032fa61d17",
+      "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+      "summary": "Spot gold slipped below $3,650 in early US trading on Monday, down 0.51% near $3,634.50 after briefly topping $3,700 in Asian trade, while silver fell 1.31% to about $43.05 as a firm dollar and expectations of another Fed rate rise weighed. Futures price a 99.6% chance of a 25 bps hike at the December 8-9 meeting, and both metals are headed for a third straight monthly decline.",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-11-30T14:00:00Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 1
+    },
     {
       "id": "37793d7c542ad518",
       "title": "Gold price tracker, Nov 30: MCX gold and silver prices tumble in red; how Titan, Senco Gold shares are trading today",
@@ -121,31 +149,6 @@
       "related_urls": [
         "https://www.thedailyjagran.com/business/news/gold-silver-prices-rise-check-24k-22k-gold-rates-in-key-indian-cities-whats-driving-momentum-10338139"
       ],
-      "rank": 1
-    },
-    {
-      "id": "9dfc972094b110a6",
-      "title": "Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained",
-      "summary": "Experts expect a Fed hike at the December 8–9 meeting but are split between 25 and 50 basis points: a 25 bps rise would leave MCX gold capped near ₹1,28,000 per 10 g and silver near ₹1,58,000 per kg, while 50 bps could open ₹1,32,000 and ₹1,65,000. Kotak NEO’s Anindya Banerjee notes gold tested $3,700 this morning, with support at $3,600 and $3,550.",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-11-30T04:10:52Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
       "rank": 2
     },
     {
@@ -177,6 +180,105 @@
       "rank": 3
     },
     {
+      "id": "86c8b7eba60dd195",
+      "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends",
+      "summary": "Gold rose with Asian tech stocks on Monday, touching $3,703, before giving back the gain while Nasdaq 100 futures held firm. Bullion's correlation with the Nasdaq 100 has averaged +0.24 in 2026, the strongest since 2020, and +0.70 over the last 21 trading days, as investors sold gold to raise cash during the AI sell-off; gold is still up 37% since the start of 2025, ahead of the Nasdaq's 27%.",
+      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-nasdaq-tech-113020261",
+      "source": "BullionVault",
+      "source_domain": "bullionvault.com",
+      "publisher_id": "bullionvault",
+      "published_at": "2026-11-30T14:07:02Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/86c8b7eba60dd195.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 4
+    },
+    {
+      "id": "ddd825c0a08f531e",
+      "title": "Gold and silver prices may gain on this week's AI headlines, payrolls data - Saxo Bank",
+      "summary": "Gold and silver are up 7% and 15% from their November lows, Saxo Bank says, with falling Treasury yields, a reset in positioning and continued sovereign demand supporting a recovery. Friday's US payrolls report is the key test, and Nvidia's congressional hearings and earnings could swing metals either way; Saxo puts the immediate breakout triggers at $3,726 for gold and $46 for silver.",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-and-silver-prices-may-gain-weeks-ai-headlines-payrolls-data-saxo-bank",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-11-30T15:35:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ddd825c0a08f531e.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 5
+    },
+    {
+      "id": "7f2b9936d6d988d4",
+      "title": "Silver Price Forecast: Why I Remain Bearish Despite the 8% Rally",
+      "summary": "Silver is struggling to hold Friday's 8% jump, with COMEX December settling at $43.16 after a $40.59-$44.30 range, as a fully priced December Fed hike and a 20-month-high dollar cap the metal. Silver is about 64% below January's $121 record and headed for a third monthly loss, though Metals Focus still sees a 35-million-ounce deficit for 2026, the sixth straight year.",
+      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-why-i-remain-bearish-despite-the-8-rally-1648527",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-11-30T14:08:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 6
+    },
+    {
+      "id": "9dfc972094b110a6",
+      "title": "Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained",
+      "summary": "Experts expect a Fed hike at the December 8–9 meeting but are split between 25 and 50 basis points: a 25 bps rise would leave MCX gold capped near ₹1,28,000 per 10 g and silver near ₹1,58,000 per kg, while 50 bps could open ₹1,32,000 and ₹1,65,000. Kotak NEO’s Anindya Banerjee notes gold tested $3,700 this morning, with support at $3,600 and $3,550.",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-11-30T04:10:52Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 7
+    },
+    {
       "id": "334dc569f499cb53",
       "title": "Gold slips ₹365 on MCX, silver edges up ahead of US jobs data",
       "summary": "December gold futures fell Rs 365, or 0.29%, to Rs 1,25,837 per 10 g around 11:15 am IST after opening firmer at Rs 1,27,203, while December silver rose Rs 264 to Rs 1,52,586 per kg. COMEX gold rose 0.51% to $3,687 and silver 1.68% to $44.37, with traders awaiting US jobs data this week.",
@@ -200,7 +302,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "8232e6a28a0f7356",
@@ -223,7 +325,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 9
     },
     {
       "id": "6a9c29ffc5e4fe9f",
@@ -247,7 +349,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 10
     },
     {
       "id": "94f6079ead84632d",
@@ -270,7 +372,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 11
     },
     {
       "id": "e804abc6ca260b22",
@@ -293,7 +395,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 12
     },
     {
       "id": "ec6abe4ab8a0f58f",
@@ -319,58 +421,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 9
-    },
-    {
-      "url": "https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431",
-      "title": "Gold fails near $3,700 as Fed hike bets and geopolitical risks support USD",
-      "summary": "Gold pulled back after testing levels just above $3,700 in Asian trade, its highest in over a week, as firming bets on further Fed tightening capped the metal. Sticky US PCE inflation and strong Q3 GDP reinforced expectations of a 25 bps December hike, with CME FedWatch pricing two more increases in early 2027. Saudi-led strikes on Houthi targets added a geopolitical bid to the dollar.",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-11-30T04:31:00Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/gold-march-02.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.fxstreet.com/analysis/gold-3-700-appears-to-be-a-tough-nut-to-crack-for-buyers-202611300330"
-      ],
-      "id": "0c4ac6b85613af30",
-      "rank": 10
-    },
-    {
-      "id": "201a45c9be40f4c2",
-      "title": "Gold, silver prices rise as global equity rally eases selling pressure",
-      "summary": "Business Standard reports MCX gold near ₹1,28,011 per 10 g and silver near ₹1,58,670 per kg in late-morning trade as a rally in technology stocks and renewed confidence in AI businesses eased selling pressure, with US jobs data due December 4 in focus.",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-rise-as-global-equity-rally-eases-selling-pressure-126113000332_1.html",
-      "source": "Business Standard",
-      "source_domain": "business-standard.com",
-      "publisher_id": "business-standard",
-      "published_at": "2026-11-30T06:12:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/201a45c9be40f4c2.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "mcx"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "60010a24e2a9cad2",
@@ -392,54 +443,6 @@
       "category": "mcx",
       "metals": [
         "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 12
-    },
-    {
-      "id": "9c9028ead7f44dc5",
-      "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
-      "summary": "Jefferies strategist Chris Wood says gold's sharp sell-off reflects investors selling assets to raise cash as financial conditions tighten, but solvency worries could prompt the Fed to intervene. Wood wrote he would advise investors to add to gold and bet on renewed Fed easing, while raising his India equity exposure to 17% with ICICI Bank his only Indian bank holding.",
-      "url": "https://www.business-standard.com/markets/news/gold-icici-bank-india-exposure-chris-wood-s-market-playbook-126113000334_1.html",
-      "source": "Business Standard",
-      "source_domain": "business-standard.com",
-      "publisher_id": "business-standard",
-      "published_at": "2026-11-30T06:14:18Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9c9028ead7f44dc5.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "fed",
-        "india"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 13
-    },
-    {
-      "id": "947d32543b5451e5",
-      "title": "Silver Price Forecast: XAG/USD gives back early gains as US Dollar rises on AI recovery",
-      "summary": "Silver gave back most of its early gains and retreated to near $44.00 in Asian trade as the dollar extended its recovery on renewed interest in US AI stocks. The dollar index traded near 104.18, close to its 20-month high of 104.57, with hawkish Fed expectations also supporting the greenback. Silver traded at $44.33, below its 20-day average near $46.44, keeping a bearish near-term tone.",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-gives-back-early-gains-as-us-dollar-rises-on-ai-recovery-202611300317",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-11-30T03:17:00Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Silver-2.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "global",
-        "comex",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
         "silver"
       ],
       "breaking": false,
