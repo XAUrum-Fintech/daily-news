@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-11-30T03:00Z",
-  "generated_at": "2026-11-30T03:15:31Z",
+  "edition_id": "2026-11-30T04:00Z",
+  "generated_at": "2026-11-30T04:14:59Z",
   "window": {
-    "from": "2026-11-30T02:00:00Z",
-    "to": "2026-11-30T03:00:00Z"
+    "from": "2026-11-30T03:00:00Z",
+    "to": "2026-11-30T04:00:00Z"
   },
   "insights": {
-    "headline": "Gold nears $3,700 in early Monday trade as dollar holds near 20-month high",
-    "summary": "Spot gold rose as much as 1.4% to near $3,700 an ounce in early Monday trade, extending last week's 3% rebound from a 15-month low, while silver also advanced. MCX gold closed the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg. The week ahead turns on US jobs data on Dec 4, the RBI policy decision the same day, and the Fed's Dec 9 meeting, where markets price a 25-basis-point hike.",
+    "headline": "Gold steadies near $3,700 as rebound meets resistance; rupee rally in focus ahead of RBI week",
+    "summary": "Spot gold held near $3,665-$3,700 in early Monday trade as the rebound from last week's 15-month low ran into resistance, with Reuters reporting the recovery is likely to be slow and bumpy. MCX gold closed the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg, while silver steadied near $44. The rupee held near 92.99 per dollar after a 2% November rally on record foreign inflows, and SEBI's new commodity margin rules take effect on December 1. The week turns on US jobs data on Friday, the RBI decision the same day and the Fed on December 9.",
     "points": [
-      "Spot gold rose as much as 1.4% to near $3,700 in early Monday trade; gold futures traded around $3,719.50, with $3,731.30 the next test.",
+      "Spot gold traded near $3,665 after its lowest since August 2025; Reuters says the rebound is likely to be slow, with ETF outflows of 20.4 tonnes in the week.",
       "MCX gold closed the week at Rs 1,25,680 per 10 g and silver at Rs 1,54,151 per kg after rebounding from Tuesday's lows.",
-      "The dollar index held near a 20-month high at 104.08, up more than 2% this month on Fed hike bets.",
-      "US jobs data lands Friday Dec 4 — ADP due Wednesday — with the RBI deciding the same day and the Fed on Dec 9.",
-      "Gold is down over 35% and silver over 65% from January peaks, driven by higher yields, a firmer dollar and Fed hike bets."
+      "Silver steadied near $44.00 in Asian trade as the dollar index held near 104.18, close to its 20-month high of 104.57.",
+      "The rupee settled at 92.99 per dollar on Friday, up about 2% in November on foreign equity inflows of over $16 billion.",
+      "SEBI's commodity margin rules take effect December 1, with minimum margins of 6%, 8% or 10% by volatility; US jobs data and the RBI decision land Friday."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -51,44 +51,37 @@
   },
   "trending": [
     {
-      "title": "Monday's rebound extends Friday's gains",
-      "summary": "Spot gold rose as much as 1.4% to near $3,700 in early Monday trade after gaining over 3% last week, with futures near $3,719.50 testing $3,731.30.",
+      "title": "Rebound meets resistance near $3,700",
+      "summary": "Gold's recovery from last week's 15-month low is running into sellers near $3,700, with Reuters reporting the rebound is likely to be slow and bumpy as ETF outflows continue.",
       "item_ids": [
+        "14c7302e3ed61dfb",
         "2b74cfcd3408f8dc",
-        "ddd5250fac3c0b63",
         "d3b5bee85029d9a2"
       ]
     },
     {
-      "title": "Silver leads the rebound",
-      "summary": "Silver gained 3.05% on MCX last week to Rs 1,54,151 per kg and 5.1% on Comex to $43.16, with Friday's 6.6% jump to $44.28 capping the recovery from a November low.",
+      "title": "Silver steadies near $44 after Friday's jump",
+      "summary": "Silver held near $44 in Asian trade after a strong Friday rebound, with MCX silver closing the week at Rs 1,54,151 per kg; a firmer dollar on AI-stock flows is capping further gains for now.",
       "item_ids": [
+        "947d32543b5451e5",
         "b45c76dd026214f5",
-        "414cd19841b18684",
-        "ddd5250fac3c0b63"
+        "414cd19841b18684"
       ]
     },
     {
-      "title": "Gold loans under the scanner",
-      "summary": "The RBI stepped up scrutiny of the ₹23 lakh crore gold-loan market after the crash eroded pledged jewellery values; gold-loan NPAs nearly doubled to 0.30% by August, and growth is expected to slow.",
+      "title": "Rupee rally meets a big RBI week",
+      "summary": "The rupee has strengthened about 2% in November on record foreign equity inflows, and traders are watching flows ahead of Friday's RBI decision, when a rate hike is widely expected.",
       "item_ids": [
+        "b2cb5850d4f24944",
+        "d63b6d938f9fd3b8"
+      ]
+    },
+    {
+      "title": "SEBI margin rules land on December 1",
+      "summary": "Gold and silver derivatives traders face new minimum margins of 6% to 10% from tomorrow under SEBI's revised framework, while the RBI is also scrutinising the gold-loan market after the crash.",
+      "item_ids": [
+        "48a0d3086e03847a",
         "5c8953aaeb55f84e"
-      ]
-    },
-    {
-      "title": "The week ahead: jobs, RBI, Fed",
-      "summary": "US jobs data lands Dec 4, the same day as the RBI policy decision — SBI Research sees a 50 bps hike — and the Fed decides Dec 9, with the dollar near a 20-month high.",
-      "item_ids": [
-        "ddd5250fac3c0b63",
-        "d63b6d938f9fd3b8",
-        "ae4d6f89012a23d4"
-      ]
-    },
-    {
-      "title": "What the crash taught investors",
-      "summary": "Gold is down more than 35% and silver over 65% from January peaks, driven by higher yields, a firmer dollar and Fed hike bets; silver fell further as roughly 60% of its demand is industrial.",
-      "item_ids": [
-        "757d541f376f5471"
       ]
     }
   ],
@@ -122,22 +115,22 @@
       ]
     },
     {
-      "id": "ddd5250fac3c0b63",
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
-      "summary": "MCX gold December futures rose 2.8% last week to about Rs 1.25 lakh per 10 g and silver gained 3.05% to about Rs 1.52 lakh per kg, while Comex gold climbed 3.5% to $3,639.60 an ounce and silver 5.1% to $43.16. The week ahead turns on US jobs data on Dec 4 and the Fed decision on Dec 9, with the dollar index near 103.80.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms",
-      "source": "Times of India",
-      "source_domain": "timesofindia.indiatimes.com",
-      "publisher_id": "times-of-india",
-      "published_at": "2026-11-29T17:35:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ddd5250fac3c0b63.jpg",
-      "image_kind": "photo",
+      "id": "14c7302e3ed61dfb",
+      "title": "Gold's bullish outlook remains bright, but rebound likely to be slow",
+      "summary": "Spot gold traded near $3,665 after hitting its lowest since August 2025, with central-bank buying, geopolitical tensions and currency concerns still supporting the metal. Reuters reports the rebound is likely to be slow and bumpy; gold has fallen more than 34% from its January record of $5,594.82. Gold-backed ETFs saw net outflows of 20.4 tonnes in the week to November 20, the largest since June.",
+      "url": "https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-11-30T03:39:00Z",
+      "image_url": null,
+      "image_kind": "none",
       "tags": [
         "gold",
         "silver",
-        "mcx",
+        "global",
         "fed",
-        "global"
+        "central-banks"
       ],
       "category": "global",
       "metals": [
@@ -172,6 +165,81 @@
       "rank": 3
     },
     {
+      "id": "b2cb5850d4f24944",
+      "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
+      "summary": "The rupee is expected to open steady near 92.90-92.95 per dollar after settling at 92.99 on Friday, having strengthened about 2% in November on foreign equity inflows of over $16 billion. Traders are watching flows ahead of the RBI's policy decision on Friday, when the central bank is widely expected to raise rates, with some economists calling for a 50-basis-point hike.",
+      "url": "https://www.reuters.com/world/india/traders-gauge-scope-rupee-rally-with-equity-flows-rbi-rate-path-focus-2026-11-30/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-11-30T03:12:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "rupee",
+        "rbi",
+        "india",
+        "mcx"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 4
+    },
+    {
+      "id": "947d32543b5451e5",
+      "title": "Silver Price Forecast: XAG/USD gives back early gains as US Dollar rises on AI recovery",
+      "summary": "Silver gave back most of its early gains and retreated to near $44.00 in Asian trade as the dollar extended its recovery on renewed interest in US AI stocks. The dollar index traded near 104.18, close to its 20-month high of 104.57, with hawkish Fed expectations also supporting the greenback. Silver traded at $44.33, below its 20-day average near $46.44, keeping a bearish near-term tone.",
+      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-gives-back-early-gains-as-us-dollar-rises-on-ai-recovery-202611300317",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-11-30T03:17:00Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Silver-2.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "global",
+        "comex",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 5
+    },
+    {
+      "id": "ddd5250fac3c0b63",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
+      "summary": "MCX gold December futures rose 2.8% last week to about Rs 1.25 lakh per 10 g and silver gained 3.05% to about Rs 1.52 lakh per kg, while Comex gold climbed 3.5% to $3,639.60 an ounce and silver 5.1% to $43.16. The week ahead turns on US jobs data on Dec 4 and the Fed decision on Dec 9, with the dollar index near 103.80.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms",
+      "source": "Times of India",
+      "source_domain": "timesofindia.indiatimes.com",
+      "publisher_id": "times-of-india",
+      "published_at": "2026-11-29T17:35:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ddd5250fac3c0b63.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
       "id": "d3b5bee85029d9a2",
       "title": "Gold futures outlook: Bulls regain momentum, but can $3,731 break?",
       "summary": "Gold futures traded around $3,719.50 early Monday, recovering from last Wednesday's low of $3,425.20. investingLive's analyst calls the short-term picture increasingly bullish but flags $3,731.30 as the next test, with $3,712.80 as support below.",
@@ -192,7 +260,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 7
     },
     {
       "id": "ae4d6f89012a23d4",
@@ -217,32 +285,31 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 8
     },
     {
-      "id": "757d541f376f5471",
-      "title": "Lessons from a 35% drop in gold, 65% crash in silver",
-      "summary": "Gold has fallen more than 35% from its January peak above $5,595 to below $3,600 and silver more than 65% towards $41, The Hindu BusinessLine writes, tracing the slide to climbing bond yields, a firmer dollar and Fed hike bets, with silver hit harder as roughly 60% of its demand is industrial.",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-11-29T05:23:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/757d541f376f5471.jpg",
+      "id": "48a0d3086e03847a",
+      "title": "SEBI New Commodity Trading Rules From December 1: How Much Margin Will Gold, Silver Traders Need?",
+      "summary": "SEBI's revised commodity derivatives margin rules take effect on December 1, setting minimum initial margins of 6%, 8% or 10% by a commodity's volatility, with a minimum margin period of risk of two days for low- and medium-volatility contracts and three days for high-volatility ones. The rules cover gold and silver derivatives, not ordinary gold ETF units, and brokers may set stricter margins.",
+      "url": "https://www.bizzbuzz.news/markets/stock-market/sebi-new-commodity-trading-rules-from-december-1-how-much-margin-will-gold-silver-traders-need-1418161",
+      "source": "BizzBuzz",
+      "source_domain": "bizzbuzz.news",
+      "publisher_id": "bizzbuzz",
+      "published_at": "2026-11-29T15:00:36Z",
+      "image_url": "https://assets.bizzbuzz.news/h-upload/2026/11/29/2021161-sebi.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",
         "silver",
-        "global",
-        "fed"
+        "india"
       ],
-      "category": "global",
+      "category": "policy",
       "metals": [
         "gold",
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 9
     },
     {
       "id": "d63b6d938f9fd3b8",
@@ -267,7 +334,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 10
     },
     {
       "breaking": false,
@@ -280,7 +347,7 @@
       ],
       "published_at": "2026-11-29T05:57:00Z",
       "publisher_id": "mint",
-      "rank": 8,
+      "rank": 11,
       "source": "Mint",
       "source_domain": "livemint.com",
       "summary": "The RBI has stepped up scrutiny of India’s ₹23 lakh crore gold-loan market after gold’s 30% slide from its January peak eroded the value of pledged jewellery, with lenders checking whether loans have breached loan-to-value limits. Gold-loan NPAs nearly doubled to 0.30% by August, and Crisil expects gold-loan growth to slow to 40% in FY27 from 78% in FY26.",
@@ -291,6 +358,31 @@
       ],
       "title": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
       "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html"
+    },
+    {
+      "id": "757d541f376f5471",
+      "title": "Lessons from a 35% drop in gold, 65% crash in silver",
+      "summary": "Gold has fallen more than 35% from its January peak above $5,595 to below $3,600 and silver more than 65% towards $41, The Hindu BusinessLine writes, tracing the slide to climbing bond yields, a firmer dollar and Fed hike bets, with silver hit harder as roughly 60% of its demand is industrial.",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-11-29T05:23:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/757d541f376f5471.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 12
     },
     {
       "id": "414cd19841b18684",
@@ -320,7 +412,7 @@
         "https://www.livemint.com/market/stock-market-news/gold-silver-prices-stage-stunning-comeback-after-15-month-low-can-the-rally-sustain-key-levels-trading-strategy-11795851316845.html",
         "https://www.livemint.com/market/commodities/gold-silver-and-platinum-prices-rise-as-demand-for-precious-metals-strengthens-key-levels-to-watch-11795876887313.html"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
       "id": "2d1555f1ee712e2a",
@@ -346,7 +438,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 10
+      "rank": 14
     }
   ]
 }
