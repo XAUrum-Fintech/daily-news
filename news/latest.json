@@ -1,19 +1,19 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-01T10:00Z",
-  "generated_at": "2026-12-01T10:03:43Z",
+  "edition_id": "2026-12-01T11:00Z",
+  "generated_at": "2026-12-01T11:01:17Z",
   "window": {
-    "from": "2026-12-01T09:00:00Z",
-    "to": "2026-12-01T10:00:00Z"
+    "from": "2026-12-01T10:00:00Z",
+    "to": "2026-12-01T11:00:00Z"
   },
   "insights": {
-    "headline": "Gold slips again as Fed hike bets firm; rupee past 92 softens the MCX fall",
-    "summary": "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar and rising Fed hike expectations weighed on bullion, while silver eased to about Rs 1,49,600 per kg. Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce, and the rupee's rise past 92 against the dollar cushioned the domestic fall. Traders now watch the ISM manufacturing PMI tonight and US jobs data on Friday ahead of the Fed's December 9 decision.",
+    "headline": "Gold slips again as Fed hike bets firm; rupee gives back gains after RBI oil move",
+    "summary": "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar and rising Fed hike expectations weighed on bullion, while silver eased to about Rs 1,49,600 per kg. The rupee touched an eight-month high of 91.56 before slipping back past 92 to 92.50 after the RBI asked state-run oil refiners to buy half their dollars in the open market. Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce. Traders now watch the ISM manufacturing PMI tonight, US jobs data on Friday and the RBI's policy decision on Friday ahead of the Fed's December 9 decision.",
     "points": [
       "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1; silver eased to about Rs 1,49,600 per kg.",
       "Spot gold near $3,630 and silver near $43 after November's slide; gold fell about 6% in November, its third straight monthly loss.",
       "Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce; Jefferies says the sell-off is investors raising cash.",
-      "The rupee strengthened past 92 against the dollar after its best monthly gain in eight years.",
+      "The rupee touched an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI scaled back its dollar window for oil refiners.",
       "Gold ETFs lost about $2.2 billion in the week to November 20, the largest weekly outflow since June, World Gold Council data shows."
     ],
     "brief": {
@@ -67,9 +67,10 @@
       ]
     },
     {
-      "title": "Rupee cushions the domestic fall",
-      "summary": "The rupee strengthened past 92 against the dollar after its best monthly gain in eight years, softening the landed cost of imported bullion for Indian buyers.",
+      "title": "Rupee's intraday reversal",
+      "summary": "The rupee hit an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI told refiners to buy half their dollars in the open market, trimming the cushion a strong rupee gave bullion.",
       "item_ids": [
+        "2c90864be0e0368e",
         "5a5a909856264cbe",
         "6a9c29ffc5e4fe9f"
       ]
@@ -119,6 +120,35 @@
       "rank": 1
     },
     {
+      "id": "2c90864be0e0368e",
+      "title": "India central bank asks state-run refiners to source half of dollar needs from state banks, source says",
+      "summary": "The RBI has asked state-run oil refiners to buy half their dollars in the open spot market, scaling back the dollar window it opened in October, Reuters reports. The rupee, which touched an eight-month high of 91.56, slipped past 92 to close at 92.50 after the report. The move restores a major source of dollar demand ahead of the RBI's policy decision on Friday, when a hike is widely expected.",
+      "url": "https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-01T07:36:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "rupee",
+        "rbi",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.thehindubusinessline.com/markets/forex/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/article71764797.ece",
+        "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms"
+      ],
+      "rank": 2
+    },
+    {
       "id": "a95b514d12b7941b",
       "title": "MCX Gold and Silver Slip as Strong Dollar Weighs on Bullion",
       "summary": "MCX gold futures fell Rs 1,100 per 10 g to Rs 1,22,940 and silver slipped Rs 1,710 per kg to Rs 1,48,520 as a dollar near a 20-month high and near-certain Fed hike bets weighed on bullion. Spot gold eased to $3,602, with traders pricing a 92% chance of a 25-basis-point Fed hike next week.",
@@ -142,7 +172,7 @@
         "fed",
         "india"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "f39060504ea5544b",
@@ -167,7 +197,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 3,
+      "rank": 4,
       "publisher_id": "hindu-businessline"
     },
     {
@@ -192,7 +222,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4,
+      "rank": 5,
       "publisher_id": "mint"
     },
     {
@@ -219,7 +249,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "c3d81cce5bc970ee",
@@ -243,7 +273,7 @@
         "fed",
         "central-banks"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "5a5a909856264cbe",
@@ -267,7 +297,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7,
+      "rank": 8,
       "publisher_id": "economic-times"
     },
     {
@@ -296,7 +326,7 @@
         "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362"
       ],
       "id": "d445658403772743",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "c67e86ab572e8250",
@@ -320,7 +350,7 @@
         "fed",
         "comex"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "d444268f45184f9c",
@@ -343,7 +373,7 @@
         "fed"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "75fbc8032fa61d17",
@@ -369,7 +399,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "638fa5e8a9ffa485",
@@ -394,7 +424,7 @@
         "fed"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "6f907563b44c0d1e",
@@ -417,7 +447,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 13,
+      "rank": 14,
       "publisher_id": "business-standard"
     },
     {
@@ -444,7 +474,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "57dc52bd46764fdc",
@@ -466,7 +496,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "e804abc6ca260b22",
@@ -489,7 +519,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "ed745e92147abaeb",
@@ -515,7 +545,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "6a9c29ffc5e4fe9f",
@@ -539,7 +569,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "43a2cac18924015d",
@@ -563,7 +593,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "48a0d3086e03847a",
@@ -587,7 +617,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 20
+      "rank": 21
     }
   ]
 }
