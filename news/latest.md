@@ -1,68 +1,60 @@
-# Gold & Silver for Indian buyers · 2026-12-01T18:00Z
+# Gold & Silver for Indian buyers · 2026-12-01T20:00Z
 
-> Gold slips to $3,620 as hot US factory and jobs data lift hike bets
+> Gold ends lower at $3,611 as strong US jobs data lifts hike bets
 
-Spot gold slipped to about $3,620 after US manufacturing PMI came in at 55.4 and October job openings beat forecasts at 7.47 million, reinforcing bets on a Fed hike on December 9. MCX gold held near Rs 1,24,557 per 10 g and silver at Rs 1,52,300 per kg after an afternoon recovery, while the rupee slipped to 92.50 from an eight-month high of 91.56. Traders now watch Wednesday's ADP report and Friday's US jobs data and RBI decision.
+Spot gold fell 0.4% to $3,611 an ounce after US job openings beat forecasts at 7.739 million, the highest since May 2024, and the dollar rose to its highest since March 2025. December gold futures settled 1% lower at $3,600.40, with traders fully pricing a 25-basis-point Fed hike next week and a 64% chance of another in January. MCX gold held near Rs 1,24,557 per 10 g and silver at Rs 1,52,300 per kg after an afternoon recovery, while the rupee slipped to 92.50 from an eight-month high of 91.56. Traders now watch Wednesday's ADP report and Friday's US jobs data and RBI decision.
 
-- US manufacturing PMI dipped to 55.4 in November and October job openings beat forecasts at 7.47 million; spot gold slipped to about $3,620.
+- US job openings rose to 7.739 million in October, above the 7.45 million forecast; spot gold fell 0.4% to $3,611 an ounce.
+- December gold futures settled 1% lower at $3,600.40 as the dollar hit its highest since March 2025.
 - MCX gold recovered in afternoon trade to Rs 1,24,557 per 10 g; silver rose 1.38% to Rs 1,52,300 per kg.
 - The rupee hit an eight-month high of 91.56, then closed at 92.50 after the RBI scaled back its dollar window for oil firms.
 - India's gold demand is set to fall to about 650 tonnes in 2026, a six-year low, the World Gold Council expects.
-- UBS cut its year-end gold target to $4,250 an ounce; strategist Chris Vermeulen expects a fall to $3,150 after a rebound.
-
-## Today's brief
-
-**Gold steadies near $3,650 as rupee gives up 8-month high** — MCX gold held near Rs 1,22,940 per 10 g, spot gold near $3,650, as the rupee slipped to 92.50 after the RBI oil move.
-
-- A dollar near a 20-month high and a 92% chance of a 25 bps Fed hike on 9 December are pressing bullion, traders say.
-- The rupee gave up an eight-month high after the RBI told oil firms to source half their dollars in the open market.
-- Watch tonight's ISM manufacturing PMI at 20:30 IST, then Friday's RBI decision and US jobs data ahead of the Fed's 9 December meeting.
 
 ## Trending
 
-- **December opens on the back foot**: Gold and silver began December weaker as a firm dollar and Fed hike bets pressed bullion. Strong US factory and jobs data on Tuesday kept the pressure on, with spot gold slipping to about $3,620. (stories 5, 7, 19, 13, 1, 2, 8)
-- **Banks reset gold forecasts lower**: UBS cut its year-end gold target to $4,250 an ounce, while strategist Chris Vermeulen expects gold to fall to $3,150 after a rebound toward $4,000. (stories 14, 12)
-- **India demand seen at a six-year low**: The World Gold Council expects India's 2026 gold demand near 650 tonnes, a six-year low, even as ETF investors keep adding; domestic gold ETFs drew $380.5 million in October. (stories 11, 17)
-- **Rupee's intraday reversal**: The rupee hit an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI told refiners to buy half their dollars in the open market, trimming the cushion a strong rupee gave bullion. (stories 3, 9, 18)
+- **December opens on the back foot**: Gold and silver began December weaker as a firm dollar and Fed hike bets pressed bullion, with spot gold slipping to $3,611 and December futures settling at $3,600.40. (stories 1, 2, 3, 6, 8, 9, 13, 19)
+- **UBS cuts its gold forecast**: UBS cut its gold price forecasts to reflect a disappointing year, lowering its year-end target to $4,250 an ounce from $4,500. (stories 14)
+- **India demand seen at a six-year low**: The World Gold Council expects India's 2026 gold demand near 650 tonnes, a six-year low, even as ETF investors keep adding; domestic gold ETFs drew $380.5 million in October. (stories 12, 17)
+- **Rupee's intraday reversal**: The rupee hit an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI told refiners to buy half their dollars in the open market, trimming the cushion a strong rupee gave bullion. (stories 4, 10, 18)
 - **Silver's steeper slide, then a test**: Silver fell sharply in November and now tests key support, while China's November silver output rose 2.39% on the month as price drops drew dip-buying. (stories 22, 23)
 
 ## Stories
 
-1. [Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate](https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices) — *Kitco*, 2026-12-01T15:02:08Z
+1. [Gold declines as firm dollar weighs; US jobs data in focus](https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html) — *Mint*, 2026-12-01T19:37:00Z
+   Spot gold fell 0.4% to $3,611.36 an ounce as the dollar rose to its highest since March 2025 and US job openings beat forecasts, reinforcing bets the Fed will raise rates next week and possibly again in January. December gold futures settled 1% lower at $3,600.40. Traders now await Wednesday's ADP payrolls and Friday's November jobs report.
+
+2. [Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate](https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices) — *Kitco*, 2026-12-01T15:02:08Z
    US manufacturing stayed strong in November, with the ISM index at 55.4 against a forecast of 55, after 55.5 in October. Gold slid into negative territory after the release, with spot gold last at $3,619.36, down 0.19% on the day, as the firm data kept Fed hike bets intact.
 
-2. [Gold price hit with more selling pressure as rise in job openings support rate hikes](https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes) — *Kitco*, 2026-12-01T15:07:09Z
-   October job openings came in at 7.47 million, beating the 7.44 million economists expected, in a sign the US labour market stays resilient. Analysts say the strong labour market gives the Fed room to raise rates next week, keeping the dollar and yields supported and gold near $3,600 support; spot gold was last about $3,626, roughly flat on the day.
+3. [Gold price hit with more selling pressure as rise in job openings support rate hikes](https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes) — *Kitco*, 2026-12-01T15:07:09Z
+   October job openings came in at 7.739 million, beating the 7.45 million economists expected, in a sign the US labour market stays resilient. Analysts say the strong labour market gives the Fed room to raise rates next week, keeping the dollar and yields supported and gold near $3,600 support; spot gold was last about $3,626, roughly flat on the day.
 
-3. [Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks](https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html) — *Mint*, 2026-12-01T12:16:00Z
+4. [Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks](https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html) — *Mint*, 2026-12-01T12:16:00Z
    The rupee closed at 92.50 per dollar on December 1, down 0.2%, after touching an eight-month high of 91.56 earlier in the session. The reversal followed a Reuters report that the RBI asked state-run oil firms to buy half their dollars in the open market, restoring demand for the greenback. The rupee had jumped nearly 3% in November, its best month in eight years.
 
-4. [Gold price tracker, Dec 1: MCX gold trades above ₹1.24 lakh, silver gained 1.7%; check jewellery stocks, gold ETF performance](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-1-mcx-gold-prices-mcx-silver-rates-today-comex-gold-comex-silver-gold-prices-today-bullions-market-silver-prices-today-gold-city-prices-us-pmi-data/liveblog-204208/) — *Upstox*, 2026-12-01T11:02:00Z
+5. [Gold price tracker, Dec 1: MCX gold trades above ₹1.24 lakh, silver gained 1.7%; check jewellery stocks, gold ETF performance](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-1-mcx-gold-prices-mcx-silver-rates-today-comex-gold-comex-silver-gold-prices-today-bullions-market-silver-prices-today-gold-city-prices-us-pmi-data/liveblog-204208/) — *Upstox*, 2026-12-01T11:02:00Z
    MCX gold recovered in afternoon trade on December 1, rising 0.45% to Rs 1,24,557 per 10 g after opening lower, while silver climbed 1.38% to Rs 1,52,300 per kg as buyers stepped in at lower levels. COMEX gold traded 0.34% higher at $3,650 an ounce ahead of the US manufacturing PMI data due tonight.
 
-5. [Why are gold, silver prices falling? Check rates in major cities & key factors to watch](https://www.thehindubusinessline.com/markets/gold-silver-prices-today-december-1-rupee-strength-weighs-on-bullion-what-should-investors-watch/article71764226.ece) — *The Hindu BusinessLine*, 2026-12-01T07:32:08Z
+6. [Why are gold, silver prices falling? Check rates in major cities & key factors to watch](https://www.thehindubusinessline.com/markets/gold-silver-prices-today-december-1-rupee-strength-weighs-on-bullion-what-should-investors-watch/article71764226.ece) — *The Hindu BusinessLine*, 2026-12-01T07:32:08Z
    Gold and silver traded under pressure on December 1 as a stronger rupee and expectations of tighter US monetary policy weighed on sentiment. MCX gold for December delivery was about 0.5% lower at Rs 1,23,355 per 10 g in early trade, with spot gold near $3,629 an ounce.
 
-6. [Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally](https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery) — *Bloomberg*, 2026-12-01T11:13:00Z
+7. [Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally](https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery) — *Bloomberg*, 2026-12-01T11:13:00Z
    Gold edged higher to trade near $3,650 an ounce on December 1 after losing more than 6% in November, Bloomberg reports. A rally in technology stocks slowed after two days of strong gains, and gold has mostly moved in tandem with equities in recent months. US jobs data ahead will help set the Fed's rate path beyond December.
 
-7. [MCX Gold and Silver Slip as Strong Dollar Weighs on Bullion](https://mcxlive.org/2026/12/01/mcx-gold-and-silver-slip-as-strong-dollar-weighs-on-bullion/) — *MCX Live*, 2026-12-01T02:30:46Z
+8. [MCX Gold and Silver Slip as Strong Dollar Weighs on Bullion](https://mcxlive.org/2026/12/01/mcx-gold-and-silver-slip-as-strong-dollar-weighs-on-bullion/) — *MCX Live*, 2026-12-01T02:30:46Z
    MCX gold futures fell Rs 1,100 per 10 g to Rs 1,22,940 and silver slipped Rs 1,710 per kg to Rs 1,48,520 as a dollar near a 20-month high and near-certain Fed hike bets weighed on bullion. Spot gold eased to $3,602, with traders pricing a 92% chance of a 25-basis-point Fed hike next week.
 
-8. [What the USD Index's invalidated breakout means for Gold](https://www.fxstreet.com/analysis/what-the-usd-indexs-invalidated-breakout-means-for-gold-202612011643) — *FXStreet*, 2026-12-01T16:43:00Z
+9. [What the USD Index's invalidated breakout means for Gold](https://www.fxstreet.com/analysis/what-the-usd-indexs-invalidated-breakout-means-for-gold-202612011643) — *FXStreet*, 2026-12-01T16:43:00Z
    The dollar index pushed above its 23 November high near 104.59, then reversed, invalidating the breakout, a sell signal for the dollar that has historically lifted gold, analyst Przemyslaw Radomski writes. February gold futures traded near $3,669 and March silver near $43.90. After three of the dollar's four previous double tops, gold rallied; October's top was the exception.
 
-9. [India central bank asks state-run refiners to source half of dollar needs from state banks, source says](https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/) — *Reuters*, 2026-12-01T07:36:00Z
+10. [India central bank asks state-run refiners to source half of dollar needs from state banks, source says](https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/) — *Reuters*, 2026-12-01T07:36:00Z
    The RBI has asked state-run oil refiners to buy half their dollars in the open spot market, scaling back the dollar window it opened in October, Reuters reports. The rupee, which touched an eight-month high of 91.56, slipped past 92 to close at 92.50 after the report. The move restores a major source of dollar demand ahead of the RBI's policy decision on Friday, when a hike is widely expected.
 
-10. [Gold price forecast: Break above $3,700 could open path to $3,780](https://tradersunion.com/news/commodities/show/4487006-gold-price-forecast-break-above-3700/) — *Traders Union*, 2026-12-01T12:20:30Z
+11. [Gold price forecast: Break above $3,700 could open path to $3,780](https://tradersunion.com/news/commodities/show/4487006-gold-price-forecast-break-above-3700/) — *Traders Union*, 2026-12-01T12:20:30Z
    Gold recovered to about $3,669 an ounce on December 1 after falling to near $3,587 earlier in the day, as the dollar retreated from a 20-month high. Traders Union notes resistance at $3,680-$3,700, with a break above $3,700 opening the way to $3,760-$3,780. Markets price a 92% chance of a 25-basis-point Fed hike on December 9.
 
-11. [Gold Hits Six-Year Demand Slump: Is Silver Quietly Setting Up A Better December Trade?](https://www.ndtvprofit.com/markets/golds-worst-november-since-2016-vs-silvers-sharp-rebound-where-should-retail-investors-look-in-december-12401623) — *NDTV Profit*, 2026-12-01T11:03:25Z
+12. [Gold Hits Six-Year Demand Slump: Is Silver Quietly Setting Up A Better December Trade?](https://www.ndtvprofit.com/markets/golds-worst-november-since-2016-vs-silvers-sharp-rebound-where-should-retail-investors-look-in-december-12401623) — *NDTV Profit*, 2026-12-01T11:03:25Z
    India's gold demand is set to fall to about 650 tonnes in 2026, a six-year low, the World Gold Council expects, as November delivered the steepest monthly fall since 2016. NDTV Profit reports spot gold near $3,620-$3,640 an ounce, with MCX February gold about 0.8% lower near Rs 1.24 lakh per 10 g as a stronger rupee cushioned the fall.
-
-12. [Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound](https://www.livemint.com/money/personal-finance/gold-price-forecast-why-this-strategist-sold-gold-above-5-000-and-expects-prices-to-fall-to-3-150-after-a-rebound-11796122552670.html) — *Mint*, 2026-12-01T11:41:00Z
-   Chris Vermeulen of The Technical Traders, who sold gold above $5,000 an ounce earlier this year, expects gold to rebound toward $4,000 and then fall to $3,150, Livemint reports. He sees silver retreating to about $36 after possibly rising to $50 first. Gold traded near $3,625 late on November 30, almost 35% below its January record.
 
 13. [Gold poised for third monthly decline as focus shifts to US jobs data](https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/) — *Reuters*, 2026-11-30T03:50:00Z
    Spot gold rose 0.6% to $3,673.99 on Monday but is down about 5.4% in November, heading for a third straight monthly decline as a stronger dollar and a hawkish Fed weigh on bullion. Investors await the ADP report on Wednesday and nonfarm payrolls on Friday, with markets nearly fully expecting a Fed hike at the December 8-9 meeting.
