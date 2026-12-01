@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-01T00:00Z",
-  "generated_at": "2026-12-01T00:07:08Z",
+  "edition_id": "2026-12-01T02:00Z",
+  "generated_at": "2026-12-01T02:07:59Z",
   "window": {
-    "from": "2026-11-30T22:00:00Z",
-    "to": "2026-12-01T00:00:00Z"
+    "from": "2026-12-01T00:00:00Z",
+    "to": "2026-12-01T02:00:00Z"
   },
   "insights": {
     "headline": "Gold capped below $3,700 as a trader who sold the top calls the rebound a bear-market rally",
@@ -16,7 +16,39 @@
       "MCX gold touched an intraday low of ₹1,24,469 per 10 g while silver hit ₹1,52,111 per kg; the rupee posted its best month in eight years.",
       "Friday's US jobs report lands ahead of the Fed's December 8-9 meeting, with markets nearly fully expecting a hike; the RBI decides December 4."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-01-0737",
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T02:07:59Z",
+      "slot": "morning",
+      "expires_at": "2026-12-01T08:00:00Z",
+      "headline": "Gold steadies after third monthly fall as dollar holds firm",
+      "summary": "Gold held near $3,630 after a 6.3% November slide, its third monthly fall, as a firm dollar and hike bets capped gains.",
+      "bullets": [
+        {
+          "text": "MCX gold slipped Rs 365 per 10 g on Monday while silver edged up; spot gold ended near $3,630 and silver near $43.",
+          "item_ids": [
+            "334dc569f499cb53",
+            "75fbc8032fa61d17"
+          ]
+        },
+        {
+          "text": "Reuters says a dollar near a 20-month high and near-certain Fed hike bets are pressing bullion, while central-bank demand stays firm.",
+          "item_ids": [
+            "d445658403772743",
+            "208735abe6ea8f91"
+          ]
+        },
+        {
+          "text": "Watch today: ISM manufacturing PMI at 20:30 IST, then US jobs data Friday ahead of the Fed's Dec 8-9 meeting and the RBI on Dec 4.",
+          "item_ids": [
+            "d445658403772743",
+            "d63b6d938f9fd3b8"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -27,7 +59,6 @@
         "d445658403772743",
         "208735abe6ea8f91",
         "90e083cdd7ffe1eb",
-        "bb9dd611e5fd084e",
         "fedcb9e1d41e8022"
       ]
     },
@@ -348,34 +379,6 @@
       "rank": 11
     },
     {
-      "id": "bb9dd611e5fd084e",
-      "title": "Gold price gives up gains ahead of US jobs report",
-      "summary": "Gold gave up its early gains on Monday as the US dollar held near a 20-month high, with traders looking ahead to Friday's US jobs report for the next steer on the Federal Reserve's December decision. The metal had briefly topped $3,700 in Asian trade before sliding back below $3,650, and silver eased alongside it.",
-      "url": "https://mining.com.au/gold-price-gives-up-gains-ahead-of-us-jobs-report/",
-      "source": "Mining.com.au",
-      "source_domain": "mining.com.au",
-      "publisher_id": "mining-com-au",
-      "published_at": "2026-11-30T18:22:00Z",
-      "image_url": "https://mining.com.au/wp-content/uploads/2026/12/Bullion-scaled.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.tmgm.com/en-in/analysis/market-news/article/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
-      ],
-      "rank": 12
-    },
-    {
       "id": "ddd5250fac3c0b63",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "summary": "MCX gold December futures rose 2.8% last week to about Rs 1.25 lakh per 10 g and silver gained 3.05% to about Rs 1.52 lakh per kg, while Comex gold climbed 3.5% to $3,639.60 an ounce and silver 5.1% to $43.16. The week ahead turns on US jobs data on Dec 4 and the Fed decision on Dec 9, with the dollar index near 103.80.",
@@ -399,7 +402,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 12
     },
     {
       "id": "6a9c29ffc5e4fe9f",
@@ -423,7 +426,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "334dc569f499cb53",
@@ -443,6 +446,32 @@
         "india"
       ],
       "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 14
+    },
+    {
+      "id": "ed745e92147abaeb",
+      "title": "Gold price surge forces jewellers to rethink pricing and design",
+      "summary": "Jewellers are raising prices, trimming gold weight and turning to silver and lower-carat pieces as the surge bites, with global gold jewellery consumption down 17% year on year in the September quarter, the World Gold Council found. Some buyers now see pieces as heirlooms to pass on, while others sell family gold for scrap.",
+      "url": "https://www.jewellermagazine.com/Article/15676/Gold-price-surge-forces-jewellers-to-rethink-pricing-and-design",
+      "source": "Jeweller Magazine",
+      "source_domain": "jewellermagazine.com",
+      "publisher_id": "jeweller-magazine",
+      "published_at": "2026-12-01T01:14:57Z",
+      "image_url": "https://www.jewellermagazine.com/Img/177663",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "jewellery"
+      ],
+      "category": "global",
       "metals": [
         "gold",
         "silver"

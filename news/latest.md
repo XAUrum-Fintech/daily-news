@@ -1,4 +1,12 @@
-# Gold & Silver for Indian buyers · 2026-12-01T00:00Z
+# Gold & Silver for Indian buyers · 2026-12-01T02:00Z
+
+## Today's brief
+**Gold steadies after third monthly fall as dollar holds firm**
+
+Gold held near $3,630 after a 6.3% November slide, its third monthly fall, as a firm dollar and hike bets capped gains.
+- MCX gold slipped Rs 365 per 10 g on Monday while silver edged up; spot gold ended near $3,630 and silver near $43.
+- Reuters says a dollar near a 20-month high and near-certain Fed hike bets are pressing bullion, while central-bank demand stays firm.
+- Watch today: ISM manufacturing PMI at 20:30 IST, then US jobs data Friday ahead of the Fed's Dec 8-9 meeting and the RBI on Dec 4.
 
 > Gold capped below $3,700 as a trader who sold the top calls the rebound a bear-market rally
 
@@ -11,10 +19,10 @@ Spot gold slipped to about $3,625 late on Monday after briefly topping $3,700, c
 - Friday's US jobs report lands ahead of the Fed's December 8-9 meeting, with markets nearly fully expecting a hike; the RBI decides December 4.
 
 ## Trending
-- **Gold heads for third monthly fall as $3,700 caps rebound**: Spot gold is heading for a third straight monthly decline after a November slide from $4,036 to a 15-month low of $3,426, as a firm dollar and Fed hike bets cap the rebound below $3,700. (stories #1, #3, #2, #8, #12, #4)
+- **Gold heads for third monthly fall as $3,700 caps rebound**: Spot gold is heading for a third straight monthly decline after a November slide from $4,036 to a 15-month low of $3,426, as a firm dollar and Fed hike bets cap the rebound below $3,700. (stories #1, #3, #2, #8, #4)
 - **Silver pulls back from $45 as dollar firms**: Silver rebounded 5.31% to $43.75 off the $40 zone, then pulled back to about $43 as the dollar held a 20-month high; the $41.60-$40.80 zone is the next test, with a 35-million-ounce deficit behind it. (stories #5, #9, #10, #11)
-- **Jobs week decides the Fed's December move**: US jobs data lands Friday and the Fed decides December 9, with markets nearly fully expecting a hike; the RBI's December policy call lands the same day. (stories #3, #1, #13, #6, #20)
-- **Rupee's best month in eight years**: The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar as foreign investors bought over $16 billion of Indian equities and oil fell nearly 20%. (stories #14)
+- **Jobs week decides the Fed's December move**: US jobs data lands Friday and the Fed decides December 9, with markets nearly fully expecting a hike; the RBI's December policy call lands the same day. (stories #3, #1, #12, #6, #20)
+- **Rupee's best month in eight years**: The rupee gained 2.8% in November, its best month since November 2018, closing at 92.30 per dollar as foreign investors bought over $16 billion of Indian equities and oil fell nearly 20%. (stories #13)
 - **SEBI margin rules land on December 1**: SEBI's revised commodity margin rules take effect December 1, setting minimum initial margins of 6%, 8% or 10% by volatility for gold and silver derivatives. (stories #19)
 
 ## Stories
@@ -40,14 +48,14 @@ Spot gold slipped to about $3,625 late on Monday after briefly topping $3,700, c
    Silver faces a technical test near $45 an ounce against a 35-million-ounce supply deficit seen for 2026, with the metal holding near its highs after Friday's sharp jump as demand keeps outrunning supply.
 11. [Elevated risk context may deepen volatility for silver](https://tradersunion.com/news/commodities/show/4478017-silver-moves-lower-as-policy/) — *Traders Union*, 2026-11-30T20:27:32Z
    Silver was trading near $42.99, consolidating between $42.05 support and $43.08 resistance as traders weighed US monetary policy and geopolitical risk. Traders Union notes a clear break of either level would signal the next phase, with the metal's safe-haven appeal competing against a firm dollar.
-12. [Gold price gives up gains ahead of US jobs report](https://mining.com.au/gold-price-gives-up-gains-ahead-of-us-jobs-report/) — *Mining.com.au*, 2026-11-30T18:22:00Z
-   Gold gave up its early gains on Monday as the US dollar held near a 20-month high, with traders looking ahead to Friday's US jobs report for the next steer on the Federal Reserve's December decision. The metal had briefly topped $3,700 in Asian trade before sliding back below $3,650, and silver eased alongside it.
-13. [Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week](https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms) — *Times of India*, 2026-11-29T17:35:00Z
+12. [Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week](https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms) — *Times of India*, 2026-11-29T17:35:00Z
    MCX gold December futures rose 2.8% last week to about Rs 1.25 lakh per 10 g and silver gained 3.05% to about Rs 1.52 lakh per kg, while Comex gold climbed 3.5% to $3,639.60 an ounce and silver 5.1% to $43.16. The week ahead turns on US jobs data on Dec 4 and the Fed decision on Dec 9, with the dollar index near 103.80.
-14. [Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms) — *Economic Times*, 2026-11-30T10:37:00Z
+13. [Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms) — *Economic Times*, 2026-11-30T10:37:00Z
    The rupee strengthened 2.8% in November, its best monthly gain since November 2018, closing at 92.30 per dollar. Foreign investors bought over $16 billion of Indian equities in the month, oil fell nearly 20% to below $100 a barrel, and the RBI let the currency strengthen rather than buying dollars to rebuild reserves.
-15. [Gold slips ₹365 on MCX, silver edges up ahead of US jobs data](https://www.nationpress.com/business/gold-dips-silver-edges-up-before-us-jobs-data) — *Nation Press*, 2026-11-30T07:09:09Z
+14. [Gold slips ₹365 on MCX, silver edges up ahead of US jobs data](https://www.nationpress.com/business/gold-dips-silver-edges-up-before-us-jobs-data) — *Nation Press*, 2026-11-30T07:09:09Z
    December gold futures fell Rs 365, or 0.29%, to Rs 1,25,837 per 10 g around 11:15 am IST after opening firmer at Rs 1,27,203, while December silver rose Rs 264 to Rs 1,52,586 per kg. COMEX gold rose 0.51% to $3,687 and silver 1.68% to $44.37, with traders awaiting US jobs data this week.
+15. [Gold price surge forces jewellers to rethink pricing and design](https://www.jewellermagazine.com/Article/15676/Gold-price-surge-forces-jewellers-to-rethink-pricing-and-design) — *Jeweller Magazine*, 2026-12-01T01:14:57Z
+   Jewellers are raising prices, trimming gold weight and turning to silver and lower-carat pieces as the surge bites, with global gold jewellery consumption down 17% year on year in the September quarter, the World Gold Council found. Some buyers now see pieces as heirlooms to pass on, while others sell family gold for scrap.
 16. [Gold and Silver Prices Rise for Second Session as MCX Silver Gains 2%; US Jobs Data in Focus](https://www.kotakneo.com/news/commodities/gold-and-silver-prices-rise-for-second-session-as-mcx-silver-gains-2-percent-ahead-of-us-jobs-data/) — *Kotak Neo*, 2026-11-30T05:51:46Z
    Gold and silver rose for a second straight session, with MCX silver adding ₹2,900 to ₹1,55,178 per kg and MCX gold gaining ₹1,200 to ₹1,26,400 per 10 g, while spot gold rose 0.6% to $3,673.43 and silver 0.6% to $43.98 ahead of Wednesday's US ADP jobs report.
 17. [Weekly Review: Gold on MCX Climbs to Rs. 1,25,680, Silver Surges to Rs. 1,54,151; NCDEX Also Witnesses Gains](https://english.hindusthansamachar.in/Encyc/2026/11/29/MCX-NCDEX-Weekly-Review.php) — *Hindusthan Samachar*, 2026-11-29T14:49:07Z
