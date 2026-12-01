@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-01T08:00Z",
-  "generated_at": "2026-12-01T08:06:13Z",
+  "edition_id": "2026-12-01T09:00Z",
+  "generated_at": "2026-12-01T09:02:44Z",
   "window": {
     "from": "2026-12-01T07:00:00Z",
-    "to": "2026-12-01T08:00:00Z"
+    "to": "2026-12-01T09:00:00Z"
   },
   "insights": {
-    "headline": "Gold slips on MCX as dollar holds near a 20-month high and Fed hike bets firm",
-    "summary": "MCX gold fell Rs 1,100 per 10 g to Rs 1,22,940 and silver slipped Rs 1,710 per kg in Tuesday's morning session as a firm dollar and near-certain Fed hike bets weighed on bullion. Spot gold held near $3,602 after a 6.4% November slide, its third straight monthly fall. Gold is now about 31% below its January peak, with a 4.94% US 10-year yield and fading rate-cut hopes behind the slide.",
+    "headline": "Gold slips again as Fed hike bets firm; rupee past 92 softens the MCX fall",
+    "summary": "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar and rising Fed hike expectations weighed on bullion, while silver eased to about Rs 1,49,600 per kg. Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce, and the rupee's rise past 92 against the dollar cushioned the domestic fall. Traders now watch the ISM manufacturing PMI tonight and US jobs data on Friday ahead of the Fed's December 9 decision.",
     "points": [
-      "MCX gold fell Rs 1,100 per 10 g to Rs 1,22,940; silver slipped Rs 1,710 per kg to Rs 1,48,520.",
-      "Spot gold near $3,602 and silver near $43 after November's 6.4% slide, a third straight monthly fall.",
-      "Gold is about 31% below its January MCX peak of Rs 1,80,779 per 10 g, Wise Finserv notes.",
-      "COMEX silver fell 13.14% in November to $43.185; the gold-silver ratio is about 84.",
-      "Traders price a 92% chance of a 25 bps Fed hike next week; US jobs data lands Friday."
+      "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1; silver eased to about Rs 1,49,600 per kg.",
+      "Spot gold near $3,629 and silver near $43 after November's slide; gold is about 32% below its January peak.",
+      "Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce; Jefferies says the sell-off is investors raising cash.",
+      "The rupee strengthened past 92 against the dollar after its best monthly gain in eight years.",
+      "Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early loan delinquencies rose."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -50,26 +50,32 @@
   },
   "trending": [
     {
-      "title": "Fed hike bets cap bullion",
-      "summary": "A dollar near a 20-month high and a near-certain December Fed hike are pressing gold and silver, with Friday's US jobs report the next big test for the rate path.",
+      "title": "December opens on the back foot",
+      "summary": "Gold and silver began December weaker as a firm dollar and Fed hike expectations pressed bullion, extending November's slide; MCX gold is about 32% below its January peak.",
       "item_ids": [
         "f75fe7419c066e7c",
         "a95b514d12b7941b",
-        "2f5e74e05562737b"
+        "f39060504ea5544b"
       ]
     },
     {
-      "title": "Gold 31% below its January peak",
-      "summary": "Gold has fallen about 31% from its January high on MCX as US yields near 5% and fading rate-cut hopes drain demand, though central banks bought 321 tonnes in Q3.",
+      "title": "Banks reset gold forecasts lower",
+      "summary": "Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce and expects another Fed hike in December; Jefferies says the sell-off is investors raising cash.",
       "item_ids": [
-        "c3d81cce5bc970ee",
-        "638fa5e8a9ffa485",
-        "75fbc8032fa61d17"
+        "9e6c250063a3041f"
       ]
     },
     {
-      "title": "Silver slides faster than gold",
-      "summary": "COMEX silver fell 13.14% in November, outpacing gold's slide, pushing the gold-silver ratio to about 84; a 35-million-ounce deficit meets a technical test near $45.",
+      "title": "Rupee cushions the domestic fall",
+      "summary": "The rupee strengthened past 92 against the dollar after its best monthly gain in eight years, softening the landed cost of imported bullion for Indian buyers.",
+      "item_ids": [
+        "5a5a909856264cbe",
+        "6a9c29ffc5e4fe9f"
+      ]
+    },
+    {
+      "title": "Silver's steeper slide, then a test",
+      "summary": "COMEX silver fell sharply in November and now tests key support, even as a 35-million-ounce deficit keeps the longer-term supply story in view.",
       "item_ids": [
         "c67e86ab572e8250",
         "57dc52bd46764fdc",
@@ -77,12 +83,10 @@
       ]
     },
     {
-      "title": "India watch: rupee, RBI and SEBI",
-      "summary": "The rupee logged its best month in eight years, SBI Research sees a 50 bps RBI hike in December, and SEBI's new commodity margin rules take effect today.",
+      "title": "Gold-loan lenders feel the pinch",
+      "summary": "Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early delinquencies rose, with the bullion slide putting loan collateral in focus.",
       "item_ids": [
-        "6a9c29ffc5e4fe9f",
-        "d63b6d938f9fd3b8",
-        "48a0d3086e03847a"
+        "6f907563b44c0d1e"
       ]
     }
   ],
@@ -140,28 +144,55 @@
       "rank": 2
     },
     {
-      "id": "c3d81cce5bc970ee",
-      "title": "Gold slides 31% from January peak as US yields rise: Wise Finserv",
-      "summary": "Gold has fallen about 31% from its January peak on MCX, to Rs 1,25,198 per 10 g on November 27 against a Rs 1,80,779 high, as a 4.94% US 10-year yield and a dollar near a 22-month high pulled buyers away. Wise Finserv notes Q3 jewellery demand fell 17% while central banks bought 321 tonnes, and cites Goldman Sachs at $4,150 an ounce by end-2026.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-slides-31-from-january-peak-as-us-yields-rise-wise-finserv/article71764317.ece",
+      "id": "f39060504ea5544b",
+      "title": "Why are gold, silver prices falling? Check rates in major cities & key factors to watch",
+      "summary": "Gold and silver traded under pressure on December 1 as a stronger rupee and expectations of tighter US monetary policy weighed on sentiment. MCX gold for December delivery was about 0.5% lower at Rs 1,23,355 per 10 g in early trade, with spot gold near $3,629 an ounce.",
+      "url": "https://www.thehindubusinessline.com/markets/gold-silver-prices-today-december-1-rupee-strength-weighs-on-bullion-what-should-investors-watch/article71764226.ece",
       "source": "The Hindu BusinessLine",
       "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-01T07:47:16Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/c3d81cce5bc970ee.jpg",
+      "published_at": "2026-12-01T07:32:08Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/f39060504ea5544b.jpg",
       "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
       "tags": [
         "gold",
-        "global",
-        "fed",
-        "central-banks"
+        "silver",
+        "mcx",
+        "rupee",
+        "fed"
       ],
-      "rank": 3
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 3,
+      "publisher_id": "hindu-businessline"
+    },
+    {
+      "id": "9e6c250063a3041f",
+      "title": "Gold price forecast: Jefferies, Goldman Sachs, UBS: What global experts predicting for yellow metal? Targets, rationale",
+      "summary": "Gold has fallen about 32% from its January peak, with MCX gold down 1% on December 1 to about Rs 1,22,910 per 10 g. Goldman Sachs cut its end-2027 forecast to $4,650 an ounce and expects another 25 bps Fed hike in December, while Jefferies' Christopher Wood says the sell-off reflects investors raising cash.",
+      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-jefferies-goldman-sachs-ubs-what-global-experts-predicting-for-yellow-metal-targets-rationale-11796112437010.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "published_at": "2026-12-01T08:18:43Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9e6c250063a3041f.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 4,
+      "publisher_id": "mint"
     },
     {
       "id": "2f5e74e05562737b",
@@ -187,159 +218,56 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 4
-    },
-    {
-      "id": "4edfec1a69214900",
-      "title": "Gold prices slip as strong dollar, Fed hike bets weigh",
-      "summary": "Spot gold fell 0.7% to $3,602 an ounce on Tuesday as a stronger dollar and expectations of a Federal Reserve rate hike next week weighed on demand, after a 6.4% drop in November. December gold futures slipped 1.1% to $3,599.80, while silver steadied at $42.96. Markets price a 92% chance of a 25-basis-point hike, with US jobs data due through Friday.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-prices-slip-as-strong-dollar-fed-hike-bets-weigh/article71763680.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-01T03:40:41Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4edfec1a69214900.jpg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "breaking": false,
       "rank": 5
     },
     {
-      "id": "75fbc8032fa61d17",
-      "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
-      "summary": "Spot gold slipped below $3,650 in early US trading on Monday, down 0.51% near $3,634.50 after briefly topping $3,700 in Asian trade, while silver fell 1.31% to about $43.05 as a firm dollar and expectations of another Fed rate rise weighed. Futures price a 99.6% chance of a 25 bps hike at the December 8-9 meeting, and both metals are headed for a third straight monthly decline.",
-      "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-11-30T14:00:00Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
+      "id": "c3d81cce5bc970ee",
+      "title": "Gold slides 31% from January peak as US yields rise: Wise Finserv",
+      "summary": "Gold has fallen about 31% from its January peak on MCX, to Rs 1,25,198 per 10 g on November 27 against a Rs 1,80,779 high, as a 4.94% US 10-year yield and a dollar near a 22-month high pulled buyers away. Wise Finserv notes Q3 jewellery demand fell 17% while central banks bought 321 tonnes, and cites Goldman Sachs at $4,150 an ounce by end-2026.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-slides-31-from-january-peak-as-us-yields-rise-wise-finserv/article71764317.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-01T07:47:16Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/c3d81cce5bc970ee.jpg",
       "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
       "category": "global",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
-      "related_urls": [],
+      "tags": [
+        "gold",
+        "global",
+        "fed",
+        "central-banks"
+      ],
       "rank": 6
     },
     {
-      "id": "c67e86ab572e8250",
-      "title": "How a Steep November Slide in COMEX Silver Futures Affects Fresnillo",
-      "summary": "COMEX silver futures fell 13.14% in November to $43.185 an ounce and spot silver dropped 12.35% on the month, with the gold-silver ratio near 84 as silver lagged gold. Kalkine notes a firm dollar and December Fed hike bets drove the slide, and points to Friday's US jobs report and the Fed decision as the next tests.",
-      "url": "https://kalkine.co.uk/news/general-news/how-a-steep-november-slide-in-comex-silver-futures-affects-fresnillo-lsefres",
-      "source": "Kalkine",
-      "source_domain": "kalkine.co.uk",
-      "publisher_id": "kalkine-uk",
-      "published_at": "2026-12-01T07:21:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "tags": [
-        "silver",
-        "global",
-        "fed",
-        "comex"
-      ],
-      "rank": 7
-    },
-    {
-      "id": "638fa5e8a9ffa485",
-      "title": "Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report",
-      "summary": "Spot gold ended Monday near $3,625.80, down 0.74%, and silver near $42.86, down 1.75%, as a stronger dollar and rising Treasury yields pressured metals ahead of US data that could shape the Fed’s December decision. Gold failed to hold an early move above $3,700, and both metals finished November with substantial monthly losses despite Friday’s recovery.",
-      "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-11-30T22:21:45Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "id": "5a5a909856264cbe",
+      "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+      "summary": "The rupee strengthened past 92 against the US dollar, extending its best monthly gain in eight years. A firmer rupee softens the landed cost of imported bullion for Indian buyers even as global prices stay under pressure.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "published_at": "2026-12-01T08:09:22Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5a5a909856264cbe.jpg",
       "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
       "tags": [
         "gold",
         "silver",
-        "global",
-        "fed"
+        "mcx",
+        "rupee"
       ],
-      "breaking": false,
-      "rank": 8
-    },
-    {
-      "id": "0fd5a78d264cd35d",
-      "title": "Gold (XAUUSD) & Silver Price Forecast: WGC Calls Dollar Stretched, Can Gold Clear $3,690?",
-      "summary": "Gold closed Monday near $3,630, below the $3,690 pivot, after a 6.3% November fall, its third straight monthly decline, as markets priced a near-certain Fed hike on December 8-9. The World Gold Council's November 30 monitor says the dollar looks increasingly stretched versus rate fundamentals. Silver traded near $43.56, with SLV holdings up to 503.5mn ounces.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-01T06:22:07Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
+      "category": "mcx",
       "metals": [
         "gold",
         "silver"
       ],
       "breaking": false,
-      "related_urls": [],
-      "rank": 9
-    },
-    {
-      "id": "3d85e0b369a5c584",
-      "title": "Fed's bigger move, January rate hike real risk for gold: Naveen Mathur",
-      "summary": "Anand Rathi's Naveen Mathur says a lasting gold recovery needs cooling inflation and easing real yields, and a bigger December hike or another one in January is the real risk for precious metals. Silver feels it twice, through rates and weaker growth, he says; gold is about 36% below its January high and silver has fallen over 65%.",
-      "url": "https://www.business-standard.com/markets/interviews/fed-s-bigger-move-january-rate-hike-real-risk-for-gold-naveen-mathur-126112700349_1.html",
-      "source": "Business Standard",
-      "source_domain": "business-standard.com",
-      "publisher_id": "business-standard",
-      "published_at": "2026-12-01T02:24:52Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 10
+      "rank": 7,
+      "publisher_id": "economic-times"
     },
     {
       "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
@@ -367,30 +295,132 @@
         "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362"
       ],
       "id": "d445658403772743",
+      "rank": 8
+    },
+    {
+      "id": "c67e86ab572e8250",
+      "title": "How a Steep November Slide in COMEX Silver Futures Affects Fresnillo",
+      "summary": "COMEX silver futures fell 13.14% in November to $43.185 an ounce and spot silver dropped 12.35% on the month, with the gold-silver ratio near 84 as silver lagged gold. Kalkine notes a firm dollar and December Fed hike bets drove the slide, and points to Friday's US jobs report and the Fed decision as the next tests.",
+      "url": "https://kalkine.co.uk/news/general-news/how-a-steep-november-slide-in-comex-silver-futures-affects-fresnillo-lsefres",
+      "source": "Kalkine",
+      "source_domain": "kalkine.co.uk",
+      "publisher_id": "kalkine-uk",
+      "published_at": "2026-12-01T07:21:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "tags": [
+        "silver",
+        "global",
+        "fed",
+        "comex"
+      ],
+      "rank": 9
+    },
+    {
+      "id": "75fbc8032fa61d17",
+      "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+      "summary": "Spot gold slipped below $3,650 in early US trading on Monday, down 0.51% near $3,634.50 after briefly topping $3,700 in Asian trade, while silver fell 1.31% to about $43.05 as a firm dollar and expectations of another Fed rate rise weighed. Futures price a 99.6% chance of a 25 bps hike at the December 8-9 meeting, and both metals are headed for a third straight monthly decline.",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-11-30T14:00:00Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 10
+    },
+    {
+      "id": "638fa5e8a9ffa485",
+      "title": "Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report",
+      "summary": "Spot gold ended Monday near $3,625.80, down 0.74%, and silver near $42.86, down 1.75%, as a stronger dollar and rising Treasury yields pressured metals ahead of US data that could shape the Fed’s December decision. Gold failed to hold an early move above $3,700, and both metals finished November with substantial monthly losses despite Friday’s recovery.",
+      "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-11-30T22:21:45Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "breaking": false,
       "rank": 11
     },
     {
-      "id": "25d33cc63535fc6a",
-      "title": "MCX Gold prices crash 20% in 3 months: What should investors do amid rate fluctuations? Average, hold or book losses?",
-      "summary": "MCX gold has fallen 19.64% over three months and 12.81% over the past month, settling at Rs 1,24,220 per 10 g on November 30, pressured by a stronger dollar, elevated bond yields and expectations of further Fed tightening. Analysts quoted in the piece say the metal fell from peaks near Rs 1.76-1.80 lakh earlier in 2026 to about Rs 1.20 lakh by late November.",
-      "url": "https://www.livemint.com/market/commodities/mcx-gold-prices-crash-20-in-3-months-what-should-investors-do-amid-rate-fluctuations-average-hold-or-book-losses-11796094177685.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-01T03:33:12Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/25d33cc63535fc6a.jpg",
+      "id": "6f907563b44c0d1e",
+      "title": "Gold loan NBFC shares fall as early signs of stress emerge in portfolios",
+      "summary": "Shares of gold-loan NBFCs fell after reports of heightened RBI scrutiny and rising early-stage delinquencies in small-ticket loans. Manappuram fell 4.8%, Muthoot 2.8% and IIFL 3.4%, as the sharp fall in bullion prices raises questions over the value of loan collateral.",
+      "url": "https://www.business-standard.com/markets/news/gold-loan-nbfc-shares-fall-as-early-signs-of-stress-emerge-in-portfolios-126113001076_1.html",
+      "source": "Business Standard",
+      "source_domain": "business-standard.com",
+      "published_at": "2026-11-30T13:22:13Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6f907563b44c0d1e.jpg",
       "image_kind": "photo",
+      "tags": [
+        "gold",
+        "mcx",
+        "rbi",
+        "india"
+      ],
       "category": "mcx",
       "metals": [
         "gold"
       ],
+      "breaking": false,
+      "rank": 12,
+      "publisher_id": "business-standard"
+    },
+    {
+      "id": "0fd5a78d264cd35d",
+      "title": "Gold (XAUUSD) & Silver Price Forecast: WGC Calls Dollar Stretched, Can Gold Clear $3,690?",
+      "summary": "Gold closed Monday near $3,630, below the $3,690 pivot, after a 6.3% November fall, its third straight monthly decline, as markets priced a near-certain Fed hike on December 8-9. The World Gold Council's November 30 monitor says the dollar looks increasingly stretched versus rate fundamentals. Silver traded near $43.56, with SLV holdings up to 503.5mn ounces.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-01T06:22:07Z",
+      "image_url": null,
+      "image_kind": "none",
       "tags": [
         "gold",
-        "mcx",
+        "silver",
+        "global",
         "fed"
       ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
       "breaking": false,
-      "rank": 12
+      "related_urls": [],
+      "rank": 13
     },
     {
       "id": "57dc52bd46764fdc",
@@ -412,7 +442,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "e804abc6ca260b22",
@@ -435,7 +465,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "15aaa0e478f94f21",
@@ -458,32 +488,6 @@
         "fed"
       ],
       "breaking": false,
-      "rank": 15
-    },
-    {
-      "id": "334dc569f499cb53",
-      "title": "Gold slips ₹365 on MCX, silver edges up ahead of US jobs data",
-      "summary": "December gold futures fell Rs 365, or 0.29%, to Rs 1,25,837 per 10 g around 11:15 am IST after opening firmer at Rs 1,27,203, while December silver rose Rs 264 to Rs 1,52,586 per kg. COMEX gold rose 0.51% to $3,687 and silver 1.68% to $44.37, with traders awaiting US jobs data this week.",
-      "url": "https://www.nationpress.com/business/gold-dips-silver-edges-up-before-us-jobs-data",
-      "source": "Nation Press",
-      "source_domain": "nationpress.com",
-      "publisher_id": "nation-press",
-      "published_at": "2026-11-30T07:09:09Z",
-      "image_url": "https://nation-press.s3.ap-south-1.amazonaws.com/gold_and_silver_trade_mixed_ahead_of_us_economic_data_banner_7234af18_02af_49ed_a5bb_a7509d2174ac_1195e9dd75.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [],
       "rank": 16
     },
     {
@@ -513,30 +517,6 @@
       "rank": 17
     },
     {
-      "id": "b45c76dd026214f5",
-      "title": "Weekly Review: Gold on MCX Climbs to Rs. 1,25,680, Silver Surges to Rs. 1,54,151; NCDEX Also Witnesses Gains",
-      "summary": "MCX gold for Dec 4 delivery rebounded more than Rs 7,200 from Tuesday’s low of Rs 1,17,906 to Rs 1,25,680 per 10 g by Friday, and silver surged more than Rs 17,000 from Rs 1,36,712 to Rs 1,54,151 per kg, after spot gold slipped below $3,500 an ounce early in the week.",
-      "url": "https://english.hindusthansamachar.in/Encyc/2026/11/29/MCX-NCDEX-Weekly-Review.php",
-      "source": "Hindusthan Samachar",
-      "source_domain": "english.hindusthansamachar.in",
-      "publisher_id": "hindusthan-samachar",
-      "published_at": "2026-11-29T14:49:07Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b45c76dd026214f5.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 18
-    },
-    {
       "id": "6a9c29ffc5e4fe9f",
       "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
       "summary": "The rupee strengthened 2.8% in November, its best monthly gain since November 2018, closing at 92.30 per dollar. Foreign investors bought over $16 billion of Indian equities in the month, oil fell nearly 20% to below $100 a barrel, and the RBI let the currency strengthen rather than buying dollars to rebuild reserves.",
@@ -558,7 +538,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "43a2cac18924015d",
@@ -582,7 +562,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "48a0d3086e03847a",
@@ -606,32 +586,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 21
-    },
-    {
-      "id": "d63b6d938f9fd3b8",
-      "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
-      "summary": "SBI Research says a 50 bps RBI rate hike in December now looks certain, with inflation near 6% and a 25 bps move an outlier, and expects the RBI to lift its inflation forecasts for 2027; bond yields may jump at first as markets read it as the start of a hiking cycle.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-11-29T09:34:44Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "rbi",
-        "india"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 22
+      "rank": 20
     }
   ]
 }
