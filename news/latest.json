@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-01T09:00Z",
-  "generated_at": "2026-12-01T09:02:44Z",
+  "edition_id": "2026-12-01T10:00Z",
+  "generated_at": "2026-12-01T10:03:43Z",
   "window": {
-    "from": "2026-12-01T07:00:00Z",
-    "to": "2026-12-01T09:00:00Z"
+    "from": "2026-12-01T09:00:00Z",
+    "to": "2026-12-01T10:00:00Z"
   },
   "insights": {
     "headline": "Gold slips again as Fed hike bets firm; rupee past 92 softens the MCX fall",
     "summary": "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar and rising Fed hike expectations weighed on bullion, while silver eased to about Rs 1,49,600 per kg. Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce, and the rupee's rise past 92 against the dollar cushioned the domestic fall. Traders now watch the ISM manufacturing PMI tonight and US jobs data on Friday ahead of the Fed's December 9 decision.",
     "points": [
       "MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1; silver eased to about Rs 1,49,600 per kg.",
-      "Spot gold near $3,629 and silver near $43 after November's slide; gold is about 32% below its January peak.",
+      "Spot gold near $3,630 and silver near $43 after November's slide; gold fell about 6% in November, its third straight monthly loss.",
       "Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce; Jefferies says the sell-off is investors raising cash.",
       "The rupee strengthened past 92 against the dollar after its best monthly gain in eight years.",
-      "Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early loan delinquencies rose."
+      "Gold ETFs lost about $2.2 billion in the week to November 20, the largest weekly outflow since June, World Gold Council data shows."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -55,7 +55,8 @@
       "item_ids": [
         "f75fe7419c066e7c",
         "a95b514d12b7941b",
-        "f39060504ea5544b"
+        "f39060504ea5544b",
+        "9e6c250063a3041f"
       ]
     },
     {
@@ -322,6 +323,29 @@
       "rank": 9
     },
     {
+      "id": "d444268f45184f9c",
+      "title": "Gold heads into December after a third monthly loss as ETF investors step back",
+      "summary": "Gold ended November with a third straight monthly fall as a firm dollar and Fed hike bets weighed, and World Gold Council data shows physically backed gold ETFs lost about $2.2 billion in the week to November 20, the largest weekly outflow since June. Selling continued into last week, though funds still hold net inflows of about $37.7 billion for 2026.",
+      "url": "https://mineralfunds.com/articles/gold-third-monthly-loss-etf-outflows/",
+      "source": "MineralFunds",
+      "source_domain": "mineralfunds.com",
+      "publisher_id": "mineralfunds",
+      "published_at": "2026-11-30T21:00:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "breaking": false,
+      "rank": 10
+    },
+    {
       "id": "75fbc8032fa61d17",
       "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
       "summary": "Spot gold slipped below $3,650 in early US trading on Monday, down 0.51% near $3,634.50 after briefly topping $3,700 in Asian trade, while silver fell 1.31% to about $43.05 as a firm dollar and expectations of another Fed rate rise weighed. Futures price a 99.6% chance of a 25 bps hike at the December 8-9 meeting, and both metals are headed for a third straight monthly decline.",
@@ -345,7 +369,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "638fa5e8a9ffa485",
@@ -370,7 +394,7 @@
         "fed"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "6f907563b44c0d1e",
@@ -393,7 +417,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 12,
+      "rank": 13,
       "publisher_id": "business-standard"
     },
     {
@@ -420,7 +444,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "57dc52bd46764fdc",
@@ -442,7 +466,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "e804abc6ca260b22",
@@ -463,29 +487,6 @@
       "category": "global",
       "metals": [
         "silver"
-      ],
-      "breaking": false,
-      "rank": 15
-    },
-    {
-      "id": "15aaa0e478f94f21",
-      "title": "Has Silver overshot its downside?",
-      "summary": "UBS commodities strategist Dominic Schnider argues silver has overshot to the downside, having fallen almost 70% from its January peak above $121 an ounce to just above $39. With the gold-silver ratio near 83-1, he calls silver relatively inexpensive, sees limited further downside on relative value, and says US monetary policy will be the key driver for silver in 2027.",
-      "url": "https://www.fxstreet.com/analysis/has-silver-overshot-its-downside-202611302300",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-11-30T23:00:16Z",
-      "image_url": null,
-      "image_kind": "none",
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "tags": [
-        "silver",
-        "global",
-        "fed"
       ],
       "breaking": false,
       "rank": 16

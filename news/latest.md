@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-01T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-01T10:00Z
 
 > Gold slips again as Fed hike bets firm; rupee past 92 softens the MCX fall
 
 MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar and rising Fed hike expectations weighed on bullion, while silver eased to about Rs 1,49,600 per kg. Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce, and the rupee's rise past 92 against the dollar cushioned the domestic fall. Traders now watch the ISM manufacturing PMI tonight and US jobs data on Friday ahead of the Fed's December 9 decision.
 
 - MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1; silver eased to about Rs 1,49,600 per kg.
-- Spot gold near $3,629 and silver near $43 after November's slide; gold is about 32% below its January peak.
+- Spot gold near $3,630 and silver near $43 after November's slide; gold fell about 6% in November, its third straight monthly loss.
 - Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce; Jefferies says the sell-off is investors raising cash.
 - The rupee strengthened past 92 against the dollar after its best monthly gain in eight years.
-- Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early loan delinquencies rose.
+- Gold ETFs lost about $2.2 billion in the week to November 20, the largest weekly outflow since June, World Gold Council data shows.
 
 ## Today's brief
 
@@ -20,11 +20,11 @@ MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar an
 
 ## Trending
 
-- **December opens on the back foot**: Gold and silver began December weaker as a firm dollar and Fed hike expectations pressed bullion, extending November's slide; MCX gold is about 32% below its January peak. (stories 1, 2, 3)
+- **December opens on the back foot**: Gold and silver began December weaker as a firm dollar and Fed hike expectations pressed bullion, extending November's slide; MCX gold is about 32% below its January peak. (stories 1, 2, 3, 4)
 - **Banks reset gold forecasts lower**: Goldman Sachs cut its end-2027 gold forecast to $4,650 an ounce and expects another Fed hike in December; Jefferies says the sell-off is investors raising cash. (stories 4)
 - **Rupee cushions the domestic fall**: The rupee strengthened past 92 against the dollar after its best monthly gain in eight years, softening the landed cost of imported bullion for Indian buyers. (stories 7, 18)
-- **Silver's steeper slide, then a test**: COMEX silver fell sharply in November and now tests key support, even as a 35-million-ounce deficit keeps the longer-term supply story in view. (stories 9, 14, 15)
-- **Gold-loan lenders feel the pinch**: Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early delinquencies rose, with the bullion slide putting loan collateral in focus. (stories 12)
+- **Silver's steeper slide, then a test**: COMEX silver fell sharply in November and now tests key support, even as a 35-million-ounce deficit keeps the longer-term supply story in view. (stories 9, 15, 16)
+- **Gold-loan lenders feel the pinch**: Gold-loan NBFC shares fell as the RBI stepped up scrutiny and early delinquencies rose, with the bullion slide putting loan collateral in focus. (stories 13)
 
 ## Stories
 
@@ -46,20 +46,20 @@ MCX gold fell about 1% to Rs 1,22,910 per 10 g on December 1 as a firm dollar an
    Spot gold rose 0.6% to $3,673.99 on Monday but is down about 5.4% in November, heading for a third straight monthly decline as a stronger dollar and a hawkish Fed weigh on bullion. Investors await the ADP report on Wednesday and nonfarm payrolls on Friday, with markets nearly fully expecting a Fed hike at the December 8-9 meeting.
 9. [How a Steep November Slide in COMEX Silver Futures Affects Fresnillo](https://kalkine.co.uk/news/general-news/how-a-steep-november-slide-in-comex-silver-futures-affects-fresnillo-lsefres) — *Kalkine*, 2026-12-01T07:21:00Z
    COMEX silver futures fell 13.14% in November to $43.185 an ounce and spot silver dropped 12.35% on the month, with the gold-silver ratio near 84 as silver lagged gold. Kalkine notes a firm dollar and December Fed hike bets drove the slide, and points to Friday's US jobs report and the Fed decision as the next tests.
-10. [Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report](https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist) — *Kitco*, 2026-11-30T14:00:00Z
+10. [Gold heads into December after a third monthly loss as ETF investors step back](https://mineralfunds.com/articles/gold-third-monthly-loss-etf-outflows/) — *MineralFunds*, 2026-11-30T21:00:00Z
+   Gold ended November with a third straight monthly fall as a firm dollar and Fed hike bets weighed, and World Gold Council data shows physically backed gold ETFs lost about $2.2 billion in the week to November 20, the largest weekly outflow since June. Selling continued into last week, though funds still hold net inflows of about $37.7 billion for 2026.
+11. [Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report](https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist) — *Kitco*, 2026-11-30T14:00:00Z
    Spot gold slipped below $3,650 in early US trading on Monday, down 0.51% near $3,634.50 after briefly topping $3,700 in Asian trade, while silver fell 1.31% to about $43.05 as a firm dollar and expectations of another Fed rate rise weighed. Futures price a 99.6% chance of a 25 bps hike at the December 8-9 meeting, and both metals are headed for a third straight monthly decline.
-11. [Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report](https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock) — *Kitco*, 2026-11-30T22:21:45Z
+12. [Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report](https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock) — *Kitco*, 2026-11-30T22:21:45Z
    Spot gold ended Monday near $3,625.80, down 0.74%, and silver near $42.86, down 1.75%, as a stronger dollar and rising Treasury yields pressured metals ahead of US data that could shape the Fed’s December decision. Gold failed to hold an early move above $3,700, and both metals finished November with substantial monthly losses despite Friday’s recovery.
-12. [Gold loan NBFC shares fall as early signs of stress emerge in portfolios](https://www.business-standard.com/markets/news/gold-loan-nbfc-shares-fall-as-early-signs-of-stress-emerge-in-portfolios-126113001076_1.html) — *Business Standard*, 2026-11-30T13:22:13Z
+13. [Gold loan NBFC shares fall as early signs of stress emerge in portfolios](https://www.business-standard.com/markets/news/gold-loan-nbfc-shares-fall-as-early-signs-of-stress-emerge-in-portfolios-126113001076_1.html) — *Business Standard*, 2026-11-30T13:22:13Z
    Shares of gold-loan NBFCs fell after reports of heightened RBI scrutiny and rising early-stage delinquencies in small-ticket loans. Manappuram fell 4.8%, Muthoot 2.8% and IIFL 3.4%, as the sharp fall in bullion prices raises questions over the value of loan collateral.
-13. [Gold (XAUUSD) & Silver Price Forecast: WGC Calls Dollar Stretched, Can Gold Clear $3,690?](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729) — *FXEmpire*, 2026-12-01T06:22:07Z
+14. [Gold (XAUUSD) & Silver Price Forecast: WGC Calls Dollar Stretched, Can Gold Clear $3,690?](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-wgc-calls-dollar-stretched-can-gold-clear-3690-1648729) — *FXEmpire*, 2026-12-01T06:22:07Z
    Gold closed Monday near $3,630, below the $3,690 pivot, after a 6.3% November fall, its third straight monthly decline, as markets priced a near-certain Fed hike on December 8-9. The World Gold Council's November 30 monitor says the dollar looks increasingly stretched versus rate fundamentals. Silver traded near $43.56, with SLV holdings up to 503.5mn ounces.
-14. [Silver (XAG/USD) Price Forecast: Steep Correction Tests Critical Support Zone](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-steep-correction-tests-critical-support-zone-1648694) — *FXEmpire*, 2026-11-30T22:12:00Z
+15. [Silver (XAG/USD) Price Forecast: Steep Correction Tests Critical Support Zone](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-steep-correction-tests-critical-support-zone-1648694) — *FXEmpire*, 2026-11-30T22:12:00Z
    Silver's correction is testing support, FXEmpire's technical read says: after Monday's failed push to $45.00, the metal needs a daily close above $44.59 to confirm a reversal, and a break below $42.70 would be bearish, with support near $40.77 and the 200-week average at $40.02. Silver closed near $42.99, down 3.08% after a low of $38.20 last week, 68.6% below January's $121.67 peak.
-15. [Silver’s 35 Million-Ounce Deficit Meets a Technical Test Near $45](https://www.investing.com/analysis/silvers-35-millionounce-deficit-meets-a-technical-test-near-45-200692505) — *Investing.com*, 2026-11-30T07:04:00Z
+16. [Silver’s 35 Million-Ounce Deficit Meets a Technical Test Near $45](https://www.investing.com/analysis/silvers-35-millionounce-deficit-meets-a-technical-test-near-45-200692505) — *Investing.com*, 2026-11-30T07:04:00Z
    Silver faces a technical test near $45 an ounce against a 35-million-ounce supply deficit seen for 2026, with the metal holding near its highs after Friday's sharp jump as demand keeps outrunning supply.
-16. [Has Silver overshot its downside?](https://www.fxstreet.com/analysis/has-silver-overshot-its-downside-202611302300) — *FXStreet*, 2026-11-30T23:00:16Z
-   UBS commodities strategist Dominic Schnider argues silver has overshot to the downside, having fallen almost 70% from its January peak above $121 an ounce to just above $39. With the gold-silver ratio near 83-1, he calls silver relatively inexpensive, sees limited further downside on relative value, and says US monetary policy will be the key driver for silver in 2027.
 17. [Gold price surge forces jewellers to rethink pricing and design](https://www.jewellermagazine.com/Article/15676/Gold-price-surge-forces-jewellers-to-rethink-pricing-and-design) — *Jeweller Magazine*, 2026-12-01T01:14:57Z
    Jewellers are raising prices, trimming gold weight and turning to silver and lower-carat pieces as the surge bites, with global gold jewellery consumption down 17% year on year in the September quarter, the World Gold Council found. Some buyers now see pieces as heirlooms to pass on, while others sell family gold for scrap.
 18. [Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms) — *Economic Times*, 2026-11-30T10:37:00Z
