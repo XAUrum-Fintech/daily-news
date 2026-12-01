@@ -1,10 +1,10 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-01T20:00Z",
- "generated_at": "2026-12-01T20:03:03Z",
+ "edition_id": "2026-12-01T22:00Z",
+ "generated_at": "2026-12-01T22:06:16Z",
  "window": {
-  "from": "2026-12-01T18:00:00Z",
-  "to": "2026-12-01T20:00:00Z"
+  "from": "2026-12-01T20:00:00Z",
+  "to": "2026-12-01T22:00:00Z"
  },
  "insights": {
   "headline": "Gold ends lower at $3,611 as strong US jobs data lifts hike bets",
@@ -14,7 +14,7 @@
    "December gold futures settled 1% lower at $3,600.40 as the dollar hit its highest since March 2025.",
    "MCX gold recovered in afternoon trade to Rs 1,24,557 per 10 g; silver rose 1.38% to Rs 1,52,300 per kg.",
    "The rupee hit an eight-month high of 91.56, then closed at 92.50 after the RBI scaled back its dollar window for oil firms.",
-   "India's gold demand is set to fall to about 650 tonnes in 2026, a six-year low, the World Gold Council expects."
+   "Solar silver demand is set to fall about a fifth this year, but demand outside solar is up 4.5%; silver ended November at $42.93 an ounce."
   ],
   "brief": null
  },
@@ -59,10 +59,11 @@
   },
   {
    "title": "Silver's steeper slide, then a test",
-   "summary": "Silver fell sharply in November and now tests key support, while China's November silver output rose 2.39% on the month as price drops drew dip-buying.",
+   "summary": "Silver fell sharply in November and tests key support; China's November output rose 2.39% on dip-buying. Solar demand is set to fall about a fifth this year, though demand outside solar is growing.",
    "item_ids": [
     "57dc52bd46764fdc",
-    "1e7f55f68d87c457"
+    "1e7f55f68d87c457",
+    "8faad25af639b8d3"
    ]
   }
  ],
@@ -166,7 +167,6 @@
   },
   {
    "id": "ae2445ba016a24be",
-   "rank": 5,
    "title": "Gold price tracker, Dec 1: MCX gold trades above ₹1.24 lakh, silver gained 1.7%; check jewellery stocks, gold ETF performance",
    "summary": "MCX gold recovered in afternoon trade on December 1, rising 0.45% to Rs 1,24,557 per 10 g after opening lower, while silver climbed 1.38% to Rs 1,52,300 per kg as buyers stepped in at lower levels. COMEX gold traded 0.34% higher at $3,650 an ounce ahead of the US manufacturing PMI data due tonight.",
    "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-1-mcx-gold-prices-mcx-silver-rates-today-comex-gold-comex-silver-gold-prices-today-bullions-market-silver-prices-today-gold-city-prices-us-pmi-data/liveblog-204208/",
@@ -187,7 +187,8 @@
     "gold",
     "silver"
    ],
-   "breaking": false
+   "breaking": false,
+   "rank": 5
   },
   {
    "id": "f39060504ea5544b",
@@ -212,8 +213,8 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 6,
-   "publisher_id": "hindu-businessline"
+   "publisher_id": "hindu-businessline",
+   "rank": 6
   },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
@@ -265,6 +266,30 @@
    "rank": 8
   },
   {
+   "id": "7b0638cab1d64e01",
+   "title": "Gold price rebound faces a test of investor faith",
+   "summary": "Bank forecasts for 2027 leave room for a gold recovery from November's weakness, but no quick return to the January peak. CPM Group sees the 10-month slide ending; ING expects gold to average $4,375 an ounce next year and Scotiabank $4,150. WisdomTree's model points to $4,789 by the third quarter of 2027, with higher rates and a firm dollar still the test.",
+   "url": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/",
+   "source": "MINING.COM",
+   "source_domain": "mining.com",
+   "publisher_id": "mining-com",
+   "published_at": "2026-12-01T19:00:00Z",
+   "image_url": "https://www.mining.com/wp-content/uploads/2026/12/AdobeStock_1871514300-scaled-1.jpeg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global",
+    "central-banks"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 9
+  },
+  {
    "id": "db566767fba39530",
    "title": "What the USD Index's invalidated breakout means for Gold",
    "summary": "The dollar index pushed above its 23 November high near 104.59, then reversed, invalidating the breakout, a sell signal for the dollar that has historically lifted gold, analyst Przemyslaw Radomski writes. February gold futures traded near $3,669 and March silver near $43.90. After three of the dollar's four previous double tops, gold rallied; October's top was the exception.",
@@ -290,7 +315,7 @@
    "related_urls": [
     "https://www.fxempire.com/forecasts/article/what-the-usd-indexs-invalidated-breakout-means-for-gold-1648905"
    ],
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "2c90864be0e0368e",
@@ -319,7 +344,7 @@
     "https://www.thehindubusinessline.com/markets/forex/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/article71764797.ece",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms"
    ],
-   "rank": 10
+   "rank": 11
   },
   {
    "url": "https://tradersunion.com/news/commodities/show/4487006-gold-price-forecast-break-above-3700/",
@@ -343,7 +368,33 @@
    "image_kind": "none",
    "breaking": false,
    "id": "4b930b38e7f7c0de",
-   "rank": 11
+   "rank": 12
+  },
+  {
+   "id": "8faad25af639b8d3",
+   "title": "Silver Gets a Little Breathing Room in Solar Panels",
+   "summary": "Solar silver demand is set to fall about a fifth this year to about 148 million ounces as Chinese installations slow and makers use less silver per cell, per the Silver Institute's interim review. The switch to copper has slowed and demand outside solar is up 4.5%, softening the blow. Industrial silver demand is forecast to fall 3% to 640 million ounces; silver ended November at $42.93 an ounce.",
+   "url": "https://www.investing.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-200692647",
+   "source": "Investing.com",
+   "source_domain": "investing.com",
+   "publisher_id": "investing",
+   "published_at": "2026-12-01T19:27:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "silver",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.fxstreet.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-202612011934",
+    "https://talkmarkets.com/article/silver-gets-a-little-breathing-room-in-solar-panels"
+   ],
+   "rank": 13
   },
   {
    "id": "5eaef28dff8928b5",
@@ -368,7 +419,7 @@
     "mcx",
     "india"
    ],
-   "rank": 12
+   "rank": 14
   },
   {
    "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
@@ -396,7 +447,7 @@
     "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362"
    ],
    "id": "d445658403772743",
-   "rank": 13
+   "rank": 15
   },
   {
    "id": "7fa905781a4a0f10",
@@ -419,7 +470,7 @@
     "global",
     "fed"
    ],
-   "rank": 14
+   "rank": 16
   },
   {
    "url": "https://uk.finance.yahoo.com/news/gold-trades-mixed-rising-treasury-102643339.html",
@@ -444,7 +495,7 @@
    "image_kind": "none",
    "breaking": false,
    "id": "3e883e7c716cb90d",
-   "rank": 15
+   "rank": 17
   },
   {
    "id": "2f5e74e05562737b",
@@ -470,7 +521,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 16
+   "rank": 18
   },
   {
    "id": "cd884e687f9e5f5f",
@@ -495,7 +546,7 @@
     "mcx",
     "india"
    ],
-   "rank": 17
+   "rank": 19
   },
   {
    "id": "5a5a909856264cbe",
@@ -519,8 +570,8 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 18,
-   "publisher_id": "economic-times"
+   "publisher_id": "economic-times",
+   "rank": 20
   },
   {
    "id": "c3d81cce5bc970ee",
@@ -544,7 +595,7 @@
     "fed",
     "central-banks"
    ],
-   "rank": 19
+   "rank": 21
   },
   {
    "id": "d444268f45184f9c",
@@ -567,7 +618,7 @@
     "fed"
    ],
    "breaking": false,
-   "rank": 20
+   "rank": 22
   },
   {
    "id": "0fd5a78d264cd35d",
@@ -593,7 +644,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 21
+   "rank": 23
   },
   {
    "id": "57dc52bd46764fdc",
@@ -615,7 +666,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 22
+   "rank": 24
   },
   {
    "url": "https://news.metal.com/newscontent/LDRKOBXSUWN6JWQ4I6337NCDW7TJP5XLNEYOJEI-smm-analysis-november-silver-ingot-production-meets-expectations-price-drops-boost-periodic-buying-spikes",
@@ -637,7 +688,7 @@
    "image_kind": "none",
    "breaking": false,
    "id": "1e7f55f68d87c457",
-   "rank": 23
+   "rank": 25
   },
   {
    "id": "6a9c29ffc5e4fe9f",
@@ -661,7 +712,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 24
+   "rank": 26
   },
   {
    "id": "ed745e92147abaeb",
@@ -687,7 +738,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 25
+   "rank": 27
   },
   {
    "id": "6f907563b44c0d1e",
@@ -710,8 +761,8 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 26,
-   "publisher_id": "business-standard"
+   "publisher_id": "business-standard",
+   "rank": 28
   },
   {
    "id": "67fca6f820ebbf21",
@@ -734,7 +785,7 @@
     "india",
     "jewellery"
    ],
-   "rank": 27
+   "rank": 29
   },
   {
    "id": "43a2cac18924015d",
@@ -758,7 +809,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 28
+   "rank": 30
   }
  ]
 }
