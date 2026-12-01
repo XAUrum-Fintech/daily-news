@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-01T15:07:18Z",
+  "generated_at": "2026-12-01T16:05:41Z",
   "event_count": 49,
   "events": [
     {
@@ -633,6 +633,30 @@
       "published_at": "2026-11-25T13:34:49Z"
     },
     {
+      "id": "ism-mfg-2026-12-01",
+      "kind": "ism_mfg_pmi",
+      "title": "ISM manufacturing PMI",
+      "status": "released",
+      "scheduled_at": "2026-12-01T10:00:00-05:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [
+        {
+          "key": "pmi",
+          "label": "Manufacturing PMI",
+          "unit": "index",
+          "actual": 55.4,
+          "forecast": null,
+          "previous": 55.5,
+          "previous_first_print": null
+        }
+      ],
+      "revisions": [],
+      "summary": "The ISM manufacturing PMI was 55.4 in November, down from 55.5 in October.",
+      "forecast_source": null,
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "published_at": "2026-12-01T15:07:18Z"
+    },
+    {
       "id": "us-jobs-2026-12-04",
       "kind": "us_jobs",
       "title": "US jobs report",
@@ -869,30 +893,6 @@
       "forecast_source": null,
       "source_url": "https://www.bea.gov/news/schedule",
       "published_at": null
-    },
-    {
-      "id": "ism-mfg-2026-12-01",
-      "kind": "ism_mfg_pmi",
-      "title": "ISM manufacturing PMI",
-      "status": "released",
-      "scheduled_at": "2026-12-01T10:00:00-05:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "pmi",
-          "label": "Manufacturing PMI",
-          "unit": "index",
-          "actual": 55.4,
-          "forecast": null,
-          "previous": 55.5,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The ISM manufacturing PMI was 55.4 in November, down from 55.5 in October.",
-      "forecast_source": null,
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": "2026-12-01T15:07:18Z"
     },
     {
       "id": "ism-mfg-2027-01-04",
