@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-01T13:05:39Z",
+  "generated_at": "2026-12-01T15:07:18Z",
   "event_count": 49,
   "events": [
     {
@@ -874,15 +874,25 @@
       "id": "ism-mfg-2026-12-01",
       "kind": "ism_mfg_pmi",
       "title": "ISM manufacturing PMI",
-      "status": "scheduled",
+      "status": "released",
       "scheduled_at": "2026-12-01T10:00:00-05:00",
       "scheduled_tz": "America/New_York",
-      "metrics": [],
+      "metrics": [
+        {
+          "key": "pmi",
+          "label": "Manufacturing PMI",
+          "unit": "index",
+          "actual": 55.4,
+          "forecast": null,
+          "previous": 55.5,
+          "previous_first_print": null
+        }
+      ],
       "revisions": [],
-      "summary": "Monthly survey of US factory activity; above 50 means expansion.",
+      "summary": "The ISM manufacturing PMI was 55.4 in November, down from 55.5 in October.",
       "forecast_source": null,
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": null
+      "published_at": "2026-12-01T15:07:18Z"
     },
     {
       "id": "ism-mfg-2027-01-04",
