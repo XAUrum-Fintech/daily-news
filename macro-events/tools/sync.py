@@ -194,14 +194,18 @@ VERIFIED_SCHEDULE = [
     # Dec 2026 dates confirmed there). 2027 dates are rule-derived
     # (Manufacturing 1st business day, Services 3rd business day) and
     # PROVISIONAL until ISM publishes its 2027 calendar; roll corrections
-    # in place (same ids). Release 10:00 am ET.
+    # in place (same ids). Release 10:00 am ET. January exception, verified
+    # 2026-12-02 from ISM's own reports: in January Manufacturing is the
+    # 2nd business day (Nov 2026 Mfg report: next release Tue Jan 5, 2027)
+    # and Services the 4th business day (Oct 2026 Services report) — Jan 2027
+    # Services is Thu Jan 7. Feb-Dec 2027 remain rule-derived provisional.
     ("ism_mfg_pmi", 2026, 10, 1, 10, 0, "-04:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2026, 11, 2, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2026, 12, 1, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
-    ("ism_mfg_pmi", 2027, 1, 4, 10, 0, "-05:00",
+    ("ism_mfg_pmi", 2027, 1, 5, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2027, 2, 1, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
@@ -231,7 +235,7 @@ VERIFIED_SCHEDULE = [
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_services_pmi", 2026, 12, 3, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
-    ("ism_services_pmi", 2027, 1, 6, 10, 0, "-05:00",
+    ("ism_services_pmi", 2027, 1, 7, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_services_pmi", 2027, 2, 3, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
@@ -296,8 +300,13 @@ VERIFIED_SCHEDULE = [
 # build_file() never re-adds them from VERIFIED_SCHEDULE and never carries
 # them over from the committed file, so a later run cannot resurrect one.
 # To remove an event: add its id here (with a dated comment saying why)
-# and the next refresh/rebuild drops it from latest.json. Empty for now.
-REMOVED_IDS = set()
+# and the next refresh/rebuild drops it from latest.json.
+# 2026-12-02: ism-mfg-2027-01-04 and ism-services-2027-01-06 were
+# rule-derived January dates; ISM's January exception (Mfg 2nd business
+# day, Services 4th) puts them on Jan 5 / Jan 7, 2027. The corrected
+# records carry new date-derived ids; the old ids are retired here so the
+# wrong-date records never come back.
+REMOVED_IDS = {"ism-mfg-2027-01-04", "ism-services-2027-01-06"}
 # kind -> date string for the slug date part of the id.
 ID_SLUGS = {"us_jobs": "us-jobs", "us_cpi": "us-cpi", "fed_rate": "fed",
             "rbi_policy": "rbi", "union_budget": "budget",
