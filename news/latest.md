@@ -1,34 +1,35 @@
-# Gold & Silver for Indian buyers · 2026-12-02T14:00Z
+# Gold & Silver for Indian buyers · 2026-12-02T16:00Z
 
-> MCX gold steadies near ₹1.26 lakh after soft US jobs data lifts spot gold
+> Spot gold rallies toward $3,700 as soft US jobs data lifts bullion
 
-US private employers added 76,000 jobs in November, below the 80,000 expected, and spot gold traded near $3,646, up more than 1% on the day. MCX gold held near Rs 1,26,127 per 10 g and silver near Rs 1,55,530 per kg, while Delhi gold fell Rs 2,000 to Rs 1,26,700 for a third straight day. A December Fed hike is all but certain; ISM services PMI lands tomorrow, with the RBI decision and US payrolls due Friday.
+US private employers added 76,000 jobs in November, below the 80,000 expected, and spot gold rallied toward $3,700, trading near $3,674, up 1.9%, while silver surged 3.4% to about $44.51. MCX gold held near Rs 1,26,127 per 10 g and silver near Rs 1,55,530 per kg, while Delhi gold fell Rs 2,000 to Rs 1,26,700 for a third straight day. A December Fed hike is all but certain; ISM services PMI lands tomorrow, with the RBI decision and US payrolls due Friday.
 
-- ADP counted 76,000 US jobs in November vs 80,000 expected; October was revised down to 67,000. Spot gold traded near $3,645.50, up over 1%.
+- ADP counted 76,000 US jobs in November vs 80,000 expected; October was revised down to 67,000. Spot gold neared $3,674, up 1.9%, and silver $44.51, up 3.4%.
 - MCX gold Feb futures rose 1.15% (Rs 1,433) to Rs 1,26,127 per 10 g; March silver rose 1.4% (Rs 2,154) to Rs 1,55,530 per kg.
-- Spot gold traded near $3,641 after an intraday low near $3,570; the dollar index held near 104.76 and the 10-year yield stayed above 5%.
-- Silver futures traded near $44.09 after rebounding from $40 support; the 10-year real yield was 2.78%, limiting the recovery, FXEmpire says.
+- Gold's next resistance is $3,679-$3,754, Kitco says, with support at $3,571; the dollar index held near 104.76 and the 10-year yield stayed above 5%.
+- Silver traded near $44.51 after rebounding from $40 support; the 10-year real yield was 2.78%, limiting the recovery, FXEmpire says.
 - A December Fed hike is all but certain, FXStreet says; ISM services PMI is due tomorrow, and the RBI decision plus US payrolls land on Friday.
 
 ## Today's brief
-**Gold holds near $3,646 after soft ADP jobs report**
 
-MCX gold held near Rs 1.26 lakh per 10 g as spot gold neared $3,646 after ADP’s 76,000 jobs missed the 80,000 expected.
+**Gold rallies to $3,674 as soft ADP jobs lift metals**
+
+Spot gold neared $3,674, up 1.9%, and silver $44.51 after ADP counted 76,000 US jobs, below the 80,000 expected.
 
 - Softer US jobs data kept December hike bets intact, Kitco says, with the dollar near a 21-month peak and yields above 5%.
 - Delhi gold fell for a third straight day even as global prices rose, Rediff Money says, with silver flat at Rs 1,63,500 per kg.
 - Watch tomorrow: ISM services PMI at 20:30 IST, then the RBI decision and US payrolls on Friday.
 
 ## Trending
-- **Soft ADP jobs lift gold to session highs**: November ADP jobs came in at 76,000, below the 80,000 expected, and gold held near session highs above $3,640 as the dollar stayed near a 21-month peak. (stories 7e315996f0e7861e, da7227b486a3a15c, 2820c29ed323608d)
-- **Silver capped below $44 as real yields bite**: Silver is stuck below $44 with the 10-year real yield at 2.78%, though speculative longs are thinning and the metal has bounced from $40 support. (stories b82b4e3308e65878, e2c2f63169b9293f, 8faad25af639b8d3)
+- **Soft ADP jobs lift gold toward $3,700**: November ADP jobs came in at 76,000, below the 80,000 expected, and spot gold rallied toward $3,700, trading near $3,674, while silver surged to $44.51. (stories 6424e2962a424cd4, da7227b486a3a15c, 2820c29ed323608d)
+- **Silver breaks above $44 on soft US hiring**: Silver rose past $44 to near $44.51, up 3.4%, after soft ADP hiring, though elevated real yields still cap the recovery, FXEmpire says. (stories 6424e2962a424cd4, b82b4e3308e65878, e2c2f63169b9293f)
 - **Central banks keep buying through the slide**: Central banks bought a net 321 tonnes in Q3, up 42% on the year, and China marked a 24th straight month of purchases as gold rebounded from its $3,426 low. (stories 5c50170d36f85008, 50b9bada32d51d21, a0443a34ae8ac971)
 - **India: Delhi gold down a third day as MCX steadies**: Delhi gold fell Rs 2,000 to Rs 1,26,700 for a third straight day even as MCX futures held above Rs 1.26 lakh, with September-October imports nearly halved. (stories 5e2f4fbbef53cb38, 203f4d801121cd20, 50f64ae7cdf4dbe6, f6a5007e74733cfd)
 - **Fed-hike week: RBI and payrolls on Friday**: The RBI decision and US payrolls both land on Friday, with the market split on whether Governor Malhotra declares a 25 or 50 bps hike. (stories 8732cbdd5a0c797c, 2c90864be0e0368e, e2dbdc2a6b509713)
 
 ## Stories
-1. [Gold prices trading near session highs as ADP says 76k jobs created in November](https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november) — *Kitco*, 2026-12-02T13:21:56Z
-   US private employers added 76,000 jobs in November, below the 80,000 consensus, with October revised down to 67,000 from 86,000, Kitco reports. Spot gold traded near $3,645.50 an ounce, up more than 1% on the day, holding near session highs after the softer jobs data.
+1. [Gold rallies toward $3,700, silver surges as U.S. private hiring remains subdued - Kitco AM Report](https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued) — *Kitco*, 2026-12-02T14:13:17Z
+   Spot gold rallied toward $3,700 in early US trading, near $3,674, up 1.9%, while silver surged 3.4% to about $44.51, as November ADP hiring came in soft at 76,000 jobs and bargain hunting returned despite a firm dollar and yields above 5%. Kitco puts gold's next resistance at $3,679-$3,754.
 2. [MCX Gold rates crash from ₹1.8 lakh in Jan to ₹1.25 lakh/10 gms. Can it fall below ₹1 lakh? What 50 yrs of history say?](https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html) — *Mint*, 2026-12-02T06:52:42Z
    MCX gold has fallen about 31% from its January record of around ₹1.81 lakh per 10 g to about ₹1.25 lakh, Mint reports. On December 2 it opened at ₹1,24,020 and touched ₹1,25,995 intraday. Analysts cited by Mint say a drop below ₹1 lakh would need a further 20% correction, with spot gold toward $3,000, a strong dollar and high US yields; they call it a downside-risk scenario, not the base case.
 3. [Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day](https://money.rediff.com/news/market/gold-price-drops-rs-2-000-to-rs-1-26-lakh-10gm-for-3rd-day/59198420261202) — *Rediff Money*, 2026-12-02T12:20:52Z
@@ -57,21 +58,19 @@ MCX gold held near Rs 1.26 lakh per 10 g as spot gold neared $3,646 after ADP’
    India's gold imports in September-October 2026 were an estimated 93 tonnes, well below the 180-tonne average in 2021-2025, World Gold Council data shows, CNBC TV18 reports. Old-gold exchange stayed at 40-60% of sales at many retailers, and recycler White Gold processed 1,218 kg of gold in FY26 - the case for recycling household gold to cut import dependence.
 15. [A 3-Page Newspaper Ad, An 8-Page Notice: What's Behind India's Sudden Wave Of Gold Auctions](https://www.ndtvprofit.com/business/a-3-page-newspaper-ad-an-8-page-notice-whats-behind-indias-sudden-wave-of-gold-auctions-12406794) — *NDTV Profit*, 2026-12-02T10:16:00Z
    Fedbank Financial Services has listed about 25,000 gold-loan accounts for auction on December 24, after falling gold prices pushed loan-to-value ratios past permitted limits, NDTV Profit reports. The eight-page notice covers non-performing accounts, missed margin calls and loans under recall, mostly in Maharashtra. More auctions are expected as lenders press borrowers to top up collateral.
-16. [Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally](https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street) — *Kitco*, 2026-12-01T22:46:58Z
-   Spot gold eased to about $3,605 an ounce in late US trading after stronger manufacturing and jobs data lifted the dollar and pushed the 10-year Treasury yield above 5.05%. Silver held near $43.04, up 0.4%, as equities rallied; traders price a 90.9% chance of a 25-basis-point Fed hike at the Dec 8-9 meeting.
+16. [Gold Fields turns up heat on Northern Star with $28 billion bid](https://www.mining.com/gold-fields-turns-up-heat-on-northern-star-with-28-billion-bid/) — *MINING.COM*, 2026-12-02T14:11:53Z
+   Gold Fields raised its takeover offer for Australia's biggest gold miner, Northern Star, to A$42.3 billion ($28 billion), lifting the cash component by A$3.6 billion, after Northern Star rejected the first approach as opportunistic in September. The revised bid values Northern Star at A$26.83 a share, a 9.2% premium.
 17. [Gold Price Forecast: Tightening Liquidity Puts Recovery at Risk](https://www.fxempire.com/forecasts/article/gold-price-forecast-tightening-liquidity-puts-recovery-at-risk-1649099) — *FXEmpire*, 2026-12-02T11:15:18Z
    Gold is rebounding from the $3,500 support zone, but tightening liquidity and high real yields may slow the recovery, FXEmpire says. US headline PCE hit 3.8% and core PCE 3.3% in October, keeping rate-hike expectations high into early 2027, and the metal failed to break above $3,700.
 18. [Tata Capital takes cautious approach to gold loans amid falling prices](https://www.thehindubusinessline.com/money-and-banking/tata-capital-to-go-slow-on-gold-loans-despite-500-branch-expansion-target/article71767681.ece) — *The Hindu BusinessLine*, 2026-12-02T03:40:54Z
    Tata Capital will expand its gold-loan business cautiously despite plans to open 500 branches over three years, as bullion has lost about 16% in three months and roughly a third from its January peak, squeezing lenders' margins and lifting delinquencies. The business is eventually expected to be 2-3% of its overall portfolio.
-19. [Gold price rebound faces a test of investor faith](https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/) — *MINING.COM*, 2026-12-01T19:00:00Z
-   Bank forecasts for 2027 leave room for a gold recovery from November's weakness, but no quick return to the January peak. CPM Group sees the 10-month slide ending; ING expects gold to average $4,375 an ounce next year and Scotiabank $4,150. WisdomTree's model points to $4,789 by the third quarter of 2027, with higher rates and a firm dollar still the test.
-20. [India central bank asks state-run refiners to source half of dollar needs from state banks, source says](https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/) — *Reuters*, 2026-12-01T07:36:00Z
+19. [India central bank asks state-run refiners to source half of dollar needs from state banks, source says](https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/) — *Reuters*, 2026-12-01T07:36:00Z
    The RBI has asked state-run oil refiners to buy half their dollars in the open spot market, scaling back the dollar window it opened in October, Reuters reports. The rupee, which touched an eight-month high of 91.56, slipped past 92 to close at 92.50 after the report. The move restores a major source of dollar demand ahead of the RBI's policy decision on Friday, when a hike is widely expected.
-21. [India brings more Gold home](https://www.fxstreet.com/analysis/india-brings-more-gold-home-202612012224) — *FXStreet*, 2026-12-01T22:24:28Z
+20. [India brings more Gold home](https://www.fxstreet.com/analysis/india-brings-more-gold-home-202612012224) — *FXStreet*, 2026-12-01T22:24:28Z
    The RBI quietly brought another 60.08 tonnes of gold home in the six months to September, FXStreet reports, citing the central bank's half-yearly report. India now holds 740.13 tonnes, just over 84% of its 880.52-tonne stock, within its borders, up from 77% in March; total holdings were unchanged.
-22. [Silver Gets a Little Breathing Room in Solar Panels](https://www.investing.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-200692647) — *Investing.com*, 2026-12-01T19:27:00Z
+21. [Silver Gets a Little Breathing Room in Solar Panels](https://www.investing.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-200692647) — *Investing.com*, 2026-12-01T19:27:00Z
    Solar silver demand is set to fall about a fifth this year to about 148 million ounces as Chinese installations slow and makers use less silver per cell, per the Silver Institute's interim review. The switch to copper has slowed and demand outside solar is up 4.5%, softening the blow. Industrial silver demand is forecast to fall 3% to 640 million ounces; silver ended November at $42.93 an ounce.
-23. [Gold Hits Six-Year Demand Slump: Is Silver Quietly Setting Up A Better December Trade?](https://www.ndtvprofit.com/markets/golds-worst-november-since-2016-vs-silvers-sharp-rebound-where-should-retail-investors-look-in-december-12401623) — *NDTV Profit*, 2026-12-01T11:03:25Z
+22. [Gold Hits Six-Year Demand Slump: Is Silver Quietly Setting Up A Better December Trade?](https://www.ndtvprofit.com/markets/golds-worst-november-since-2016-vs-silvers-sharp-rebound-where-should-retail-investors-look-in-december-12401623) — *NDTV Profit*, 2026-12-01T11:03:25Z
    India's gold demand is set to fall to about 650 tonnes in 2026, a six-year low, the World Gold Council expects, as November delivered the steepest monthly fall since 2016. NDTV Profit reports spot gold near $3,620-$3,640 an ounce, with MCX February gold about 0.8% lower near Rs 1.24 lakh per 10 g as a stronger rupee cushioned the fall.
-24. [Tata MF on gold ETFs: Why Indian investors are holding on despite global volatility](https://www.cnbctv18.com/personal-finance/tata-mf-on-gold-etfs-why-indian-investors-holding-despite-global-volatility-20045553.htm) — *CNBC-TV18*, 2026-12-01T10:41:31Z
+23. [Tata MF on gold ETFs: Why Indian investors are holding on despite global volatility](https://www.cnbctv18.com/personal-finance/tata-mf-on-gold-etfs-why-indian-investors-holding-despite-global-volatility-20045553.htm) — *CNBC-TV18*, 2026-12-01T10:41:31Z
    Indian gold ETFs drew $380.5 million in October after $496.2 million in September, CNBC-TV18 reports, citing Tata Asset Management, even as global gold ETFs saw temporary outflows in November. Tata Asset Management says it stays positive on gold and silver over the medium to long term, after 211 tonnes of inflows in the third quarter, and favours staggered investments over lump sums.
