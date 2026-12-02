@@ -1,32 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-02T00:27:48Z",
+  "generated_at": "2026-12-02T14:05:41Z",
   "event_count": 49,
   "events": [
-    {
-      "id": "ism-services-2026-09-03",
-      "kind": "ism_services_pmi",
-      "title": "ISM services PMI",
-      "status": "released",
-      "scheduled_at": "2026-09-03T10:00:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "pmi",
-          "label": "Services PMI",
-          "unit": "index",
-          "actual": 55.4,
-          "forecast": null,
-          "previous": 54.1,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The ISM services PMI was 55.4 in August, up from 54.1 in July.",
-      "forecast_source": null,
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": "2026-09-03T14:00:00Z"
-    },
     {
       "id": "us-jobs-2026-09-04",
       "kind": "us_jobs",
@@ -928,6 +904,20 @@
       "title": "ISM manufacturing PMI",
       "status": "scheduled",
       "scheduled_at": "2027-03-01T10:00:00-05:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [],
+      "revisions": [],
+      "summary": "Monthly survey of US factory activity; above 50 means expansion.",
+      "forecast_source": null,
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "published_at": null
+    },
+    {
+      "id": "ism-mfg-2027-04-01",
+      "kind": "ism_mfg_pmi",
+      "title": "ISM manufacturing PMI",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-01T10:00:00-04:00",
       "scheduled_tz": "America/New_York",
       "metrics": [],
       "revisions": [],
