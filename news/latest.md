@@ -1,43 +1,43 @@
-# Gold & Silver for Indian buyers · 2026-12-02T05:00Z
+# Gold & Silver for Indian buyers · 2026-12-02T08:00Z
 
-> Gold falls for a fourth day as dollar holds near 21-month peak
+> MCX gold 31% below its January peak as dollar holds near 21-month high
+
+MCX gold held near Rs 1.25 lakh per 10 g on December 2, about 31% below its January record of Rs 1.81 lakh, while spot gold stayed near $3,587 an ounce. A firm dollar near a 21-month peak and US Treasury yields above 5% kept bullion under pressure for a fourth straight session, with COMEX silver down to $42. Traders price an 88% chance of a 25-basis-point Fed hike on Dec 8-9; ADP jobs land at 18:45 IST today, with US payrolls and the RBI decision due Friday, while UBS cut its year-end gold target to $4,250.
+
+- MCX gold is about 31% below its January record of Rs 1.81 lakh per 10 g, trading near Rs 1.25 lakh; it opened at Rs 1,24,020 on December 2.
+- Spot gold fell 0.5% to $3,586.70 an ounce as the dollar held near a 21-month peak; December gold futures settled 1% lower at $3,600.40.
+- COMEX silver fell 1.86% to $42 an ounce and spot silver slid 1.1% to $42.66, extending bullion's losing run to a fourth session.
+- Traders price an 88% chance of a 25-basis-point Fed hike on Dec 8-9, with ADP jobs due at 18:45 IST today and US payrolls on Friday.
+- UBS cut its year-end 2026 gold target to $4,250 an ounce from $4,500, still calling gold attractive amid macro uncertainty.
 
 ## Today's brief
 
-**Gold near $3,600 as strong US jobs lift hike bets**
+**MCX gold 31% below January peak as dollar stays firm**
 
-MCX gold stayed above Rs 1.24 lakh per 10 g and spot gold near $3,600 as strong US jobs data lifted Fed hike bets.
+MCX gold held near Rs 1.25 lakh per 10 g, 31% below its January peak, as spot gold stayed near $3,587 on a firm dollar.
 
-- MCX gold recovered to Rs 1,24,557 per 10 g and silver to Rs 1,52,300 per kg, while spot gold eased to about $3,605.
-- US job openings rose to 7.74 million, the largest monthly rise in two years, keeping December hike bets near certain and the dollar firm.
-- Watch Friday: the US jobs report at 19:00 IST and the RBI policy decision, both due Dec 4, ahead of the Fed meeting on Dec 8-9.
-
-Spot gold fell 0.5% to $3,586.70 an ounce and COMEX silver slipped 1.86% to $42 as a firm dollar and US yields above 5% kept bullion under pressure for a fourth straight session. Traders price an 88% chance of a 25-basis-point Fed hike on Dec 8-9, with ADP jobs due Wednesday and US payrolls and the RBI decision on Friday, while UBS cut its year-end gold target to $4,250.
-
-- Spot gold fell 0.5% to $3,586.70 an ounce as the dollar held near a 21-month peak; December gold futures settled 1% lower at $3,600.40.
-- COMEX silver fell 1.86% to $42 an ounce and spot silver slid 1.1% to $42.66, extending bullion's losing run to a fourth session.
-- Traders price an 88% chance of a 25-basis-point Fed hike on Dec 8-9, with ADP jobs due Wednesday and US payrolls on Friday.
-- UBS cut its year-end 2026 gold target to $4,250 an ounce from $4,500, still calling gold attractive amid macro uncertainty.
-- Tata Capital will go slow on gold loans despite a 500-branch plan, as bullion's 16% three-month slide lifts delinquencies.
+- MCX gold opened at Rs 1,24,020 per 10 g, about 31% below its January peak, while COMEX silver held near $42.
+- A firm dollar near a 21-month peak and US yields above 5% kept bullion under pressure as strong US jobs data lifted hike bets, Reuters says.
+- Watch today: ADP jobs at 18:45 IST, then Friday's US payrolls at 19:00 IST and the RBI decision, ahead of the Fed meeting on Dec 8-9.
 
 ## Trending
-- **Fourth straight day of losses**: Gold and silver fell for a fourth straight session as a firm dollar and yields above 5% pressed bullion; spot gold eased to $3,586.70 and COMEX silver to $42. (stories 1, 2, 3, 4, 5, 6)
-- **Jobs data to decide the Fed's next move**: ADP jobs land Wednesday and US payrolls Friday, with the RBI decision the same day; traders price an 88% chance of a December Fed hike, while options traders hedge for cuts in late 2027. (stories 2, 3, 12)
-- **Gold-loan stress spreads**: Lenders are turning cautious as bullion's slide erodes collateral: Tata Capital will go slow on gold loans and NBFC shares fell on early signs of stress. (stories 7, 27)
-- **India demand seen at a six-year low**: The World Gold Council expects India's 2026 gold demand near 650 tonnes, a six-year low, even as ETF investors keep adding; domestic gold ETFs drew $380.5 million in October. (stories 17, 20)
-- **Rupee's intraday reversal**: The rupee hit an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI told refiners to buy half their dollars in the open market, trimming the cushion a strong rupee gave bullion. (stories 13, 21)
+- **Fourth straight day of losses**: Gold and silver fell for a fourth straight session as a firm dollar and yields above 5% pressed bullion; spot gold eased to $3,586.70 and COMEX silver to $42. (stories #50f64ae7, #2820c29e, #e5d66cac, #5322c40a, #f8e5f279)
+- **Gold 31% below its January peak**: MCX gold has fallen about 31% from its January record of Rs 1.81 lakh per 10 g to near Rs 1.25 lakh; analysts call a slide below Rs 1 lakh a downside-risk scenario, not the base case. (stories #203f4d80, #c3d81cce)
+- **Jobs data to decide the Fed's next move**: ADP jobs land Wednesday and US payrolls Friday, with the RBI decision the same day; traders price an 88% chance of a December Fed hike, while options traders hedge for cuts in late 2027. (stories #2820c29e, #e5d66cac, #99c0d845)
+- **Gold-loan stress spreads**: Lenders are turning cautious as bullion's slide erodes collateral: Tata Capital will go slow on gold loans and NBFC shares fell on early signs of stress. (stories #a8d7a746, #6f907563)
+- **Rupee's intraday reversal**: The rupee hit an eight-month high of 91.56, then slipped past 92 to 92.50 after the RBI told refiners to buy half their dollars in the open market, trimming the cushion a strong rupee gave bullion. (stories #2c90864b, #5a5a9098)
 
 ## Stories
-1. [Gold price tracker, Dec 2: MCX gold, silver prices fall for 4th straight day on selling pressure](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-2-mcx-gold-prices-mcx-silver-price-today-comex-gold-comex-silver-gold-prices-today-silver-prices-today-bullions-gold-city-prices/liveblog-204284/) — *Upstox*, 2026-12-02T04:19:22Z
+1. [MCX Gold rates crash from ₹1.8 lakh in Jan to ₹1.25 lakh/10 gms. Can it fall below ₹1 lakh? What 50 yrs of history say?](https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html) — *Mint*, 2026-12-02T06:52:42Z
+   MCX gold has fallen about 31% from its January record of around ₹1.81 lakh per 10 g to about ₹1.25 lakh, Mint reports. On December 2 it opened at ₹1,24,020 and touched ₹1,25,995 intraday. Analysts cited by Mint say a drop below ₹1 lakh would need a further 20% correction, with spot gold toward $3,000, a strong dollar and high US yields; they call it a downside-risk scenario, not the base case.
+2. [Gold price tracker, Dec 2: MCX gold, silver prices fall for 4th straight day on selling pressure](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-2-mcx-gold-prices-mcx-silver-price-today-comex-gold-comex-silver-gold-prices-today-silver-prices-today-bullions-gold-city-prices/liveblog-204284/) — *Upstox*, 2026-12-02T04:19:22Z
    MCX gold and silver fell for a fourth straight session as selling pressure continued, Upstox reports. COMEX gold was down 0.94% at $3,600.40 an ounce and COMEX silver down 1.86% to $42, with elevated US Treasury yields and a firm dollar keeping bullion under pressure.
-2. [Gold drops as dollar firms; US jobs data in focus](https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/) — *Reuters*, 2026-12-02T03:14:00Z
+3. [Gold drops as dollar firms; US jobs data in focus](https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/) — *Reuters*, 2026-12-02T03:14:00Z
    Spot gold fell 0.5% to $3,586.70 an ounce as the dollar held near a 21-month peak and traders priced an 88% chance of a 25-basis-point Fed hike next week, Reuters reports. Spot silver slid 1.1% to $42.66. Investors await Wednesday's ADP jobs report and Friday's US payrolls, while UBS cut its year-end gold target to $4,250 from $4,500.
-3. [Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally](https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street) — *Kitco*, 2026-12-01T22:46:58Z
+4. [Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally](https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street) — *Kitco*, 2026-12-01T22:46:58Z
    Spot gold eased to about $3,605 an ounce in late US trading after stronger manufacturing and jobs data lifted the dollar and pushed the 10-year Treasury yield above 5.05%. Silver held near $43.04, up 0.4%, as equities rallied; traders price a 90.9% chance of a 25-basis-point Fed hike at the Dec 8-9 meeting.
-4. [Gold declines to near $3,600 on stronger US jobs data](https://www.fxstreet.com/news/gold-declines-to-near-3-600-on-stronger-us-jobs-data-202612012320) — *FXStreet*, 2026-12-01T23:20:00Z
+5. [Gold declines to near $3,600 on stronger US jobs data](https://www.fxstreet.com/news/gold-declines-to-near-3-600-on-stronger-us-jobs-data-202612012320) — *FXStreet*, 2026-12-01T23:20:00Z
    US job openings rose to 7.739 million in October, their largest monthly increase in more than two years and well above the 7.44 million forecast, FXStreet reports. Gold slipped to near $3,605 in early Asian trade as the strong labour data reinforced bets on further Fed rate hikes; Friday's nonfarm payrolls report is next.
-5. [Gold declines as firm dollar weighs; US jobs data in focus](https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html) — *Mint*, 2026-12-01T19:37:00Z
-   Spot gold fell 0.4% to $3,611.36 an ounce as the dollar rose to its highest since March 2025 and US job openings beat forecasts, reinforcing bets the Fed will raise rates next week and possibly again in January. December gold futures settled 1% lower at $3,600.40. Traders now await Wednesday's ADP payrolls and Friday's November jobs report.
 6. [Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate](https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices) — *Kitco*, 2026-12-01T15:02:08Z
    US manufacturing stayed strong in November, with the ISM index at 55.4 against a forecast of 55, after 55.5 in October. Gold slid into negative territory after the release, with spot gold last at $3,619.36, down 0.19% on the day, as the firm data kept Fed hike bets intact.
 7. [Tata Capital takes cautious approach to gold loans amid falling prices](https://www.thehindubusinessline.com/money-and-banking/tata-capital-to-go-slow-on-gold-loans-despite-500-branch-expansion-target/article71767681.ece) — *The Hindu BusinessLine*, 2026-12-02T03:40:54Z
