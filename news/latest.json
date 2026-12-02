@@ -1,10 +1,10 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-02T00:00Z",
- "generated_at": "2026-12-02T00:06:17Z",
+ "edition_id": "2026-12-02T03:00Z",
+ "generated_at": "2026-12-02T03:06:59Z",
  "window": {
-  "from": "2026-12-01T22:00:00Z",
-  "to": "2026-12-02T00:00:00Z"
+  "from": "2026-12-02T01:00:00Z",
+  "to": "2026-12-02T03:00:00Z"
  },
  "insights": {
   "headline": "Gold eases toward $3,600 as yields top 5% and Dec hike bets firm",
@@ -16,7 +16,38 @@
    "MCX gold held near Rs 1,24,557 per 10 g after an afternoon recovery; the rupee slipped to 92.50 from an eight-month high of 91.56.",
    "Options traders are hedging for Fed cuts in late 2027, with the 12-month SOFR spread inverted to -8 basis points; swaps price the year-end Fed rate near 3.1%."
   ],
-  "brief": null
+  "brief": {
+   "schema": "orob-brief.v1",
+   "brief_id": "2026-12-02-0836",
+   "date": "2026-12-02",
+   "generated_at": "2026-12-02T03:06:59Z",
+   "slot": "morning",
+   "expires_at": "2026-12-02T08:00:00Z",
+   "headline": "Gold near $3,600 as strong US jobs lift hike bets",
+   "summary": "MCX gold stayed above Rs 1.24 lakh per 10 g and spot gold near $3,600 as strong US jobs data lifted Fed hike bets.",
+   "bullets": [
+    {
+     "text": "MCX gold recovered to Rs 1,24,557 per 10 g and silver to Rs 1,52,300 per kg, while spot gold eased to about $3,605.",
+     "item_ids": [
+      "ae2445ba016a24be",
+      "e5d66cac944a9de5"
+     ]
+    },
+    {
+     "text": "US job openings rose to 7.74 million, the largest monthly rise in two years, keeping December hike bets near certain and the dollar firm.",
+     "item_ids": [
+      "5322c40af93216ec",
+      "f8e5f2795595240e"
+     ]
+    },
+    {
+     "text": "Watch Friday: the US jobs report at 19:00 IST and the RBI policy decision, both due Dec 4, ahead of the Fed meeting on Dec 8-9.",
+     "item_ids": [
+      "5322c40af93216ec"
+     ]
+    }
+   ]
+  }
  },
  "trending": [
   {
@@ -30,7 +61,7 @@
     "c3d81cce5bc970ee",
     "d445658403772743",
     "f8e5f2795595240e",
-    "db566767fba39530"
+    "5322c40af93216ec"
    ]
   },
   {
@@ -99,6 +130,31 @@
    "rank": 1
   },
   {
+   "id": "5322c40af93216ec",
+   "title": "Gold declines to near $3,600 on stronger US jobs data",
+   "summary": "US job openings rose to 7.739 million in October, their largest monthly increase in more than two years and well above the 7.44 million forecast, FXStreet reports. Gold slipped to near $3,605 in early Asian trade as the strong labour data reinforced bets on further Fed rate hikes; Friday's nonfarm payrolls report is next.",
+   "url": "https://www.fxstreet.com/news/gold-declines-to-near-3-600-on-stronger-us-jobs-data-202612012320",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-01T23:20:00Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/gold-01.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 2
+  },
+  {
    "url": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
    "title": "Gold declines as firm dollar weighs; US jobs data in focus",
    "summary": "Spot gold fell 0.4% to $3,611.36 an ounce as the dollar rose to its highest since March 2025 and US job openings beat forecasts, reinforcing bets the Fed will raise rates next week and possibly again in January. December gold futures settled 1% lower at $3,600.40. Traders now await Wednesday's ADP payrolls and Friday's November jobs report.",
@@ -120,7 +176,7 @@
    "breaking": false,
    "related_urls": [],
    "id": "a0419823bb337bd3",
-   "rank": 2
+   "rank": 3
   },
   {
    "url": "https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices",
@@ -144,7 +200,7 @@
    "breaking": false,
    "related_urls": [],
    "id": "f8e5f2795595240e",
-   "rank": 3
+   "rank": 4
   },
   {
    "id": "ae2445ba016a24be",
@@ -169,7 +225,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "f39060504ea5544b",
@@ -195,7 +251,7 @@
    ],
    "breaking": false,
    "publisher_id": "hindu-businessline",
-   "rank": 5
+   "rank": 6
   },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
@@ -218,7 +274,7 @@
    "image_kind": "none",
    "breaking": false,
    "id": "c410631147229a32",
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "a95b514d12b7941b",
@@ -244,7 +300,7 @@
     "fed",
     "india"
    ],
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "7b0638cab1d64e01",
@@ -268,7 +324,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "99c0d845854ba1b0",
@@ -291,34 +347,6 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 9
-  },
-  {
-   "id": "db566767fba39530",
-   "title": "What the USD Index's invalidated breakout means for Gold",
-   "summary": "The dollar index pushed above its 23 November high near 104.59, then reversed, invalidating the breakout, a sell signal for the dollar that has historically lifted gold, analyst Przemyslaw Radomski writes. February gold futures traded near $3,669 and March silver near $43.90. After three of the dollar's four previous double tops, gold rallied; October's top was the exception.",
-   "url": "https://www.fxstreet.com/analysis/what-the-usd-indexs-invalidated-breakout-means-for-gold-202612011643",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-01T16:43:00Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/gold-03.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.fxempire.com/forecasts/article/what-the-usd-indexs-invalidated-breakout-means-for-gold-1648905"
-   ],
    "rank": 10
   },
   {
@@ -350,6 +378,30 @@
    "rank": 11
   },
   {
+   "id": "a0443a34ae8ac971",
+   "title": "India brings more Gold home",
+   "summary": "The RBI quietly brought another 60.08 tonnes of gold home in the six months to September, FXStreet reports, citing the central bank's half-yearly report. India now holds 740.13 tonnes, just over 84% of its 880.52-tonne stock, within its borders, up from 77% in March; total holdings were unchanged.",
+   "url": "https://www.fxstreet.com/analysis/india-brings-more-gold-home-202612012224",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-01T22:24:28Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Gold-1.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "rbi",
+    "central-banks",
+    "india"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 12
+  },
+  {
    "url": "https://tradersunion.com/news/commodities/show/4487006-gold-price-forecast-break-above-3700/",
    "title": "Gold price forecast: Break above $3,700 could open path to $3,780",
    "summary": "Gold recovered to about $3,669 an ounce on December 1 after falling to near $3,587 earlier in the day, as the dollar retreated from a 20-month high. Traders Union notes resistance at $3,680-$3,700, with a break above $3,700 opening the way to $3,760-$3,780. Markets price a 92% chance of a 25-basis-point Fed hike on December 9.",
@@ -371,7 +423,7 @@
    "image_kind": "none",
    "breaking": false,
    "id": "4b930b38e7f7c0de",
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "8faad25af639b8d3",
@@ -397,7 +449,7 @@
     "https://www.fxstreet.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-202612011934",
     "https://talkmarkets.com/article/silver-gets-a-little-breathing-room-in-solar-panels"
    ],
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "5eaef28dff8928b5",
@@ -422,7 +474,7 @@
     "mcx",
     "india"
    ],
-   "rank": 14
+   "rank": 15
   },
   {
    "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
@@ -450,7 +502,7 @@
     "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362"
    ],
    "id": "d445658403772743",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "7fa905781a4a0f10",
@@ -473,7 +525,7 @@
     "global",
     "fed"
    ],
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "2f5e74e05562737b",
@@ -499,7 +551,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "cd884e687f9e5f5f",
@@ -524,7 +576,7 @@
     "mcx",
     "india"
    ],
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "5a5a909856264cbe",
@@ -549,7 +601,7 @@
    ],
    "breaking": false,
    "publisher_id": "economic-times",
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "c3d81cce5bc970ee",
@@ -573,7 +625,7 @@
     "fed",
     "central-banks"
    ],
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "0fd5a78d264cd35d",
@@ -599,7 +651,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "57dc52bd46764fdc",
@@ -621,7 +673,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 22
+   "rank": 23
   },
   {
    "url": "https://news.metal.com/newscontent/LDRKOBXSUWN6JWQ4I6337NCDW7TJP5XLNEYOJEI-smm-analysis-november-silver-ingot-production-meets-expectations-price-drops-boost-periodic-buying-spikes",
@@ -643,7 +695,7 @@
    "image_kind": "none",
    "breaking": false,
    "id": "1e7f55f68d87c457",
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "6a9c29ffc5e4fe9f",
@@ -667,7 +719,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "ed745e92147abaeb",
@@ -693,7 +745,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "6f907563b44c0d1e",
@@ -717,7 +769,7 @@
    ],
    "breaking": false,
    "publisher_id": "business-standard",
-   "rank": 26
+   "rank": 27
   },
   {
    "id": "67fca6f820ebbf21",
@@ -740,7 +792,7 @@
     "india",
     "jewellery"
    ],
-   "rank": 27
+   "rank": 28
   },
   {
    "id": "43a2cac18924015d",
@@ -764,7 +816,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 28
+   "rank": 29
   }
  ]
 }
