@@ -1,48 +1,49 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-03T07:00Z",
-  "generated_at": "2026-12-03T07:08:28Z",
+  "edition_id": "2026-12-03T08:00Z",
+  "generated_at": "2026-12-03T08:11:51Z",
   "window": {
-    "from": "2026-12-03T05:00:00Z",
-    "to": "2026-12-03T07:00:00Z"
+    "from": "2026-12-03T06:00:00Z",
+    "to": "2026-12-03T08:00:00Z"
   },
   "insights": {
     "headline": "MCX gold reclaims ₹1.27 lakh as silver tops $45 ahead of US payrolls",
-    "summary": "MCX gold rose 0.21% to Rs 1,27,350 per 10 g and silver gained 2.17% to Rs 1,61,900 per kg at the December 3 open, tracking COMEX gold near $3,700 and silver around $45.56. Spot silver hit a fresh two-week high of $45.92 in Asian trade. The rally follows soft US private hiring of 76,000 in November, with Friday's payrolls and the RBI decision ahead and a December Fed hike all but certain.",
+    "summary": "MCX gold rose 0.21% to Rs 1,27,350 per 10 g and silver gained 2.17% to Rs 1,61,900 per kg at the December 3 open, tracking COMEX gold near $3,700 and silver around $45.56. Spot silver hit a fresh two-week high of $45.92 in Asian trade. The rally follows soft US private hiring of 76,000 in November, with Friday’s payrolls and the RBI decision ahead and a December Fed hike all but certain.",
     "points": [
       "MCX gold rose 0.21% (Rs 266) to Rs 1,27,350 per 10 g at the Dec 3 open; silver gained 2.17% (Rs 3,442) to Rs 1,61,900 per kg.",
       "Spot silver hit a fresh two-week high of $45.92 in Asian trade and held above $45; COMEX silver traded near $45.56.",
       "Spot gold closed Dec 2 near $3,659.70, up $54.10, and silver near $44.40, up 3.16%, after ADP counted 76,000 US jobs vs 80,000 expected.",
-      "Futures put about a 91.5% chance on a 25-basis-point Fed hike at the Dec 8-9 meeting; the 10-year Treasury yield traded near 5.06%.",
+      "Funds cut their gold net long by just 4% in the week to Nov 24 despite a near-8% drop, Saxo's Ole Hansen notes; silver speculators flipped net short.",
       "ISM services PMI lands today at 20:30 IST; US payrolls and the RBI policy decision are due Friday."
     ],
     "brief": {
       "schema": "orob-brief.v1",
-      "brief_id": "2026-12-03-0735",
+      "brief_id": "2026-12-03-1341",
       "date": "2026-12-03",
-      "generated_at": "2026-12-03T02:05:25Z",
-      "slot": "morning",
-      "expires_at": "2026-12-03T08:00:00Z",
-      "headline": "Gold holds gains after soft US jobs data",
-      "summary": "Spot gold closed near $3,660, up $54, and silver near $44.40 after soft US jobs; MCX gold near Rs 1.26 lakh per 10 g.",
+      "generated_at": "2026-12-03T08:11:51Z",
+      "slot": "midday",
+      "expires_at": "2026-12-03T13:00:00Z",
+      "headline": "MCX gold holds Rs 1.27 lakh as silver tops $45",
+      "summary": "MCX gold held near Rs 1,27,350 per 10 g and silver near Rs 1,61,900 per kg, tracking spot gold near $3,660.",
       "bullets": [
         {
-          "text": "Gold extended its recovery from November's steep losses and silver outpaced it as the gold-silver ratio eased, despite a firm dollar.",
+          "text": "Gold extended its recovery from November's slide and silver outpaced it, hitting a fresh two-week high in Asian trade.",
           "item_ids": [
+            "10565da5a7fffabd",
             "6424e2962a424cd4"
           ]
         },
         {
-          "text": "Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; a December Fed hike stays near-certain.",
+          "text": "Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; funds barely trimmed gold longs.",
           "item_ids": [
             "6424e2962a424cd4",
-            "da7227b486a3a15c"
+            "c16414914178ec26"
           ]
         },
         {
-          "text": "Watch today: US jobless claims at 19:00 IST and ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.",
+          "text": "Watch today: ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.",
           "item_ids": [
-            "6424e2962a424cd4"
+            "764c5e16f29e361c"
           ]
         }
       ]
@@ -60,7 +61,7 @@
     },
     {
       "title": "Silver breaks above $45 on soft US hiring",
-      "summary": "Silver hit a fresh two-week high of $45.92 in Asian trade and held above $45, outpacing gold as the gold-silver ratio eased, with Friday's payrolls next.",
+      "summary": "Silver hit a fresh two-week high of $45.92 in Asian trade and held above $45, outpacing gold as the gold-silver ratio eased, with Friday’s payrolls next.",
       "item_ids": [
         "10565da5a7fffabd",
         "6424e2962a424cd4",
@@ -69,17 +70,18 @@
       ]
     },
     {
-      "title": "Central banks keep buying through the slide",
-      "summary": "Central-bank buying and private-investor bargain hunting are underpinning bullion even as liquidity thins and a December Fed hike stays near-certain.",
+      "title": "Buyers hold on through the slide",
+      "summary": "Central-bank buying and private-investor bargain hunting are underpinning bullion, and funds barely trimmed gold longs through the slide while silver speculators flipped net short.",
       "item_ids": [
         "5c50170d36f85008",
         "50b9bada32d51d21",
-        "e6757cfa58e94bd3"
+        "e6757cfa58e94bd3",
+        "c16414914178ec26"
       ]
     },
     {
       "title": "India: MCX reclaims ₹1.27 lakh as Delhi gold steadies",
-      "summary": "MCX gold reopened above Rs 1.27 lakh and silver jumped over 2%, even as Delhi retail gold fell for a third day and MCX gold is far below January's Rs 1.8 lakh.",
+      "summary": "MCX gold reopened above Rs 1.27 lakh and silver jumped over 2%, even as Delhi retail gold fell for a third day and MCX gold is far below January’s Rs 1.80 lakh peak.",
       "item_ids": [
         "31abe94b24d29370",
         "5e2f4fbbef53cb38",
@@ -89,11 +91,10 @@
     },
     {
       "title": "Fed-hike week: RBI and payrolls on Friday",
-      "summary": "The RBI decision and US payrolls both land Friday, with the market split on a 25 or 50 bps RBI hike; the dollar's next move waits on the same data.",
+      "summary": "The RBI decision and US payrolls both land Friday, with the market split on a 25 or 50 bps RBI hike; the dollar’s next move waits on the same data.",
       "item_ids": [
         "8732cbdd5a0c797c",
-        "55c5363d6deef36c",
-        "e2dbdc2a6b509713"
+        "55c5363d6deef36c"
       ]
     }
   ],
@@ -225,6 +226,32 @@
       "rank": 5
     },
     {
+      "id": "c16414914178ec26",
+      "title": "Gold (XAUUSD) & Silver Price Forecast: Funds Barely Cut Longs, Can Gold Hold $3,635?",
+      "summary": "Funds cut their gold net long by just 4% in the week to November 24 despite a near-8% drop, Saxo Bank's Ole Hansen notes, suggesting selling may be near exhaustion. Gold held near $3,654, above a $3,635 pivot, while spot silver rose 2.5% to $45.65 as speculators flipped net short; Metals Focus still expects a 35-million-ounce silver deficit in 2026.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-holds-near-3650-as-funds-barely-cut-longs-through-novembers-slide-1649412",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-03T06:29:20Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global",
+        "comex"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
       "url": "https://money.rediff.com/news/market/gold-price-drops-rs-2-000-to-rs-1-26-lakh-10gm-for-3rd-day/59198420261202",
       "title": "Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day",
       "summary": "Gold fell Rs 2,000 to Rs 1,26,700 per 10 grams (99.9% pure, inclusive of all taxes) from Rs 1,28,700, its third straight daily decline, PTI reports via Rediff Money. Silver was unchanged at Rs 1,63,500 per kg, while global spot gold was nearly 1% higher at $3,630.27 an ounce.",
@@ -247,7 +274,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "5e2f4fbbef53cb38",
-      "rank": 6
+      "rank": 7
     },
     {
       "url": "https://www.kitco.com/news/article/2026-12-02/gold-slides-market-liquidity-evaporates-us-and-china-currency-debasement",
@@ -273,7 +300,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "e6757cfa58e94bd3",
-      "rank": 7
+      "rank": 8
     },
     {
       "url": "https://www.fxstreet.com/news/gold-holds-above-3-600-fed-rate-hike-bets-keep-gains-in-check-202612021105",
@@ -296,7 +323,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "da7227b486a3a15c",
-      "rank": 8
+      "rank": 9
     },
     {
       "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html",
@@ -319,7 +346,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "8732cbdd5a0c797c",
-      "rank": 9
+      "rank": 10
     },
     {
       "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-elevated-real-yields-limit-recovery-potential-1649212",
@@ -341,7 +368,7 @@
       "image_kind": "none",
       "breaking": false,
       "id": "b82b4e3308e65878",
-      "rank": 10
+      "rank": 11
     },
     {
       "url": "https://tradersunion.com/news/commodities/show/4506539-silver-price-forecast-failure-to-clear-44/",
@@ -363,7 +390,7 @@
       "image_kind": "none",
       "breaking": false,
       "id": "e2c2f63169b9293f",
-      "rank": 11
+      "rank": 12
     },
     {
       "url": "https://tradersunion.com/news/commodities/show/4505504-gold-market-rebound-central-banks/",
@@ -386,7 +413,7 @@
       "image_kind": "none",
       "breaking": false,
       "id": "5c50170d36f85008",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "a7e69eb0f174da9d",
@@ -411,28 +438,6 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
-    },
-    {
-      "url": "https://www.investing.com/analysis/gold-holds-up-as-the-us-dollars-breakout-waits-for-confirmation-200692719",
-      "title": "Gold Holds Up as the US Dollar's Breakout Waits for Confirmation",
-      "summary": "Gold is holding its ground while the US dollar's breakout waits for confirmation, Investing.com says, with the metal steady as traders watch whether the dollar can extend its run.",
-      "source": "Investing.com",
-      "source_domain": "investing.com",
-      "publisher_id": "investing",
-      "published_at": "2026-12-02T12:03:00Z",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "global"
-      ],
-      "image_url": null,
-      "image_kind": "none",
-      "breaking": false,
-      "id": "e2dbdc2a6b509713",
       "rank": 14
     },
     {

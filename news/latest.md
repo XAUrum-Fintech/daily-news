@@ -1,28 +1,31 @@
-# Gold & Silver for Indian buyers · 2026-12-03T07:00Z
+# Gold & Silver for Indian buyers · 2026-12-03T08:00Z
 
 > MCX gold reclaims ₹1.27 lakh as silver tops $45 ahead of US payrolls
 
-MCX gold rose 0.21% to Rs 1,27,350 per 10 g and silver gained 2.17% to Rs 1,61,900 per kg at the December 3 open, tracking COMEX gold near $3,700 and silver around $45.56. Spot silver hit a fresh two-week high of $45.92 in Asian trade. The rally follows soft US private hiring of 76,000 in November, with Friday's payrolls and the RBI decision ahead and a December Fed hike all but certain.
+MCX gold rose 0.21% to Rs 1,27,350 per 10 g and silver gained 2.17% to Rs 1,61,900 per kg at the December 3 open, tracking COMEX gold near $3,700 and silver around $45.56. Spot silver hit a fresh two-week high of $45.92 in Asian trade. The rally follows soft US private hiring of 76,000 in November, with Friday’s payrolls and the RBI decision ahead and a December Fed hike all but certain.
 
 - MCX gold rose 0.21% (Rs 266) to Rs 1,27,350 per 10 g at the Dec 3 open; silver gained 2.17% (Rs 3,442) to Rs 1,61,900 per kg.
 - Spot silver hit a fresh two-week high of $45.92 in Asian trade and held above $45; COMEX silver traded near $45.56.
 - Spot gold closed Dec 2 near $3,659.70, up $54.10, and silver near $44.40, up 3.16%, after ADP counted 76,000 US jobs vs 80,000 expected.
-- Futures put about a 91.5% chance on a 25-basis-point Fed hike at the Dec 8-9 meeting; the 10-year Treasury yield traded near 5.06%.
+- Funds cut their gold net long by just 4% in the week to Nov 24 despite a near-8% drop, Saxo's Ole Hansen notes; silver speculators flipped net short.
 - ISM services PMI lands today at 20:30 IST; US payrolls and the RBI policy decision are due Friday.
 
 ## Today's brief
-**Gold holds gains after soft US jobs data**
-Spot gold closed near $3,660, up $54, and silver near $44.40 after soft US jobs; MCX gold near Rs 1.26 lakh per 10 g.
-- Gold extended its recovery from November's steep losses and silver outpaced it as the gold-silver ratio eased, despite a firm dollar.
-- Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; a December Fed hike stays near-certain.
-- Watch today: US jobless claims at 19:00 IST and ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.
+
+**MCX gold holds Rs 1.27 lakh as silver tops $45**
+
+MCX gold held near Rs 1,27,350 per 10 g and silver near Rs 1,61,900 per kg, tracking spot gold near $3,660.
+
+- Gold extended its recovery from November's slide and silver outpaced it, hitting a fresh two-week high in Asian trade.
+- Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; funds barely trimmed gold longs.
+- Watch today: ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.
 
 ## Trending
-- **Soft ADP jobs lift gold toward $3,700**: November private hiring of 76,000 came in below the 80,000 expected, and bullion rallied: spot gold closed near $3,660, up $54, with silver up over 3%. (stories 4, 8, 5)
-- **Silver breaks above $45 on soft US hiring**: Silver hit a fresh two-week high of $45.92 in Asian trade and held above $45, outpacing gold as the gold-silver ratio eased, with Friday's payrolls next. (stories 3, 4, 10, 13)
-- **Central banks keep buying through the slide**: Central-bank buying and private-investor bargain hunting are underpinning bullion even as liquidity thins and a December Fed hike stays near-certain. (stories 12, 15, 7)
-- **India: MCX reclaims ₹1.27 lakh as Delhi gold steadies**: MCX gold reopened above Rs 1.27 lakh and silver jumped over 2%, even as Delhi retail gold fell for a third day and MCX gold is far below January's Rs 1.8 lakh. (stories 1, 6, 13, 16)
-- **Fed-hike week: RBI and payrolls on Friday**: The RBI decision and US payrolls both land Friday, with the market split on a 25 or 50 bps RBI hike; the dollar's next move waits on the same data. (stories 9, 2, 14)
+- **Soft ADP jobs lift gold toward $3,700**: November private hiring of 76,000 came in below the 80,000 expected, and bullion rallied: spot gold closed near $3,660, up $54, with silver up over 3%. (stories #6424e2962a424cd4, #da7227b486a3a15c, #764c5e16f29e361c)
+- **Silver breaks above $45 on soft US hiring**: Silver hit a fresh two-week high of $45.92 in Asian trade and held above $45, outpacing gold as the gold-silver ratio eased, with Friday’s payrolls next. (stories #10565da5a7fffabd, #6424e2962a424cd4, #b82b4e3308e65878, #a7e69eb0f174da9d)
+- **Buyers hold on through the slide**: Central-bank buying and private-investor bargain hunting are underpinning bullion, and funds barely trimmed gold longs through the slide while silver speculators flipped net short. (stories #5c50170d36f85008, #50b9bada32d51d21, #e6757cfa58e94bd3, #c16414914178ec26)
+- **India: MCX reclaims ₹1.27 lakh as Delhi gold steadies**: MCX gold reopened above Rs 1.27 lakh and silver jumped over 2%, even as Delhi retail gold fell for a third day and MCX gold is far below January’s Rs 1.80 lakh peak. (stories #31abe94b24d29370, #5e2f4fbbef53cb38, #a7e69eb0f174da9d, #a7714ef17b294d06)
+- **Fed-hike week: RBI and payrolls on Friday**: The RBI decision and US payrolls both land Friday, with the market split on a 25 or 50 bps RBI hike; the dollar’s next move waits on the same data. (stories #8732cbdd5a0c797c, #55c5363d6deef36c)
 
 ## Stories
 1. [Gold price tracker, Dec 3: MCX Gold reclaims ₹1.27 lakh, silver gains 2.4% after strong open](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-3-mcx-gold-prices-mcx-silver-prices-comex-gold-comex-silver-gold-stocks-gold-jewellery-stocks-gold-etfs/liveblog-204366/) — *Upstox*, 2026-12-03T02:32:00Z
@@ -35,24 +38,24 @@ Spot gold closed near $3,660, up $54, and silver near $44.40 after soft US jobs;
    Spot gold rallied toward $3,700 in early US trading, near $3,674, up 1.9%, while silver surged 3.4% to about $44.51, as November ADP hiring came in soft at 76,000 jobs and bargain hunting returned despite a firm dollar and yields above 5%. Kitco puts gold's next resistance at $3,679-$3,754.
 5. [Gold eases after rally as focus shifts to US payrolls report](https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/) — *Reuters*, 2026-12-03T02:33:00Z
    Spot gold eased 0.4% to $3,645.38 an ounce in early Asian trading after surging more than 2% in the previous session, as investors looked ahead to Friday's US nonfarm payrolls report for fresh signals on the Fed's rate outlook. November ADP hiring came in soft, and a December rate hike stays near-certain.
-6. [Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day](https://money.rediff.com/news/market/gold-price-drops-rs-2-000-to-rs-1-26-lakh-10gm-for-3rd-day/59198420261202) — *Rediff Money*, 2026-12-02T12:20:52Z
+6. [Gold (XAUUSD) & Silver Price Forecast: Funds Barely Cut Longs, Can Gold Hold $3,635?](https://www.fxempire.com/forecasts/article/gold-holds-near-3650-as-funds-barely-cut-longs-through-novembers-slide-1649412) — *FXEmpire*, 2026-12-03T06:29:20Z
+   Funds cut their gold net long by just 4% in the week to November 24 despite a near-8% drop, Saxo Bank's Ole Hansen notes, suggesting selling may be near exhaustion. Gold held near $3,654, above a $3,635 pivot, while spot silver rose 2.5% to $45.65 as speculators flipped net short; Metals Focus still expects a 35-million-ounce silver deficit in 2026.
+7. [Gold Price Drops Rs 2,000 to Rs 1.26 Lakh/10gm for 3rd Day](https://money.rediff.com/news/market/gold-price-drops-rs-2-000-to-rs-1-26-lakh-10gm-for-3rd-day/59198420261202) — *Rediff Money*, 2026-12-02T12:20:52Z
    Gold fell Rs 2,000 to Rs 1,26,700 per 10 grams (99.9% pure, inclusive of all taxes) from Rs 1,28,700, its third straight daily decline, PTI reports via Rediff Money. Silver was unchanged at Rs 1,63,500 per kg, while global spot gold was nearly 1% higher at $3,630.27 an ounce.
-7. [Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott’s Paul Wong](https://www.kitco.com/news/article/2026-12-02/gold-slides-market-liquidity-evaporates-us-and-china-currency-debasement) — *Kitco*, 2026-12-02T20:52:19Z
+8. [Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott’s Paul Wong](https://www.kitco.com/news/article/2026-12-02/gold-slides-market-liquidity-evaporates-us-and-china-currency-debasement) — *Kitco*, 2026-12-02T20:52:19Z
    Gold's slide is a liquidity story, not a broken thesis, Sprott's Paul Wong says: cash is being squeezed out of markets, and a strong dollar and higher yields are headwinds. Central banks remain the buyers lifting gold's floor, while funds that piled in since summer 2025 have pulled back; Wong points to the 1970s as the closest parallel for this mix of yields, dollar strength and debt stress.
-8. [Gold holds above $3,600, Fed rate hike bets keep gains in check](https://www.fxstreet.com/news/gold-holds-above-3-600-fed-rate-hike-bets-keep-gains-in-check-202612021105) — *FXStreet*, 2026-12-02T11:05:00Z
+9. [Gold holds above $3,600, Fed rate hike bets keep gains in check](https://www.fxstreet.com/news/gold-holds-above-3-600-fed-rate-hike-bets-keep-gains-in-check-202612021105) — *FXStreet*, 2026-12-02T11:05:00Z
    Gold traded near $3,641 after an intraday low near $3,570, holding above $3,600 but stuck in a bearish consolidation below its 20-day average near $3,776, FXStreet reports. A December 8-9 Fed hike is all but certain, with 9% priced for a 50-basis-point move; the dollar index held near 104.76 and the 10-year yield above 5%. ADP jobs tonight, jobless claims Thursday and payrolls Friday are next.
-9. [RBI MPC meeting: 25 bps or 50 bps - what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations](https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html) — *Mint*, 2026-12-02T12:46:01Z
+10. [RBI MPC meeting: 25 bps or 50 bps - what rate hike may Governor Sanjay Malhotra declare? Check date, time, expectations](https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-begins-today-will-gov-sanjay-malhotra-deliver-another-25bps-rate-hike-check-date-time-and-expectation-11796209795262.html) — *Mint*, 2026-12-02T12:46:01Z
    The RBI's monetary policy committee meeting begins today, December 2, Mint reports, with Governor Sanjay Malhotra set to announce the decision on Friday, December 4, at 10 am IST. Markets are watching whether the hike is 25 or 50 basis points, amid rising inflation, elevated crude prices and currency pressures.
-10. [Silver Price Forecast: Elevated Real Yields Limit Recovery Potential](https://www.fxempire.com/forecasts/article/silver-price-forecast-elevated-real-yields-limit-recovery-potential-1649212) — *FXEmpire*, 2026-12-02T13:40:08Z
+11. [Silver Price Forecast: Elevated Real Yields Limit Recovery Potential](https://www.fxempire.com/forecasts/article/silver-price-forecast-elevated-real-yields-limit-recovery-potential-1649212) — *FXEmpire*, 2026-12-02T13:40:08Z
    Silver futures traded near $44.09 after rebounding from $40 support, still below $55 resistance, FXEmpire says. The 10-year real yield stood at 2.78%, and COMEX non-commercial silver net longs fell to 15,839 contracts in the week to November 24 from 18,291 a week earlier.
-11. [Silver price forecast: Failure to clear $44 could revive selling](https://tradersunion.com/news/commodities/show/4506539-silver-price-forecast-failure-to-clear-44/) — *Traders Union*, 2026-12-02T13:20:27Z
+12. [Silver price forecast: Failure to clear $44 could revive selling](https://tradersunion.com/news/commodities/show/4506539-silver-price-forecast-failure-to-clear-44/) — *Traders Union*, 2026-12-02T13:20:27Z
    Spot silver traded around $43.63, up 1.3% at $43.70 by 09:00 UTC after bouncing from about $42.30, Traders Union says. Failure to clear $44 could send prices back toward support at $43.00-42.60.
-12. [Gold market outlook points to rebound as central bank buying supports prices](https://tradersunion.com/news/commodities/show/4505504-gold-market-rebound-central-banks/) — *Traders Union*, 2026-12-02T12:18:36Z
+13. [Gold market outlook points to rebound as central bank buying supports prices](https://tradersunion.com/news/commodities/show/4505504-gold-market-rebound-central-banks/) — *Traders Union*, 2026-12-02T12:18:36Z
    Gold has rebounded from an intraday low of $3,426 last Wednesday, Traders Union says, with central-bank buying underpinning the recovery. The People's Bank of China marked a 24th straight month of purchases, and central banks bought a net 321 tonnes in Q3, up 42% on the year.
-13. [Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy](https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html) — *Mint*, 2026-12-02T10:44:59Z
+14. [Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy](https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html) — *Mint*, 2026-12-02T10:44:59Z
    Tata Mutual Fund stays positive on gold and silver over the medium to long term after November's sharp correction, suggesting a 70:30 allocation between gold and silver with staggered investing. It sees gold as portfolio diversification and silver as more sensitive to industrial demand and growth. UBS, meanwhile, cut its year-end 2026 gold target to $4,250 an ounce from $4,500.
-14. [Gold Holds Up as the US Dollar's Breakout Waits for Confirmation](https://www.investing.com/analysis/gold-holds-up-as-the-us-dollars-breakout-waits-for-confirmation-200692719) — *Investing.com*, 2026-12-02T12:03:00Z
-   Gold is holding its ground while the US dollar's breakout waits for confirmation, Investing.com says, with the metal steady as traders watch whether the dollar can extend its run.
 15. [Private Investors Reload Gold Holdings as Prices Crash](https://www.bullionvault.com/gold-news/gold-investor-index/gold-price-crash-demand-120220261) — *BullionVault*, 2026-12-02T10:51:00Z
    Private investors bought the dip in November, BullionVault reports: its Gold Investor Index rose to 57.6, the highest since March, buyers rose 14.5% to the most since March, and net 2026 gold demand topped two-thirds of a tonne, the heaviest since 2021. Gold's November month-average fell 6.7% and silver's sank to under $47.50 an ounce, while users bought 2.5 tonnes more silver than they sold.
 16. [Gold price rises on MCX despite global weakness; silver trades lower](https://www.business-standard.com/markets/commodities/gold-price-rises-on-mcx-despite-global-weakness-silver-trades-lower-126120200321_1.html) — *Business Standard*, 2026-12-02T06:00:00Z
