@@ -1,52 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-03T00:27:50Z",
-  "event_count": 49,
+  "generated_at": "2026-12-03T13:05:50Z",
+  "event_count": 48,
   "events": [
-    {
-      "id": "us-jobs-2026-09-04",
-      "kind": "us_jobs",
-      "title": "US jobs report",
-      "status": "released",
-      "scheduled_at": "2026-09-04T08:30:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "nonfarm_payrolls",
-          "label": "Payrolls",
-          "unit": "thousand_jobs",
-          "actual": 162,
-          "forecast": null,
-          "previous": 21,
-          "previous_first_print": -23
-        },
-        {
-          "key": "unemployment_rate",
-          "label": "Unemployment",
-          "unit": "percent",
-          "actual": 4.1,
-          "forecast": null,
-          "previous": 4.1,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [
-        {
-          "label": "June",
-          "from": 20,
-          "to": 31
-        },
-        {
-          "label": "July",
-          "from": -23,
-          "to": 21
-        }
-      ],
-      "summary": "August payrolls rose 162,000; unemployment held at 4.1 percent.",
-      "forecast_source": null,
-      "source_url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
-      "published_at": "2026-10-04T17:59:13Z"
-    },
     {
       "id": "us-cpi-2026-09-11",
       "kind": "us_cpi",
