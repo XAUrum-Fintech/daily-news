@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-02T22:00Z",
-  "generated_at": "2026-12-02T22:04:55Z",
+  "edition_id": "2026-12-03T02:00Z",
+  "generated_at": "2026-12-03T02:05:25Z",
   "window": {
-    "from": "2026-12-02T20:00:00Z",
-    "to": "2026-12-02T22:00:00Z"
+    "from": "2026-12-03T00:00:00Z",
+    "to": "2026-12-03T02:00:00Z"
   },
   "items": [
     {
@@ -31,7 +31,10 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "6424e2962a424cd4",
-      "rank": 1
+      "rank": 1,
+      "related_urls": [
+        "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
+      ]
     },
     {
       "url": "https://www.livemint.com/market/commodities/mcx-gold-rates-crash-from-1-8-lakh-in-jan-to-1-25-lakh-10-gms-can-it-fall-below-1-lakh-what-50-yrs-of-history-say-11796179908032.html",
@@ -638,6 +641,36 @@
       "Silver traded near $44.51 after rebounding from $40 support; the 10-year real yield was 2.78%, limiting the recovery, FXEmpire says.",
       "A December Fed hike is all but certain, FXStreet says; ISM services PMI is due tomorrow, and the RBI decision plus US payrolls land on Friday."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-03-0735",
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T02:05:25Z",
+      "slot": "morning",
+      "expires_at": "2026-12-03T08:00:00Z",
+      "headline": "Gold holds gains after soft US jobs data",
+      "summary": "Spot gold closed near $3,660, up $54, and silver near $44.40 after soft US jobs; MCX gold near Rs 1.26 lakh per 10 g.",
+      "bullets": [
+        {
+          "text": "Gold extended its recovery from November's steep losses and silver outpaced it as the gold-silver ratio eased, despite a firm dollar.",
+          "item_ids": [
+            "6424e2962a424cd4"
+          ]
+        },
+        {
+          "text": "Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; a December Fed hike stays near-certain.",
+          "item_ids": [
+            "6424e2962a424cd4",
+            "da7227b486a3a15c"
+          ]
+        },
+        {
+          "text": "Watch today: US jobless claims at 19:00 IST and ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.",
+          "item_ids": [
+            "6424e2962a424cd4"
+          ]
+        }
+      ]
+    }
   }
 }

@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-02T22:00Z
+# Gold & Silver for Indian buyers · 2026-12-03T02:00Z
 
 > Spot gold rallies toward $3,700 as soft US jobs data lifts bullion
 
@@ -9,6 +9,15 @@ US private employers added 76,000 jobs in November, below the 80,000 expected, a
 - Gold's next resistance is $3,679-$3,754, Kitco says, with support at $3,571; the dollar index held near 104.76 and the 10-year yield stayed above 5%.
 - Silver traded near $44.51 after rebounding from $40 support; the 10-year real yield was 2.78%, limiting the recovery, FXEmpire says.
 - A December Fed hike is all but certain, FXStreet says; ISM services PMI is due tomorrow, and the RBI decision plus US payrolls land on Friday.
+
+## Today's brief
+**Gold holds gains after soft US jobs data**
+
+Spot gold closed near $3,660, up $54, and silver near $44.40 after soft US jobs; MCX gold near Rs 1.26 lakh per 10 g.
+
+- Gold extended its recovery from November's steep losses and silver outpaced it as the gold-silver ratio eased, despite a firm dollar.
+- Soft US hiring of 76,000 in November, below the 80,000 expected, eased rate-hike fears; a December Fed hike stays near-certain.
+- Watch today: US jobless claims at 19:00 IST and ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.
 
 ## Trending
 - **Soft ADP jobs lift gold toward $3,700**: November ADP jobs came in at 76,000, below the 80,000 expected, and spot gold rallied toward $3,700, trading near $3,674, while silver surged to $44.51. (stories 6424e2962a424cd4, da7227b486a3a15c, 2820c29ed323608d)
