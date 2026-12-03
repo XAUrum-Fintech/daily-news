@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-03T15:02:24Z",
+  "generated_at": "2026-12-03T15:05:48Z",
   "event_count": 49,
   "events": [
     {
@@ -589,6 +589,30 @@
       "published_at": "2026-12-01T15:07:18Z"
     },
     {
+      "id": "ism-services-2026-12-03",
+      "kind": "ism_services_pmi",
+      "title": "ISM services PMI",
+      "status": "released",
+      "scheduled_at": "2026-12-03T10:00:00-05:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [
+        {
+          "key": "pmi",
+          "label": "Services PMI",
+          "unit": "index",
+          "actual": 55.8,
+          "forecast": null,
+          "previous": 54.5,
+          "previous_first_print": null
+        }
+      ],
+      "revisions": [],
+      "summary": "The ISM services PMI was 55.8 in November, up from 54.5 in October.",
+      "forecast_source": null,
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "published_at": "2026-12-03T15:02:24Z"
+    },
+    {
       "id": "us-jobs-2026-12-04",
       "kind": "us_jobs",
       "title": "US jobs report",
@@ -895,30 +919,6 @@
       "forecast_source": null,
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "published_at": null
-    },
-    {
-      "id": "ism-services-2026-12-03",
-      "kind": "ism_services_pmi",
-      "title": "ISM services PMI",
-      "status": "released",
-      "scheduled_at": "2026-12-03T10:00:00-05:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "pmi",
-          "label": "Services PMI",
-          "unit": "index",
-          "actual": 55.8,
-          "forecast": null,
-          "previous": 54.5,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The ISM services PMI was 55.8 in November, up from 54.5 in October.",
-      "forecast_source": null,
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": "2026-12-03T15:02:24Z"
     },
     {
       "id": "ism-services-2027-01-07",
