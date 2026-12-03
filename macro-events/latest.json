@@ -1,7 +1,7 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-03T13:05:50Z",
-  "event_count": 48,
+  "generated_at": "2026-12-03T14:14:49Z",
+  "event_count": 49,
   "events": [
     {
       "id": "us-cpi-2026-09-11",
@@ -642,6 +642,20 @@
       "summary": "Monthly count of US jobs added, and the unemployment rate.",
       "forecast_source": null,
       "source_url": "https://www.bls.gov/schedule/2027/03_sched.htm",
+      "published_at": null
+    },
+    {
+      "id": "us-jobs-2027-04-02",
+      "kind": "us_jobs",
+      "title": "US jobs report",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-02T08:30:00-04:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [],
+      "revisions": [],
+      "summary": "Monthly count of US jobs added, and the unemployment rate.",
+      "forecast_source": null,
+      "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
       "published_at": null
     },
     {
