@@ -1,10 +1,10 @@
-# Gold & Silver for Indian buyers · 2026-12-03T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-03T10:00Z
 
-> MCX gold holds Rs 1.27 lakh as silver pushes past $44; Fed hike odds firm
+> MCX gold holds Rs 1.27 lakh as silver pushes past $46; Fed hike odds firm
 
-MCX gold held near Rs 1.27 lakh per 10 g and silver near Rs 1.62 lakh per kg as spot silver held above $44 and gold near $3,650. Soft US hiring — 76,000 private jobs in November against 80,000 expected — sustained the rebound from November’s slide, with markets putting 88% odds on a 25-basis-point Fed hike on December 8–9. Lenders sought RBI relief as the gold slide strains borrowers, and the Enforcement Directorate searched jewellers in three states over alleged fake exports and duty evasion. The RBI decision and US payrolls land Friday; ISM services is due tonight at 20:30 IST.
+MCX gold held near Rs 1.27 lakh per 10 g and silver near Rs 1.62 lakh per kg as spot silver touched $46.25 in early Asian trade, gold near $3,660. Soft US hiring — 76,000 private jobs in November against 80,000 expected — sustained the rebound from November’s slide, with 88% odds on a 25-basis-point Fed hike on December 8–9. Lenders sought RBI relief as the gold slide strains borrowers, and the Enforcement Directorate searched jewellers in three states over alleged fake exports and duty evasion. The RBI decision and US payrolls land Friday; ISM services is due tonight at 20:30 IST.
 
-- MCX gold reclaimed Rs 1.27 lakh per 10 g and silver gained 2.4% at the open; silver held above $44, with $45.80 and $46.87 the next markers.
+- MCX gold reclaimed Rs 1.27 lakh per 10 g and silver gained 2.4% at the open; spot silver touched $46.25 in early Asian trade, up over 3% on Wednesday.
 - Spot gold swung from $3,568 to $3,667 on December 2, up $98.70 after five tankers hit mines in the Strait of Hormuz; silver rose 3.1% to $44.52.
 - November US private payrolls rose 76,000 vs 80,000 expected, October revised down to 67,000; markets put 88% odds on a 25-point Fed hike on December 8–9.
 - The Enforcement Directorate searched jewellers in Chennai, Rajkot and Kolkata over alleged fake gold exports and duty evasion on imports.
@@ -21,19 +21,19 @@ MCX gold held near Rs 1,27,350 per 10 g and silver near Rs 1,61,900 per kg, trac
 - Watch today: ISM services PMI at 20:30 IST; US payrolls and the RBI decision land Friday.
 
 ## Trending
-- **Silver leads the rebound past $44**: Silver held above $44 with $45.80 and $46.87 in sight after rebounding from a $38.42 low, outpacing gold as soft US hiring eased rate-hike fears; a 35-million-ounce 2026 deficit underpins the metal. (stories 3, 4, 7)
+- **Silver leads the rebound past $46**: Silver touched $46.25 in early Asian trade, outpacing gold as soft US hiring eased rate-hike fears; FXEmpire says a break above $47 could open the way toward $48–$50. (stories 2, 4, 7)
 - **Fed week: 25 or 50 basis points?**: Markets put 88% odds on a 25-point Fed hike on December 8–9, with guidance on 2027 tightening seen as the bigger event; the dollar near a 21-month high and the 10-year yield at 5.07% cap the rebound. (stories 6, 10, 8)
-- **India: lenders strained, enforcement steps in**: Lenders seek RBI relief as the gold slide strains borrowers and Tata Capital turns cautious on gold loans, while the ED searched jewellers in three states over alleged fake exports and duty evasion. (stories 2, 5, 14, 11)
+- **India: lenders strained, enforcement steps in**: Lenders seek RBI relief as the gold slide strains borrowers and Tata Capital turns cautious on gold loans, while the ED searched jewellers in three states over alleged fake exports and duty evasion. (stories 3, 5, 14, 11)
 - **Hormuz shock meets a rates wall**: Gold jumped $98.70 in under 12 hours after five tankers hit mines in the Strait of Hormuz, but rising yields and a firm dollar test the rally; funds barely trimmed gold longs despite the slide. (stories 10, 9)
 - **MCX holds Rs 1.27 lakh into payrolls**: MCX gold reclaimed Rs 1.27 lakh as the domestic market steadied, with Friday's US payrolls and the RBI decision the next catalysts. (stories 1, 12)
 
 ## Stories
 1. [Gold price tracker, Dec 3: MCX Gold reclaims ₹1.27 lakh, silver gains 2.4% after strong open](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-3-mcx-gold-prices-mcx-silver-prices-comex-gold-comex-silver-gold-stocks-gold-jewellery-stocks-gold-etfs/liveblog-204366/) — *Upstox*, 2026-12-03T02:32:00Z
    MCX gold rose 0.21% (Rs 266) to Rs 1,27,350 per 10 g and silver gained 2.17% (Rs 3,442) to Rs 1,61,900 per kg at the December 3 open, tracking COMEX gold near $3,700 and silver around $45.56. The tracker notes the rebound came after two days of selling pressure, with investors looking to a stable US jobs market ahead of Friday's payrolls; MCX gold had ended December 2 at Rs 1,26,998 per 10 g.
-2. [Indian lenders seek RBI relief as gold price slump strains borrowers, sources say](https://www.reuters.com/world/india/indian-lenders-seek-rbi-relief-gold-price-slump-strains-borrowers-sources-say-2026-12-03/) — *Reuters*, 2026-12-03T06:34:00Z
+2. [Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains](https://www.fxempire.com/forecasts/article/silver-price-forecast-silver-hits-46-despite-dollar-and-yield-gains-1649446) — *FXEmpire*, 2026-12-03T08:51:39Z
+   Silver touched $46.25 in early Asian trade on Thursday, gaining more than 3% on Wednesday even as the US dollar held near 105 and the 10-year Treasury yield stayed near 5.09%. FXEmpire notes the rebound stays vulnerable while the dollar and yields stay firm, with Friday's US jobs report the next test; a break above $47 could open the way toward $48–$50.
+3. [Indian lenders seek RBI relief as gold price slump strains borrowers, sources say](https://www.reuters.com/world/india/indian-lenders-seek-rbi-relief-gold-price-slump-strains-borrowers-sources-say-2026-12-03/) — *Reuters*, 2026-12-03T06:34:00Z
    Indian lenders have asked the RBI for a six-month reprieve before loan-to-value breaches on gold loans trigger auctions of pledged gold, after prices fell nearly 18% in dollar terms since September. With the gold-loan market doubled to Rs 23.3 lakh crore in two years, lenders are cutting new loan sizes; India Ratings has warned of rising bad loans in gold-loan books this quarter.
-3. [Silver futures hold above $44 support as bulls target $45.80 and $46.87](https://www.investing.com/analysis/silver-futures-hold-above-44-support-as-bulls-target-4580-and-4687-200692804) — *Investing.com*, 2026-12-03T04:46:00Z
-   Silver futures held above $44 support, quoted at $44.46 after rebounding from a $38.42 low, with $45.80 and then $46.87 the next upside markers and $43.04 the first support below. The Silver Institute projects a 35-million-ounce supply deficit for 2026, the sixth straight annual shortfall, though slower silver use and substitution in solar panels temper industrial demand.
 4. [Silver Price Forecast: XAG/USD enters fresh upside leg above $45, US NFP data awaited](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-enters-fresh-upside-leg-above-45-us-nfp-data-awaited-202612030321) — *FXStreet*, 2026-12-03T03:21:01Z
    Silver posted a fresh two-week high of $45.92 in Asian trade on Thursday, holding above $45 even as the dollar and bond yields rose. FXStreet notes the metal trades at $45.61, below its 20-day average, with resistance at $45.88; markets now await Friday's US nonfarm payrolls, with TD Securities expecting November hiring to cool to 60,000 from October's 165,000 surprise.
 5. [Fake exports and duty evasion in gold import: ED raids Tamil Nadu, Gujarat, Bengal](https://www.devdiscourse.com/article/headlines/4015726-fake-exports-and-duty-evasion-in-gold-import-ed-raids-tamil-nadu-gujarat-bengal) — *Devdiscourse*, 2026-12-03T06:53:32Z
