@@ -1,58 +1,58 @@
-# Gold & Silver for Indian buyers · 2026-12-04T04:00Z
+# Gold & Silver for Indian buyers · 2026-12-04T05:00Z
 
-> Gold rallies past $3,700 as crypto rout and soft US jobs lift bullion; silver tops $46
+> RBI surprises with 50 bps hike to 6% as gold eases below $3,700; silver slips under $45.50
 
-Spot gold rose more than 2% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29, as a sharp crypto rout and weaker-than-expected US jobs data lifted bullion. Bitcoin fell over 13% to a two-year low after big technology firms warned that advances in AI threaten current encryption. In India, MCX gold traded near Rs 1.28 lakh per 10 g, with the RBI's rate decision due at 10 am and the US jobs report at 7 pm IST.
+The RBI raised its repo rate by a surprise 50 basis points to 6%, its second straight hike, as inflation moved above its 6% tolerance band. Spot gold slipped back below $3,700 and silver under $45.50 in Asian trading, giving back part of Thursday's rally that took gold to $3,743 on a crypto rout and soft US jobs data. MCX gold traded near Rs 1.28 lakh per 10 g. Traders now await the US jobs report at 19:00 IST ahead of the Fed's 8-9 December meeting.
 
-- Spot gold rose 2.3% to $3,743, its highest since 18 November; silver climbed 4% to $46.29.
-- Bitcoin fell over 13% to a two-year low after tech firms warned AI threatens current encryption.
-- MCX gold traded near Rs 1.28 lakh per 10 g after a Rs 1,600 jump; silver also rose.
-- The RBI is expected to raise its repo rate to 5.75% at 10 am today; nine of 40 economists see 50 bps.
-- Gold has slid nearly 31% from its January peak of about Rs 1.80 lakh per 10 g to about Rs 1.25 lakh in late November.
+- The RBI raised its repo rate by 50 bps to 6%, a surprise against the 25 bps most economists expected, with inflation above its 6% tolerance band.
+- Spot gold slipped below $3,700 on Friday after rallying 2.3% to $3,743 on Thursday on a crypto rout and soft US hiring.
+- Silver eased below $45.50 after a three-day climb to a two-week high, with traders awaiting the US jobs report.
+- MCX gold traded near Rs 1.28 lakh per 10 g; Indian lenders are stepping up jewellery auctions as the price slide strains borrowers.
+- The US jobs report lands at 19:00 IST today, ahead of the Fed's 8-9 December meeting, where a 25 bps hike is priced in.
 
 ## Today's brief
 
-**Gold near $3,743 as crypto rout lifts havens**
+**RBI hikes 50 bps to 6% as gold eases below $3,700**
 
-Spot gold rose 2.3% to $3,743 and silver 4% to $46.29 as a crypto rout and soft US hiring lifted bullion.
+Gold eased below $3,700 and silver under $45.50 after RBI's 50 bps hike to 6%; MCX gold near Rs 1.28 lakh per 10 g.
 
-- Bitcoin fell over 13% after tech firms warned AI threatens encryption, pushing investors to hard assets as US hiring eased Fed hike fears.
-- MCX gold hovered near Rs 1.28 lakh per 10 g while Indian lenders stepped up jewellery auctions as the price slide strains borrowers.
-- Watch today: the RBI rate decision at 10:00 IST and the US jobs report at 19:00 IST, ahead of the Fed's 8-9 December meeting.
+- The RBI's surprise hike, with inflation above its 6% tolerance band, cooled bullion after a crypto-driven rally, Reuters reports.
+- Higher rates raise borrowing costs for gold loans, where lenders are already auctioning jewellery as the price slide strains borrowers.
+- Watch the US jobs report at 19:00 IST and the Fed's 8-9 December meeting, with traders pricing a 25 bps hike next week.
 
 ## Trending
-- **Crypto rout lifts bullion**: Gold and silver rallied as bitcoin's slide and encryption fears pushed investors toward hard assets, while soft US jobs data eased worries about a sharper Fed hike. (stories #2, #1, #6)
-- **RBI decision day**: The RBI announces its policy decision at 10 am, with most economists expecting a 25 bps hike to 5.75% after October CPI breached 6%; gold lenders are also seeking relief on strained loans. (stories #4, #17)
-- **Silver outshines gold**: Silver climbed about 4% to two-week highs above $46.29, with forecasts eyeing $49, and Indian silver ingot imports jumped 220% in October on festive demand. (stories #10, #11, #19, #24)
+- **RBI surprises with a 50 bps hike**: The RBI raised its repo rate to 6%, double the move most economists expected, as inflation breached its tolerance band; gold-loan borrowers face higher costs as lenders seek relief. (stories #1, #17)
+- **Gold gives back its rally**: Bullion rallied on a crypto rout and soft US hiring, then eased below $3,700 as a firm dollar and Fed hike bets reasserted themselves ahead of Friday's jobs report. (stories #2, #3, #4)
+- **Silver's round trip**: Silver climbed about 4% to two-week highs, with forecasts eyeing $49, then slipped below $45.50; Indian silver ingot imports jumped 220% in October on festive demand. (stories #7, #12, #19)
 - **Gold-loan stress builds**: Lenders are stepping up jewellery auctions as the recent price slide strains borrowers, with high-LTV loans and rising ticket sizes under scrutiny. (stories #16, #20, #18)
 
 ## Stories
-1. [Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report](https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth) — *Kitco*, 2026-12-03T22:18:00Z
+1. [India central bank surprises with outsized 50-basis-point hike as inflation risks grow](https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/) — *Reuters*, 2026-12-04T04:35:00Z
+   The RBI raised its repo rate by a surprise 50 basis points to 6% from 5.50%, its second straight hike, as inflation rose above its 6% tolerance band. Governor Sanjay Malhotra said growth-inflation dynamics had altered, and the MPC kept its calibrated tightening stance; most economists had expected a smaller 25 bps move.
+2. [Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report](https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth) — *Kitco*, 2026-12-03T22:18:00Z
    Spot gold traded near $3,732.70 in late US trading, up 2% on the day, and silver near $45.81, up 3.2%, extending the rebound from November's losses. The ISM services index rose to 55.8 in November but its hiring component fell to 48.9, while jobless claims dropped to 181,000; traders now await Friday's November payrolls report.
-2. [Gold price gains as crypto rout shakes faith in digital assets](https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/) — *MINING.COM*, 2026-12-03T17:23:19Z
+3. [Gold weakens below $3,700 as Fed bets and Iran risks underpin USD ahead of US NFP](https://www.fxstreet.com/news/gold-weakens-below-3-700-as-fed-bets-and-iran-risks-underpin-usd-ahead-of-us-nfp-202612040437) — *FXStreet*, 2026-12-04T04:37:00Z
+   Gold slipped back below $3,700 in Asian trading, snapping a two-day rally to a two-week high, as a firm dollar and bets on further Fed rate rises into early 2027 weighed on bullion. Traders now await Friday's US jobs report; Middle East tensions, including an oil tanker hitting a mine in the Strait of Hormuz, kept the dollar supported.
+4. [Gold price gains as crypto rout shakes faith in digital assets](https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/) — *MINING.COM*, 2026-12-03T17:23:19Z
    Spot gold rose 2.3% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29 as a crypto sell-off drove investors toward hard assets. Bitcoin fell more than 13% to a two-year low after big technology firms warned that advances in AI and quantum computing threaten current encryption. Weaker US jobs data also eased fears of a more aggressive Fed hike next week.
-3. [Bullion rally despite stronger dollar: Gold 4% up globally, hovers above Rs 1.25 lakh on MCX; key triggers](https://www.moneycontrol.com/news/business/personal-finance/bullion-rally-despite-stronger-dollar-gold-4-up-globally-hovers-above-rs-1-25-lakh-on-mcx-key-triggers-14095296.html) — *Moneycontrol*, 2026-12-03T12:41:00Z
+5. [Bullion rally despite stronger dollar: Gold 4% up globally, hovers above Rs 1.25 lakh on MCX; key triggers](https://www.moneycontrol.com/news/business/personal-finance/bullion-rally-despite-stronger-dollar-gold-4-up-globally-hovers-above-rs-1-25-lakh-on-mcx-key-triggers-14095296.html) — *Moneycontrol*, 2026-12-03T12:41:00Z
    Spot gold rose to $3,733 as softer US private hiring — 76,000 jobs in November against 80,000 expected — eased worries about further Fed hikes, Moneycontrol reports, with silver up nearly 4%. MCX gold held above Rs 1.25 lakh per 10 g. Traders now await the ISM services PMI and Friday’s US payrolls ahead of the Fed’s December 9 decision.
-4. [RBI likely to raise rates for second straight meeting to curb inflation](https://www.thehindubusinessline.com/money-and-banking/rbi-likely-to-raise-rates-for-second-straight-meeting-to-curb-inflation/article71771791.ece) — *The Hindu BusinessLine*, 2026-12-03T03:57:42Z
-   The Reserve Bank of India is widely expected to raise its repo rate for a second straight meeting when Governor Sanjay Malhotra announces the decision at 10 am on Friday. Of 40 economists surveyed by Bloomberg, 31 expect a 25-basis-point rise to 5.75% from 5.50%, while nine expect 50 bps. October retail inflation hit 6.09%, above the RBI's 6% ceiling, and GDP grew 7.9% in the September quarter.
-5. [Gold Price Jumps Rs 1,600 to Rs 1.28 Lakh; Silver Also Rises](https://money.rediff.com/news/market/gold-price-jumps-rs-1-600-to-rs-1-28-lakh-silver-also-rises/59283820261203) — *Rediff Money*, 2026-12-03T13:09:00Z
+6. [Gold Price Jumps Rs 1,600 to Rs 1.28 Lakh; Silver Also Rises](https://money.rediff.com/news/market/gold-price-jumps-rs-1-600-to-rs-1-28-lakh-silver-also-rises/59283820261203) — *Rediff Money*, 2026-12-03T13:09:00Z
    Gold snapped a three-day losing streak, rising Rs 1,600 to Rs 1,28,300 per 10 g, while silver gained Rs 3,000 to Rs 1,66,500 per kg, PTI reports. Spot gold jumped nearly 3% to $3,756.28 an ounce on weak US jobs data, tech-sector concerns, a weaker rupee and dip buying, though a firm dollar may cap further gains.
-6. [Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-crypto-selloff-fuels-rally-before-nfp-1649690) — *FXEmpire*, 2026-12-04T03:22:00Z
+7. [Silver Forecast: XAG/USD declines below $45.50 as traders await US NFP](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-retreats-further-from-two-week-top-falls-below-4550-202612040233) — *FXStreet*, 2026-12-04T02:33:00Z
+   Silver drifted below $45.50 in Asian trading, snapping a three-day climb to a two-week high, as traders awaited the US jobs report. The metal held a constructive near-term bias, with support at the 100-period moving average near $44.72 and resistance at $45.95.
+8. [Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-crypto-selloff-fuels-rally-before-nfp-1649690) — *FXEmpire*, 2026-12-04T03:22:00Z
    Gold gained 1.98% on Thursday to close at $3,733 an ounce and silver 3.15% to $45.89 as money kept leaving crypto markets, FXEmpire reports. Friday's nonfarm payrolls — consensus near 90,000 jobs against 165,000 last month — could decide whether the rally extends, with resistance at $3,850-$3,870 and support at $3,660.
-7. [Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now](https://www.livemint.com/market/commodities/gold-falls-nearly-31-from-january-peak-what-past-bear-markets-tell-investors-about-buying-now-11796302640442.html) — *Mint*, 2026-12-03T14:09:38Z
+9. [Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now](https://www.livemint.com/market/commodities/gold-falls-nearly-31-from-january-peak-what-past-bear-markets-tell-investors-about-buying-now-11796302640442.html) — *Mint*, 2026-12-03T14:09:38Z
    Gold has slid nearly 31% from its January peak of about Rs 1.80 lakh per 10 g to around Rs 1.25 lakh in late November, Mint reports. The piece compares the slide with past long corrections, noting gold fell about 42% from August 2011 to December 2015, while central banks bought 321 tonnes in July-September 2026, 42% more than a year earlier.
-8. [Why have gold and silver reversed sharply?](https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/) — *Financial Express*, 2026-12-03T13:33:00Z
+10. [Why have gold and silver reversed sharply?](https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/) — *Financial Express*, 2026-12-03T13:33:00Z
    Gold rose 2.75% to above $3,750 and silver about 4% to above $46, their highest in over two weeks, the Financial Express reports. In India, gold was Rs 1,25,250 per 10 g and silver up 4.8%. The reversal followed soft US jobs data and a crypto sell-off, with Friday’s nonfarm payrolls and the December 9 Fed meeting ahead.
-9. [Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure](https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure) — *Bloomberg*, 2026-12-03T11:01:50Z
+11. [Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure](https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure) — *Bloomberg*, 2026-12-03T11:01:50Z
    Spot gold held near $3,660 after rising about 1.5% on Wednesday, as ADP reported US private hiring of 76,000 in November, below the 80,000 expected, easing worries about further Fed rate hikes. October hiring was revised down to 67,000. Attention now turns to Friday's official US payrolls report and the Fed's December 9 decision.
-10. [Silver Price Forecast: Bulls Eye $49.00 After Trendline Breakout](https://talkmarkets.com/article/silver-price-forecast-bulls-eye-4900-after-trendline-breakout) — *TalkMarkets*, 2026-12-03T22:04:00Z
+12. [Silver Price Forecast: Bulls Eye $49.00 After Trendline Breakout](https://talkmarkets.com/article/silver-price-forecast-bulls-eye-4900-after-trendline-breakout) — *TalkMarkets*, 2026-12-03T22:04:00Z
    Silver rallied for a third straight day, up more than 3% on Thursday to a 10-day high of $46.83, as a flight to quality followed Bitcoin's slide, TalkMarkets reports. The technical outlook turns more positive above $46.63, with $48.62 the next hurdle before $49.00; support sits at $46.09.
-11. [Silver Price Forecast: XAG/USD hits two-week highs above $46.50 with Dollar, US yields falling](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-hits-two-week-highs-above-4650-with-dollar-us-yields-falling-202612031114) — *FXStreet*, 2026-12-03T11:14:03Z
-   Silver rose to a two-week high of $46.50 in European trade as a sudden pullback in the US dollar and a 7-basis-point fall in 10-year Treasury yields lifted precious metals, FXStreet reported. Silver held above the $45.50-$45.90 zone, keeping the November 17 high near $48 in focus, with support at $44.10 if it slips; Friday's US payrolls report is the next big test.
-12. [Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'](https://stocktwits.com/news-articles/markets/equity/gold-silver-prices-rebound-amid-bitcoin-crash-peter-schiff-says-markets-are-finally-acting-rationally-again/cN5407lR9AH) — *Stocktwits*, 2026-12-04T02:16:14Z
+13. [Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'](https://stocktwits.com/news-articles/markets/equity/gold-silver-prices-rebound-amid-bitcoin-crash-peter-schiff-says-markets-are-finally-acting-rationally-again/cN5407lR9AH) — *Stocktwits*, 2026-12-04T02:16:14Z
    Spot gold edged up to $3,735.65 an ounce and silver to $45.73 in overnight trade as Bitcoin fell below $53,000, Stocktwits reports. Peter Schiff said Bitcoin trades like the risk asset it is while metals trade like havens; Robin Brooks of Brookings said the earlier gold selloff was driven by a Fed 'fear factor' that is fading.
-13. [Gold faces a challenging road back to $5,000 - BofA's Michael Widmer](https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer) — *Kitco*, 2026-12-03T20:08:00Z
-   Gold still faces a challenging start to 2027 and investors may wait until late next year or 2028 before prices return to $5,000 an ounce, Bank of America told Kitco. BofA cut its 2027 average gold forecast to $4,438 from $4,813, saying gold will struggle for momentum until the Fed ends its tightening cycle; it raised its 2028 average to $5,250.
 14. [Central bank gold buying marches on in October](https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october) — *World Gold Council*, 2026-12-03T09:00:00Z
    Central banks bought a net 40 tonnes of gold in October, the World Gold Council reports. Uzbekistan bought 7 tonnes while Kazakhstan sold 6 tonnes, and smaller buyers included Georgia, the Czech Republic, Malaysia and Jordan. The Council's analyst said China added 26 tonnes and Poland 17 tonnes in the month.
 15. [Head of Poland's National Bank to propose increasing gold reserves to 1,000 tonnes — RMF24](https://ua.news/en/world/glava-natsionalnogo-banku-polshchi-zaproponuie-zbilshiti-zapasi-zolota-do-1-000-tonn-rmf24) — *UA.NEWS*, 2026-12-03T16:00:00Z
