@@ -1,10 +1,10 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-04T11:00Z",
- "generated_at": "2026-12-04T11:07:04Z",
+ "edition_id": "2026-12-04T13:00Z",
+ "generated_at": "2026-12-04T13:34:56Z",
  "window": {
-  "from": "2026-12-04T10:00:00Z",
-  "to": "2026-12-04T11:00:00Z"
+  "from": "2026-12-04T11:00:00Z",
+  "to": "2026-12-04T13:00:00Z"
  },
  "insights": {
   "headline": "MCX gold and silver crash after RBI hike as dollar firms before US jobs data",
@@ -18,31 +18,29 @@
   ],
   "brief": {
    "schema": "orob-brief.v1",
-   "brief_id": "2026-12-04-1350",
+   "brief_id": "2026-12-04-1904",
    "date": "2026-12-04",
-   "generated_at": "2026-12-04T08:20:00Z",
-   "slot": "midday",
-   "expires_at": "2026-12-04T13:00:00Z",
-   "headline": "Gold eases as dollar firms before US jobs data",
-   "summary": "Spot gold eased to $3,689 and MCX gold held near Rs 1.28 lakh as a firm dollar weighed before US jobs data at 19:00 IST.",
+   "generated_at": "2026-12-04T13:34:56Z",
+   "slot": "evening",
+   "expires_at": "2026-12-04T18:29:00Z",
+   "headline": "Gold, silver slide after RBI's surprise rate hike",
+   "summary": "MCX gold fell Rs 3,500 per 10 g and silver Rs 9,400 per kg after the RBI's 50 bps hike; US jobs data due at 19:00 IST.",
    "bullets": [
     {
-     "text": "A dollar at a 21-month high and bets on a Fed hike next week weighed on bullion, Reuters reports, after Thursday's crypto-driven rally.",
+     "text": "A dollar at a 21-month high and bets on a Fed hike next week weighed on bullion, Reuters says, after Thursday's crypto-driven rally faded.",
      "item_ids": [
       "b29e65110c90f25b",
-      "039b5cd10c0aba0b"
+      "2ccbd494900cca3c"
      ]
     },
     {
-     "text": "Gold loans are strained as prices fall, Zerodha warns, with auctions rising; some Indian buyers returned on dips while others waited.",
+     "text": "India's forex reserves slipped below $700 billion, their lowest in four months, as the rupee weakened to 92.99 per dollar.",
      "item_ids": [
-      "cb2284cd28dc0ad1",
-      "278a9282eb4a247d",
-      "940ac7234b7c321f"
+      "c6bab9af7675a686"
      ]
     },
     {
-     "text": "Watch the US nonfarm payrolls report at 19:00 IST; a weak print could ease Fed-hike bets, a strong one could add pressure.",
+     "text": "Watch tonight: the US jobs report at 19:00 IST; a weak print could ease Fed-hike bets, a strong one could add pressure.",
      "item_ids": [
       "039b5cd10c0aba0b"
      ]
@@ -321,6 +319,30 @@
    "rank": 9
   },
   {
+   "id": "c6bab9af7675a686",
+   "title": "India's foreign exchange reserves fall below $700 billion in week ended November 27",
+   "summary": "India's forex reserves fell to $699.40 billion as of November 27, from $700.90 billion a week earlier, their lowest in four months, RBI Governor Sanjay Malhotra said. The reserves peaked near $786 billion in early September; the rupee had weakened 0.4% to 92.99 per dollar that week.",
+   "url": "https://www.thehindubusinessline.com/markets/forex/indias-foreign-exchange-reserves-fall-below-700-billion-in-week-ended-november-27/article71775917.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2026-12-04T12:28:11Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "rupee",
+    "rbi"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 10
+  },
+  {
    "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
    "title": "As gold prices cool, lenders step up auctions of jewellery",
    "summary": "Lenders have begun issuing auction notices for pledged gold jewellery after falling prices pushed nearly 40% of gold-loan accounts beyond permitted loan-to-value limits, the Times of India reports. DCB Bank has a sale set for December 10, with Fedbank and Bajaj Finance notices for December 24 and January; HDFC Bank, IndusInd, ESAF, RBL and Ujjivan have also published notices.",
@@ -342,7 +364,7 @@
    ],
    "breaking": false,
    "id": "940ac7234b7c321f",
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "278a9282eb4a247d",
@@ -366,7 +388,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "212e417c0ccf91ec",
@@ -391,7 +413,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "039b5cd10c0aba0b",
@@ -415,7 +437,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "62632a2a1f12df78",
@@ -441,7 +463,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "75755d765048efb3",
@@ -465,7 +487,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "4778546d79c7a9fa",
@@ -490,7 +512,7 @@
     "global"
    ],
    "breaking": false,
-   "rank": 16
+   "rank": 17
   },
   {
    "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-retreats-further-from-two-week-top-falls-below-4550-202612040233",
@@ -513,7 +535,7 @@
    ],
    "breaking": false,
    "id": "de4f52f8c6122200",
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "509f0051a77de9a8",
@@ -538,7 +560,7 @@
    "related_urls": [
     "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
    ],
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "8bce6e7966852863",
@@ -561,7 +583,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "b2a834dde2fc3321",
@@ -586,7 +608,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "6a5ce52ad4d2ca8f",
@@ -611,7 +633,7 @@
    "related_urls": [
     "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
    ],
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "2e0dc2be489c66f9",
@@ -636,7 +658,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "b79c22981d475d4b",
@@ -661,7 +683,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 23
+   "rank": 24
   }
  ]
 }
