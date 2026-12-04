@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-04T00:27:48Z",
+  "generated_at": "2026-12-04T05:14:04Z",
   "event_count": 49,
   "events": [
     {
@@ -784,15 +784,25 @@
       "id": "rbi-2026-12-04",
       "kind": "rbi_policy",
       "title": "RBI policy decision",
-      "status": "scheduled",
+      "status": "released",
       "scheduled_at": "2026-12-04T10:00:00+05:30",
       "scheduled_tz": "Asia/Kolkata",
-      "metrics": [],
+      "metrics": [
+        {
+          "actual": 6.0,
+          "forecast": null,
+          "key": "repo_rate",
+          "label": "Repo rate",
+          "previous": 5.5,
+          "previous_first_print": null,
+          "unit": "percent"
+        }
+      ],
       "revisions": [],
-      "summary": "India's central bank announces the repo rate.",
+      "summary": "The RBI MPC raised the repo rate by 50 basis points to 6.00 per cent, by a 5-1 vote, and retained the stance of calibrated tightening.",
       "forecast_source": null,
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422",
-      "published_at": null
+      "published_at": "2026-12-04T05:14:04Z"
     },
     {
       "id": "rbi-2027-02-05",
