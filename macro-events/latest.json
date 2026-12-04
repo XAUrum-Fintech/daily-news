@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-04T06:05:38Z",
+  "generated_at": "2026-12-04T13:43:23Z",
   "event_count": 49,
   "events": [
     {
@@ -640,15 +640,45 @@
       "id": "us-jobs-2026-12-04",
       "kind": "us_jobs",
       "title": "US jobs report",
-      "status": "scheduled",
+      "status": "released",
       "scheduled_at": "2026-12-04T08:30:00-05:00",
       "scheduled_tz": "America/New_York",
-      "metrics": [],
-      "revisions": [],
-      "summary": "Monthly count of US jobs added, and the unemployment rate.",
+      "metrics": [
+        {
+          "key": "nonfarm_payrolls",
+          "label": "Payrolls",
+          "unit": "thousand_jobs",
+          "actual": -6,
+          "forecast": null,
+          "previous": 144,
+          "previous_first_print": 165
+        },
+        {
+          "key": "unemployment_rate",
+          "label": "Unemployment",
+          "unit": "percent",
+          "actual": 4.0,
+          "forecast": null,
+          "previous": 4.1,
+          "previous_first_print": null
+        }
+      ],
+      "revisions": [
+        {
+          "label": "September",
+          "from": 60,
+          "to": 3
+        },
+        {
+          "label": "October",
+          "from": 165,
+          "to": 144
+        }
+      ],
+      "summary": "November payrolls were essentially unchanged at -6,000; unemployment was 4.0 percent.",
       "forecast_source": null,
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-      "published_at": null
+      "published_at": "2026-12-04T13:43:23Z"
     },
     {
       "id": "us-jobs-2027-01-08",
