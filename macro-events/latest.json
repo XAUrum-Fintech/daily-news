@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-04T05:14:04Z",
+  "generated_at": "2026-12-04T06:05:38Z",
   "event_count": 49,
   "events": [
     {
@@ -613,6 +613,30 @@
       "published_at": "2026-12-03T15:02:24Z"
     },
     {
+      "id": "rbi-2026-12-04",
+      "kind": "rbi_policy",
+      "title": "RBI policy decision",
+      "status": "released",
+      "scheduled_at": "2026-12-04T10:00:00+05:30",
+      "scheduled_tz": "Asia/Kolkata",
+      "metrics": [
+        {
+          "actual": 6.0,
+          "forecast": null,
+          "key": "repo_rate",
+          "label": "Repo rate",
+          "previous": 5.5,
+          "previous_first_print": null,
+          "unit": "percent"
+        }
+      ],
+      "revisions": [],
+      "summary": "The RBI MPC raised the repo rate by 50 basis points to 6.00 per cent, by a 5-1 vote, and retained the stance of calibrated tightening.",
+      "forecast_source": null,
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422",
+      "published_at": "2026-12-04T05:14:04Z"
+    },
+    {
       "id": "us-jobs-2026-12-04",
       "kind": "us_jobs",
       "title": "US jobs report",
@@ -779,30 +803,6 @@
       "forecast_source": null,
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "published_at": null
-    },
-    {
-      "id": "rbi-2026-12-04",
-      "kind": "rbi_policy",
-      "title": "RBI policy decision",
-      "status": "released",
-      "scheduled_at": "2026-12-04T10:00:00+05:30",
-      "scheduled_tz": "Asia/Kolkata",
-      "metrics": [
-        {
-          "actual": 6.0,
-          "forecast": null,
-          "key": "repo_rate",
-          "label": "Repo rate",
-          "previous": 5.5,
-          "previous_first_print": null,
-          "unit": "percent"
-        }
-      ],
-      "revisions": [],
-      "summary": "The RBI MPC raised the repo rate by 50 basis points to 6.00 per cent, by a 5-1 vote, and retained the stance of calibrated tightening.",
-      "forecast_source": null,
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422",
-      "published_at": "2026-12-04T05:14:04Z"
     },
     {
       "id": "rbi-2027-02-05",
