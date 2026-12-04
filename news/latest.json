@@ -1,67 +1,88 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-04T00:00Z",
-  "generated_at": "2026-12-04T00:14:49Z",
+  "edition_id": "2026-12-04T02:00Z",
+  "generated_at": "2026-12-04T02:12:03Z",
   "window": {
-    "from": "2026-12-03T22:00:00Z",
-    "to": "2026-12-04T00:00:00Z"
+    "from": "2026-12-04T00:00:00Z",
+    "to": "2026-12-04T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold holds above $3,700 as soft US hiring lifts bullion; silver nears $46",
-    "summary": "Spot gold traded near $3,732.70 in late US trading, up 2%, and silver near $45.81, up 3.2%, as weak US services hiring eased fears of further Fed hikes; MCX gold held above Rs 1.25 lakh per 10 g, and Friday brings US payrolls and the RBI decision.",
+    "headline": "Gold rallies past $3,700 as crypto rout and soft US jobs lift bullion; silver tops $46",
+    "summary": "Spot gold rose more than 2% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29, as a sharp crypto rout and weaker-than-expected US jobs data lifted bullion. Bitcoin fell over 13% to a two-year low after big technology firms warned that advances in AI threaten current encryption. In India, MCX gold traded near Rs 1.28 lakh per 10 g, with the RBI's rate decision due at 10 am and the US jobs report at 7 pm IST.",
     "points": [
-      "Spot gold traded near $3,732.70 in late US trading, up 2% on the day after topping $3,750 earlier; silver was near $45.81, up 3.2%.",
-      "US services grew faster in November (ISM 55.8) but hiring contracted (48.9); weekly jobless claims fell to 181,000.",
-      "MCX gold held above Rs 1.25 lakh per 10 g; domestic gold rose Rs 1,600 to Rs 1,28,300 in a day, silver Rs 3,000 to Rs 1,66,500 per kg.",
-      "Silver hit a 10-day high of $46.83 and analysts eye $49 if it clears $48.62, TalkMarkets reports, after a third straight daily gain.",
-      "Friday brings the US November payrolls report and the RBI's policy decision, ahead of the Fed's December 9 meeting."
+      "Spot gold rose 2.3% to $3,743, its highest since 18 November; silver climbed 4% to $46.29.",
+      "Bitcoin fell over 13% to a two-year low, dragging the crypto market below $2 trillion.",
+      "MCX gold traded near Rs 1.28 lakh per 10 g after a Rs 1,600 jump; silver also rose.",
+      "The RBI is expected to raise its repo rate to 5.75% at 10 am today; nine of 40 economists see 50 bps.",
+      "Indian silver ingot imports rose 220% in October, driven by festive demand."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-04-0742",
+      "date": "2026-12-04",
+      "generated_at": "2026-12-04T02:12:03Z",
+      "slot": "morning",
+      "expires_at": "2026-12-04T08:00:00Z",
+      "headline": "Gold near $3,743 as crypto rout lifts havens",
+      "summary": "Spot gold rose 2.3% to $3,743 and silver 4% to $46.29 as a crypto rout and soft US hiring lifted bullion.",
+      "bullets": [
+        {
+          "text": "Bitcoin fell over 13% after tech firms warned AI threatens encryption, pushing investors to hard assets as US hiring eased Fed hike fears.",
+          "item_ids": [
+            "b79c22981d475d4b",
+            "62632a2a1f12df78"
+          ]
+        },
+        {
+          "text": "MCX gold hovered near Rs 1.28 lakh per 10 g while Indian lenders stepped up jewellery auctions as the price slide strains borrowers.",
+          "item_ids": [
+            "b3ed06abdc301b2d",
+            "940ac7234b7c321f"
+          ]
+        },
+        {
+          "text": "Watch today: the RBI rate decision at 10:00 IST and the US jobs report at 19:00 IST, ahead of the Fed's 8-9 December meeting.",
+          "item_ids": [
+            "d8e12bb256d3c9dc",
+            "6413f777ba3f9f9a"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
-      "title": "Gold's sharp rebound",
-      "summary": "Gold and silver extended their rebound, gold near $3,733 after topping $3,750 and silver near $46, as soft US hiring eased rate-hike fears and crypto losses sent haven flows into bullion.",
+      "title": "Crypto rout lifts bullion",
+      "summary": "Gold and silver rallied as bitcoin's slide and encryption fears pushed investors toward hard assets, while soft US jobs data eased worries about a sharper Fed hike.",
       "item_ids": [
-        "62632a2a1f12df78",
-        "4778546d79c7a9fa",
-        "812e8f3f0257e666"
+        "b79c22981d475d4b",
+        "62632a2a1f12df78"
       ]
     },
     {
-      "title": "Silver eyes $49",
-      "summary": "Silver rallied a third straight day to a 10-day high of $46.83, and analysts say clearing $48.62 opens the way to $49; two other forecasts also put silver above $46.50.",
+      "title": "RBI decision day",
+      "summary": "The RBI announces its policy decision at 10 am, with most economists expecting a 25 bps hike to 5.75% after October CPI breached 6%; gold lenders are also seeking relief on strained loans.",
+      "item_ids": [
+        "d8e12bb256d3c9dc",
+        "55c5363d6deef36c"
+      ]
+    },
+    {
+      "title": "Silver outshines gold",
+      "summary": "Silver climbed about 4% to two-week highs above $46.29, with forecasts eyeing $49, and Indian silver ingot imports jumped 220% in October on festive demand.",
       "item_ids": [
         "509f0051a77de9a8",
         "8703d26f4b368c48",
-        "f550c13b30f51389"
+        "8bce6e7966852863"
       ]
     },
     {
-      "title": "Central banks still buying gold",
-      "summary": "October brought 40 tonnes of central-bank buying led by China and Poland, Poland chief floats 1,000 tonnes, and Türkiye gold reserves fell to a 2.5-year low; the IMF says the gain is mostly price.",
-      "item_ids": [
-        "c4442eec21003d61",
-        "095ed06014d7fb33",
-        "8a1974cd61e9c933",
-        "01f6d9f45f7a2ef5"
-      ]
-    },
-    {
-      "title": "India's gold-loan stress deepens",
-      "summary": "Lenders are stepping up auctions of pledged jewellery and seeking RBI relief as falling prices push accounts past loan-to-value limits, while India Ratings warns high-LTV lending raises risks.",
+      "title": "Gold-loan stress builds",
+      "summary": "Lenders are stepping up jewellery auctions as the recent price slide strains borrowers, with high-LTV loans and rising ticket sizes under scrutiny.",
       "item_ids": [
         "940ac7234b7c321f",
-        "55c5363d6deef36c",
+        "7462086b86b43d42",
         "bfa69b0916452048"
-      ]
-    },
-    {
-      "title": "Friday brings payrolls and the RBI call",
-      "summary": "The US November jobs report and the RBI's policy decision both land on Friday, ahead of the Fed's December 9 meeting — the next tests for the rally.",
-      "item_ids": [
-        "5ef5193e52d25e92",
-        "48b14658d608802b"
       ]
     }
   ],
@@ -93,6 +114,31 @@
       "rank": 1
     },
     {
+      "id": "b79c22981d475d4b",
+      "title": "Gold price gains as crypto rout shakes faith in digital assets",
+      "summary": "Spot gold rose 2.3% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29 as a crypto sell-off drove investors toward hard assets. Bitcoin fell more than 13% to a two-year low after big technology firms warned that advances in AI and quantum computing threaten current encryption. Weaker US jobs data also eased fears of a more aggressive Fed hike next week.",
+      "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/",
+      "source": "MINING.COM",
+      "source_domain": "mining.com",
+      "publisher_id": "mining-com",
+      "published_at": "2026-12-03T17:23:19Z",
+      "image_url": "https://www.mining.com/wp-content/uploads/2026/04/AdobeStock_1424468282-scaled-1-e1777565201352.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 2
+    },
+    {
       "id": "812e8f3f0257e666",
       "title": "Bullion rally despite stronger dollar: Gold 4% up globally, hovers above Rs 1.25 lakh on MCX; key triggers",
       "summary": "Spot gold rose to $3,733 as softer US private hiring — 76,000 jobs in November against 80,000 expected — eased worries about further Fed hikes, Moneycontrol reports, with silver up nearly 4%. MCX gold held above Rs 1.25 lakh per 10 g. Traders now await the ISM services PMI and Friday’s US payrolls ahead of the Fed’s December 9 decision.",
@@ -116,32 +162,33 @@
         "global"
       ],
       "breaking": false,
-      "rank": 2
+      "rank": 3
     },
     {
-      "id": "4778546d79c7a9fa",
-      "title": "Why have gold and silver reversed sharply?",
-      "summary": "Gold rose 2.75% to above $3,750 and silver about 4% to above $46, their highest in over two weeks, the Financial Express reports. In India, gold was Rs 1,25,250 per 10 g and silver up 4.8%. The reversal followed soft US jobs data and a crypto sell-off, with Friday’s nonfarm payrolls and the December 9 Fed meeting ahead.",
-      "url": "https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/",
-      "source": "Financial Express",
-      "source_domain": "financialexpress.com",
-      "publisher_id": "financial-express",
-      "published_at": "2026-12-03T13:33:00Z",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4778546d79c7a9fa.jpg",
+      "id": "d8e12bb256d3c9dc",
+      "title": "RBI likely to raise rates for second straight meeting to curb inflation",
+      "summary": "The Reserve Bank of India is widely expected to raise its repo rate for a second straight meeting when Governor Sanjay Malhotra announces the decision at 10 am on Friday. Of 40 economists surveyed by Bloomberg, 31 expect a 25-basis-point rise to 5.75% from 5.50%, while nine expect 50 bps. October retail inflation hit 6.09%, above the RBI's 6% ceiling, and GDP grew 7.9% in the September quarter.",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-likely-to-raise-rates-for-second-straight-meeting-to-curb-inflation/article71771791.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-03T03:57:42Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d8e12bb256d3c9dc.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",
-        "silver",
-        "fed",
-        "global"
+        "india",
+        "rbi"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
       ],
       "breaking": false,
-      "rank": 3
+      "related_urls": [
+        "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html"
+      ],
+      "rank": 4
     },
     {
       "id": "b3ed06abdc301b2d",
@@ -166,7 +213,32 @@
         "india"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "4778546d79c7a9fa",
+      "title": "Why have gold and silver reversed sharply?",
+      "summary": "Gold rose 2.75% to above $3,750 and silver about 4% to above $46, their highest in over two weeks, the Financial Express reports. In India, gold was Rs 1,25,250 per 10 g and silver up 4.8%. The reversal followed soft US jobs data and a crypto sell-off, with Friday’s nonfarm payrolls and the December 9 Fed meeting ahead.",
+      "url": "https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/",
+      "source": "Financial Express",
+      "source_domain": "financialexpress.com",
+      "publisher_id": "financial-express",
+      "published_at": "2026-12-03T13:33:00Z",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4778546d79c7a9fa.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "rank": 6
     },
     {
       "id": "48b14658d608802b",
@@ -191,7 +263,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "509f0051a77de9a8",
@@ -216,7 +288,7 @@
       "related_urls": [
         "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "8703d26f4b368c48",
@@ -238,29 +310,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
-    },
-    {
-      "id": "f550c13b30f51389",
-      "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains",
-      "summary": "Silver touched $46.25 in early Asian trade on Thursday, gaining more than 3% on Wednesday even as the US dollar held near 105 and the 10-year Treasury yield stayed near 5.09%. FXEmpire notes the rebound stays vulnerable while the dollar and yields stay firm, with Friday's US jobs report the next test; a break above $47 could open the way toward $48–$50.",
-      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-silver-hits-46-despite-dollar-and-yield-gains-1649446",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-03T08:51:39Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "c4442eec21003d61",
@@ -286,7 +336,7 @@
       "related_urls": [
         "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "095ed06014d7fb33",
@@ -312,7 +362,7 @@
       "related_urls": [
         "https://www.imf.org/-/media/files/publications/imf-notes/2026/english/insea2026007.pdf"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "url": "https://ua.news/en/world/glava-natsionalnogo-banku-polshchi-zaproponuie-zbilshiti-zapasi-zolota-do-1-000-tonn-rmf24",
@@ -335,29 +385,6 @@
       ],
       "breaking": false,
       "id": "8a1974cd61e9c933",
-      "rank": 11
-    },
-    {
-      "url": "https://www.dailysabah.com/business/economy/cbrt-reserves-at-25-year-low-as-physical-gold-holdings-drop-sharply",
-      "title": "CBRT reserves at 2.5-year low as physical gold holdings drop sharply",
-      "summary": "Türkiye's central bank gross reserves fell to $136.7 billion last week, their lowest since May 2024, Daily Sabah reports, with gold reserves down to $86.33 billion from $91.6 billion. Physical gold holdings fell 63.69 tonnes, about 8%, to 731.25 tonnes — the sharpest weekly drop since March — while net reserves excluding swaps turned slightly negative.",
-      "source": "Daily Sabah",
-      "source_domain": "dailysabah.com",
-      "publisher_id": "daily-sabah",
-      "published_at": "2026-12-03T14:14:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "01f6d9f45f7a2ef5",
       "rank": 12
     },
     {
@@ -485,29 +512,6 @@
       "rank": 17
     },
     {
-      "id": "5ef5193e52d25e92",
-      "title": "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch",
-      "summary": "The RBI's monetary policy committee meeting runs December 2–4, with Governor Sanjay Malhotra set to announce the decision on Friday, December 4, at 10 am IST, Mint reports. Markets widely expect a 25-basis-point hike after October's increase, though inflation above the RBI's 6% upper tolerance limit has raised the possibility of a sharper 50-basis-point move.",
-      "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-03T10:32:15Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5ef5193e52d25e92.jpg",
-      "image_kind": "photo",
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "rbi",
-        "india"
-      ],
-      "breaking": false,
-      "rank": 18
-    },
-    {
       "url": "https://www.ndtvprofit.com/business/a-3-page-newspaper-ad-an-8-page-notice-whats-behind-indias-sudden-wave-of-gold-auctions-12406794",
       "title": "A 3-Page Newspaper Ad, An 8-Page Notice: What's Behind India's Sudden Wave Of Gold Auctions",
       "summary": "Fedbank Financial Services has listed about 25,000 gold-loan accounts for auction on December 24, after falling gold prices pushed loan-to-value ratios past permitted limits, NDTV Profit reports. The eight-page notice covers non-performing accounts, missed margin calls and loans under recall, mostly in Maharashtra. More auctions are expected as lenders press borrowers to top up collateral.",
@@ -529,7 +533,7 @@
       "image_kind": "none",
       "breaking": false,
       "id": "7462086b86b43d42",
-      "rank": 19
+      "rank": 18
     },
     {
       "url": "https://www.thehindubusinessline.com/money-and-banking/tata-capital-to-go-slow-on-gold-loans-despite-500-branch-expansion-target/article71767681.ece",
@@ -552,7 +556,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "a8d7a7465378fde9",
-      "rank": 20
+      "rank": 19
     },
     {
       "url": "https://www.cnbctv18.com/economy/beyond-gold-imports-can-india-unlock-the-wealth-within-its-own-households-20046636.htm",
@@ -576,7 +580,7 @@
       "image_kind": "photo",
       "breaking": false,
       "id": "f6a5007e74733cfd",
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "927c088c7bd85bbe",
@@ -602,6 +606,29 @@
       "related_urls": [
         "https://thefreedompress.in/ed-raids-jewellery-traders-in-chennai-in-rs-1000-crore-gold-export-scam-case/"
       ],
+      "rank": 21
+    },
+    {
+      "id": "6413f777ba3f9f9a",
+      "title": "US yields close to flat as investors await November jobs report",
+      "summary": "US Treasury yields were little changed in Asian trade as investors awaited Friday's November jobs report, the last big data point before the Federal Reserve's 8-9 December meeting. The two-year yield held at 4.865% and the 10-year at 5.077%. Economists polled by The Wall Street Journal expect 86,000 new jobs in November, down from 165,000 in October.",
+      "url": "https://www.livemint.com/market/us-yields-close-to-flat-as-investors-await-november-jobs-report-11796331512485.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-03T20:58:31Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
       "rank": 22
     }
   ]
