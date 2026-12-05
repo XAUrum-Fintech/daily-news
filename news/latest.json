@@ -1,17 +1,17 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-05T02:00Z",
-  "generated_at": "2026-12-05T02:15:34Z",
+  "edition_id": "2026-12-05T03:00Z",
+  "generated_at": "2026-12-05T03:04:14Z",
   "window": {
-    "from": "2026-12-05T00:00:00Z",
-    "to": "2026-12-05T02:00:00Z"
+    "from": "2026-12-05T01:00:00Z",
+    "to": "2026-12-05T03:00:00Z"
   },
   "insights": {
     "headline": "Gold, silver end the week higher as weak US jobs data lifts bullion",
     "summary": "Spot gold climbed toward $3,800 an ounce, up 1.6% on the day and 6.4% on the week to about $3,793, after US payrolls unexpectedly fell 6,000 in November against about 90,000 expected, easing the dollar and bets on further Fed hikes in 2027. Silver recovered above $46 an ounce. On MCX, gold recovered about Rs 3,300 from its day's low after the jobs data, paring a slide driven by the RBI's surprise 50 bps hike to 6%, which had sent gold down 2.7% and silver 5.8% earlier in the day. The Fed's December 9 decision and US inflation data on December 10 are the next focus.",
     "points": [
       "Spot gold last traded near $3,793 an ounce, up 1.6% on the day and 6.4% on the week, after flirting with $3,800.",
-      "Spot silver recovered above $46 an ounce, up about 1% on the day, as the dollar retreated after the jobs data.",
+      "Spot silver recovered above $46 an ounce, up about 1% on the day, as the dollar retreated after the jobs data; FXEmpire puts the next test at $47.80.",
       "US payrolls fell 6,000 in November vs about 90,000 expected; unemployment eased to 4.0%.",
       "MCX gold recovered about Rs 3,300 from its day's low after the jobs data; silver pared its losses.",
       "The RBI's surprise 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% earlier in the day."
@@ -55,8 +55,9 @@
       "item_ids": [
         "75c2a0af4f7a534f",
         "a2bc48c1b3e89912",
-        "667abf5de94e674c",
-        "2d4e0d1ada883578"
+        "7ee239063b6a674f",
+        "2d4e0d1ada883578",
+        "d8114e941b0db1bd"
       ]
     },
     {
@@ -72,7 +73,7 @@
       "title": "Silver's volatile week",
       "summary": "Silver swung from below $45.50 to above $46 in two days, with silver ETFs sliding over 4% in the slide, while Indian silver ingot imports jumped 220% in October on festive demand.",
       "item_ids": [
-        "667abf5de94e674c",
+        "7ee239063b6a674f",
         "356a0fadd7787c84",
         "509f0051a77de9a8",
         "8bce6e7966852863"
@@ -227,14 +228,41 @@
       "rank": 5
     },
     {
-      "id": "667abf5de94e674c",
-      "title": "Silver Holds Support as Dollar Retreats After Weak Jobs Data",
-      "summary": "Silver held its ground near $46 an ounce as the dollar retreated from its highs after the weaker-than-expected US jobs report, with buyers defending the week's breakout levels. FXEmpire notes the metal recovered from a bearish opening gap as the greenback slipped below key chart resistance.",
-      "url": "https://www.fxempire.com/forecasts/article/silver-holds-support-as-dollar-retreats-after-weak-jobs-data-1649893",
+      "id": "d8114e941b0db1bd",
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds From Session Lows After NFP Report",
+      "summary": "Gold rebounded from session lows after the US economy lost 6,000 jobs in November against 90,000 expected, with silver climbing back toward $46 and platinum toward $1,350. FXEmpire puts gold's nearest resistance at $3,780–$3,800, silver's at $47.00–$47.50, and notes a break above $3,800 would open the way to $3,910–$3,930.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-after-nfp-report-1649903",
       "source": "FXEmpire",
       "source_domain": "fxempire.com",
       "publisher_id": "fxempire",
-      "published_at": "2026-12-04T22:37:57Z",
+      "published_at": "2026-12-05T02:12:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "comex",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 6
+    },
+    {
+      "id": "7ee239063b6a674f",
+      "title": "Silver (XAG) Forecast: Weak Jobs Data, Falling Yields Drive Rally Toward $47.80 Breakout",
+      "summary": "Spot silver erased a sharp loss after the unexpected drop in US payrolls, rebounding from a two-day low as Treasury yields fell. FXEmpire says a move through $46.83 would resume the uptrend, with $47.80 the trigger for a faster climb toward $52.20; the rally began from a closing-price reversal bottom at $38.20 on November 25.",
+      "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-weak-jobs-data-falling-yields-drive-rally-toward-47-80-breakout-1649881",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-05T00:51:29Z",
       "image_url": null,
       "image_kind": "none",
       "category": "global",
@@ -249,7 +277,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "b29e65110c90f25b",
@@ -275,7 +303,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "356a0fadd7787c84",
@@ -302,7 +330,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/",
@@ -328,7 +356,7 @@
         "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html"
       ],
       "id": "b01945bdac4ca3b7",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "d0fed79a10491035",
@@ -351,8 +379,10 @@
         "gold"
       ],
       "breaking": false,
-      "related_urls": [],
-      "rank": 10
+      "related_urls": [
+        "https://upstox.com/news/personal-finance/commodities/rbi-announces-sgb-2021-22-series-8-premature-redemption-price-at-rs-12613-per-unit-check-how-much-return-investors-will-earn/article-204525/"
+      ],
+      "rank": 11
     },
     {
       "id": "67fbd1cde76ee684",
@@ -378,11 +408,11 @@
       "related_urls": [
         "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "377be1934c7961d7",
-      "rank": 12,
+      "rank": 13,
       "title": "BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration",
       "summary": "The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.",
       "url": "https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece",
@@ -425,7 +455,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "c6bab9af7675a686",
@@ -449,7 +479,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 14
+      "rank": 15
     },
     {
       "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
@@ -473,7 +503,7 @@
       ],
       "breaking": false,
       "id": "940ac7234b7c321f",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "278a9282eb4a247d",
@@ -497,7 +527,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "212e417c0ccf91ec",
@@ -522,7 +552,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "75755d765048efb3",
@@ -546,7 +576,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "4778546d79c7a9fa",
@@ -571,7 +601,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "509f0051a77de9a8",
@@ -596,7 +626,7 @@
       "related_urls": [
         "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
       ],
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "8bce6e7966852863",
@@ -619,7 +649,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "6755966a3aec9c82",
@@ -641,7 +671,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "b2a834dde2fc3321",
@@ -666,7 +696,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "6a5ce52ad4d2ca8f",
@@ -691,7 +721,7 @@
       "related_urls": [
         "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "2e0dc2be489c66f9",
@@ -716,7 +746,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "b79c22981d475d4b",
@@ -741,7 +771,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 26
+      "rank": 27
     }
   ]
 }
