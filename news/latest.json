@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-05T12:00Z",
-  "generated_at": "2026-12-05T12:05:24Z",
+  "edition_id": "2026-12-05T13:00Z",
+  "generated_at": "2026-12-05T13:04:55Z",
   "window": {
     "from": "2026-12-05T11:00:00Z",
-    "to": "2026-12-05T12:00:00Z"
+    "to": "2026-12-05T13:00:00Z"
   },
   "insights": {
     "headline": "Gold steadies near $3,800 as weak US jobs data cools Fed hike bets",
@@ -18,32 +18,32 @@
     ],
     "brief": {
       "schema": "orob-brief.v1",
-      "brief_id": "2026-12-05-1342",
+      "brief_id": "2026-12-05-1834",
       "date": "2026-12-05",
-      "generated_at": "2026-12-05T08:12:06Z",
-      "slot": "midday",
-      "expires_at": "2026-12-05T13:00:00Z",
-      "headline": "Gold holds above ₹1.30 lakh as US jobs data lifts bullion",
-      "summary": "Spot gold held near $3,793 after US payrolls fell 6,000; bullion gold was ₹1,30,250 per 10 g, silver ₹1,61,850 per kg.",
+      "generated_at": "2026-12-05T13:04:55Z",
+      "slot": "evening",
+      "expires_at": "2026-12-05T18:29:00Z",
+      "headline": "Gold steadies near $3,800 after jobs-led rebound",
+      "summary": "Spot gold held near $3,793 as US payrolls fell 6,000; MCX gold above ₹1.30 lakh per 10 g, silver ₹1,61,850 per kg.",
       "bullets": [
         {
-          "text": "Softer-than-expected US payrolls cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.",
+          "text": "Weaker-than-expected US jobs data cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.",
           "item_ids": [
             "75c2a0af4f7a534f",
-            "b91e7c544cb3c281",
-            "e074f87c8fc71d0e"
+            "d8114e941b0db1bd"
           ]
         },
         {
-          "text": "The RBI's 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a recovery.",
+          "text": "The RBI's 50 bps hike to 6% knocked MCX gold down about 2.7% and silver about 5.8% on Friday, before US jobs data sparked a recovery.",
           "item_ids": [
-            "2ccbd494900cca3c",
-            "e074f87c8fc71d0e"
+            "e074f87c8fc71d0e",
+            "2ccbd494900cca3c"
           ]
         },
         {
-          "text": "Watch: the Fed's rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.",
+          "text": "Watch: the Fed’s rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.",
           "item_ids": [
+            "7918b172e78da898",
             "d0fed79a10491035"
           ]
         }
@@ -504,7 +504,8 @@
       ],
       "breaking": false,
       "related_urls": [
-        "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
+        "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/",
+        "https://knnindia.co.in/news/newsdetails/sectors/financefintech/gold-price-fall-poses-no-systemic-risk-says-rbi-guv-rules-out-regulatory-relief-for-gold-loan-nbfcs"
       ],
       "rank": 16
     },
@@ -651,7 +652,9 @@
         "gold"
       ],
       "breaking": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://energynews.oedigital.com/mineral-resources/2026/12/04/asia-goldprice-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall"
+      ],
       "rank": 22
     },
     {

@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-05T12:00Z
+# Gold & Silver for Indian buyers · 2026-12-05T13:00Z
 
 ## Today's brief
 
-**Gold holds above ₹1.30 lakh as US jobs data lifts bullion**
+**Gold steadies near $3,800 after jobs-led rebound**
 
-Spot gold held near $3,793 after US payrolls fell 6,000; bullion gold was ₹1,30,250 per 10 g, silver ₹1,61,850 per kg.
+Spot gold held near $3,793 as US payrolls fell 6,000; MCX gold above ₹1.30 lakh per 10 g, silver ₹1,61,850 per kg.
 
-- Softer-than-expected US payrolls cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.
-- The RBI's 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a recovery.
-- Watch: the Fed's rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.
+- Weaker-than-expected US jobs data cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.
+- The RBI's 50 bps hike to 6% knocked MCX gold down about 2.7% and silver about 5.8% on Friday, before US jobs data sparked a recovery.
+- Watch: the Fed’s rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.
 
 > Gold steadies near $3,800 as weak US jobs data cools Fed hike bets
 
