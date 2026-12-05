@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-05T00:00Z",
-  "generated_at": "2026-12-05T00:03:33Z",
+  "edition_id": "2026-12-05T02:00Z",
+  "generated_at": "2026-12-05T02:15:34Z",
   "window": {
-    "from": "2026-12-04T22:00:00Z",
-    "to": "2026-12-05T00:00:00Z"
+    "from": "2026-12-05T00:00:00Z",
+    "to": "2026-12-05T02:00:00Z"
   },
   "insights": {
     "headline": "Gold, silver end the week higher as weak US jobs data lifts bullion",
@@ -16,7 +16,37 @@
       "MCX gold recovered about Rs 3,300 from its day's low after the jobs data; silver pared its losses.",
       "The RBI's surprise 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% earlier in the day."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-05-0745",
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T02:15:34Z",
+      "slot": "morning",
+      "expires_at": "2026-12-05T08:00:00Z",
+      "headline": "Gold steadies near $3,800 after weak US jobs data",
+      "summary": "Spot gold held near $3,793 after US payrolls fell 6,000 in November; MCX gold recovered about Rs 3,300 from its low.",
+      "bullets": [
+        {
+          "text": "Weak US jobs data cooled the dollar and eased fears of more Fed hikes, lifting bullion after the RBI's surprise hike had knocked it down.",
+          "item_ids": [
+            "75c2a0af4f7a534f",
+            "b01945bdac4ca3b7"
+          ]
+        },
+        {
+          "text": "MCX gold recouped losses to Rs 1,29,400 per 10 g and silver to Rs 1,56,950 per kg, paring a slide driven by the RBI's 50 bps hike to 6%.",
+          "item_ids": [
+            "2d4e0d1ada883578"
+          ]
+        },
+        {
+          "text": "Watch: the Fed's rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.",
+          "item_ids": [
+            "d0fed79a10491035"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -301,6 +331,30 @@
       "rank": 9
     },
     {
+      "id": "d0fed79a10491035",
+      "title": "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%",
+      "summary": "RBI has fixed Rs 12,613 per gram as the premature redemption price for Sovereign Gold Bonds 2021-22 Series VIII, due on 7 December 2026 — about 163% above the Rs 4,791 issue price from five years ago, plus 2.5% annual interest.",
+      "url": "https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-05T01:52:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d0fed79a10491035.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "rbi"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 10
+    },
+    {
       "id": "67fbd1cde76ee684",
       "title": "No systemic risk from gold loans: RBI Governor",
       "summary": "RBI Governor Sanjay Malhotra said the sharp fall in gold prices poses no systemic risk to the financial system, with banks holding 75-80% of gold loans and comfortable loan-to-value cushions, based on data to end-November. Deputy Governor Swaminathan said some aggressively growing NBFCs face pressure and auctions of pledged gold should be a last resort.",
@@ -324,11 +378,11 @@
       "related_urls": [
         "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "377be1934c7961d7",
-      "rank": 11,
+      "rank": 12,
       "title": "BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration",
       "summary": "The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.",
       "url": "https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece",
@@ -371,7 +425,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "c6bab9af7675a686",
@@ -395,7 +449,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
@@ -419,7 +473,7 @@
       ],
       "breaking": false,
       "id": "940ac7234b7c321f",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "278a9282eb4a247d",
@@ -443,7 +497,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "212e417c0ccf91ec",
@@ -468,7 +522,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "75755d765048efb3",
@@ -492,7 +546,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "4778546d79c7a9fa",
@@ -517,7 +571,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "509f0051a77de9a8",
@@ -542,7 +596,7 @@
       "related_urls": [
         "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
       ],
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "8bce6e7966852863",
@@ -565,7 +619,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "6755966a3aec9c82",
@@ -587,7 +641,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "b2a834dde2fc3321",
@@ -612,7 +666,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "6a5ce52ad4d2ca8f",
@@ -637,7 +691,7 @@
       "related_urls": [
         "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "2e0dc2be489c66f9",
@@ -662,7 +716,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "b79c22981d475d4b",
@@ -687,7 +741,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 25
+      "rank": 26
     }
   ]
 }
