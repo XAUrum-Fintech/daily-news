@@ -1,716 +1,693 @@
 {
- "schema": "orob-news.v1",
- "edition_id": "2026-12-04T22:00Z",
- "generated_at": "2026-12-04T22:05:30Z",
- "window": {
-  "from": "2026-12-04T20:00:00Z",
-  "to": "2026-12-04T22:00:00Z"
- },
- "insights": {
-  "headline": "Gold, silver end the week higher as weak US jobs data lifts bullion",
-  "summary": "Spot gold last traded at $3,782 an ounce, up 3.5% on the week, and silver at $46.31, up more than 6%, after US payrolls unexpectedly fell 6,000 in November, easing bets on further Fed hikes in 2027. MCX gold recovered Rs 3,331 from its low to Rs 1,29,400 per 10 g and silver recouped losses to Rs 1,56,950 per kg. The rebound only partly offset the day's slide: the RBI's surprise 50 bps hike to 6% had earlier sent MCX gold down 2.7% and silver 5.8%. The Fed's December 9 decision and US inflation data on December 10 are the next focus.",
-  "points": [
-   "Spot gold last traded at $3,782 an ounce, up 3.5% this week and nearly 10.5% from last week's low near $3,426.",
-   "Spot silver last traded at $46.31 an ounce, up more than 6% this week and over 21% from last week's low near $38.",
-   "US payrolls fell 6,000 in November vs about 90,000 expected; unemployment eased to 4.0%.",
-   "MCX gold recovered Rs 3,331 from its low to Rs 1,29,400 per 10 g; silver recouped losses to Rs 1,56,950 per kg.",
-   "The RBI's surprise 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% earlier in the day."
+  "schema": "orob-news.v1",
+  "edition_id": "2026-12-05T00:00Z",
+  "generated_at": "2026-12-05T00:03:33Z",
+  "window": {
+    "from": "2026-12-04T22:00:00Z",
+    "to": "2026-12-05T00:00:00Z"
+  },
+  "insights": {
+    "headline": "Gold, silver end the week higher as weak US jobs data lifts bullion",
+    "summary": "Spot gold climbed toward $3,800 an ounce, up 1.6% on the day and 6.4% on the week to about $3,793, after US payrolls unexpectedly fell 6,000 in November against about 90,000 expected, easing the dollar and bets on further Fed hikes in 2027. Silver recovered above $46 an ounce. On MCX, gold recovered about Rs 3,300 from its day's low after the jobs data, paring a slide driven by the RBI's surprise 50 bps hike to 6%, which had sent gold down 2.7% and silver 5.8% earlier in the day. The Fed's December 9 decision and US inflation data on December 10 are the next focus.",
+    "points": [
+      "Spot gold last traded near $3,793 an ounce, up 1.6% on the day and 6.4% on the week, after flirting with $3,800.",
+      "Spot silver recovered above $46 an ounce, up about 1% on the day, as the dollar retreated after the jobs data.",
+      "US payrolls fell 6,000 in November vs about 90,000 expected; unemployment eased to 4.0%.",
+      "MCX gold recovered about Rs 3,300 from its day's low after the jobs data; silver pared its losses.",
+      "The RBI's surprise 50 bps hike to 6% sent MCX gold down 2.7% and silver 5.8% earlier in the day."
+    ],
+    "brief": null
+  },
+  "trending": [
+    {
+      "title": "Weak US jobs data revives bullion",
+      "summary": "A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46.",
+      "item_ids": [
+        "75c2a0af4f7a534f",
+        "a2bc48c1b3e89912",
+        "667abf5de94e674c",
+        "2d4e0d1ada883578"
+      ]
+    },
+    {
+      "title": "RBI's surprise 50 bps hike hits MCX",
+      "summary": "The RBI's outsized half-point hike to 6% drove MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a partial recovery.",
+      "item_ids": [
+        "2ccbd494900cca3c",
+        "b01945bdac4ca3b7",
+        "3039770ea40f5b68"
+      ]
+    },
+    {
+      "title": "Silver's volatile week",
+      "summary": "Silver swung from below $45.50 to above $46 in two days, with silver ETFs sliding over 4% in the slide, while Indian silver ingot imports jumped 220% in October on festive demand.",
+      "item_ids": [
+        "667abf5de94e674c",
+        "356a0fadd7787c84",
+        "509f0051a77de9a8",
+        "8bce6e7966852863"
+      ]
+    },
+    {
+      "title": "Central banks keep buying",
+      "summary": "Central banks added a net 42 tonnes of gold in October, taking 2026 buying to 337 tonnes, even as the price slide cut the value of India's gold reserves.",
+      "item_ids": [
+        "75755d765048efb3",
+        "c6bab9af7675a686",
+        "6a5ce52ad4d2ca8f"
+      ]
+    },
+    {
+      "title": "Crypto rout feeds safe-haven flows",
+      "summary": "Bitcoin's slide toward $50,000 pushed investors toward bullion, with gold gaining as the crypto slide shook faith in digital assets.",
+      "item_ids": [
+        "b79c22981d475d4b",
+        "2e0dc2be489c66f9"
+      ]
+    }
   ],
-  "brief": null
- },
- "trending": [
-  {
-   "title": "MCX gold recovers from lows after weak US jobs data",
-   "summary": "Gold rebounded to a two-week high after weak US jobs data; MCX gold recovered Rs 3,331 from its low to Rs 1,29,400 per 10 g, silver recouping losses to Rs 1,56,950 per kg.",
-   "item_ids": [
-    "b91e7c544cb3c281",
-    "2d4e0d1ada883578",
-    "aa8851149c6627fa",
-    "2ccbd494900cca3c"
-   ]
-  },
-  {
-   "title": "Silver's sharper swing on the day",
-   "summary": "Silver fell harder than gold on the RBI hike, down 5.8% on MCX and over 4% in ETFs, then recouped part of the loss after the jobs data; Mirae sees $48 resistance with support at $44.",
-   "item_ids": [
-    "3039770ea40f5b68",
-    "356a0fadd7787c84",
-    "9a4ec8f1524dd72f"
-   ]
-  },
-  {
-   "title": "Gold-loan strain grows as prices slide",
-   "summary": "Falling prices are pushing some gold loans over LTV limits and lifting jewellery auctions; the RBI says there is no systemic risk but warns some NBFCs face pressure.",
-   "item_ids": [
-    "940ac7234b7c321f",
-    "67fbd1cde76ee684"
-   ]
-  },
-  {
-   "title": "RBI's surprise 50 bps hike resets the rate path",
-   "summary": "The RBI raised the repo rate to 6% in a surprise 50 bps hike, and India's forex reserves slipped below $700 billion as the rupee weakened to 92.99 per dollar.",
-   "item_ids": [
-    "b01945bdac4ca3b7",
-    "c6bab9af7675a686"
-   ]
-  },
-  {
-   "title": "BIS tightens hallmarking checks over adulteration fears",
-   "summary": "BIS will add rhenium and tungsten to the banned alloy list for gold jewellery after rhenium-tainted pieces passed hallmarking tests; assaying centres must recalibrate XRF machines to detect them.",
-   "item_ids": [
-    "377be1934c7961d7"
-   ]
-  }
- ],
- "items": [
-  {
-   "id": "b91e7c544cb3c281",
-   "title": "Gold's recovery faces a critical test as the Fed and inflation take center stage",
-   "summary": "Gold held near $3,782 an ounce and silver at $46.31 after a weak US jobs report and a crypto sell-off sparked by an NSA warning on quantum-computing risks. Both metals are up on the week from last week's lows near $3,426 and $38. Analysts say the Fed's December 9 decision and US inflation data on December 10 will test whether the rebound holds.",
-   "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
-   "source": "Kitco",
-   "source_domain": "kitco.com",
-   "publisher_id": "kitco",
-   "published_at": "2026-12-04T21:18:59Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b91e7c544cb3c281.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html"
-   ],
-   "rank": 1
-  },
-  {
-   "id": "2d4e0d1ada883578",
-   "title": "MCX gold recovers ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
-   "summary": "MCX gold recovered Rs 3,331 per 10 g from the day's low to touch Rs 1,29,400, cutting losses to 0.31%, after a weaker-than-expected US jobs report weighed on the dollar and cooled expectations of further Fed hikes. Silver recouped losses to Rs 1,56,950 per kg, down 1.29% on the day; both metals are on track for weekly gains.",
-   "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-04T15:28:55Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/2d4e0d1ada883578.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 2
-  },
-  {
-   "id": "aa8851149c6627fa",
-   "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November",
-   "summary": "Spot gold bounced from near session lows after the US economy unexpectedly shed 6,000 jobs in November, against expectations of a 90,000 gain, with unemployment edging down to 4.0%. Gold last traded at $3,693.20 an ounce, down 1% on the day, after February futures fell as much as 3.1% to $3,653.60 before the data.",
-   "url": "https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november",
-   "source": "Kitco",
-   "source_domain": "kitco.com",
-   "publisher_id": "kitco",
-   "published_at": "2026-12-04T13:35:58Z",
-   "image_url": "https://images.kitco.com/img/extract_1_0_647_365,width_1200,enlarge,format_jpeg/icms/86d02337-c9bd-4d59-9758-e4ef251b76da.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
-   ],
-   "rank": 3
-  },
-  {
-   "id": "2ccbd494900cca3c",
-   "title": "Gold and silver crash on MCX after RBI's 50 bps rate hike; COMEX gold and silver under pressure ahead of US jobs data",
-   "summary": "MCX gold tumbled 2.7%, or Rs 3,613, to an intraday low of Rs 1,26,200 per 10 g and silver crashed 5.8%, or Rs 9,566, to Rs 1,53,558 per kg after the RBI's surprise 50 bps hike to 6%. A strong dollar and US Treasury yields above 5% added pressure; traders await the US jobs report ahead of next week's Fed decision.",
-   "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/",
-   "source": "Upstox",
-   "source_domain": "upstox.com",
-   "publisher_id": "upstox",
-   "published_at": "2026-12-04T07:59:01Z",
-   "image_url": "https://assets.upstox.com/content/assets/images/news/goldsilverprice03dec3.webp",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "rbi",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 4
-  },
-  {
-   "id": "3039770ea40f5b68",
-   "title": "Gold drops by Rs 3,500 per 10 gm, silver below Rs 1.55 lakh per kg on MCX",
-   "summary": "MCX gold fell to Rs 1,26,101 per 10 g, down Rs 3,712 or 2.86%, and silver to Rs 1,53,437 per kg, down 5.94%. Spot gold was $3,638.57 an ounce at 1:30 pm IST, down 2.88%, as a resilient dollar weighed on bullion ahead of the US nonfarm payrolls report.",
-   "url": "https://www.indiatvnews.com/business/markets/gold-drops-by-rs-3-500-per-10-gm-silver-below-rs-1-55-lakh-per-kg-on-mcx-check-city-wise-price-2026-12-04-1061053",
-   "source": "India TV",
-   "source_domain": "indiatvnews.com",
-   "publisher_id": "india-tv",
-   "published_at": "2026-12-04T08:17:57Z",
-   "image_url": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/goldsilvercrashindiatv-1796372106.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 5
-  },
-  {
-   "id": "b29e65110c90f25b",
-   "title": "Gold eases as dollar firms ahead of US payrolls data",
-   "summary": "Spot gold fell 1.1% to $3,689.02 an ounce by 0348 GMT after climbing over 3% on Thursday, as a firmer dollar weighed on bullion ahead of the US nonfarm payrolls report due at 1330 GMT. US gold futures fell 1.6% to $3,712.20, silver dropped 3% to $44.53, and markets priced a 92.5% chance of a 25-basis-point Fed hike next week. The dollar climbed to a 21-month high.",
-   "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-   "source": "Reuters",
-   "source_domain": "reuters.com",
-   "publisher_id": "reuters",
-   "published_at": "2026-12-04T06:51:30Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 6
-  },
-  {
-   "id": "356a0fadd7787c84",
-   "title": "Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data",
-   "summary": "Silver ETFs fell more than 4% and gold ETFs nearly 1% as bullion slid ahead of the US jobs report, with SBI Silver ETF down 4.2% to Rs 147.2 and GoldBeES down 0.8% to Rs 102.8. Spot gold fell 2.7% to $3,631.6 an ounce and silver 5.9% to $43.2, while MCX gold February futures fell 2.6% to Rs 1,26,483 per 10 g; markets price a 91% chance of a 25 bps Fed hike next week.",
-   "url": "https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/",
-   "source": "TradingView",
-   "source_domain": "tradingview.com",
-   "publisher_id": "tradingview",
-   "published_at": "2026-12-04T08:55:58Z",
-   "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "fed",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 7
-  },
-  {
-   "id": "67fbd1cde76ee684",
-   "title": "No systemic risk from gold loans: RBI Governor",
-   "summary": "RBI Governor Sanjay Malhotra said the sharp fall in gold prices poses no systemic risk to the financial system, with banks holding 75-80% of gold loans and comfortable loan-to-value cushions, based on data to end-November. Deputy Governor Swaminathan said some aggressively growing NBFCs face pressure and auctions of pledged gold should be a last resort.",
-   "url": "https://thefreedompress.in/no-systemic-risk-from-gold-loans-rbi-governor/",
-   "source": "The Freedom Press",
-   "source_domain": "thefreedompress.in",
-   "publisher_id": "the-freedom-press",
-   "published_at": "2026-12-04T10:58:00Z",
-   "image_url": "https://thefreedompress.in/wp-content/uploads/2026/12/202612044034952-scaled.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "rbi",
-    "india"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
-   ],
-   "rank": 8
-  },
-  {
-   "id": "377be1934c7961d7",
-   "rank": 9,
-   "title": "BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration",
-   "summary": "The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.",
-   "url": "https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece",
-   "source": "The Hindu BusinessLine",
-   "source_domain": "thehindubusinessline.com",
-   "publisher_id": "hindu-businessline",
-   "published_at": "2026-12-04T16:18:59Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/377be1934c7961d7.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "india",
-    "jewellery"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "9a4ec8f1524dd72f",
-   "title": "Rate outlook, dollar strength may cap silver's gains: Mirae Asset Sharekhan",
-   "summary": "Silver traded at $46.31 on the night of Dec 3, up nearly 4% for a third straight daily rise after breaking above $45, but Mirae Asset Sharekhan says the rate outlook and dollar strength may cap gains. It sees resistance at $48 with support at $44, $42 and $40; the dollar index stood at 105.05, its highest since March 2025.",
-   "url": "https://www.business-standard.com/markets/news/rate-outlook-dollar-strength-may-cap-gains-in-silver-analyst-126120400543_1.html",
-   "source": "Business Standard",
-   "source_domain": "business-standard.com",
-   "publisher_id": "business-standard",
-   "published_at": "2026-12-04T08:29:27Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 10
-  },
-  {
-   "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/",
-   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-   "summary": "The RBI raised its repo rate by a surprise 50 basis points to 6% from 5.50%, its second straight hike, as inflation rose above its 6% tolerance band. Governor Sanjay Malhotra said growth-inflation dynamics had altered, and the MPC kept its calibrated tightening stance; most economists had expected a smaller 25 bps move.",
-   "source": "Reuters",
-   "source_domain": "reuters.com",
-   "publisher_id": "reuters",
-   "published_at": "2026-12-04T04:35:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "rbi",
-    "india"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": true,
-   "related_urls": [
-    "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html"
-   ],
-   "id": "b01945bdac4ca3b7",
-   "rank": 11
-  },
-  {
-   "id": "c6bab9af7675a686",
-   "title": "India's foreign exchange reserves fall below $700 billion in week ended November 27",
-   "summary": "India's forex reserves fell to $699.40 billion as of November 27, from $700.90 billion a week earlier, their lowest in four months, RBI Governor Sanjay Malhotra said. The reserves peaked near $786 billion in early September; the rupee had weakened 0.4% to 92.99 per dollar that week.",
-   "url": "https://www.thehindubusinessline.com/markets/forex/indias-foreign-exchange-reserves-fall-below-700-billion-in-week-ended-november-27/article71775917.ece",
-   "source": "The Hindu BusinessLine",
-   "source_domain": "thehindubusinessline.com",
-   "publisher_id": "hindu-businessline",
-   "published_at": "2026-12-04T12:28:11Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "rupee",
-    "rbi"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 12
-  },
-  {
-   "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
-   "title": "As gold prices cool, lenders step up auctions of jewellery",
-   "summary": "Lenders have begun issuing auction notices for pledged gold jewellery after falling prices pushed nearly 40% of gold-loan accounts beyond permitted loan-to-value limits, the Times of India reports. DCB Bank has a sale set for December 10, with Fedbank and Bajaj Finance notices for December 24 and January; HDFC Bank, IndusInd, ESAF, RBL and Ujjivan have also published notices.",
-   "source": "Times of India",
-   "source_domain": "timesofindia.indiatimes.com",
-   "publisher_id": "times-of-india",
-   "published_at": "2026-12-03T20:47:00Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/940ac7234b7c321f.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "india",
-    "mcx",
-    "rbi"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "940ac7234b7c321f",
-   "rank": 13
-  },
-  {
-   "id": "278a9282eb4a247d",
-   "title": "Asia gold price drop draws some Indian buyers back, others wait for deeper fall",
-   "summary": "Gold demand in India was modest this week as a pullback in prices drew some retail buyers back to the market, while others hoped for a deeper correction, Reuters reports. Domestic gold traded around Rs 1,28,000 per 10 g on Friday, after falling through the week.",
-   "url": "https://www.bangkokpost.com/business/general/3366379/asia-gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall",
-   "source": "Bangkok Post",
-   "source_domain": "bangkokpost.com",
-   "publisher_id": "bangkok-post",
-   "published_at": "2026-12-04T06:21:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india",
-    "mcx"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 14
-  },
-  {
-   "id": "212e417c0ccf91ec",
-   "title": "Gold, silver prices retreat from higher levels amid profit-booking",
-   "summary": "Gold and silver retreated from higher levels on Friday as traders booked profits after Thursday's sharp rally, Business Standard reports. The pullback tracked the global move, with bullion under pressure from a firm dollar and expectations of a US rate hike ahead of the nonfarm payrolls report.",
-   "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html",
-   "source": "Business Standard",
-   "source_domain": "business-standard.com",
-   "publisher_id": "business-standard",
-   "published_at": "2026-12-04T05:23:07Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 15
-  },
-  {
-   "id": "039b5cd10c0aba0b",
-   "title": "Gold Forecast: Can Nonfarm Payrolls confirm bullish reversal?",
-   "summary": "Gold is seeing a profit-taking pullback, challenging the $3,700 level after hitting two-week highs near $3,780 on Thursday, FXStreet reports. The November payrolls report is expected to show 90,000 new jobs, with unemployment steady at 4.1%; a much weaker print could confirm a bullish reversal, while a strong one could push gold back toward $3,500.",
-   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-can-nonfarm-payrolls-confirm-bullish-reversal-202612040326",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-04T03:26:29Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/gold-march-05.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 16
-  },
-  {
-   "id": "75755d765048efb3",
-   "title": "Central banks add 42 tonnes of gold in October",
-   "summary": "Central banks bought a net 42 tonnes of gold in October, roughly double the 2022-24 monthly average, taking 2026 purchases to 337 tonnes, the World Gold Council said. Emerging-market reserve managers drove three-quarters of the buying, and the Council expects full-year official demand of 380-420 tonnes.",
-   "url": "https://www.goldpms.com/article.php?slug=central-banks-add-42-tonnes-october",
-   "source": "Aurum Pulse",
-   "source_domain": "goldpms.com",
-   "publisher_id": "aurum-pulse",
-   "published_at": "2026-12-04T10:29:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "central-banks",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 17
-  },
-  {
-   "id": "4778546d79c7a9fa",
-   "title": "Why have gold and silver reversed sharply?",
-   "summary": "Gold rose 2.75% to above $3,750 and silver about 4% to above $46, their highest in over two weeks, the Financial Express reports. In India, gold was Rs 1,25,250 per 10 g and silver up 4.8%. The reversal followed soft US jobs data and a crypto sell-off, with Friday’s nonfarm payrolls and the December 9 Fed meeting ahead.",
-   "url": "https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/",
-   "source": "Financial Express",
-   "source_domain": "financialexpress.com",
-   "publisher_id": "financial-express",
-   "published_at": "2026-12-03T13:33:00Z",
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4778546d79c7a9fa.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "breaking": false,
-   "rank": 18
-  },
-  {
-   "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-retreats-further-from-two-week-top-falls-below-4550-202612040233",
-   "title": "Silver Forecast: XAG/USD declines below $45.50 as traders await US NFP",
-   "summary": "Silver drifted below $45.50 in Asian trading, snapping a three-day climb to a two-week high, as traders awaited the US jobs report. The metal held a constructive near-term bias, with support at the 100-period moving average near $44.72 and resistance at $45.95.",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-04T02:33:00Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/discover-54.png",
-   "image_kind": "photo",
-   "tags": [
-    "silver",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "id": "de4f52f8c6122200",
-   "rank": 19
-  },
-  {
-   "id": "509f0051a77de9a8",
-   "title": "Silver Price Forecast: Bulls Eye $49.00 After Trendline Breakout",
-   "summary": "Silver rallied for a third straight day, up more than 3% on Thursday to a 10-day high of $46.83, as a flight to quality followed Bitcoin's slide, TalkMarkets reports. The technical outlook turns more positive above $46.63, with $48.62 the next hurdle before $49.00; support sits at $46.09.",
-   "url": "https://talkmarkets.com/article/silver-price-forecast-bulls-eye-4900-after-trendline-breakout",
-   "source": "TalkMarkets",
-   "source_domain": "talkmarkets.com",
-   "publisher_id": "talkmarkets",
-   "published_at": "2026-12-03T22:04:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
-   ],
-   "rank": 20
-  },
-  {
-   "id": "8bce6e7966852863",
-   "title": "Indian Silver Ingot Imports Increase 220% in October, Driven by Festive Demand and Increased Import Quota",
-   "summary": "India's silver ingot imports rose to around 1,000 tonnes in October, up 220% from September, after the government raised the silver import licence quota to 6,500 tonnes and festive buying revived demand, Shanghai Metals Market reported citing customs data. SMM said seasonal demand has faded since December, with spot buying momentum already weakening.",
-   "url": "https://news.metal.com/newscontent/7LRXK3AXCTGGUWAILVGYS5PIW323TGNUY23PMMI-indian-silver-ingot-imports-increase-220-in-october-driven-by-festive-demand-and-increased-import-quota",
-   "source": "Shanghai Metals Market",
-   "source_domain": "news.metal.com",
-   "publisher_id": "shanghai-metals-market",
-   "published_at": "2026-12-03T10:57:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "mcx",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 21
-  },
-  {
-   "id": "6755966a3aec9c82",
-   "title": "Top 5 Silver News Stories of 2026",
-   "summary": "Silver's wild 2026 in five stories: a surge past $100 an ounce, China's new export policies, a bearish turn from a noted bull, a U-turn on the Fed chair nomination, and record second-quarter output from silver miners.",
-   "url": "https://investingnews.com/top-silver-news-stories/",
-   "source": "Investing News Network",
-   "source_domain": "investingnews.com",
-   "publisher_id": "investing-news-network",
-   "published_at": "2026-12-04T21:18:05Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6755966a3aec9c82.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "silver",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 22
-  },
-  {
-   "id": "b2a834dde2fc3321",
-   "title": "Price volatility boosts Perth Mint gold, silver sales in November",
-   "summary": "Perth Mint's November gold product sales climbed to their highest in more than a year, the refiner said, as price volatility encouraged buying. Gold coin and minted-bar sales totalled 76,943 ounces, up 134% from October and 15% from a year earlier, while silver sales jumped to 1.06 million ounces from 388,536. Spot gold posted a third straight monthly decline in November and silver fell 12.5%.",
-   "url": "https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04",
-   "source": "Mining Weekly",
-   "source_domain": "miningweekly.com",
-   "publisher_id": "mining-weekly",
-   "published_at": "2026-12-04T06:22:00Z",
-   "image_url": "https://cisp.cachefly.net/assets/articles/images/resized/0001316343_resized_untitled03december2026at1608282.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 23
-  },
-  {
-   "id": "6a5ce52ad4d2ca8f",
-   "title": "India imports 800 tonnes of gold, produces 1: Vedanta’s Anil Agarwal pitches private management of mines",
-   "summary": "India consumes around 800 tonnes of gold a year but produces only about one tonne, Vedanta chairman Anil Agarwal said, pitching private management of Bharat Gold Mines and Hutti Gold Mines. He said both mines were shut or producing very little and could turn productive with investment and technology; gold’s 20% fall in three months would likely lift demand and imports.",
-   "url": "https://www.cnbctv18.com/market/commodities/india-imports-800-tonnes-of-gold-produces-1-vedantas-anil-agarwal-pitches-private-management-of-mines-20048115.htm",
-   "source": "CNBC-TV18",
-   "source_domain": "cnbctv18.com",
-   "publisher_id": "cnbc-tv18",
-   "published_at": "2026-12-04T06:10:28Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6a5ce52ad4d2ca8f.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "india"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
-   ],
-   "rank": 24
-  },
-  {
-   "id": "2e0dc2be489c66f9",
-   "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down",
-   "summary": "Investing.com's outlook says the old relationships between crypto and bullion have broken down: as bitcoin melted down, gold and silver rallied instead of moving with risk assets. The piece looks at what the crypto sell-off means for precious metals ahead of the US jobs report.",
-   "url": "https://www.investing.com/analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down-200692887",
-   "source": "Investing.com",
-   "source_domain": "investing.com",
-   "publisher_id": "investing",
-   "published_at": "2026-12-04T07:32:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 25
-  },
-  {
-   "id": "b79c22981d475d4b",
-   "title": "Gold price gains as crypto rout shakes faith in digital assets",
-   "summary": "Spot gold rose 2.3% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29 as a crypto sell-off drove investors toward hard assets. Bitcoin fell more than 13% to a two-year low after big technology firms warned that advances in AI and quantum computing threaten current encryption. Weaker US jobs data also eased fears of a more aggressive Fed hike next week.",
-   "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/",
-   "source": "MINING.COM",
-   "source_domain": "mining.com",
-   "publisher_id": "mining-com",
-   "published_at": "2026-12-03T17:23:19Z",
-   "image_url": "https://www.mining.com/wp-content/uploads/2026/04/AdobeStock_1424468282-scaled-1-e1777565201352.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 26
-  }
- ]
+  "items": [
+    {
+      "id": "75c2a0af4f7a534f",
+      "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals",
+      "summary": "Spot gold climbed toward $3,800 an ounce, up $60.70 or 1.63% to about $3,793, after the US economy unexpectedly shed 6,000 jobs in November against expectations of a 90,000 gain, easing the dollar and Treasury yields. Silver recovered above $46 an ounce as the weak payrolls print cooled bets on further Fed tightening beyond December, ahead of next week's policy meeting.",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-04T22:24:19Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "comex",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 1
+    },
+    {
+      "id": "2d4e0d1ada883578",
+      "title": "MCX gold recovers ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
+      "summary": "MCX gold recovered Rs 3,331 per 10 g from the day's low to touch Rs 1,29,400, cutting losses to 0.31%, after a weaker-than-expected US jobs report weighed on the dollar and cooled expectations of further Fed hikes. Silver recouped losses to Rs 1,56,950 per kg, down 1.29% on the day; both metals are on track for weekly gains.",
+      "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-04T15:28:55Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/2d4e0d1ada883578.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 2
+    },
+    {
+      "id": "a2bc48c1b3e89912",
+      "title": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief",
+      "summary": "Gold's sharp rebound from last week's lows near $3,426 to a weekly high above $3,790 has flipped sentiment in Kitco's weekly survey: Wall Street's bearish bias has all but evaporated, and 52% of Main Street voters now expect higher prices next week. Spot gold ended the week up 6.41% at $3,794.89 an ounce.",
+      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-04T22:51:53Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a2bc48c1b3e89912.jpg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 3
+    },
+    {
+      "id": "2ccbd494900cca3c",
+      "title": "Gold and silver crash on MCX after RBI's 50 bps rate hike; COMEX gold and silver under pressure ahead of US jobs data",
+      "summary": "MCX gold tumbled 2.7%, or Rs 3,613, to an intraday low of Rs 1,26,200 per 10 g and silver crashed 5.8%, or Rs 9,566, to Rs 1,53,558 per kg after the RBI's surprise 50 bps hike to 6%. A strong dollar and US Treasury yields above 5% added pressure; traders await the US jobs report ahead of next week's Fed decision.",
+      "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/",
+      "source": "Upstox",
+      "source_domain": "upstox.com",
+      "publisher_id": "upstox",
+      "published_at": "2026-12-04T07:59:01Z",
+      "image_url": "https://assets.upstox.com/content/assets/images/news/goldsilverprice03dec3.webp",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "rbi",
+        "fed"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 4
+    },
+    {
+      "id": "3039770ea40f5b68",
+      "title": "Gold drops by Rs 3,500 per 10 gm, silver below Rs 1.55 lakh per kg on MCX",
+      "summary": "MCX gold fell to Rs 1,26,101 per 10 g, down Rs 3,712 or 2.86%, and silver to Rs 1,53,437 per kg, down 5.94%. Spot gold was $3,638.57 an ounce at 1:30 pm IST, down 2.88%, as a resilient dollar weighed on bullion ahead of the US nonfarm payrolls report.",
+      "url": "https://www.indiatvnews.com/business/markets/gold-drops-by-rs-3-500-per-10-gm-silver-below-rs-1-55-lakh-per-kg-on-mcx-check-city-wise-price-2026-12-04-1061053",
+      "source": "India TV",
+      "source_domain": "indiatvnews.com",
+      "publisher_id": "india-tv",
+      "published_at": "2026-12-04T08:17:57Z",
+      "image_url": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/goldsilvercrashindiatv-1796372106.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 5
+    },
+    {
+      "id": "667abf5de94e674c",
+      "title": "Silver Holds Support as Dollar Retreats After Weak Jobs Data",
+      "summary": "Silver held its ground near $46 an ounce as the dollar retreated from its highs after the weaker-than-expected US jobs report, with buyers defending the week's breakout levels. FXEmpire notes the metal recovered from a bearish opening gap as the greenback slipped below key chart resistance.",
+      "url": "https://www.fxempire.com/forecasts/article/silver-holds-support-as-dollar-retreats-after-weak-jobs-data-1649893",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-04T22:37:57Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "tags": [
+        "silver",
+        "comex",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 6
+    },
+    {
+      "id": "b29e65110c90f25b",
+      "title": "Gold eases as dollar firms ahead of US payrolls data",
+      "summary": "Spot gold fell 1.1% to $3,689.02 an ounce by 0348 GMT after climbing over 3% on Thursday, as a firmer dollar weighed on bullion ahead of the US nonfarm payrolls report due at 1330 GMT. US gold futures fell 1.6% to $3,712.20, silver dropped 3% to $44.53, and markets priced a 92.5% chance of a 25-basis-point Fed hike next week. The dollar climbed to a 21-month high.",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-04T06:51:30Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 7
+    },
+    {
+      "id": "356a0fadd7787c84",
+      "title": "Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data",
+      "summary": "Silver ETFs fell more than 4% and gold ETFs nearly 1% as bullion slid ahead of the US jobs report, with SBI Silver ETF down 4.2% to Rs 147.2 and GoldBeES down 0.8% to Rs 102.8. Spot gold fell 2.7% to $3,631.6 an ounce and silver 5.9% to $43.2, while MCX gold February futures fell 2.6% to Rs 1,26,483 per 10 g; markets price a 91% chance of a 25 bps Fed hike next week.",
+      "url": "https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/",
+      "source": "TradingView",
+      "source_domain": "tradingview.com",
+      "publisher_id": "tradingview",
+      "published_at": "2026-12-04T08:55:58Z",
+      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 8
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/",
+      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
+      "summary": "The RBI raised its repo rate by a surprise 50 basis points to 6% from 5.50%, its second straight hike, as inflation rose above its 6% tolerance band. Governor Sanjay Malhotra said growth-inflation dynamics had altered, and the MPC kept its calibrated tightening stance; most economists had expected a smaller 25 bps move.",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-04T04:35:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "rbi",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": true,
+      "related_urls": [
+        "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html"
+      ],
+      "id": "b01945bdac4ca3b7",
+      "rank": 9
+    },
+    {
+      "id": "67fbd1cde76ee684",
+      "title": "No systemic risk from gold loans: RBI Governor",
+      "summary": "RBI Governor Sanjay Malhotra said the sharp fall in gold prices poses no systemic risk to the financial system, with banks holding 75-80% of gold loans and comfortable loan-to-value cushions, based on data to end-November. Deputy Governor Swaminathan said some aggressively growing NBFCs face pressure and auctions of pledged gold should be a last resort.",
+      "url": "https://thefreedompress.in/no-systemic-risk-from-gold-loans-rbi-governor/",
+      "source": "The Freedom Press",
+      "source_domain": "thefreedompress.in",
+      "publisher_id": "the-freedom-press",
+      "published_at": "2026-12-04T10:58:00Z",
+      "image_url": "https://thefreedompress.in/wp-content/uploads/2026/12/202612044034952-scaled.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "rbi",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
+      ],
+      "rank": 10
+    },
+    {
+      "id": "377be1934c7961d7",
+      "rank": 11,
+      "title": "BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration",
+      "summary": "The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-04T16:18:59Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/377be1934c7961d7.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9a4ec8f1524dd72f",
+      "title": "Rate outlook, dollar strength may cap silver's gains: Mirae Asset Sharekhan",
+      "summary": "Silver traded at $46.31 on the night of Dec 3, up nearly 4% for a third straight daily rise after breaking above $45, but Mirae Asset Sharekhan says the rate outlook and dollar strength may cap gains. It sees resistance at $48 with support at $44, $42 and $40; the dollar index stood at 105.05, its highest since March 2025.",
+      "url": "https://www.business-standard.com/markets/news/rate-outlook-dollar-strength-may-cap-gains-in-silver-analyst-126120400543_1.html",
+      "source": "Business Standard",
+      "source_domain": "business-standard.com",
+      "publisher_id": "business-standard",
+      "published_at": "2026-12-04T08:29:27Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 12
+    },
+    {
+      "id": "c6bab9af7675a686",
+      "title": "India's foreign exchange reserves fall below $700 billion in week ended November 27",
+      "summary": "India's forex reserves fell to $699.40 billion as of November 27, from $700.90 billion a week earlier, their lowest in four months, RBI Governor Sanjay Malhotra said. The reserves peaked near $786 billion in early September; the rupee had weakened 0.4% to 92.99 per dollar that week.",
+      "url": "https://www.thehindubusinessline.com/markets/forex/indias-foreign-exchange-reserves-fall-below-700-billion-in-week-ended-november-27/article71775917.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-04T12:28:11Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "rupee",
+        "rbi"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 13
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
+      "title": "As gold prices cool, lenders step up auctions of jewellery",
+      "summary": "Lenders have begun issuing auction notices for pledged gold jewellery after falling prices pushed nearly 40% of gold-loan accounts beyond permitted loan-to-value limits, the Times of India reports. DCB Bank has a sale set for December 10, with Fedbank and Bajaj Finance notices for December 24 and January; HDFC Bank, IndusInd, ESAF, RBL and Ujjivan have also published notices.",
+      "source": "Times of India",
+      "source_domain": "timesofindia.indiatimes.com",
+      "publisher_id": "times-of-india",
+      "published_at": "2026-12-03T20:47:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/940ac7234b7c321f.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "mcx",
+        "rbi"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "id": "940ac7234b7c321f",
+      "rank": 14
+    },
+    {
+      "id": "278a9282eb4a247d",
+      "title": "Asia gold price drop draws some Indian buyers back, others wait for deeper fall",
+      "summary": "Gold demand in India was modest this week as a pullback in prices drew some retail buyers back to the market, while others hoped for a deeper correction, Reuters reports. Domestic gold traded around Rs 1,28,000 per 10 g on Friday, after falling through the week.",
+      "url": "https://www.bangkokpost.com/business/general/3366379/asia-gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall",
+      "source": "Bangkok Post",
+      "source_domain": "bangkokpost.com",
+      "publisher_id": "bangkok-post",
+      "published_at": "2026-12-04T06:21:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "mcx"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 15
+    },
+    {
+      "id": "212e417c0ccf91ec",
+      "title": "Gold, silver prices retreat from higher levels amid profit-booking",
+      "summary": "Gold and silver retreated from higher levels on Friday as traders booked profits after Thursday's sharp rally, Business Standard reports. The pullback tracked the global move, with bullion under pressure from a firm dollar and expectations of a US rate hike ahead of the nonfarm payrolls report.",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html",
+      "source": "Business Standard",
+      "source_domain": "business-standard.com",
+      "publisher_id": "business-standard",
+      "published_at": "2026-12-04T05:23:07Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 16
+    },
+    {
+      "id": "75755d765048efb3",
+      "title": "Central banks add 42 tonnes of gold in October",
+      "summary": "Central banks bought a net 42 tonnes of gold in October, roughly double the 2022-24 monthly average, taking 2026 purchases to 337 tonnes, the World Gold Council said. Emerging-market reserve managers drove three-quarters of the buying, and the Council expects full-year official demand of 380-420 tonnes.",
+      "url": "https://www.goldpms.com/article.php?slug=central-banks-add-42-tonnes-october",
+      "source": "Aurum Pulse",
+      "source_domain": "goldpms.com",
+      "publisher_id": "aurum-pulse",
+      "published_at": "2026-12-04T10:29:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "central-banks",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 17
+    },
+    {
+      "id": "4778546d79c7a9fa",
+      "title": "Why have gold and silver reversed sharply?",
+      "summary": "Gold rose 2.75% to above $3,750 and silver about 4% to above $46, their highest in over two weeks, the Financial Express reports. In India, gold was Rs 1,25,250 per 10 g and silver up 4.8%. The reversal followed soft US jobs data and a crypto sell-off, with Friday’s nonfarm payrolls and the December 9 Fed meeting ahead.",
+      "url": "https://www.financialexpress.com/market/gold-pulse/why-have-gold-and-silver-reversed-sharply/4400819/",
+      "source": "Financial Express",
+      "source_domain": "financialexpress.com",
+      "publisher_id": "financial-express",
+      "published_at": "2026-12-03T13:33:00Z",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4778546d79c7a9fa.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "rank": 18
+    },
+    {
+      "id": "509f0051a77de9a8",
+      "title": "Silver Price Forecast: Bulls Eye $49.00 After Trendline Breakout",
+      "summary": "Silver rallied for a third straight day, up more than 3% on Thursday to a 10-day high of $46.83, as a flight to quality followed Bitcoin's slide, TalkMarkets reports. The technical outlook turns more positive above $46.63, with $48.62 the next hurdle before $49.00; support sits at $46.09.",
+      "url": "https://talkmarkets.com/article/silver-price-forecast-bulls-eye-4900-after-trendline-breakout",
+      "source": "TalkMarkets",
+      "source_domain": "talkmarkets.com",
+      "publisher_id": "talkmarkets",
+      "published_at": "2026-12-03T22:04:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.fxstreet.com/news/silver-price-forecast-bulls-eye-4900-after-trendline-breakout-202612032129"
+      ],
+      "rank": 19
+    },
+    {
+      "id": "8bce6e7966852863",
+      "title": "Indian Silver Ingot Imports Increase 220% in October, Driven by Festive Demand and Increased Import Quota",
+      "summary": "India's silver ingot imports rose to around 1,000 tonnes in October, up 220% from September, after the government raised the silver import licence quota to 6,500 tonnes and festive buying revived demand, Shanghai Metals Market reported citing customs data. SMM said seasonal demand has faded since December, with spot buying momentum already weakening.",
+      "url": "https://news.metal.com/newscontent/7LRXK3AXCTGGUWAILVGYS5PIW323TGNUY23PMMI-indian-silver-ingot-imports-increase-220-in-october-driven-by-festive-demand-and-increased-import-quota",
+      "source": "Shanghai Metals Market",
+      "source_domain": "news.metal.com",
+      "publisher_id": "shanghai-metals-market",
+      "published_at": "2026-12-03T10:57:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "mcx",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 20
+    },
+    {
+      "id": "6755966a3aec9c82",
+      "title": "Top 5 Silver News Stories of 2026",
+      "summary": "Silver's wild 2026 in five stories: a surge past $100 an ounce, China's new export policies, a bearish turn from a noted bull, a U-turn on the Fed chair nomination, and record second-quarter output from silver miners.",
+      "url": "https://investingnews.com/top-silver-news-stories/",
+      "source": "Investing News Network",
+      "source_domain": "investingnews.com",
+      "publisher_id": "investing-news-network",
+      "published_at": "2026-12-04T21:18:05Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6755966a3aec9c82.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 21
+    },
+    {
+      "id": "b2a834dde2fc3321",
+      "title": "Price volatility boosts Perth Mint gold, silver sales in November",
+      "summary": "Perth Mint's November gold product sales climbed to their highest in more than a year, the refiner said, as price volatility encouraged buying. Gold coin and minted-bar sales totalled 76,943 ounces, up 134% from October and 15% from a year earlier, while silver sales jumped to 1.06 million ounces from 388,536. Spot gold posted a third straight monthly decline in November and silver fell 12.5%.",
+      "url": "https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04",
+      "source": "Mining Weekly",
+      "source_domain": "miningweekly.com",
+      "publisher_id": "mining-weekly",
+      "published_at": "2026-12-04T06:22:00Z",
+      "image_url": "https://cisp.cachefly.net/assets/articles/images/resized/0001316343_resized_untitled03december2026at1608282.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 22
+    },
+    {
+      "id": "6a5ce52ad4d2ca8f",
+      "title": "India imports 800 tonnes of gold, produces 1: Vedanta’s Anil Agarwal pitches private management of mines",
+      "summary": "India consumes around 800 tonnes of gold a year but produces only about one tonne, Vedanta chairman Anil Agarwal said, pitching private management of Bharat Gold Mines and Hutti Gold Mines. He said both mines were shut or producing very little and could turn productive with investment and technology; gold’s 20% fall in three months would likely lift demand and imports.",
+      "url": "https://www.cnbctv18.com/market/commodities/india-imports-800-tonnes-of-gold-produces-1-vedantas-anil-agarwal-pitches-private-management-of-mines-20048115.htm",
+      "source": "CNBC-TV18",
+      "source_domain": "cnbctv18.com",
+      "publisher_id": "cnbc-tv18",
+      "published_at": "2026-12-04T06:10:28Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6a5ce52ad4d2ca8f.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
+      ],
+      "rank": 23
+    },
+    {
+      "id": "2e0dc2be489c66f9",
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down",
+      "summary": "Investing.com's outlook says the old relationships between crypto and bullion have broken down: as bitcoin melted down, gold and silver rallied instead of moving with risk assets. The piece looks at what the crypto sell-off means for precious metals ahead of the US jobs report.",
+      "url": "https://www.investing.com/analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down-200692887",
+      "source": "Investing.com",
+      "source_domain": "investing.com",
+      "publisher_id": "investing",
+      "published_at": "2026-12-04T07:32:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 24
+    },
+    {
+      "id": "b79c22981d475d4b",
+      "title": "Gold price gains as crypto rout shakes faith in digital assets",
+      "summary": "Spot gold rose 2.3% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29 as a crypto sell-off drove investors toward hard assets. Bitcoin fell more than 13% to a two-year low after big technology firms warned that advances in AI and quantum computing threaten current encryption. Weaker US jobs data also eased fears of a more aggressive Fed hike next week.",
+      "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/",
+      "source": "MINING.COM",
+      "source_domain": "mining.com",
+      "publisher_id": "mining-com",
+      "published_at": "2026-12-03T17:23:19Z",
+      "image_url": "https://www.mining.com/wp-content/uploads/2026/04/AdobeStock_1424468282-scaled-1-e1777565201352.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 25
+    }
+  ]
 }
