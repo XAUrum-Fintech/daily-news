@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-05T16:00Z
+# Gold & Silver for Indian buyers · 2026-12-05T18:00Z
 
 ## Today's brief
 
@@ -21,11 +21,11 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
 - SGB 2021-22 Series VIII redeems on 7 December at ₹12,613 per gram, about 166% above its issue price.
 
 ## Trending
-- **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 6)
-- **RBI's surprise 50 bps hike hits MCX**: The RBI's outsized half-point hike to 6% drove MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a partial recovery. (stories 4)
-- **Smuggling rebounds as duty stays at 15%**: DRI seizures of 387 kg in the first half of FY27 already top the whole of FY26, reversing a two-year slide, with the 15% import duty cited as a driver. (stories 2)
-- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, with silver ETFs sliding over 4% in Friday's slide, while Indian silver ingot imports jumped 220% in October on festive demand. (stories 2)
-- **Central banks keep buying**: Central banks added a net 42 tonnes of gold in October, even as the price slide cut the value of India's gold reserves. (stories 4)
+- **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 1, 5, 14, 12, 2, 6)
+- **RBI's surprise 50 bps hike hits MCX**: The RBI's outsized half-point hike to 6% drove MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a partial recovery. (stories 7, 3, 8, 2)
+- **Smuggling rebounds as duty stays at 15%**: DRI seizures of 387 kg in the first half of FY27 already top the whole of FY26, reversing a two-year slide, with the 15% import duty cited as a driver. (stories 4, 11)
+- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, with silver ETFs sliding over 4% in Friday's slide, while Indian silver ingot imports jumped 220% in October on festive demand. (stories 14, 28)
+- **Central banks keep buying**: Central banks added a net 42 tonnes of gold in October, even as the price slide cut the value of India's gold reserves. (stories 24, 19, 25, 20)
 
 ## Stories
 1. [Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals](https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco) — *Kitco*, 2026-12-04T22:24:19Z
@@ -82,7 +82,5 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
    Investing.com's outlook says the old relationships between crypto and bullion have broken down: as bitcoin melted down, gold and silver rallied instead of moving with risk assets. The piece looks at what the crypto sell-off means for precious metals ahead of the US jobs report.
 27. [Price volatility boosts Perth Mint gold, silver sales in November](https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04) — *Mining Weekly*, 2026-12-04T06:22:00Z
    Perth Mint's November gold product sales climbed to their highest in more than a year, the refiner said, as price volatility encouraged buying. Gold coin and minted-bar sales totalled 76,943 ounces, up 134% from October and 15% from a year earlier, while silver sales jumped to 1.06 million ounces from 388,536. Spot gold posted a third straight monthly decline in November and silver fell 12.5%.
-28. [Gold price gains as crypto rout shakes faith in digital assets](https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/) — *MINING.COM*, 2026-12-03T17:23:19Z
-   Spot gold rose 2.3% to $3,743 an ounce, its highest since 18 November, and silver climbed 4% to $46.29 as a crypto sell-off drove investors toward hard assets. Bitcoin fell more than 13% to a two-year low after big technology firms warned that advances in AI and quantum computing threaten current encryption. Weaker US jobs data also eased fears of a more aggressive Fed hike next week.
-29. [Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data](https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/) — *TradingView*, 2026-12-04T08:55:58Z
+28. [Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data](https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/) — *TradingView*, 2026-12-04T08:55:58Z
    Silver ETFs fell more than 4% and gold ETFs nearly 1% as bullion slid ahead of the US jobs report, with SBI Silver ETF down 4.2% to Rs 147.2 and GoldBeES down 0.8% to Rs 102.8. Spot gold fell 2.7% to $3,631.6 an ounce and silver 5.9% to $43.2, while MCX gold February futures fell 2.6% to Rs 1,26,483 per 10 g; markets price a 91% chance of a 25 bps Fed hike next week.
