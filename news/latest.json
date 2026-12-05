@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-05T14:00Z",
-  "generated_at": "2026-12-05T14:02:07Z",
+  "edition_id": "2026-12-05T16:00Z",
+  "generated_at": "2026-12-05T16:05:38Z",
   "window": {
-    "from": "2026-12-05T12:00:00Z",
-    "to": "2026-12-05T14:00:00Z"
+    "from": "2026-12-05T14:00:00Z",
+    "to": "2026-12-05T16:00:00Z"
   },
   "insights": {
     "headline": "Gold steadies near $3,800 as weak US jobs data cools Fed hike bets",
@@ -125,7 +125,9 @@
         "global"
       ],
       "breaking": false,
-      "related_urls": [],
+      "related_urls": [
+        "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+      ],
       "rank": 1
     },
     {
@@ -329,7 +331,10 @@
         "india"
       ],
       "breaking": false,
-      "rank": 9
+      "rank": 9,
+      "related_urls": [
+        "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+      ]
     },
     {
       "id": "7918b172e78da898",
@@ -483,16 +488,17 @@
       "rank": 15
     },
     {
-      "id": "67fbd1cde76ee684",
-      "title": "No systemic risk from gold loans: RBI Governor",
-      "summary": "RBI Governor Sanjay Malhotra said the sharp fall in gold prices poses no systemic risk to the financial system, with banks holding 75-80% of gold loans and comfortable loan-to-value cushions, based on data to end-November. Deputy Governor Swaminathan said some aggressively growing NBFCs face pressure and auctions of pledged gold should be a last resort.",
-      "url": "https://thefreedompress.in/no-systemic-risk-from-gold-loans-rbi-governor/",
-      "source": "The Freedom Press",
-      "source_domain": "thefreedompress.in",
-      "publisher_id": "the-freedom-press",
-      "published_at": "2026-12-04T10:58:00Z",
-      "image_url": "https://thefreedompress.in/wp-content/uploads/2026/12/202612044034952-scaled.jpg",
-      "image_kind": "photo",
+      "id": "3863f92cc2114b6e",
+      "rank": 16,
+      "title": "India central bank sees no systemic risk in gold loans, urges restraint on auctions",
+      "summary": "RBI Governor Sanjay Malhotra said there is no system-level stress in India's ₹23.3 lakh crore gold loan market after gold's near-18% slide since September pushed some loans past loan-to-value limits, adding auctions of pledged gold should only be a last resort. Deputy Governor Swaminathan said some aggressively grown NBFCs face pressure, while banks holding 75-80% of loans stay healthy.",
+      "url": "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-04T08:14:32Z",
+      "image_url": null,
+      "image_kind": "none",
       "tags": [
         "gold",
         "rbi",
@@ -504,10 +510,9 @@
       ],
       "breaking": false,
       "related_urls": [
-        "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/",
+        "https://thefreedompress.in/no-systemic-risk-from-gold-loans-rbi-governor/",
         "https://knnindia.co.in/news/newsdetails/sectors/financefintech/gold-price-fall-poses-no-systemic-risk-says-rbi-guv-rules-out-regulatory-relief-for-gold-loan-nbfcs"
-      ],
-      "rank": 16
+      ]
     },
     {
       "id": "377be1934c7961d7",
@@ -804,7 +809,10 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 28
+      "rank": 28,
+      "related_urls": [
+        "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html"
+      ]
     },
     {
       "id": "356a0fadd7787c84",

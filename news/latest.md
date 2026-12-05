@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-05T14:00Z
+# Gold & Silver for Indian buyers · 2026-12-05T16:00Z
 
 ## Today's brief
 
@@ -58,8 +58,8 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
    Spot silver erased a sharp loss after the unexpected drop in US payrolls, rebounding from a two-day low as Treasury yields fell. FXEmpire says a move through $46.83 would resume the uptrend, with $47.80 the trigger for a faster climb toward $52.20; the rally began from a closing-price reversal bottom at $38.20 on November 25.
 15. [SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%](https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html) — *Mint*, 2026-12-05T01:52:00Z
    RBI has fixed Rs 12,613 per gram as the premature redemption price for Sovereign Gold Bonds 2021-22 Series VIII, due on 7 December 2026 — about 163% above the Rs 4,791 issue price from five years ago, plus 2.5% annual interest.
-16. [No systemic risk from gold loans: RBI Governor](https://thefreedompress.in/no-systemic-risk-from-gold-loans-rbi-governor/) — *The Freedom Press*, 2026-12-04T10:58:00Z
-   RBI Governor Sanjay Malhotra said the sharp fall in gold prices poses no systemic risk to the financial system, with banks holding 75-80% of gold loans and comfortable loan-to-value cushions, based on data to end-November. Deputy Governor Swaminathan said some aggressively growing NBFCs face pressure and auctions of pledged gold should be a last resort.
+16. [India central bank sees no systemic risk in gold loans, urges restraint on auctions](https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/) — *Reuters*, 2026-12-04T08:14:32Z
+   RBI Governor Sanjay Malhotra said there is no system-level stress in India's ₹23.3 lakh crore gold loan market after gold's near-18% slide since September pushed some loans past loan-to-value limits, adding auctions of pledged gold should only be a last resort. Deputy Governor Swaminathan said some aggressively grown NBFCs face pressure, while banks holding 75-80% of loans stay healthy.
 17. [BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration](https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece) — *The Hindu BusinessLine*, 2026-12-04T16:18:59Z
    The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.
 18. [Rate outlook, dollar strength may cap silver's gains: Mirae Asset Sharekhan](https://www.business-standard.com/markets/news/rate-outlook-dollar-strength-may-cap-gains-in-silver-analyst-126120400543_1.html) — *Business Standard*, 2026-12-04T08:29:27Z
