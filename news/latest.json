@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-05T18:00Z",
-  "generated_at": "2026-12-05T18:07:39Z",
+  "edition_id": "2026-12-05T22:00Z",
+  "generated_at": "2026-12-05T22:03:24Z",
   "window": {
-    "from": "2026-12-05T16:00:00Z",
-    "to": "2026-12-05T18:00:00Z"
+    "from": "2026-12-05T20:00:00Z",
+    "to": "2026-12-05T22:00:00Z"
   },
   "insights": {
     "headline": "Gold steadies near $3,800 as weak US jobs data cools Fed hike bets",
@@ -16,39 +16,7 @@
       "DRI seized 387 kg of smuggled gold in April–September, more than the 315.82 kg seized in all of FY26.",
       "SGB 2021-22 Series VIII redeems on 7 December at ₹12,613 per gram, about 166% above its issue price."
     ],
-    "brief": {
-      "schema": "orob-brief.v1",
-      "brief_id": "2026-12-05-1834",
-      "date": "2026-12-05",
-      "generated_at": "2026-12-05T13:04:55Z",
-      "slot": "evening",
-      "expires_at": "2026-12-05T18:29:00Z",
-      "headline": "Gold steadies near $3,800 after jobs-led rebound",
-      "summary": "Spot gold held near $3,793 as US payrolls fell 6,000; MCX gold above ₹1.30 lakh per 10 g, silver ₹1,61,850 per kg.",
-      "bullets": [
-        {
-          "text": "Weaker-than-expected US jobs data cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.",
-          "item_ids": [
-            "75c2a0af4f7a534f",
-            "d8114e941b0db1bd"
-          ]
-        },
-        {
-          "text": "The RBI's 50 bps hike to 6% knocked MCX gold down about 2.7% and silver about 5.8% on Friday, before US jobs data sparked a recovery.",
-          "item_ids": [
-            "e074f87c8fc71d0e",
-            "2ccbd494900cca3c"
-          ]
-        },
-        {
-          "text": "Watch: the Fed’s rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.",
-          "item_ids": [
-            "7918b172e78da898",
-            "d0fed79a10491035"
-          ]
-        }
-      ]
-    }
+    "brief": null
   },
   "trending": [
     {
@@ -613,30 +581,6 @@
       "rank": 20
     },
     {
-      "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
-      "title": "As gold prices cool, lenders step up auctions of jewellery",
-      "summary": "Lenders have begun issuing auction notices for pledged gold jewellery after falling prices pushed nearly 40% of gold-loan accounts beyond permitted loan-to-value limits, the Times of India reports. DCB Bank has a sale set for December 10, with Fedbank and Bajaj Finance notices for December 24 and January; HDFC Bank, IndusInd, ESAF, RBL and Ujjivan have also published notices.",
-      "source": "Times of India",
-      "source_domain": "timesofindia.indiatimes.com",
-      "publisher_id": "times-of-india",
-      "published_at": "2026-12-03T20:47:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/940ac7234b7c321f.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "mcx",
-        "rbi"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "940ac7234b7c321f",
-      "rank": 21
-    },
-    {
       "id": "278a9282eb4a247d",
       "title": "Asia gold price drop draws some Indian buyers back, others wait for deeper fall",
       "summary": "Gold demand in India was modest this week as a pullback in prices drew some retail buyers back to the market, while others hoped for a deeper correction, Reuters reports. Domestic gold traded around Rs 1,28,000 per 10 g on Friday, after falling through the week.",
@@ -660,7 +604,7 @@
       "related_urls": [
         "https://energynews.oedigital.com/mineral-resources/2026/12/04/asia-goldprice-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "212e417c0ccf91ec",
@@ -685,7 +629,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": "75755d765048efb3",
@@ -709,7 +653,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": "6a5ce52ad4d2ca8f",
@@ -734,7 +678,7 @@
       "related_urls": [
         "https://www.ndtvprofit.com/business/gold-down-20-in-three-months-vedantas-anil-agarwal-sees-higher-demand-and-imports-in-india-12415836"
       ],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "2e0dc2be489c66f9",
@@ -759,7 +703,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 26
+      "rank": 25
     },
     {
       "id": "b2a834dde2fc3321",
@@ -784,7 +728,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 27
+      "rank": 26
     },
     {
       "id": "356a0fadd7787c84",
@@ -811,7 +755,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 28
+      "rank": 27
     }
   ]
 }

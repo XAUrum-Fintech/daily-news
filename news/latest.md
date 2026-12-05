@@ -1,14 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-05T18:00Z
-
-## Today's brief
-
-**Gold steadies near $3,800 after jobs-led rebound**
-
-Spot gold held near $3,793 as US payrolls fell 6,000; MCX gold above ₹1.30 lakh per 10 g, silver ₹1,61,850 per kg.
-
-- Weaker-than-expected US jobs data cooled the dollar and Treasury yields, lifting bullion as traders priced in fewer Fed hikes.
-- The RBI's 50 bps hike to 6% knocked MCX gold down about 2.7% and silver about 5.8% on Friday, before US jobs data sparked a recovery.
-- Watch: the Fed’s rate decision on 9 December, US inflation data on 10 December at 19:00 IST, and SGB Series VIII redemption on 7 December.
+# Gold & Silver for Indian buyers · 2026-12-05T22:00Z
 
 > Gold steadies near $3,800 as weak US jobs data cools Fed hike bets
 
@@ -24,8 +14,8 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
 - **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 1, 5, 14, 12, 2, 6)
 - **RBI's surprise 50 bps hike hits MCX**: The RBI's outsized half-point hike to 6% drove MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a partial recovery. (stories 7, 3, 8, 2)
 - **Smuggling rebounds as duty stays at 15%**: DRI seizures of 387 kg in the first half of FY27 already top the whole of FY26, reversing a two-year slide, with the 15% import duty cited as a driver. (stories 4, 11)
-- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, with silver ETFs sliding over 4% in Friday's slide, while Indian silver ingot imports jumped 220% in October on festive demand. (stories 14, 28)
-- **Central banks keep buying**: Central banks added a net 42 tonnes of gold in October, even as the price slide cut the value of India's gold reserves. (stories 24, 19, 25, 20)
+- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, with silver ETFs sliding over 4% in Friday's slide, while Indian silver ingot imports jumped 220% in October on festive demand. (stories 14, 27)
+- **Central banks keep buying**: Central banks added a net 42 tonnes of gold in October, even as the price slide cut the value of India's gold reserves. (stories 23, 19, 24, 20)
 
 ## Stories
 1. [Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals](https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco) — *Kitco*, 2026-12-04T22:24:19Z
@@ -68,19 +58,17 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
    India's forex reserves fell to $699.40 billion as of November 27, from $700.90 billion a week earlier, their lowest in four months, RBI Governor Sanjay Malhotra said. The reserves peaked near $786 billion in early September; the rupee had weakened 0.4% to 92.99 per dollar that week.
 20. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
    India's gold reserves stood at $94.52 billion as of 20 November, 13.49% of reserves of $700.90 billion, after a $4.10 billion weekly fall from valuation, not sales. China's gold reserves were $306.41 billion at end-October, about 3.2 times India's, though a smaller share of its reserves at 8.11%; its holdings rose for a 24th straight month to 78.30 million troy ounces.
-21. [As gold prices cool, lenders step up auctions of jewellery](https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms) — *Times of India*, 2026-12-03T20:47:00Z
-   Lenders have begun issuing auction notices for pledged gold jewellery after falling prices pushed nearly 40% of gold-loan accounts beyond permitted loan-to-value limits, the Times of India reports. DCB Bank has a sale set for December 10, with Fedbank and Bajaj Finance notices for December 24 and January; HDFC Bank, IndusInd, ESAF, RBL and Ujjivan have also published notices.
-22. [Asia gold price drop draws some Indian buyers back, others wait for deeper fall](https://www.bangkokpost.com/business/general/3366379/asia-gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall) — *Bangkok Post*, 2026-12-04T06:21:00Z
+21. [Asia gold price drop draws some Indian buyers back, others wait for deeper fall](https://www.bangkokpost.com/business/general/3366379/asia-gold-price-drop-draws-some-indian-buyers-back-others-wait-for-deeper-fall) — *Bangkok Post*, 2026-12-04T06:21:00Z
    Gold demand in India was modest this week as a pullback in prices drew some retail buyers back to the market, while others hoped for a deeper correction, Reuters reports. Domestic gold traded around Rs 1,28,000 per 10 g on Friday, after falling through the week.
-23. [Gold, silver prices retreat from higher levels amid profit-booking](https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html) — *Business Standard*, 2026-12-04T05:23:07Z
+22. [Gold, silver prices retreat from higher levels amid profit-booking](https://www.business-standard.com/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html) — *Business Standard*, 2026-12-04T05:23:07Z
    Gold and silver retreated from higher levels on Friday as traders booked profits after Thursday's sharp rally, Business Standard reports. The pullback tracked the global move, with bullion under pressure from a firm dollar and expectations of a US rate hike ahead of the nonfarm payrolls report.
-24. [Central banks add 42 tonnes of gold in October](https://www.goldpms.com/article.php?slug=central-banks-add-42-tonnes-october) — *Aurum Pulse*, 2026-12-04T10:29:00Z
+23. [Central banks add 42 tonnes of gold in October](https://www.goldpms.com/article.php?slug=central-banks-add-42-tonnes-october) — *Aurum Pulse*, 2026-12-04T10:29:00Z
    Central banks bought a net 42 tonnes of gold in October, roughly double the 2022-24 monthly average, taking 2026 purchases to 337 tonnes, the World Gold Council said. Emerging-market reserve managers drove three-quarters of the buying, and the Council expects full-year official demand of 380-420 tonnes.
-25. [India imports 800 tonnes of gold, produces 1: Vedanta’s Anil Agarwal pitches private management of mines](https://www.cnbctv18.com/market/commodities/india-imports-800-tonnes-of-gold-produces-1-vedantas-anil-agarwal-pitches-private-management-of-mines-20048115.htm) — *CNBC-TV18*, 2026-12-04T06:10:28Z
+24. [India imports 800 tonnes of gold, produces 1: Vedanta’s Anil Agarwal pitches private management of mines](https://www.cnbctv18.com/market/commodities/india-imports-800-tonnes-of-gold-produces-1-vedantas-anil-agarwal-pitches-private-management-of-mines-20048115.htm) — *CNBC-TV18*, 2026-12-04T06:10:28Z
    India consumes around 800 tonnes of gold a year but produces only about one tonne, Vedanta chairman Anil Agarwal said, pitching private management of Bharat Gold Mines and Hutti Gold Mines. He said both mines were shut or producing very little and could turn productive with investment and technology; gold’s 20% fall in three months would likely lift demand and imports.
-26. [Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down](https://www.investing.com/analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down-200692887) — *Investing.com*, 2026-12-04T07:32:00Z
+25. [Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down](https://www.investing.com/analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down-200692887) — *Investing.com*, 2026-12-04T07:32:00Z
    Investing.com's outlook says the old relationships between crypto and bullion have broken down: as bitcoin melted down, gold and silver rallied instead of moving with risk assets. The piece looks at what the crypto sell-off means for precious metals ahead of the US jobs report.
-27. [Price volatility boosts Perth Mint gold, silver sales in November](https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04) — *Mining Weekly*, 2026-12-04T06:22:00Z
+26. [Price volatility boosts Perth Mint gold, silver sales in November](https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04) — *Mining Weekly*, 2026-12-04T06:22:00Z
    Perth Mint's November gold product sales climbed to their highest in more than a year, the refiner said, as price volatility encouraged buying. Gold coin and minted-bar sales totalled 76,943 ounces, up 134% from October and 15% from a year earlier, while silver sales jumped to 1.06 million ounces from 388,536. Spot gold posted a third straight monthly decline in November and silver fell 12.5%.
-28. [Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data](https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/) — *TradingView*, 2026-12-04T08:55:58Z
+27. [Silver ETFs plunge over 4%, gold ETFs fall nearly 1% as bullion prices tumble ahead of US jobs data](https://www.tradingview.com/news/moneycontrol:4c02720bd094b:0-silver-etfs-plunge-over-4-gold-etfs-fall-nearly-1-as-bullion-prices-tumble-ahead-of-us-jobs-data/) — *TradingView*, 2026-12-04T08:55:58Z
    Silver ETFs fell more than 4% and gold ETFs nearly 1% as bullion slid ahead of the US jobs report, with SBI Silver ETF down 4.2% to Rs 147.2 and GoldBeES down 0.8% to Rs 102.8. Spot gold fell 2.7% to $3,631.6 an ounce and silver 5.9% to $43.2, while MCX gold February futures fell 2.6% to Rs 1,26,483 per 10 g; markets price a 91% chance of a 25 bps Fed hike next week.
