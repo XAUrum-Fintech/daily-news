@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-06T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-06T11:00Z
 
 > Gold steadies near $3,800 as weak US jobs data cools Fed hike bets
 
@@ -11,6 +11,7 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
 - SGB Series VIII redeems on 7 December at ₹12,613 per gram; the total SGB redemption bill could run ₹1.52–2.44 lakh crore as gold prices rise.
 
 ## Today's brief
+
 **Gold steadies near $3,800 after weak US jobs data**
 
 Spot gold held near $3,793 after US payrolls fell 6,000 in November, with MCX gold above Rs 1.30 lakh per 10 g.
@@ -20,11 +21,11 @@ Spot gold held near $3,793 after US payrolls fell 6,000 in November, with MCX go
 - Watch: the Fed's decision on 9 December and US CPI on 10 December at 19:00 IST; SGB Series VIII redeems on 7 December at Rs 12,613 a gram.
 
 ## Trending
-- **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 1, 5, 14, 12, 3, 6, 2)
+- **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 1, 5, 15, 12, 3, 6, 2)
 - **RBI's surprise 50 bps hike hits MCX**: The RBI's outsized half-point hike to 6% drove MCX gold down 2.7% and silver 5.8% in the day session, before the US jobs data sparked a partial recovery. (stories 3, 7)
 - **Smuggling rebounds as duty stays at 15%**: DRI seizures of 387 kg in the first half of FY27 already top the whole of FY26, reversing a two-year slide, with the 15% import duty cited as a driver. (stories 4, 10)
-- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, but the week was wild: MCX silver fell 6% on Friday after the RBI hike, yet ended the week up 3.59% at Rs 1,62,101 per kg. (stories 14, 2, 7)
-- **Central banks keep buying**: Central banks added a net 42 tonnes of gold in October, even as the price slide cut the value of India's gold reserves. (stories 19, 17, 18)
+- **Silver's volatile week**: Silver recovered above $46 after the weak jobs data, but the week was wild: MCX silver fell 6% on Friday after the RBI hike, yet ended the week up 3.59% at Rs 1,62,101 per kg. (stories 15, 2, 7)
+- **Banks still see gold higher in 2027**: UBS kept its end-2027 gold call at $5,000 an ounce even after cutting its near-term targets, while Motilal Oswal sees $4,400 in 2027, with both pointing to a recovery once rate pressure eases. (stories 14, 13)
 
 ## Stories
 1. [Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals](https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco) — *Kitco*, 2026-12-04T22:24:19Z
@@ -53,15 +54,15 @@ Spot gold held near $3,793 after US payrolls fell 6,000 in November, with MCX go
    Gold rebounded from session lows after the US economy lost 6,000 jobs in November against 90,000 expected, with silver climbing back toward $46 and platinum toward $1,350. FXEmpire puts gold's nearest resistance at $3,780–$3,800, silver's at $47.00–$47.50, and notes a break above $3,800 would open the way to $3,910–$3,930.
 13. [Gold, silver sell-off opens buying window; yellow metal may hit $4,400 in 2027: Motilal Oswal's Jigar Dharamshi](https://www.fortuneindia.com/business-news/gold-silver-sell-off-opens-buying-window-yellow-metal-may-hit-4400-in-2027-motilal-oswals-jigar-dharamshi/174093) — *Fortune India*, 2026-12-05T11:15:00Z
    Motilal Oswal's Jigar Dharamshi said the sell-off from January's peaks has opened a buying window and advised staggered accumulation, preferably through gold ETFs. He sees spot gold bottoming at $3,350–$3,450 before rebounding to $4,200–$4,400 in 2027, or ₹1,43,000–₹1,45,000 on MCX, but cautioned it is too early to call the correction over, citing Fed policy, inflation, the dollar and geopolitics.
-14. [Silver (XAG) Forecast: Weak Jobs Data, Falling Yields Drive Rally Toward $47.80 Breakout](https://www.fxempire.com/forecasts/article/silver-xag-forecast-weak-jobs-data-falling-yields-drive-rally-toward-47-80-breakout-1649881) — *FXEmpire*, 2026-12-05T00:51:29Z
+14. [Gold Price Forecast 2027: UBS Sees $5,000 Despite Near-Term Cuts](https://www.exchangerates.org.uk/news/47910/2026-12-06-gold-price-forecast-2027-ubs-sees-5-000-despite-near-term-cuts.html) — *Exchange Rates UK*, 2026-12-06T09:30:00Z
+   UBS cut its average gold price forecast for 2027 to $4,600 an ounce from $4,800 and its end-2026 target to $4,250, but kept its end-2027 call at $5,000, about 32% above Friday's close. Strategist Joni Teves cited higher real yields, dollar strength and cash-raising sales as the near-term drag, with easing rate pressure and steady central-bank demand seen lifting prices later in 2027.
+15. [Silver (XAG) Forecast: Weak Jobs Data, Falling Yields Drive Rally Toward $47.80 Breakout](https://www.fxempire.com/forecasts/article/silver-xag-forecast-weak-jobs-data-falling-yields-drive-rally-toward-47-80-breakout-1649881) — *FXEmpire*, 2026-12-05T00:51:29Z
    Spot silver erased a sharp loss after the unexpected drop in US payrolls, rebounding from a two-day low as Treasury yields fell. FXEmpire says a move through $46.83 would resume the uptrend, with $47.80 the trigger for a faster climb toward $52.20; the rally began from a closing-price reversal bottom at $38.20 on November 25.
-15. [SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%](https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html) — *Mint*, 2026-12-05T01:52:00Z
+16. [SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%](https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html) — *Mint*, 2026-12-05T01:52:00Z
    RBI has fixed Rs 12,613 per gram as the premature redemption price for Sovereign Gold Bonds 2021-22 Series VIII, due on 7 December 2026 — about 163% above the Rs 4,791 issue price from five years ago, plus 2.5% annual interest.
-16. [BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration](https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece) — *The Hindu BusinessLine*, 2026-12-04T16:18:59Z
+17. [BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration](https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece) — *The Hindu BusinessLine*, 2026-12-04T16:18:59Z
    The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.
-17. [India's foreign exchange reserves fall below $700 billion in week ended November 27](https://www.thehindubusinessline.com/markets/forex/indias-foreign-exchange-reserves-fall-below-700-billion-in-week-ended-november-27/article71775917.ece) — *The Hindu BusinessLine*, 2026-12-04T12:28:11Z
+18. [India's foreign exchange reserves fall below $700 billion in week ended November 27](https://www.thehindubusinessline.com/markets/forex/indias-foreign-exchange-reserves-fall-below-700-billion-in-week-ended-november-27/article71775917.ece) — *The Hindu BusinessLine*, 2026-12-04T12:28:11Z
    India's forex reserves fell to $699.40 billion as of November 27, from $700.90 billion a week earlier, their lowest in four months, RBI Governor Sanjay Malhotra said. The reserves peaked near $786 billion in early September; the rupee had weakened 0.4% to 92.99 per dollar that week.
-18. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
+19. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
    India's gold reserves stood at $94.52 billion as of 20 November, 13.49% of reserves of $700.90 billion, after a $4.10 billion weekly fall from valuation, not sales. China's gold reserves were $306.41 billion at end-October, about 3.2 times India's, though a smaller share of its reserves at 8.11%; its holdings rose for a 24th straight month to 78.30 million troy ounces.
-19. [Central banks add 42 tonnes of gold in October](https://www.goldpms.com/article.php?slug=central-banks-add-42-tonnes-october) — *Aurum Pulse*, 2026-12-04T10:29:00Z
-   Central banks bought a net 42 tonnes of gold in October, roughly double the 2022-24 monthly average, taking 2026 purchases to 337 tonnes, the World Gold Council said. Emerging-market reserve managers drove three-quarters of the buying, and the Council expects full-year official demand of 380-420 tonnes.
