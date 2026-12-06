@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-06T00:00Z
+# Gold & Silver for Indian buyers · 2026-12-06T02:00Z
 
 > Gold steadies near $3,800 as weak US jobs data cools Fed hike bets
 
@@ -9,6 +9,15 @@ Spot gold held near $3,790 an ounce, up 3.5% on the week, after US payrolls unex
 - Bullion gold was ₹1,30,250 per 10 g and silver ₹1,61,850 per kg on Saturday; the RBI hike had pushed MCX gold to about ₹1,26,100.
 - DRI seized 387 kg of smuggled gold in April–September, more than the 315.82 kg seized in all of FY26.
 - SGB Series VIII redeems on 7 December at ₹12,613 per gram; the total SGB redemption bill could run ₹1.52–2.44 lakh crore as gold prices rise.
+
+## Today's brief
+**Gold steadies near $3,800 after weak US jobs data**
+
+Spot gold held near $3,793 after US payrolls fell 6,000 in November, while MCX gold stayed above Rs 1.30 lakh per 10 g.
+
+- Gold ended the week up 3.5% and silver up over 6%, well above last week's lows near $3,426 for gold and $38 for silver.
+- Reuters says the RBI's 50 bps hike to 6% pushed MCX gold to Rs 1,26,200, before weak US jobs data eased the dollar and lifted bullion.
+- Watch: the Fed's decision on 9 December and US CPI on 10 December at 19:00 IST; SGB Series VIII redeems on 7 December at Rs 12,613 a gram.
 
 ## Trending
 - **Weak US jobs data revives bullion**: A shock November payrolls decline — 6,000 jobs lost against 90,000 expected — pushed the dollar and yields lower, lifting gold toward $3,800 and silver above $46. (stories 1, 5, 15, 13, 2, 6)
