@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-06T13:00Z
+# Gold & Silver for Indian buyers · 2026-12-06T18:00Z
 
 > Gold steadies near $3,800 after a jobs-led weekly gain; silver eyes $50 as the Fed meeting nears
 
@@ -25,7 +25,7 @@ MCX gold held near Rs 1,30,159 per 10 g after a 4% weekly gain, with the Fed's 8
 - **Gold-loan strain tops India's agenda**: With gold down about 35% since January, borrowers face margin calls and auction notices; the finance minister and the RBI both say auctions should be a last resort. (stories 3, 16, 11)
 - **Silver's $50 test**: Silver has rebounded about 20% from its recent low to near $46.35, but analysts say it must close a week above $50.50 to confirm the recovery. (stories 4, 9, 8)
 - **SGB redemption week**: SGB 2021-22 Series VIII redeems on 7 December at Rs 12,613 a gram, with the total redemption bill for the scheme potentially running into lakhs of crores. (stories 14, 15)
-- **Seizures and fake-gold crackdown**: DRI gold seizures in April-September passed the whole of FY26, while the BIS moved to ban rhenium and tungsten in jewellery over adulteration worries. (stories 17, 18, 19)
+- **Seizures and fake-gold crackdown**: DRI gold seizures in April-September passed the whole of FY26, with smuggling cases rising again even as the duty cut curbed some flows. (stories 17, 18)
 
 ## Stories
 1. [Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals](https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco) — *Kitco*, 2026-12-04T22:24:19Z
@@ -64,7 +64,5 @@ MCX gold held near Rs 1,30,159 per 10 g after a 4% weekly gain, with the Fed's 8
    The DRI seized 387 kg of smuggled gold in April–September 2026, 22.5% more than the 315.82 kg seized in all of FY26, reversing three years of decline. Moneycontrol links the rebound to the import duty rising from 6% to 15% in May 2026; in September the DRI busted a syndicate that had moved about 318 kg worth ₹475 crore over nine months.
 18. [Gold seizures fall 76 per cent in two years as duty cut curbs smuggling](https://www.newindianexpress.com/business/2026/Dec/05/gold-seizures-fall-76-per-cent-in-two-years-as-duty-cut-curbs-smuggling) — *The New Indian Express*, 2026-12-05T03:14:58Z
    Indian customs seized 316 kg of smuggled gold in 2025-26, down 76% from 1,319 kg in 2023-24, the DRI's Smuggling in India report says. The July 2024 duty cut from 15% to 6% and high global prices narrowed the incentive to smuggle, though the report warns the May 2026 hike back to 15% could make illicit trade attractive again. The UAE accounts for 30% of illicit inflows.
-19. [BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration](https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece) — *The Hindu BusinessLine*, 2026-12-04T16:18:59Z
-   The Bureau of Indian Standards will add rhenium and tungsten to the list of banned alloying elements in gold jewellery, after concerns that rhenium can add weight while evading standard purity tests. An amendment to IS 1417 is under wide circulation for consensus, and assaying and hallmarking centres have been told to recalibrate XRF machines on priority to detect the two metals.
-20. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
+19. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
    India's gold reserves stood at $94.52 billion as of 20 November, 13.49% of reserves of $700.90 billion, after a $4.10 billion weekly fall from valuation, not sales. China's gold reserves were $306.41 billion at end-October, about 3.2 times India's, though a smaller share of its reserves at 8.11%; its holdings rose for a 24th straight month to 78.30 million troy ounces.
