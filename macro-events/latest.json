@@ -1,7 +1,7 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-06T00:27:55Z",
-  "event_count": 49,
+  "generated_at": "2026-12-06T14:05:40Z",
+  "event_count": 50,
   "events": [
     {
       "id": "us-cpi-2026-09-11",
@@ -994,6 +994,20 @@
       "title": "ISM services PMI",
       "status": "scheduled",
       "scheduled_at": "2027-03-03T10:00:00-05:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [],
+      "revisions": [],
+      "summary": "Monthly survey of US services activity; above 50 means expansion.",
+      "forecast_source": null,
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "published_at": null
+    },
+    {
+      "id": "ism-services-2027-04-05",
+      "kind": "ism_services_pmi",
+      "title": "ISM services PMI",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-05T10:00:00-04:00",
       "scheduled_tz": "America/New_York",
       "metrics": [],
       "revisions": [],
