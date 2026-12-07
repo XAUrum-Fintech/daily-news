@@ -1,10 +1,10 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-07T05:00Z",
- "generated_at": "2026-12-07T05:07:41Z",
+ "edition_id": "2026-12-07T06:00Z",
+ "generated_at": "2026-12-07T06:04:31Z",
  "window": {
   "from": "2026-12-07T04:00:00Z",
-  "to": "2026-12-07T05:00:00Z"
+  "to": "2026-12-07T06:00:00Z"
  },
  "insights": {
   "headline": "Gold briefly retakes $3,800, then eases as Fed week begins",
@@ -164,7 +164,10 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 3
+   "rank": 3,
+   "related_urls": [
+    "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
+   ]
   },
   {
    "id": "bb66f1b3bb4338f1",
@@ -441,6 +444,31 @@
    "rank": 14
   },
   {
+   "id": "be4c8ff92c5b847f",
+   "title": "MCX expiry in December: Crude, Gas, Gold, Silver",
+   "summary": "The standard December MCX gold and silver contracts expired on Friday 4 December, so February gold (Rs 1,30,159 per 10 g) and March silver (Rs 1,62,101 per kg) are now the near months. Unlike crude and gas, which settle in cash, gold and silver go to compulsory physical delivery in Ahmedabad. December gold open interest drained from 1,437 lots to 171 before expiry as traders rolled.",
+   "url": "https://www.marketcalls.in/commodities/how-mcx-expiry-works-crude-gas-gold-and-silver-in-december.html",
+   "source": "Marketcalls",
+   "source_domain": "marketcalls.in",
+   "publisher_id": "marketcalls",
+   "published_at": "2026-12-05T06:30:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/be4c8ff92c5b847f.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 15
+  },
+  {
    "id": "0d2299078a54ae82",
    "title": "MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster",
    "summary": "MCX silver rose 3.59% on the week to Rs 1,62,101 per kg and February gold gained 2.10% to Rs 1,30,159 per 10 g, though Comex silver ran faster at 5.83% and Comex gold at 3.21%. The rupee barely moved at 92.97 to the dollar, and Saturday's tanker strikes off the UAE came after the close, so Monday is the first session to price them.",
@@ -465,7 +493,7 @@
     "india"
    ],
    "breaking": false,
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "eebd193569683e07",
@@ -488,11 +516,11 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "88c8def62fb9d6c6",
-   "rank": 17,
+   "rank": 18,
    "title": "Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?",
    "summary": "Business Today puts the government's SGB redemption bill (principal only) at about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, about ₹1.83 lakh crore at ₹1.50 lakh and about ₹2.44 lakh crore at ₹2 lakh, with about 122 tonnes outstanding and repayments staggered to February 2032.",
    "url": "https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06",
@@ -535,7 +563,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 18
+   "rank": 19
   }
  ]
 }
