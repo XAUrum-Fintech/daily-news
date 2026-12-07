@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-07T06:00Z
+# Gold & Silver for Indian buyers · 2026-12-07T07:00Z
 
 > Gold briefly retakes $3,800, then eases as Fed week begins
 
@@ -21,14 +21,12 @@ Spot gold eased to $3,759.57 after a two-week high; MCX gold held near Rs 1,30,1
 - Watch the Fed's Dec 8-9 meeting, with a quarter-point hike fully priced, and US CPI on Dec 10 at 19:00 IST.
 
 ## Trending
-
-- **Weak jobs data lifts gold into the Fed week**: Payrolls fell 6,000 in November against about 90,000 expected, lifting gold toward $3,820 as traders reassess the Fed's rate path ahead of its Dec 8-9 meeting. (stories 1, 2, 3, 4, 5, 6)
+- **Weak jobs data lifts gold into the Fed week**: Payrolls fell 6,000 in November against about 90,000 expected, lifting gold toward $3,820 as traders reassess the Fed's rate path ahead of its Dec 8-9 meeting. (stories 1, 2, 5, 6, 3, 4)
 - **Gold-loan strain tops India's agenda**: Sitharaman urged banks to give borrowers time before auctioning pledged gold, as falling prices push loan-to-value ratios past limits and gold-loan firms watch the Fed outcome. (stories 11, 12)
-- **Silver's $50 test**: Silver closed the week near $46.35, up almost 6%, and FXEmpire says a gold-to-silver ratio below 73 backs the recovery case, with $50 the level to clear. (stories 8, 9, 10)
-- **SGB redemption bill**: The government's SGB redemption bill could reach about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, and about ₹2.44 lakh crore at ₹2 lakh. (stories 18)
+- **Silver's $50 test**: Silver closed the week near $46.35, up almost 6%, and FXEmpire says a gold-to-silver ratio below 73 backs the recovery case, with $50 the level to clear. (stories 10, 8, 9)
+- **SGB redemption bill**: The government's SGB redemption bill could reach about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, and about ₹2.44 lakh crore at ₹2 lakh. (stories 17)
 
 ## Stories
-
 1. [$3,800: Gold briefly recaptures that level as the Fed week kicks off](https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447) — *FXStreet*, 2026-12-07T04:47:26Z
    Gold briefly recaptured $3,800 early Monday, hitting fresh two-week highs near $3,825, before profit-taking and a firmer dollar pulled it back under $3,800 to about $3,765.60. Traders are trimming longs ahead of the Fed's two-day meeting starting Tuesday, with OCBC warning the recovery may stay uneven while real yields stay high.
 
@@ -71,17 +69,14 @@ Spot gold eased to $3,759.57 after a two-week high; MCX gold held near Rs 1,30,1
 14. [Gold Swings On Weak US Jobs Data, Rebounding For Second Week](https://www.forbesmiddleeast.com/money/markets/gold-rebounds-from-early-slide-on-friday-to-lock-in-second-weekly-gain) — *Forbes Middle East*, 2026-12-05T10:00:55Z
    Gold rose to a more than two-week high on Friday, recovering from an intraday slide of over 2% after weaker-than-expected US jobs data eased fears that interest rates will stay elevated for longer. The rebound locked in a second straight weekly gain for bullion ahead of the Federal Reserve's December 8-9 meeting.
 
-15. [MCX expiry in December: Crude, Gas, Gold, Silver](https://www.marketcalls.in/commodities/how-mcx-expiry-works-crude-gas-gold-and-silver-in-december.html) — *Marketcalls*, 2026-12-05T06:30:00Z
-   The standard December MCX gold and silver contracts expired on Friday 4 December, so February gold (Rs 1,30,159 per 10 g) and March silver (Rs 1,62,101 per kg) are now the near months. Unlike crude and gas, which settle in cash, gold and silver go to compulsory physical delivery in Ahmedabad. December gold open interest drained from 1,437 lots to 171 before expiry as traders rolled.
-
-16. [MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster](https://www.marketcalls.in/commodities/mcx-commodities-week-silver-up-3-6-yet-comex-ran-faster.html) — *Marketcalls*, 2026-12-06T05:30:00Z
+15. [MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster](https://www.marketcalls.in/commodities/mcx-commodities-week-silver-up-3-6-yet-comex-ran-faster.html) — *Marketcalls*, 2026-12-06T05:30:00Z
    MCX silver rose 3.59% on the week to Rs 1,62,101 per kg and February gold gained 2.10% to Rs 1,30,159 per 10 g, though Comex silver ran faster at 5.83% and Comex gold at 3.21%. The rupee barely moved at 92.97 to the dollar, and Saturday's tanker strikes off the UAE came after the close, so Monday is the first session to price them.
 
-17. [Gold Price Forecast 2027: UBS Sees $5,000 Despite Near-Term Cuts](https://www.exchangerates.org.uk/news/47910/2026-12-06-gold-price-forecast-2027-ubs-sees-5-000-despite-near-term-cuts.html) — *Exchange Rates UK*, 2026-12-06T09:30:00Z
+16. [Gold Price Forecast 2027: UBS Sees $5,000 Despite Near-Term Cuts](https://www.exchangerates.org.uk/news/47910/2026-12-06-gold-price-forecast-2027-ubs-sees-5-000-despite-near-term-cuts.html) — *Exchange Rates UK*, 2026-12-06T09:30:00Z
    UBS cut its average gold price forecast for 2027 to $4,600 an ounce from $4,800 and its end-2026 target to $4,250, but kept its end-2027 call at $5,000, about 32% above Friday's close. Strategist Joni Teves cited higher real yields, dollar strength and cash-raising sales as the near-term drag, with easing rate pressure and steady central-bank demand seen lifting prices later in 2027.
 
-18. [Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?](https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06) — *Business Today*, 2026-12-05T23:20:03Z
+17. [Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?](https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06) — *Business Today*, 2026-12-05T23:20:03Z
    Business Today puts the government's SGB redemption bill (principal only) at about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, about ₹1.83 lakh crore at ₹1.50 lakh and about ₹2.44 lakh crore at ₹2 lakh, with about 122 tonnes outstanding and repayments staggered to February 2032.
 
-19. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
+18. [India's gold reserves at $94.52 billion: how do they compare with China's $306.41 billion?](https://insights.dsij.in/dsijarticledetail/indias-gold-reserves-at-usd-9452-billion-how-do-they-compare-with-chinas-usd-30641-billion-60760) — *Dalal Street Investment Journal*, 2026-12-05T08:26:15Z
    India's gold reserves stood at $94.52 billion as of 20 November, 13.49% of reserves of $700.90 billion, after a $4.10 billion weekly fall from valuation, not sales. China's gold reserves were $306.41 billion at end-October, about 3.2 times India's, though a smaller share of its reserves at 8.11%; its holdings rose for a 24th straight month to 78.30 million troy ounces.
