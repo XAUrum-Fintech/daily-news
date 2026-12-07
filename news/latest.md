@@ -1,14 +1,19 @@
-# Gold & Silver for Indian buyers · 2026-12-07T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-07T12:00Z
 
 > Gold eases from $3,800 as dollar firms; gold-loan stocks jump into Fed week
 
 Spot gold touched near $3,825 early Monday, briefly retaking $3,800, before easing to about $3,766 as a firm dollar kept traders cautious ahead of the Fed's December 8-9 meeting. MCX gold eased to Rs 1,29,912 per 10 g by 9:30 IST and silver to Rs 1,60,984 per kg. Central banks bought a net 40 tonnes in October, and China added 640,000 ounces in November, its 25th straight month. Gold-loan financiers rose as Finance Minister Sitharaman urged lenders to give borrowers time before auctioning pledged gold. Attention now turns to the Fed decision on December 9 and US CPI on December 10.
 
 - Spot gold hit near $3,825 early Monday, briefly retaking $3,800, before easing to about $3,766 an ounce.
+
 - MCX gold eased to Rs 1,29,912 per 10 g by 9:30 IST on Monday and silver to Rs 1,60,984 per kg, per Upstox.
+
 - Central banks bought a net 40 tonnes in October; China added 640,000 ounces in November, its 25th straight month.
+
 - Gold-loan financiers Muthoot, Manappuram and IIFL rose up to 3% as Sitharaman urged lenders to give borrowers time before auctions.
+
 - Markets price a 95% chance of a 25-basis-point Fed hike on Dec 9, with US CPI due Dec 10 at 19:00 IST.
+
 
 ## Today's brief
 
@@ -17,46 +22,79 @@ Spot gold touched near $3,825 early Monday, briefly retaking $3,800, before easi
 Spot gold eased to $3,766 after briefly retaking $3,800; MCX gold held near Rs 1,29,912 per 10 g into the Fed week.
 
 - FXStreet says profit-taking and a firmer dollar pulled gold back under $3,800 after it briefly retook the level early Monday.
+
 - Gold-loan stocks rose as Sitharaman urged lenders to give borrowers time before auctioning gold; MCX silver eased to Rs 1,60,984 per kg.
+
 - Watch the Fed decision at 00:30 IST on Dec 10, with US CPI due at 19:00 IST the same day.
 
+
 ## Trending
-- **Weak jobs data lifts gold into the Fed week**: Payrolls fell 6,000 in November against about 90,000 expected, lifting gold toward $3,820 as traders reassess the Fed's rate path ahead of its Dec 8-9 meeting. (stories 1, 4, 12, 6, 3, 5)
+
+- **Weak jobs data lifts gold into the Fed week**: Payrolls fell 6,000 in November against about 90,000 expected, lifting gold toward $3,820 as traders reassess the Fed's rate path ahead of its Dec 8-9 meeting. (stories 1, 4, 11, 6, 3, 5)
+
 - **Gold-loan strain tops India's agenda**: Sitharaman urged banks to give borrowers time before auctioning pledged gold, as falling prices push loan-to-value ratios past limits and gold-loan firms watch the Fed outcome. (stories 8, 7)
-- **Silver's $50 test**: Silver closed the week near $46.35, up almost 6%, and FXEmpire says a gold-to-silver ratio below 73 backs the recovery case, with $50 the level to clear. (stories 11, 10)
-- **SGB redemption bill**: The government's SGB redemption bill could reach about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, and about ₹2.44 lakh crore at ₹2 lakh. (stories 16)
+
+- **Silver's recovery case**: Silver traded near $46.94 an ounce, up 1.25%, and FXEmpire says the gold-to-silver ratio falling below 73 strengthens the recovery case, with a break above $55 opening a move toward $70. (story 10)
+
+- **SGB redemption bill**: The government's SGB redemption bill could reach about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, and about ₹2.44 lakh crore at ₹2 lakh. (story 14)
+
 - **Central banks keep buying**: Central banks bought a net 40 tonnes in October, the seventh straight month; China added 640,000 ounces in November, its 25th straight month. Official buying is 675 tonnes this year, 6% ahead of 2025. (stories 9, 2)
 
+
 ## Stories
+
 1. [$3,800: Gold briefly recaptures that level as the Fed week kicks off](https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447) — *FXStreet*, 2026-12-07T04:47:26Z
+
    Gold briefly recaptured $3,800 early Monday, hitting fresh two-week highs near $3,825, before profit-taking and a firmer dollar pulled it back under $3,800 to about $3,765.60. Traders are trimming longs ahead of the Fed's two-day meeting starting Tuesday, with OCBC warning the recovery may stay uneven while real yields stay high.
+
 2. [China continues its relentless gold buying spree in November](https://investinglive.com/commodities/china-continues-its-relentless-gold-buying-spree-in-november/) — *InvestingLive*, 2026-12-07T08:11:17Z
+
    China's central bank added 640,000 ounces (about 20 tonnes) of gold to its reserves in November, its 25th straight month of buying, taking holdings to 78.94 million ounces. The value of the stockpile fell to $288.4 billion from $306.41 billion as gold prices slid, but the tonnage kept rising - Beijing is using the correction to keep accumulating.
+
 3. [Gold retreats from over two-week high; Fed decision in focus](https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/) — *Reuters*, 2026-12-07T02:00:00Z
+
    Spot gold eased 0.8% to $3,759.57 an ounce after touching its highest since November 18 earlier in the session, as investors awaited the Federal Reserve's December 9 decision. Markets price a 95% chance of a 25-basis-point hike, with traders now expecting two more quarter-point hikes in 2027. US gold futures steadied at $3,784.50, while spot silver slipped 0.4% to $46.04.
+
 4. [Gold Climbs as Traders Assess Fed's Appetite for Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes) — *Bloomberg*, 2026-12-07T00:27:00Z
+
    Spot gold climbed as much as 0.7% to near $3,820 an ounce, a fourth straight daily gain after rising nearly 4% last week. Treasuries rallied after US job openings unexpectedly contracted, easing bets on further rate hikes, as traders weigh the Fed's appetite for increases next year.
+
 5. [MCX gold and silver prices fall on Dec 7 amid cautious investor sentiment; what's next for precious metals this week?](https://upstox.com/news/market-news/commodities/mcx-gold-up-to-1-30-lakh-mcx-silver-trades-lower-amid-us-fed-rate-hike-bets-this-week-what-s-next-for-precious-metals/article-204556/) — *Upstox*, 2026-12-07T03:42:50Z
+
    MCX gold eased 0.25% to Rs 1,29,912 per 10 g by 9:30 IST on Monday after touching a high of Rs 1,30,679, while silver fell 0.86% to Rs 1,60,984 per kg, as Treasury yields above 5% and a firm dollar kept sentiment cautious ahead of the Fed's December 8-9 meeting. COMEX gold held near $3,795 an ounce. Traders have priced in a 25-basis-point hike, with only two more increases expected in 2027.
+
 6. [Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data](https://www.livemint.com/market/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-11796591450205.html) — *Mint*, 2026-12-06T21:10:49Z
+
    Spot gold rose 1% to $3,784 an ounce and silver edged up to $46.16 after the weak US jobs report, with swaps traders still fully pricing a quarter-point Fed hike next week and at least two more in 2027. Strategist Ed Yardeni dropped his call for a half-point hike, and Poland's central bank chief proposed more gold buying after reaching 700 tonnes.
+
 7. [Muthoot Finance, Manappuram Finance, IIFL Finance jump: What's driving gold loan stocks today?](https://upstox.com/news/market-news/stocks/gold-financiers-in-focus-muthoot-finance-manappuram-finance-iifl-finance-as-bullion-braces-for-fed-led-volatility/article-204546/) — *Upstox*, 2026-12-07T02:27:50Z
+
    Shares of gold-loan financiers Muthoot Finance, Manappuram Finance and IIFL Finance rose on Monday, tracking bullion's recovery and Finance Minister Sitharaman's call for lenders to give borrowers time before auctioning pledged gold. Muthoot rose 2.69% to Rs 2,552, Manappuram 2.44% to Rs 273.35 and IIFL 3% to Rs 556.95 by 9:30 AM.
+
 8. [Sitharaman Urges Banks To Give Gold Loan Borrowers More Time Before Auctions](https://www.outlookmoney.com/banking/sitharaman-urges-banks-to-give-gold-loan-borrowers-more-time-before-auctions) — *Outlook Money*, 2026-12-06T07:51:28Z
+
    Finance Minister Nirmala Sitharaman said falling gold prices pose no economic concern and urged banks to give gold loan borrowers reasonable time to reclaim pledged jewellery before auctioning it, backing the RBI's view that auctions should be a last resort. Gold has fallen about 35% since January, straining loans taken when prices were higher.
+
 9. [Central banks buy 40 tonnes of gold in October, 7th consecutive month](https://cryptobriefing.com/central-banks-buy-40-tonnes-of-gold-in-october-7th-consecutive-month/) — *Crypto Briefing*, 2026-12-05T23:58:17Z
+
    Global central banks bought a net 40 tonnes of gold in October, the seventh straight month of net purchases, World Gold Council data show. China led with 26 tonnes and Poland added 17 tonnes, while Russia sold 9 tonnes. Year-to-date official buying reached 675 tonnes, 6% above the same period in 2025.
+
 10. [Silver Price Forecast: Gold-to-Silver Ratio Backs Recovery Outlook](https://www.fxempire.com/forecasts/article/silver-price-forecast-gold-to-silver-ratio-backs-recovery-outlook-1650075) — *FXEmpire*, 2026-12-07T00:29:16Z
+
    Silver traded near $46.94 an ounce, up 1.25%, as FXEmpire's James Hyerczyk noted the gold-to-silver ratio falling below 73 strengthens the recovery case. He said a break above $55 could open a move toward $70, with weak US jobs data and dollar softness behind the bid.
-11. [Silver Price Analysis: XAG/USD Faces $50 Breakout Test as Traders Prepare for 2027](https://bravenewcoin.com/insights/silver-price-analysis-xag-usd-faces-50-breakout-test-as-traders-prepare-for-2027) — *Brave New Coin*, 2026-12-06T12:00:51Z
-   Silver closed the week near $46.35, up 5.94% and about 20% above its recent low, but still below the $50 resistance zone analysts say must be cleared with a weekly close above $50.50 to confirm a trend reversal. Brave New Coin notes a sustained break could open the way toward $55-$60, while rejection risks a retreat toward $42-$44.
-12. [Gold price prediction: Gold rate, silver head for another volatile week? All you need to know](https://economictimes.indiatimes.com/world/business/gold-price-prediction-gold-rate-silver-head-for-another-volatile-week-all-you-need-to-know/articleshow/136509408.cms) — *Economic Times*, 2026-12-06T22:21:00Z
+
+11. [Gold price prediction: Gold rate, silver head for another volatile week? All you need to know](https://economictimes.indiatimes.com/world/business/gold-price-prediction-gold-rate-silver-head-for-another-volatile-week-all-you-need-to-know/articleshow/136509408.cms) — *Economic Times*, 2026-12-06T22:21:00Z
+
    Comex gold futures rose 3.13% on the week to $3,783.30 an ounce and silver 5.55% to $46.12, with spot gold up 1.4% on Friday at $3,766.92. MCX gold futures gained 2.24% on the week and silver 11.25%. Analysts say the Fed's Dec 8-9 meeting and Chair Warsh's comments will set bullion's next move.
-13. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
+
+12. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
+
    MCX gold traded near Rs 1,30,159 per 10 g, about Rs 11,000 above its late-November 15-month low of Rs 1,19,110, after a sharp rebound on weak US jobs data. Mint reports MCX gold gained about 4% on the week. Analysts quoted say the Fed's 8-9 December meeting is the next big trigger: markets expect another 25 bps hike, though some expect a hold, which could support gold.
-14. [Gold, silver sell-off opens buying window; yellow metal may hit $4,400 in 2027: Motilal Oswal's Jigar Dharamshi](https://www.fortuneindia.com/business-news/gold-silver-sell-off-opens-buying-window-yellow-metal-may-hit-4400-in-2027-motilal-oswals-jigar-dharamshi/174093) — *Fortune India*, 2026-12-05T11:15:00Z
-   Motilal Oswal's Jigar Dharamshi said the sell-off from January's peaks has opened a buying window and advised staggered accumulation, preferably through gold ETFs. He sees spot gold bottoming at $3,350–$3,450 before rebounding to $4,200–$4,400 in 2027, or ₹1,43,000–₹1,45,000 on MCX, but cautioned it is too early to call the correction over, citing Fed policy, inflation, the dollar and geopolitics.
-15. [MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster](https://www.marketcalls.in/commodities/mcx-commodities-week-silver-up-3-6-yet-comex-ran-faster.html) — *Marketcalls*, 2026-12-06T05:30:00Z
+
+13. [MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster](https://www.marketcalls.in/commodities/mcx-commodities-week-silver-up-3-6-yet-comex-ran-faster.html) — *Marketcalls*, 2026-12-06T05:30:00Z
+
    MCX silver rose 3.59% on the week to Rs 1,62,101 per kg and February gold gained 2.10% to Rs 1,30,159 per 10 g, though Comex silver ran faster at 5.83% and Comex gold at 3.21%. The rupee barely moved at 92.97 to the dollar, and Saturday's tanker strikes off the UAE came after the close, so Monday is the first session to price them.
-16. [Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?](https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06) — *Business Today*, 2026-12-05T23:20:03Z
+
+14. [Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?](https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06) — *Business Today*, 2026-12-05T23:20:03Z
+
    Business Today puts the government's SGB redemption bill (principal only) at about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, about ₹1.83 lakh crore at ₹1.50 lakh and about ₹2.44 lakh crore at ₹2 lakh, with about 122 tonnes outstanding and repayments staggered to February 2032.
