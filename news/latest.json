@@ -1,50 +1,22 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-07T18:00Z",
- "generated_at": "2026-12-07T18:05:36Z",
+ "edition_id": "2026-12-07T20:00Z",
+ "generated_at": "2026-12-07T20:02:45Z",
  "window": {
-  "from": "2026-12-07T16:00:00Z",
-  "to": "2026-12-07T18:00:00Z"
+  "from": "2026-12-07T18:00:00Z",
+  "to": "2026-12-07T20:00:00Z"
  },
  "insights": {
   "headline": "Gold eases to $3,762 as dollar firms; SGB Series VIII redeems at Rs 12,613 today",
-  "summary": "Spot gold eased to about $3,762 an ounce on Monday after briefly topping $3,820 in Asian trade, with silver down more sharply to about $44.92, as a firm dollar and uncertainty over the Fed's December 8-9 meeting kept traders cautious. MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg. The RBI set the premature redemption price for SGB 2021-22 Series VIII at Rs 12,613 per gram for redemption today. Citi expects commodity index funds to add about $5bn of gold futures in the January 8-14 rebalancing. The Fed decides on December 9, with US CPI due December 10.",
+  "summary": "Spot gold eased to about $3,762 an ounce on Monday after briefly topping $3,820 in Asian trade, with silver down more sharply to about $44.92, as a firm dollar and uncertainty over the Fed's December 8-9 meeting kept traders cautious. Gold later slipped toward $3,750 as US equities fell sharply and risk appetite faded, FXEmpire reports, with silver testing support at $44.50-$45.00. MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg. SGB 2021-22 Series VIII redeems today at Rs 12,613 per gram. The Fed decides on December 9, with US CPI due December 10.",
   "points": [
    "Spot gold eased to about $3,762 an ounce on Monday after briefly topping $3,820 in Asian trade; silver fell harder to about $44.92.",
+   "Gold slipped toward $3,750 as US equities fell sharply and risk appetite faded, FXEmpire reports; silver is testing support at $44.50-$45.00.",
    "MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg on Monday, per Upstox.",
    "SGB 2021-22 Series VIII redeems today at Rs 12,613 per gram, about 163% above its Rs 4,791 issue price.",
-   "Citi expects commodity index funds to add about $5bn of gold futures in the January 8-14 rebalancing.",
-   "China added 640,000 ounces in November, taking its holdings past France and Italy to become the third-largest country holder."
+   "Citi expects commodity index funds to add about $5bn of gold futures in the January 8-14 rebalancing."
   ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-07-1835",
-   "date": "2026-12-07",
-   "generated_at": "2026-12-07T13:05:03Z",
-   "slot": "evening",
-   "expires_at": "2026-12-07T18:29:00Z",
-   "headline": "Gold eases from $3,800 as dollar firms",
-   "summary": "Spot gold eased to $3,766 after briefly retaking $3,800; MCX gold held near Rs 1,29,912 per 10 g into the Fed week.",
-   "bullets": [
-    {
-     "text": "Profit-taking and a firmer dollar pulled gold back after its early climb, FXStreet says, ahead of the Fed meeting.",
-     "item_ids": [
-      "85c47ae5da9e7f7b"
-     ]
-    },
-    {
-     "text": "Gold-loan financiers rose up to 3% as Sitharaman urged lenders to give borrowers time before auctioning pledged gold.",
-     "item_ids": [
-      "b44d97e2d727f32e",
-      "1e50b925aade74e7"
-     ]
-    },
-    {
-     "text": "Watch the Fed decision at 00:30 IST on Dec 10, with US CPI due at 19:00 IST the same day.",
-     "item_ids": []
-    }
-   ]
-  }
+  "brief": null
  },
  "trending": [
   {
@@ -58,7 +30,8 @@
     "bb66f1b3bb4338f1",
     "393356172df52445",
     "d863d440162698bf",
-    "7a0397f6b8d92d63"
+    "7a0397f6b8d92d63",
+    "1d8747c865557213"
    ]
   },
   {
@@ -79,11 +52,12 @@
   },
   {
    "title": "Silver's recovery case",
-   "summary": "Silver fell harder than gold on Monday, but the gold-to-silver ratio and a weekly 3.6% gain keep the recovery argument alive into the Fed week.",
+   "summary": "Silver fell harder than gold on Monday and is testing support at $44.50-$45.00 as the gold/silver ratio climbs toward 84, but a weekly 3.6% gain keeps the recovery case alive into the Fed week.",
    "item_ids": [
     "393356172df52445",
     "0d2299078a54ae82",
-    "7a0397f6b8d92d63"
+    "7a0397f6b8d92d63",
+    "1d8747c865557213"
    ]
   },
   {
@@ -225,24 +199,25 @@
    "rank": 5
   },
   {
-   "id": "44bf60bd69fc7ceb",
-   "title": "SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption",
-   "summary": "Sovereign Gold Bond 2021-22 Series VIII holders can opt for premature redemption on Monday, December 7, as the tranche completes five years. The RBI fixed the redemption price at Rs 12,613 per gram, against an issue price of Rs 4,791 - a gain of about 163%, or 166% for online subscribers who paid Rs 4,741. The price averages 999-purity gold closing prices for December 2-4, as published by IBJA.",
-   "url": "https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest",
-   "source": "Outlook Money",
-   "source_domain": "outlookmoney.com",
-   "publisher_id": "outlook-money",
-   "published_at": "2026-12-07T04:10:18Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/44bf60bd69fc7ceb.jpg",
-   "image_kind": "photo",
+   "id": "1d8747c865557213",
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines",
+   "summary": "Gold pulled back after failing to settle above resistance at $3,780-$3,800, declining toward $3,750 as US equities fell sharply, led by Nvidia and Tesla, and risk appetite faded, FXEmpire reports. Silver fell sharply as the gold/silver ratio climbed toward 84.00, with silver trying to settle below support at $44.50-$45.00; a break there points to $41.50-$42.00.",
+   "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-pulls-back-as-appetite-for-risk-declines-1650421",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2026-12-07T18:13:01Z",
+   "image_url": null,
+   "image_kind": "none",
    "tags": [
     "gold",
-    "rbi",
-    "india"
+    "silver",
+    "global"
    ],
-   "category": "policy",
+   "category": "global",
    "metals": [
-    "gold"
+    "gold",
+    "silver"
    ],
    "breaking": false,
    "rank": 6
@@ -273,6 +248,29 @@
    "rank": 7
   },
   {
+   "id": "44bf60bd69fc7ceb",
+   "title": "SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption",
+   "summary": "Sovereign Gold Bond 2021-22 Series VIII holders can opt for premature redemption on Monday, December 7, as the tranche completes five years. The RBI fixed the redemption price at Rs 12,613 per gram, against an issue price of Rs 4,791 - a gain of about 163%, or 166% for online subscribers who paid Rs 4,741. The price averages 999-purity gold closing prices for December 2-4, as published by IBJA.",
+   "url": "https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest",
+   "source": "Outlook Money",
+   "source_domain": "outlookmoney.com",
+   "publisher_id": "outlook-money",
+   "published_at": "2026-12-07T04:10:18Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/44bf60bd69fc7ceb.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "rbi",
+    "india"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 8
+  },
+  {
    "id": "7870c094d6cf2415",
    "title": "Gold's Downturn Could Deepen if Iran Breaks the US Blockade",
    "summary": "The US has broadened sanctions and imposed a naval blockade on Iranian ports, while Iran — which closed the Strait of Hormuz — has begun discussing military action to break the blockade and offered to reopen it within two days if Washington unfreezes its assets, lifts oil sanctions, removes the blockade and ends the war. The piece argues the pressure could push Iran to act at any time.",
@@ -292,7 +290,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "9f6f451bf46e7002",
@@ -315,7 +313,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "d863d440162698bf",
@@ -338,7 +336,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "b44d97e2d727f32e",
@@ -361,7 +359,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "1e50b925aade74e7",
@@ -382,28 +380,6 @@
     "gold",
     "rbi",
     "india"
-   ],
-   "breaking": false,
-   "rank": 12
-  },
-  {
-   "id": "e487caf6acedb97a",
-   "title": "Australian gold output falls 8% as big mines falter",
-   "summary": "Australian gold production fell 8% in the September quarter to 71 tonnes, about 2.3 million ounces, as lower output at some of the country's largest mines outweighed a partial recovery at Newmont's Cadia operation. Tropicana fell 43,000 ounces on lower grades and the Super Pit 28,000 ounces; consultant Surbiton Associates said the drop was larger than usual but not a cause for alarm.",
-   "url": "https://www.northernminer.com/news/australian-gold-output-falls-8-as-big-mines-falter/1003898708/",
-   "source": "The Northern Miner",
-   "source_domain": "northernminer.com",
-   "publisher_id": "northern-miner",
-   "published_at": "2026-12-07T16:07:30Z",
-   "image_url": "https://www.northernminer.com/wp-content/uploads/2026/12/cadia-newmont-2222.png",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
    ],
    "breaking": false,
    "rank": 13
