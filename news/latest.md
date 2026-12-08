@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-08T07:00Z
+# Gold & Silver for Indian buyers · 2026-12-08T08:00Z
 
 ## Today’s brief
 
-**Gold slips below $3,800 ahead of Fed decision**
+**MCX gold above Rs 1,30,000 as Fed decision nears**
 
-Spot gold eased to about $3,780 and MCX gold to Rs 1,29,912 per 10 g as traders priced in a 25 bps Fed hike on Dec 9.
+MCX gold above Rs 1,30,000 per 10 g, silver near Rs 1,60,600 per kg; spot gold near $3,786 before the Fed's Dec 9 call.
 
-- Traders booked profits after a three-day winning streak, as a firm dollar and Fed hike bets capped the rebound, Kitco and FXStreet report.
+- A pullback in US yields and a steady dollar supported bullion, Upstox reports, as traders stayed cautious before the Fed's Dec 9 decision.
 
-- The Finance Minister urged lenders to give gold-loan borrowers time before auctions; SGB Series VIII redeemed at Rs 12,613 a gram.
+- Parties sought a six-month moratorium on gold-loan repayments as prices dipped, while the RBI set the SGB redemption at Rs 12,746 a gram.
 
 - Watch: the Fed's rate decision on Dec 9 and US CPI on Dec 10 at 19:00 IST; markets fully price a quarter-point hike.
 
@@ -33,8 +33,6 @@ MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,600 per kg on T
 - **Fed week: gold steadies below $3,800**: Gold held just under $3,800 after Monday’s run to $3,823, with traders unwilling to take big positions before the Fed’s decision on December 9 and US CPI on December 10. (stories 2c28da0aad634374, 797443c8dc6089b8, 4dd16a69ccfe1995, dfc9661ae7313fa1)
 
 - **MCX gold back above ₹1,30,000**: MCX gold held above ₹1,30,000 per 10 g on Tuesday and silver near ₹1,60,600 per kg, both up more than 5% so far in December, steadying after Monday’s cautious session ahead of the Fed. (stories dfc9661ae7313fa1, 79e2b9c691248387, bb66f1b3bb4338f1)
-
-- **Gold-loan strain reaches politics**: After the finance minister urged lenders to give borrowers time, political parties are now seeking a six-month moratorium on gold-loan repayments as falling prices trigger margin calls. (stories 1e50b925aade74e7, 958d10cb2e6be3c3)
 
 - **Central-bank buying holds firm**: China’s central bank bought about 20 tonnes of gold in November, its 25th straight month, taking holdings to 2,455 tonnes, and January index rebalancing could bring $8.1bn of futures buying. (stories 9e59ae77ea56718d, 1016cbab0b64e18c)
 
@@ -82,17 +80,14 @@ MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,600 per kg on T
 13. [As gold price dips, parties seek moratorium on loan repayment](https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/08/as-gold-price-dips-parties-seek-moratorium-on-loan-repayment) — *The New Indian Express*, 2026-12-07T11:40:00Z
    AIADMK MP I S Inbadurai has written to Finance Minister Nirmala Sitharaman seeking a six-month moratorium on principal and interest for gold-loan borrowers, with recoveries and auctions stopped, after gold fell from above ₹12,000 a gram to about ₹11,500. The CPI’s M Veerapandian cited an Indian Bank branch demanding an extra ₹1.85 lakh from a borrower who had taken a ₹8.63 lakh loan.
 
-14. [Sitharaman Urges Banks To Give Gold Loan Borrowers More Time Before Auctions](https://www.outlookmoney.com/banking/sitharaman-urges-banks-to-give-gold-loan-borrowers-more-time-before-auctions) — *Outlook Money*, 2026-12-06T07:51:28Z
-   Finance Minister Nirmala Sitharaman said falling gold prices pose no economic concern and urged banks to give gold loan borrowers reasonable time to reclaim pledged jewellery before auctioning it, backing the RBI's view that auctions should be a last resort. Gold has fallen about 35% since January, straining loans taken when prices were higher.
-
-15. [Dhanteras-Diwali 2026: Higher jewellery sales volume drives sharp value growth](https://retailjewellerindia.com/dhanteras-diwali-2026-higher-jewellery-sales-volume-drives-sharp-value-growth/) — *The Retail Jeweller*, 2026-12-07T15:59:29Z
+14. [Dhanteras-Diwali 2026: Higher jewellery sales volume drives sharp value growth](https://retailjewellerindia.com/dhanteras-diwali-2026-higher-jewellery-sales-volume-drives-sharp-value-growth/) — *The Retail Jeweller*, 2026-12-07T15:59:29Z
    Retailers recorded sharp value growth across the Dhanteras-Diwali season on higher sales volumes as gold prices eased from their highs, with Dhanteras gold business across India estimated at about Rs 60,000 crore, The Retail Jeweller reports.
 
-16. [SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption](https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest) — *Outlook Money*, 2026-12-07T04:10:18Z
+15. [SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption](https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest) — *Outlook Money*, 2026-12-07T04:10:18Z
    Sovereign Gold Bond 2021-22 Series VIII holders can opt for premature redemption on Monday, December 7, as the tranche completes five years. The RBI fixed the redemption price at Rs 12,613 per gram, against an issue price of Rs 4,791 - a gain of about 163%, or 166% for online subscribers who paid Rs 4,741. The price averages 999-purity gold closing prices for December 2-4, as published by IBJA.
 
-17. [Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64144) — *RBI*, 2026-12-07T00:00:00Z
+16. [Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64144) — *RBI*, 2026-12-07T00:00:00Z
    The RBI has fixed the premature redemption price for Sovereign Gold Bond 2021-22 Series III at Rs 12,746 per gram for redemption today, December 8, based on the average IBJA 999-purity gold close over December 3, 4 and 7. Holders who bought at the June 2021 issue price of Rs 4,839 a gram for online subscriptions realise a gain of about 163% before interest.
 
-18. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
+17. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
    MCX gold traded near Rs 1,30,159 per 10 g, about Rs 11,000 above its late-November 15-month low of Rs 1,19,110, after a sharp rebound on weak US jobs data. Mint reports MCX gold gained about 4% on the week. Analysts quoted say the Fed's 8-9 December meeting is the next big trigger: markets expect another 25 bps hike, though some expect a hold, which could support gold.
