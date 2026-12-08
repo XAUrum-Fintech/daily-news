@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-08T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-08T10:00Z
 
 ## Today’s brief
 
@@ -15,11 +15,11 @@ MCX gold above Rs 1,30,000 per 10 g, silver near Rs 1,60,600 per kg; spot gold n
 
 > MCX gold, silver up over 5% in December as Fed decision nears
 
-MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,600 per kg on Tuesday, both up more than 5% so far in December, with spot gold near $3,786 an ounce ahead of the Federal Reserve’s December 9 decision. Markets price a 25-basis-point hike, while China’s central bank stretched its gold-buying streak to 25 months and Dhanteras-Diwali jewellery sales came in strong. The rupee rose 31 paise to 92.72 per dollar on Monday on foreign fund inflows.
+MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,400 per kg on Tuesday, both up more than 5% so far in December, with spot gold near $3,786 an ounce ahead of the Federal Reserve’s December 9 decision. Markets price a 25-basis-point hike, while China’s central bank stretched its gold-buying streak to 25 months and Dhanteras-Diwali jewellery sales came in strong. The rupee rose 31 paise to 92.72 per dollar on Monday on foreign fund inflows.
 
 - Spot gold held near $3,786 on Tuesday after touching $3,823 on Monday, its highest since November 18; US futures rose 0.7% to $3,811.
 
-- MCX gold traded at ₹1,30,086 per 10 g and silver at ₹1,60,639 per kg in late-morning trade on Tuesday, both up over 5% so far in December, per Upstox.
+- MCX gold traded at ₹1,30,073 per 10 g and silver at ₹1,60,400 per kg by 2 pm IST on Tuesday, both up over 5% so far in December, per Upstox.
 
 - China’s central bank bought about 20 tonnes of gold in November, its 25th straight month of buying; holdings now 2,455 tonnes.
 
@@ -32,7 +32,7 @@ MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,600 per kg on T
 
 - **Fed week: gold steadies below $3,800**: Gold held just under $3,800 after Monday’s run to $3,823, with traders unwilling to take big positions before the Fed’s decision on December 9 and US CPI on December 10. (stories 2c28da0aad634374, 797443c8dc6089b8, 4dd16a69ccfe1995, dfc9661ae7313fa1)
 
-- **MCX gold back above ₹1,30,000**: MCX gold held above ₹1,30,000 per 10 g on Tuesday and silver near ₹1,60,600 per kg, both up more than 5% so far in December, steadying after Monday’s cautious session ahead of the Fed. (stories dfc9661ae7313fa1, 79e2b9c691248387, bb66f1b3bb4338f1)
+- **MCX gold back above ₹1,30,000**: MCX gold held above ₹1,30,000 per 10 g on Tuesday and silver near ₹1,60,400 per kg, both up more than 5% so far in December, steadying after Monday’s cautious session ahead of the Fed. (stories dfc9661ae7313fa1, 79e2b9c691248387, bb66f1b3bb4338f1)
 
 - **Central-bank buying holds firm**: China’s central bank bought about 20 tonnes of gold in November, its 25th straight month, taking holdings to 2,455 tonnes, and January index rebalancing could bring $8.1bn of futures buying. (stories 9e59ae77ea56718d, 1016cbab0b64e18c)
 
@@ -41,8 +41,8 @@ MCX gold held above ₹1,30,000 per 10 g and silver near ₹1,60,600 per kg on T
 
 ## Stories
 
-1. [MCX gold and silver prices gain over 5% so far this month; how are gold jewellery stocks, ETFs trading today?](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T06:22:00Z
-   MCX gold traded at ₹1,30,086 per 10 g and silver at ₹1,60,639 per kg in late-morning trade on Tuesday, both up more than 5% so far in December, with gold hitting an early high of ₹1,30,432. COMEX gold rose 0.63% to $3,807.40 an ounce on Monday evening. Traders await the Fed’s December 9 decision, with a 25-basis-point hike fully priced in.
+1. [MCX gold price trades at ₹1.30 lakh, silver up 1.4%; how are gold jewellery stocks, ETFs trading today?](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T06:22:00Z
+   MCX gold traded at ₹1,30,073 per 10 g by 2 pm IST on Tuesday, up 0.4% on the day, and silver rose 1.5% to ₹1,60,400 per kg, both up more than 5% so far in December after hitting early highs of ₹1,30,432 and ₹1,61,295. A pullback in US Treasury yields and a steady dollar supported bullion ahead of the Fed’s December 9 decision.
 
 2. [Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz](https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html) — *Mint*, 2026-12-08T04:19:48Z
    MCX gold regained the ₹1,30,000 per 10 g mark on Tuesday and silver held close to ₹1,61,000 per kg, with spot gold near $3,815 an ounce and silver near $46. Delhi retail gold was ₹1,31,010 per 10 g for 24 carat and 999 silver ₹1,62,000 per kg. Traders await the Fed’s December 9 decision, with markets pricing a 25-basis-point hike.
