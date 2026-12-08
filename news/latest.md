@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-08T05:00Z
+# Gold & Silver for Indian buyers · 2026-12-08T06:00Z
 
 ## Today’s brief
 
@@ -32,7 +32,7 @@ MCX gold regained ₹1,30,000 per 10 g on Tuesday and silver held near ₹1,61,0
 
 - **Fed week: gold steadies below $3,800**: Gold held just under $3,800 after Monday’s run to $3,823, with traders unwilling to take big positions before the Fed’s decision on December 9 and US CPI on December 10. (stories 2c28da0aad634374, 797443c8dc6089b8, 4dd16a69ccfe1995, dfc9661ae7313fa1)
 
-- **MCX gold back above ₹1,30,000**: MCX gold regained ₹1,30,000 per 10 g on Tuesday and silver held near ₹1,61,000 per kg, steadying after Monday’s cautious session ahead of the Fed. (stories dfc9661ae7313fa1, bb66f1b3bb4338f1, 0d2299078a54ae82)
+- **MCX gold back above ₹1,30,000**: MCX gold regained ₹1,30,000 per 10 g on Tuesday and silver held near ₹1,61,000 per kg, steadying after Monday’s cautious session ahead of the Fed. (stories dfc9661ae7313fa1, bb66f1b3bb4338f1)
 
 - **Gold-loan strain reaches politics**: After the finance minister urged lenders to give borrowers time, political parties are now seeking a six-month moratorium on gold-loan repayments as falling prices trigger margin calls. (stories 1e50b925aade74e7, b44d97e2d727f32e, 958d10cb2e6be3c3)
 
@@ -85,14 +85,14 @@ MCX gold regained ₹1,30,000 per 10 g on Tuesday and silver held near ₹1,61,0
 14. [SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption](https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest) — *Outlook Money*, 2026-12-07T04:10:18Z
    Sovereign Gold Bond 2021-22 Series VIII holders can opt for premature redemption on Monday, December 7, as the tranche completes five years. The RBI fixed the redemption price at Rs 12,613 per gram, against an issue price of Rs 4,791 - a gain of about 163%, or 166% for online subscribers who paid Rs 4,741. The price averages 999-purity gold closing prices for December 2-4, as published by IBJA.
 
-15. [Sitharaman Urges Banks To Give Gold Loan Borrowers More Time Before Auctions](https://www.outlookmoney.com/banking/sitharaman-urges-banks-to-give-gold-loan-borrowers-more-time-before-auctions) — *Outlook Money*, 2026-12-06T07:51:28Z
+15. [Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64144) — *RBI*, 2026-12-07T00:00:00Z
+   The RBI has fixed the premature redemption price for Sovereign Gold Bond 2021-22 Series III at Rs 12,746 per gram for redemption today, December 8, based on the average IBJA 999-purity gold close over December 3, 4 and 7. Holders who bought at the June 2021 issue price of Rs 4,839 a gram for online subscriptions realise a gain of about 163% before interest.
+
+16. [Sitharaman Urges Banks To Give Gold Loan Borrowers More Time Before Auctions](https://www.outlookmoney.com/banking/sitharaman-urges-banks-to-give-gold-loan-borrowers-more-time-before-auctions) — *Outlook Money*, 2026-12-06T07:51:28Z
    Finance Minister Nirmala Sitharaman said falling gold prices pose no economic concern and urged banks to give gold loan borrowers reasonable time to reclaim pledged jewellery before auctioning it, backing the RBI's view that auctions should be a last resort. Gold has fallen about 35% since January, straining loans taken when prices were higher.
 
-16. [Gold price prediction: Gold rate, silver head for another volatile week? All you need to know](https://economictimes.indiatimes.com/world/business/gold-price-prediction-gold-rate-silver-head-for-another-volatile-week-all-you-need-to-know/articleshow/136509408.cms) — *Economic Times*, 2026-12-06T22:21:00Z
+17. [Gold price prediction: Gold rate, silver head for another volatile week? All you need to know](https://economictimes.indiatimes.com/world/business/gold-price-prediction-gold-rate-silver-head-for-another-volatile-week-all-you-need-to-know/articleshow/136509408.cms) — *Economic Times*, 2026-12-06T22:21:00Z
    Comex gold futures rose 3.13% on the week to $3,783.30 an ounce and silver 5.55% to $46.12, with spot gold up 1.4% on Friday at $3,766.92. MCX gold futures gained 2.24% on the week and silver 11.25%. Analysts say the Fed's Dec 8-9 meeting and Chair Warsh's comments will set bullion's next move.
 
-17. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
+18. [Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here](https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html) — *Mint*, 2026-12-06T11:39:46Z
    MCX gold traded near Rs 1,30,159 per 10 g, about Rs 11,000 above its late-November 15-month low of Rs 1,19,110, after a sharp rebound on weak US jobs data. Mint reports MCX gold gained about 4% on the week. Analysts quoted say the Fed's 8-9 December meeting is the next big trigger: markets expect another 25 bps hike, though some expect a hold, which could support gold.
-
-18. [MCX Commodities Week: Silver Up 3.6%, Yet Comex Ran Faster](https://www.marketcalls.in/commodities/mcx-commodities-week-silver-up-3-6-yet-comex-ran-faster.html) — *Marketcalls*, 2026-12-06T05:30:00Z
-   MCX silver rose 3.59% on the week to Rs 1,62,101 per kg and February gold gained 2.10% to Rs 1,30,159 per 10 g, though Comex silver ran faster at 5.83% and Comex gold at 3.21%. The rupee barely moved at 92.97 to the dollar, and Saturday's tanker strikes off the UAE came after the close, so Monday is the first session to price them.
