@@ -1,35 +1,71 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-07T22:00Z",
-  "generated_at": "2026-12-07T22:05:44Z",
+  "edition_id": "2026-12-08T02:00Z",
+  "generated_at": "2026-12-08T02:04:50Z",
   "window": {
-    "from": "2026-12-07T20:00:00Z",
-    "to": "2026-12-07T22:00:00Z"
+    "from": "2026-12-08T00:00:00Z",
+    "to": "2026-12-08T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold eases into the Fed week as rate-hike bets cap the rebound; silver stalls below $47",
-    "summary": "Spot gold eased to about $3,762 an ounce on Monday after briefly topping $3,820 in Asian trade, as traders priced in a quarter-point Fed hike on December 9 and looked to US CPI on December 10. MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg. China’s central bank bought about 20 tonnes of gold in November, its 25th straight month of buying, while Bank of America trimmed its 2027 silver forecast to $61.88 an ounce.",
+    "headline": "Gold slips back below $3,800 as Fed hike bets cap the rebound; silver stalls under $47",
+    "summary": "Spot gold eased to about $3,780 in early Asian trade on Tuesday after briefly topping $3,820, as traders priced in a quarter-point Fed hike on December 9 and looked to US CPI on December 10. MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg on Monday. China's central bank bought about 20 tonnes of gold in November, its 25th straight month of buying, while Bank of America cut its 2027 gold forecast to $4,438 an ounce.",
     "points": [
-      "Spot gold eased to about $3,762 an ounce on Monday after briefly topping $3,820 in Asian trade; silver fell harder to about $44.92.",
+      "Spot gold slipped to about $3,780 on Tuesday after briefly topping $3,820; silver held near $45 after stalling at $47.29.",
       "MCX gold eased to Rs 1,29,912 per 10 g and silver to Rs 1,60,984 per kg on Monday, per Upstox.",
       "China's central bank bought about 20 tonnes of gold in November, its 25th straight month of buying; holdings now 2,455 tonnes.",
-      "Bank of America cut its 2027 average silver forecast to $61.88 an ounce but raised its 2028 call to $73.75.",
+      "Bank of America cut its 2027 average gold forecast to $4,438 an ounce and silver to $61.88, but raised its 2028 calls.",
       "The Fed decides on rates on December 9 and US CPI lands December 10; markets price a quarter-point hike."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-08-0734",
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T02:04:50Z",
+      "slot": "morning",
+      "expires_at": "2026-12-08T08:00:00Z",
+      "headline": "Gold slips below $3,800 ahead of Fed decision",
+      "summary": "Spot gold eased to about $3,780 and MCX gold to Rs 1,29,912 per 10 g as traders priced in a 25 bps Fed hike on Dec 9.",
+      "bullets": [
+        {
+          "text": "Traders booked profits after a three-day winning streak, as a firm dollar and Fed hike bets capped the rebound, Kitco and FXStreet report.",
+          "item_ids": [
+            "2c28da0aad634374",
+            "4dd16a69ccfe1995"
+          ]
+        },
+        {
+          "text": "The Finance Minister urged lenders to give gold-loan borrowers time before auctions; SGB Series VIII redeemed at Rs 12,613 a gram.",
+          "item_ids": [
+            "1e50b925aade74e7",
+            "44bf60bd69fc7ceb"
+          ]
+        },
+        {
+          "text": "Watch: the Fed's rate decision on Dec 9 and US CPI on Dec 10 at 19:00 IST; markets fully price a quarter-point hike.",
+          "item_ids": [
+            "2c28da0aad634374"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
-      "title": "Weak jobs data lifts gold into the Fed week",
-      "summary": "November payrolls fell 6,000 against forecasts of a 90,000 gain; gold briefly retook $3,800 before easing as a firm dollar capped the move. The Fed decides Dec 9, US CPI lands Dec 10.",
+      "title": "Fed week: gold slips back below $3,800",
+      "summary": "Gold eased to about $3,780 after briefly topping $3,820, as traders priced in a quarter-point Fed hike on Dec 9 and looked to US CPI on Dec 10.",
       "item_ids": [
+        "2c28da0aad634374",
         "4dd16a69ccfe1995",
-        "85c47ae5da9e7f7b",
-        "a7d0535b5564b99b",
         "949e7cc8a4395d30",
-        "bb66f1b3bb4338f1",
-        "393356172df52445",
-        "d863d440162698bf"
+        "bb66f1b3bb4338f1"
+      ]
+    },
+    {
+      "title": "Banks trim 2027 bullion forecasts",
+      "summary": "Bank of America cut its 2027 average gold forecast to $4,438 an ounce and silver to $61.88, citing Fed tightening, while raising its 2028 calls to $5,250 and $73.75.",
+      "item_ids": [
+        "7a422b3b23e33824",
+        "b234bc2ce81b0c0c"
       ]
     },
     {
@@ -37,14 +73,6 @@
       "summary": "China's central bank added about 20 tonnes of gold in November, its 25th straight month of buying, taking holdings to 2,455 tonnes; Poland stayed 2026's biggest buyer.",
       "item_ids": [
         "9e59ae77ea56718d"
-      ]
-    },
-    {
-      "title": "SGB redemption day",
-      "summary": "SGB 2021-22 Series VIII redeems today at Rs 12,613 per gram, about 163% above its issue price, as the RBI's redemption calendar runs through December.",
-      "item_ids": [
-        "44bf60bd69fc7ceb",
-        "88c8def62fb9d6c6"
       ]
     },
     {
@@ -58,6 +86,29 @@
     }
   ],
   "items": [
+    {
+      "title": "Gold retreats below $3,800 as traders await Fed rate decision",
+      "summary": "Gold slipped to about $3,780 in early Asian trade on Tuesday, snapping a three-day winning streak after reaching a more than two-week high. Traders booked profits ahead of the Federal Reserve's December 9 decision, with markets fully pricing a 25-basis-point hike to 4.00%-4.25% and a 64.5% chance of another in January, despite Friday's weaker-than-expected US jobs data.",
+      "url": "https://www.fxstreet.com/news/gold-retreats-below-3-800-as-traders-await-fed-rate-decision-202612072319",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-12-07T23:19:35Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/gold-march-03.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "id": "2c28da0aad634374",
+      "breaking": false,
+      "rank": 1
+    },
     {
       "id": "4dd16a69ccfe1995",
       "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
@@ -81,7 +132,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "7d633cfa5e2a6668",
@@ -101,31 +152,6 @@
       ],
       "category": "global",
       "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 2
-    },
-    {
-      "id": "85c47ae5da9e7f7b",
-      "title": "$3,800: Gold briefly recaptures that level as the Fed week kicks off",
-      "summary": "Gold briefly recaptured $3,800 early Monday, hitting fresh two-week highs near $3,825, before profit-taking and a firmer dollar pulled it back under $3,800 to about $3,765.60. Traders are trimming longs ahead of the Fed's two-day meeting starting Tuesday, with OCBC warning the recovery may stay uneven while real yields stay high.",
-      "url": "https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-12-07T04:47:26Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/gold-march-02.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
         "silver"
       ],
       "breaking": false,
@@ -158,6 +184,28 @@
       "rank": 4
     },
     {
+      "title": "Bank of America resets gold price target for 2027",
+      "summary": "Bank of America cut its 2027 average gold price forecast by 7.8% to $4,438 an ounce, down from $4,813, saying gold will struggle for sustained momentum until the Federal Reserve finishes raising rates. The bank raised its 2028 average to $5,250, up 20%, and still sees gold returning to $5,000 by end-2027 on renewed diversification demand.",
+      "url": "https://www.thestreet.com/investing/bank-of-america-cuts-gold-price-target-for-2027",
+      "source": "TheStreet",
+      "source_domain": "thestreet.com",
+      "publisher_id": "thestreet",
+      "published_at": "2026-12-07T22:03:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "id": "7a422b3b23e33824",
+      "breaking": false,
+      "rank": 5
+    },
+    {
       "id": "bb66f1b3bb4338f1",
       "title": "MCX gold and silver prices fall on Dec 7 amid cautious investor sentiment; what's next for precious metals this week?",
       "summary": "MCX gold eased 0.25% to Rs 1,29,912 per 10 g by 9:30 IST on Monday after touching a high of Rs 1,30,679, while silver fell 0.86% to Rs 1,60,984 per kg, as Treasury yields above 5% and a firm dollar kept sentiment cautious ahead of the Fed's December 8-9 meeting. COMEX gold held near $3,795 an ounce. Traders have priced in a 25-basis-point hike, with only two more increases expected in 2027.",
@@ -181,7 +229,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "949e7cc8a4395d30",
@@ -206,7 +254,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6,
+      "rank": 7,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
       ]
@@ -231,77 +279,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
-    },
-    {
-      "id": "393356172df52445",
-      "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid",
-      "summary": "Gold held above its $3,727 pivot near $3,769, with Citi expecting commodity index funds to buy about $5bn of gold futures in the January 8-14 rebalancing window, per Reuters. Silver held above its $44.99 pivot near $45.83, though Wednesday's Fed decision comes first. Spot gold had eased 0.8% to $3,759.57 after touching its highest since November 18.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-holds-3727-as-citi-sees-5bn-index-bid-1650127",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-07T12:41:21Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
       "rank": 8
-    },
-    {
-      "id": "7870c094d6cf2415",
-      "title": "Gold's Downturn Could Deepen if Iran Breaks the US Blockade",
-      "summary": "The US has broadened sanctions and imposed a naval blockade on Iranian ports, while Iran — which closed the Strait of Hormuz — has begun discussing military action to break the blockade and offered to reopen it within two days if Washington unfreezes its assets, lifts oil sanctions, removes the blockade and ends the war. The piece argues the pressure could push Iran to act at any time.",
-      "url": "https://www.investing.com/analysis/golds-downturn-could-deepen-if-iran-breaks-the-us-blockade-200693056",
-      "source": "Investing.com",
-      "source_domain": "investing.com",
-      "publisher_id": "investing",
-      "published_at": "2026-12-07T17:35:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 9
-    },
-    {
-      "id": "d863d440162698bf",
-      "title": "Gold Eyes Fed and CPI as US Dollar Upside Looks Limited",
-      "summary": "Gold stayed in focus ahead of the Federal Reserve's December 8-9 meeting and US consumer inflation data due December 10, with the dollar's upside seen as limited after its recent run. Traders are watching whether the inflation print and the Fed's decision shift expectations for further rate rises, which have kept a lid on bullion.",
-      "url": "https://www.investing.com/analysis/gold-eyes-fed-and-cpi-as-us-dollar-upside-looks-limited-200693038",
-      "source": "Investing.com",
-      "source_domain": "investing.com",
-      "publisher_id": "investing",
-      "published_at": "2026-12-07T14:28:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 10
     },
     {
       "id": "b44d97e2d727f32e",
@@ -324,7 +302,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 9
     },
     {
       "id": "44bf60bd69fc7ceb",
@@ -347,7 +325,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 10
     },
     {
       "id": "1e50b925aade74e7",
@@ -370,7 +348,7 @@
         "india"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 11
     },
     {
       "id": "a7d0535b5564b99b",
@@ -399,7 +377,7 @@
       "related_urls": [
         "https://www.dailyexcelsior.com/gold-silver-brace-for-volatile-week-as-fed-decision-holds-key-to-bullions-next-move-analysts/"
       ],
-      "rank": 14
+      "rank": 12
     },
     {
       "id": "6bbca3233e9314a8",
@@ -425,7 +403,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 13
     },
     {
       "id": "0d2299078a54ae82",
@@ -452,53 +430,7 @@
         "india"
       ],
       "breaking": false,
-      "rank": 16
-    },
-    {
-      "id": "88c8def62fb9d6c6",
-      "rank": 17,
-      "title": "Gold at Rs 1.25 lakh, Rs 1.50 lakh or Rs 2 lakh: What could India's SGB redemption bill look like?",
-      "summary": "Business Today puts the government's SGB redemption bill (principal only) at about ₹1.52 lakh crore at gold of ₹1.25 lakh per 10 g, about ₹1.83 lakh crore at ₹1.50 lakh and about ₹2.44 lakh crore at ₹2 lakh, with about 122 tonnes outstanding and repayments staggered to February 2032.",
-      "url": "https://www.businesstoday.in/personal-finance/story/gold-at-rs-1-25-lakh-rs-1-50-lakh-or-rs-2-lakh-what-could-indias-sgb-redemption-bill-look-like-571458-2026-12-06",
-      "source": "Business Today",
-      "source_domain": "businesstoday.in",
-      "publisher_id": "business-today",
-      "published_at": "2026-12-05T23:20:03Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/88c8def62fb9d6c6.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "rbi",
-        "india"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2a643d318d2795e6",
-      "title": "Gold jewellery purity: Centre moves to add rhenium and tungsten to banned metals list under IS 1417",
-      "summary": "The Bureau of Indian Standards has begun amending IS 1417 to add rhenium and tungsten to the list of elements prohibited in gold jewellery alloys, after concerns the metals could be used to adulterate hallmarked jewellery undetected by routine purity tests. Hallmarking centres must recalibrate X-ray fluorescence machines to detect them; the amendment is under wide circulation for consensus.",
-      "url": "https://newsnationonline.com/india/gold-jewellery-rhenium-tungsten-ban-is-1417-hallmark/",
-      "source": "NewsNation",
-      "source_domain": "newsnationonline.com",
-      "publisher_id": "newsnation",
-      "published_at": "2026-12-06T00:58:57Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/2a643d318d2795e6.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 18
+      "rank": 14
     }
   ]
 }
