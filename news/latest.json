@@ -1,30 +1,30 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-08T20:00Z",
-  "generated_at": "2026-12-08T20:09:08Z",
+  "edition_id": "2026-12-09T00:00Z",
+  "generated_at": "2026-12-09T00:01:33Z",
   "window": {
-    "from": "2026-12-08T18:00:00Z",
-    "to": "2026-12-08T20:00:00Z"
+    "from": "2026-12-08T22:00:00Z",
+    "to": "2026-12-09T00:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold eases off Rs 1.30 lakh as Fed decision nears",
-    "summary": "MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening, both up more than 5% in December, while spot gold slipped 0.43% to $3,763.80 in early US trade. Markets price a 25-basis-point Fed hike on December 9, India's gold ETFs drew $1 billion in November, and the rupee closed at a one-week high of 92.54 per dollar.",
+    "headline": "Gold retreats to $3,756 ahead of Fed decision",
+    "summary": "Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade, while MCX gold had traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening. Markets price a 25-basis-point Fed hike on December 9, and Metals Focus says tightening could weigh on gold for three to six months.",
     "points": [
+      "Spot gold fell 0.64% to $3,755.90 and silver fell 0.59% to $44.93 in late US trade, Kitco reports, ahead of the Fed decision.",
       "MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg by 6:44 pm IST, both up over 5% in December, per Upstox.",
-      "Spot gold slipped 0.43% to $3,763.80 and silver fell 0.53% to $44.95 in early US trade, Kitco reports, ahead of the Fed decision.",
+      "Metals Focus says Fed tightening could weigh on gold for three to six months, despite central-bank buying of 321 tonnes in Q3.",
       "India's gold ETFs attracted $1 billion in November, a sixth straight monthly inflow, even as global gold ETFs saw $1.6 billion leave.",
-      "China's central bank bought about 20 tonnes of gold in November, its 25th straight month of buying; holdings now 2,455 tonnes.",
       "The Fed decides on rates on December 9 and US CPI lands December 10; markets price a quarter-point hike."
     ],
     "brief": null
   },
   "trending": [
     {
-      "title": "Fed week: gold eases below $3,800",
-      "summary": "Gold eased to $3,763.80 in early US trade after Monday's run to $3,823, with traders cautious before the Fed decision on December 9 and US CPI on December 10.",
+      "title": "Fed week: gold retreats below $3,800",
+      "summary": "Gold fell to $3,755.90 in late US trade and silver to $44.93, with traders cautious before the Fed decision on December 9 and US CPI on December 10.",
       "item_ids": [
+        "b8b3b26f8b718b1c",
         "797443c8dc6089b8",
-        "6f98ff64adf15985",
         "dfc9661ae7313fa1"
       ]
     },
@@ -38,12 +38,11 @@
       ]
     },
     {
-      "title": "India gold ETF inflow stands out",
-      "summary": "India's gold ETFs drew $1 billion in November, a sixth straight monthly inflow, while global gold ETFs lost $1.6 billion and China's central bank bought for a 25th straight month.",
+      "title": "Tightening headwind vs central-bank buying",
+      "summary": "Metals Focus says Fed tightening could weigh on gold for three to six months, while central banks bought 321 tonnes in Q3 and India's gold ETFs drew $1 billion in November.",
       "item_ids": [
-        "0985498a614e9865",
-        "9e59ae77ea56718d",
-        "1016cbab0b64e18c"
+        "72b5574dd37af518",
+        "0985498a614e9865"
       ]
     },
     {
@@ -64,6 +63,31 @@
     }
   ],
   "items": [
+    {
+      "id": "b8b3b26f8b718b1c",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "published_at": "2026-12-08T22:02:00Z",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
+      "title": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
+      "summary": "Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade on Tuesday, Kitco reports, as investors positioned ahead of Wednesday's Fed decision and Wall Street recovered. Futures markets put about a 95% chance on a 25-basis-point hike, with the 2027 rate path in focus.",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "image_kind": "photo",
+      "breaking": false,
+      "rank": 1
+    },
     {
       "id": "79e2b9c691248387",
       "source": "Upstox",
@@ -88,7 +112,7 @@
       "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "dfc9661ae7313fa1",
@@ -113,31 +137,6 @@
       "summary": "MCX gold regained the ₹1,30,000 per 10 g mark on Tuesday and silver held close to ₹1,61,000 per kg, with spot gold near $3,815 an ounce and silver near $46. Delhi retail gold was ₹1,31,010 per 10 g for 24 carat and 999 silver ₹1,62,000 per kg. Traders await the Fed’s December 9 decision, with markets pricing a 25-basis-point hike.",
       "image_url": null,
       "image_kind": "none",
-      "breaking": false,
-      "rank": 2
-    },
-    {
-      "id": "6f98ff64adf15985",
-      "title": "Gold, silver slip ahead of Fed as productivity gains ease labor-cost pressures - Kitco AM Report",
-      "summary": "Spot gold fell 0.43% to $3,763.80 an ounce and silver slipped 0.53% to $44.95 in early US trading on Tuesday, Kitco reports, as investors positioned ahead of the Federal Reserve's December 9 decision. US productivity growth was revised up to 4.9% and unit labour costs fell 2.0%, easing labour-cost inflation concerns, while China's central bank buying continued.",
-      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-08T14:03:04Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
       "breaking": false,
       "rank": 3
     },
@@ -229,7 +228,6 @@
       "image_kind": "none",
       "tags": [
         "gold",
-        "etf",
         "india",
         "global"
       ],
@@ -290,52 +288,50 @@
       "rank": 9
     },
     {
-      "id": "89cc6f372d8f8eb1",
-      "title": "Silver Price Forecast: I Expect Rallies to Fade Ahead of the Fed",
-      "summary": "Silver traded at $45.57 an ounce on Tuesday, below its 50-day and 200-day averages, FXEmpire reports, as speculative net longs eased to 14,527 contracts in the week to December 1 and Shanghai warehouse warrants rose modestly. The analyst expects short-term rallies to fade in a tight range ahead of the Federal Reserve's decision.",
-      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-i-expect-rallies-to-fade-ahead-of-the-fed-1650612",
+      "id": "7dfad7660d72ccec",
       "source": "FXEmpire",
       "source_domain": "fxempire.com",
       "publisher_id": "fxempire",
-      "published_at": "2026-12-08T13:40:05Z",
-      "image_url": null,
-      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
       "tags": [
         "silver",
         "fed",
         "global"
       ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
+      "published_at": "2026-12-08T16:44:27Z",
+      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-stalls-as-dollar-holds-firm-1650648",
+      "title": "Silver Price Forecast: Rebound Stalls as Dollar Holds Firm",
+      "summary": "Silver's rebound stalled as the dollar held near a 21-month high and Treasury yields hovered near 5% ahead of the Fed decision, FXEmpire reports. It notes Monday's low at $44.64 as a near-term level to watch after the reversal from $47.29.",
+      "image_url": null,
+      "image_kind": "none",
       "breaking": false,
       "rank": 10
     },
     {
-      "id": "9e59ae77ea56718d",
-      "title": "China extends gold-buying streak to 25 months as central bank demand remains strong",
-      "summary": "China's central bank bought about 20 tonnes of gold in November, stretching its buying streak to 25 straight months, World Gold Council analyst Krishan Gopaul said. Net additions for 2026 now total 149 tonnes, taking holdings to 2,455 tonnes, past France and Italy in reported reserves. Poland stayed 2026's biggest buyer, and analysts expect central banks to keep adding.",
-      "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+      "id": "72b5574dd37af518",
       "source": "Kitco",
       "source_domain": "kitco.com",
       "publisher_id": "kitco",
-      "published_at": "2026-12-07T18:39:47Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/dd00c6bc-19cd-4f7c-9d86-5d2ddab4ee8e.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
       "category": "global",
       "metals": [
         "gold"
       ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.reuters.com/markets/asia/china-set-become-third-largest-country-holder-official-gold-reserves-2026-12-07/"
+      "tags": [
+        "gold",
+        "fed",
+        "central-banks",
+        "global"
       ],
+      "published_at": "2026-12-08T21:03:53Z",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand",
+      "title": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus",
+      "summary": "Metals Focus says gold could struggle for three to six months as rising rates, elevated bond yields and a stronger dollar weigh on demand, even as long-term fundamentals stay in place. It estimates central banks bought 321 tonnes in the third quarter, the highest in nearly two years.",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/c34b135f-942d-472e-9f2c-043c2b053a41.jpeg",
+      "image_kind": "photo",
+      "breaking": false,
       "rank": 11
     },
     {

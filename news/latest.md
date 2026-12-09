@@ -1,29 +1,29 @@
-# Gold & Silver for Indian buyers · 2026-12-08T20:00Z
+# Gold & Silver for Indian buyers · 2026-12-09T00:00Z
 
-> MCX gold eases off Rs 1.30 lakh as Fed decision nears
+> Gold retreats to $3,756 ahead of Fed decision
 
-MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening, both up more than 5% in December, while spot gold slipped 0.43% to $3,763.80 in early US trade. Markets price a 25-basis-point Fed hike on December 9, India's gold ETFs drew $1 billion in November, and the rupee closed at a one-week high of 92.54 per dollar.
+Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade, while MCX gold had traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening. Markets price a 25-basis-point Fed hike on December 9, and Metals Focus says tightening could weigh on gold for three to six months.
 
+- Spot gold fell 0.64% to $3,755.90 and silver fell 0.59% to $44.93 in late US trade, Kitco reports, ahead of the Fed decision.
 - MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg by 6:44 pm IST, both up over 5% in December, per Upstox.
-- Spot gold slipped 0.43% to $3,763.80 and silver fell 0.53% to $44.95 in early US trade, Kitco reports, ahead of the Fed decision.
+- Metals Focus says Fed tightening could weigh on gold for three to six months, despite central-bank buying of 321 tonnes in Q3.
 - India's gold ETFs attracted $1 billion in November, a sixth straight monthly inflow, even as global gold ETFs saw $1.6 billion leave.
-- China's central bank bought about 20 tonnes of gold in November, its 25th straight month of buying; holdings now 2,455 tonnes.
 - The Fed decides on rates on December 9 and US CPI lands December 10; markets price a quarter-point hike.
 
 ## Trending
-- **Fed week: gold eases below $3,800**: Gold eased to $3,763.80 in early US trade after Monday's run to $3,823, with traders cautious before the Fed decision on December 9 and US CPI on December 10. (stories 5, 3, 2)
-- **MCX gold near ₹1,30,000**: MCX gold traded at ₹1,29,813 per 10 g on Tuesday evening and silver at ₹1,59,399 per kg, both up more than 5% so far in December, as jewellery stocks rallied ahead of the Fed. (stories 1, 4, 2)
-- **India gold ETF inflow stands out**: India's gold ETFs drew $1 billion in November, a sixth straight monthly inflow, while global gold ETFs lost $1.6 billion and China's central bank bought for a 25th straight month. (stories 7, 11, 12)
+- **Fed week: gold retreats below $3,800**: Gold fell to $3,755.90 in late US trade and silver to $44.93, with traders cautious before the Fed decision on December 9 and US CPI on December 10. (stories 1, 5, 3)
+- **MCX gold near ₹1,30,000**: MCX gold traded at ₹1,29,813 per 10 g on Tuesday evening and silver at ₹1,59,399 per kg, both up more than 5% so far in December, as jewellery stocks rallied ahead of the Fed. (stories 2, 4, 3)
+- **Tightening headwind vs central-bank buying**: Metals Focus says Fed tightening could weigh on gold for three to six months, while central banks bought 321 tonnes in Q3 and India's gold ETFs drew $1 billion in November. (stories 11, 7)
 - **Festive demand held up as prices eased**: Dhanteras-Diwali jewellery sales grew in value on higher volumes, and buyers returned to new jewellery as exchanges of old gold halved in November. (stories 17, 15)
 - **Rupee firms, RBI steps back**: The rupee closed at a one-week high of 92.54 per dollar, and reports say the RBI has cut its offshore short dollar book by $15-20 billion after November's 3% rebound. (stories 13, 14)
 
 ## Stories
-1. [COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T11:05:00Z
+1. [Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report](https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report) — *Kitco*, 2026-12-08T22:02:00Z
+   Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade on Tuesday, Kitco reports, as investors positioned ahead of Wednesday's Fed decision and Wall Street recovered. Futures markets put about a 95% chance on a 25-basis-point hike, with the 2027 rate path in focus.
+2. [COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T11:05:00Z
    MCX gold traded at ₹1,29,813 per 10 g by 6:44 pm IST on Tuesday, up 0.21% on the day, and silver rose 0.87% to ₹1,59,399 per kg, both up more than 5% so far in December after early highs of ₹1,30,432 and ₹1,61,295. Titan closed 3.43% higher and Kalyan Jewellers 2.45% as traders awaited the Fed's December 9 decision.
-2. [Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz](https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html) — *Mint*, 2026-12-08T04:19:48Z
+3. [Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz](https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-8-december-2026-mcx-gold-silver-rates-in-india-shine-amid-25-bps-us-feds-rate-hike-buzz-11796700877857.html) — *Mint*, 2026-12-08T04:19:48Z
    MCX gold regained the ₹1,30,000 per 10 g mark on Tuesday and silver held close to ₹1,61,000 per kg, with spot gold near $3,815 an ounce and silver near $46. Delhi retail gold was ₹1,31,010 per 10 g for 24 carat and 999 silver ₹1,62,000 per kg. Traders await the Fed’s December 9 decision, with markets pricing a 25-basis-point hike.
-3. [Gold, silver slip ahead of Fed as productivity gains ease labor-cost pressures - Kitco AM Report](https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures) — *Kitco*, 2026-12-08T14:03:04Z
-   Spot gold fell 0.43% to $3,763.80 an ounce and silver slipped 0.53% to $44.95 in early US trading on Tuesday, Kitco reports, as investors positioned ahead of the Federal Reserve's December 9 decision. US productivity growth was revised up to 4.9% and unit labour costs fell 2.0%, easing labour-cost inflation concerns, while China's central bank buying continued.
 4. [MCX gold, silver prices rise today; outlook and key levels for investors](https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm) — *CNBC-TV18*, 2026-12-08T07:24:35Z
    MCX February gold futures rose 0.55% to about ₹1.30 lakh per 10 g and March silver futures gained 1.73% to about ₹1.60 lakh per kg on Tuesday, CNBC-TV18 reports, recovering from the previous session's losses. A softer dollar, easing US bond yields and central-bank buying supported prices ahead of the Fed decision, analysts said.
 5. [Gold steady ahead of Fed rate call, US inflation data](https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/) — *Reuters*, 2026-12-08T08:40:10Z
@@ -36,10 +36,10 @@ MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tues
    Gold held near $3,800 an ounce and silver moved towards $46, both near three-week highs, ahead of the Federal Reserve's December 9 decision, Financial Express reports, with the dollar and bond yields the key drivers for bullion this week.
 9. [Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure](https://www.fxstreet.com/news/gold-price-forecast-xau-usd-stalls-below-3-800-within-a-near-term-bullish-structure-202612080944) — *FXStreet*, 2026-12-08T09:44:45Z
    Gold consolidated just below $3,800 on Tuesday after Monday's three-week high above $3,820, with downside attempts held above $3,755, FXStreet reports. Futures markets have fully priced a quarter-point Fed hike on Wednesday; ING analysts see little dollar upside from the announcement itself.
-10. [Silver Price Forecast: I Expect Rallies to Fade Ahead of the Fed](https://www.fxempire.com/forecasts/article/silver-price-forecast-i-expect-rallies-to-fade-ahead-of-the-fed-1650612) — *FXEmpire*, 2026-12-08T13:40:05Z
-   Silver traded at $45.57 an ounce on Tuesday, below its 50-day and 200-day averages, FXEmpire reports, as speculative net longs eased to 14,527 contracts in the week to December 1 and Shanghai warehouse warrants rose modestly. The analyst expects short-term rallies to fade in a tight range ahead of the Federal Reserve's decision.
-11. [China extends gold-buying streak to 25 months as central bank demand remains strong](https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains) — *Kitco*, 2026-12-07T18:39:47Z
-   China's central bank bought about 20 tonnes of gold in November, stretching its buying streak to 25 straight months, World Gold Council analyst Krishan Gopaul said. Net additions for 2026 now total 149 tonnes, taking holdings to 2,455 tonnes, past France and Italy in reported reserves. Poland stayed 2026's biggest buyer, and analysts expect central banks to keep adding.
+10. [Silver Price Forecast: Rebound Stalls as Dollar Holds Firm](https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-stalls-as-dollar-holds-firm-1650648) — *FXEmpire*, 2026-12-08T16:44:27Z
+   Silver's rebound stalled as the dollar held near a 21-month high and Treasury yields hovered near 5% ahead of the Fed decision, FXEmpire reports. It notes Monday's low at $44.64 as a near-term level to watch after the reversal from $47.29.
+11. [Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus](https://www.kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand) — *Kitco*, 2026-12-08T21:03:53Z
+   Metals Focus says gold could struggle for three to six months as rising rates, elevated bond yields and a stronger dollar weigh on demand, even as long-term fundamentals stay in place. It estimates central banks bought 321 tonnes in the third quarter, the highest in nearly two years.
 12. [Gold and Silver Futures Buying Could Hit $8.1B in January](https://goldsilver.com/industry-news/goldsilver-news/gold-silver-futures-buying-january-2027/) — *GoldSilver*, 2026-12-07T17:33:20Z
    Citi estimates index funds tracking the S&P GSCI and Bloomberg commodity indexes will buy about $5 billion of gold futures and $3.1 billion of silver futures during the annual January 8-14 rebalancing, based on December 1 prices. Societe Generale put the gold figure lower, at $3.3 billion; final flows depend on end-December prices.
 13. [Rupee rises 18 paise to 92.54 against US dollar](https://www.thehindubusinessline.com/markets/forex/rupee-rises-18-paise-to-9254-against-us-dollar/article71790980.ece) — *The Hindu BusinessLine*, 2026-12-08T10:39:00Z
