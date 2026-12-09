@@ -1,17 +1,17 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-09T16:00Z",
-  "generated_at": "2026-12-09T17:06:40Z",
+  "edition_id": "2026-12-09T18:00Z",
+  "generated_at": "2026-12-09T18:00:18Z",
   "window": {
-    "from": "2026-12-09T14:00:00Z",
-    "to": "2026-12-09T16:00:00Z"
+    "from": "2026-12-09T16:00:00Z",
+    "to": "2026-12-09T18:00:00Z"
   },
   "insights": {
-    "headline": "COMEX gold tops $3,800 into Fed decision night",
-    "summary": "COMEX gold futures rose 0.40% to $3,812.10 an ounce and COMEX silver advanced 1.54% to $46.50 by Wednesday evening IST, even as markets priced a likely quarter-point Fed hike. MCX gold had eased 0.12% to ₹1,29,600 per 10 grams by 5:30 pm IST and silver was flat at ₹1,58,570 per kg.",
+    "headline": "Spot gold tops $3,800 after weak US housing data",
+    "summary": "Spot gold rose more than 1% to $3,811.30 an ounce after US existing-home sales fell 6.2% in November, while COMEX silver advanced 1.54% to $46.50. MCX gold had eased 0.12% to ₹1,29,600 per 10 grams by 5:30 pm IST and silver was flat at ₹1,58,570 per kg ahead of the Fed decision.",
     "points": [
+      "Spot gold rose more than 1% to $3,811.30 an ounce after US existing-home sales fell 6.2% in November.",
       "COMEX gold futures rose 0.40% to $3,812.10 an ounce and COMEX silver advanced 1.54% to $46.50 by Wednesday evening IST.",
-      "Spot gold rose 0.59% to $3,780.40 an ounce and silver jumped 1.39% to $45.59 in early US trade on Wednesday.",
       "MCX gold eased 0.12% to ₹1,29,600 per 10 grams by 5:30 pm IST; silver was flat at ₹1,58,570 per kg.",
       "The rupee closed nearly flat at 92.53 per dollar, with the one-year forward implied yield down to 4.59%.",
       "The Fed decides at 12:30 am IST on December 10 and US CPI lands at 7:00 pm IST that day."
@@ -47,11 +47,11 @@
   },
   "trending": [
     {
-      "title": "COMEX metals firm into Fed night",
-      "summary": "COMEX gold futures topped $3,800 an ounce and silver rose over 1% by Wednesday evening IST, even as markets priced a likely quarter-point Fed hike.",
+      "title": "Gold tops $3,800 on housing data",
+      "summary": "Spot gold rose more than 1% to $3,811.30 an ounce after US existing-home sales fell 6.2% in November, ahead of the Fed decision tonight.",
       "item_ids": [
-        "ba735153e19bc550",
-        "d01aaba003313329"
+        "31bff64991742a29",
+        "ba735153e19bc550"
       ]
     },
     {
@@ -63,11 +63,11 @@
       ]
     },
     {
-      "title": "Fed 2027 projections in focus",
-      "summary": "Gold recovered to about $3,781 an ounce, and analysts say the Fed's 2027 rate projections may matter more than tonight's expected quarter-point hike.",
+      "title": "Yields ease, dollar pulls back",
+      "summary": "Treasury yields slipped below 5% and the dollar pulled back on Wednesday, FXEmpire reports, easing pressure on gold before the Fed.",
       "item_ids": [
-        "5f61003d13e973fd",
-        "d01aaba003313329"
+        "21a7bfa3996f2b4b",
+        "5f61003d13e973fd"
       ]
     },
     {
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "title": "India ETF inflows vs global outflows",
-      "summary": "Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow.",
+      "title": "Global gold ETF outflows in November",
+      "summary": "Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, the World Gold Council reports.",
       "item_ids": [
         "0985498a614e9865"
       ]
@@ -115,8 +115,31 @@
       "breaking": false
     },
     {
-      "id": "f292770c869fb29c",
+      "id": "31bff64991742a29",
       "rank": 2,
+      "title": "Gold price pushes above $3,800 as US existing home sales drops 6.2% in November",
+      "summary": "Spot gold last traded at $3,811.30 an ounce, up more than 1% on the day, Kitco reports, after US existing-home sales fell 6.2% in November to a 3.49 million annual rate. The weak housing data drew safe-haven demand ahead of the Fed decision.",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-09T15:01:00Z",
+      "image_url": "https://images.kitco.com/img/extract_0_26_512_288,width_1200,enlarge,format_jpeg/icms/dee76a94-3cf1-4757-9c76-facee773db7a.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f292770c869fb29c",
+      "rank": 3,
       "title": "Gold, silver prices in focus as Fed announces policy today; two possible outcomes and their impact decoded",
       "summary": "MCX gold futures traded 0.12% lower at ₹1,29,600 per 10 grams as of 5:30 pm IST on Wednesday, while silver futures were largely unchanged at ₹1,58,570 per kg, Mint reports, as traders awaited the Fed's final rate decision of the year. Markets priced a 94% chance of a quarter-point hike and a 6% chance of a half-point increase, according to CME FedWatch data cited in the report.",
       "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-in-focus-as-fed-announces-policy-today-two-possible-outcomes-and-their-impact-decoded-11796817540478.html",
@@ -142,7 +165,7 @@
     },
     {
       "id": "d01aaba003313329",
-      "rank": 3,
+      "rank": 4,
       "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report",
       "summary": "Spot gold rose 0.59% to $3,780.40 an ounce and silver jumped 1.39% to $45.59 an ounce in early US trade on Wednesday, Kitco reports, as investors positioned ahead of the Fed announcement. Futures markets priced about a 95% chance of a quarter-point hike, with the 2027 projections in focus.",
       "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco",
@@ -168,7 +191,7 @@
     },
     {
       "id": "da7591116a4ec5bb",
-      "rank": 4,
+      "rank": 5,
       "title": "Gold, silver ETFs slip up to 1% ahead of US Fed policy decision today; what should investors watch?",
       "summary": "Indian silver ETFs closed about 1% lower on Wednesday and gold ETFs eased up to 0.1%, Mint reports, after a sharp recent recovery in which silver ETFs gained more than 4% in a session and gold ETFs nearly 3%. The muted close came as international bullion prices steadied ahead of the Fed policy outcome due later today.",
       "url": "https://www.livemint.com/market/stock-market-news/gold-silver-etfs-slip-up-to-1-ahead-of-us-fed-policy-decision-today-what-should-investors-watch-11796820529291.html",
@@ -193,7 +216,7 @@
     },
     {
       "id": "5f61003d13e973fd",
-      "rank": 5,
+      "rank": 6,
       "title": "Gold gains ground ahead of Fed rate decision, 2027 outlook in focus",
       "summary": "Gold recovered to about $3,781 an ounce on Wednesday from an intraday low of $3,736, FXStreet reports, as a subdued dollar and falling US Treasury yields eased pressure ahead of the Fed decision. ING expects the median projection to signal one more hike in 2027, against markets pricing two to three.",
       "url": "https://www.fxstreet.com/news/gold-gains-ground-ahead-of-fed-rate-decision-2027-outlook-in-focus-202612091114",
@@ -215,8 +238,31 @@
       "breaking": false
     },
     {
+      "id": "21a7bfa3996f2b4b",
+      "rank": 7,
+      "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
+      "summary": "Spot gold edged higher on Wednesday as Treasury yields slipped below 5% and the dollar pulled back, FXEmpire reports, though resistance near $3,788 to $3,873 stands in the way ahead of the Fed decision.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-rebounds-as-treasury-yields-ease-1650917",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-09T16:09:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
       "id": "eece834ffdfe3e4a",
-      "rank": 6,
+      "rank": 8,
       "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
       "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
       "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
@@ -242,7 +288,7 @@
     },
     {
       "id": "77e3ae58fa3abe88",
-      "rank": 7,
+      "rank": 9,
       "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
       "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
@@ -264,31 +310,6 @@
         "silver"
       ],
       "breaking": false
-    },
-    {
-      "id": "b8b3b26f8b718b1c",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "published_at": "2026-12-08T22:02:00Z",
-      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
-      "title": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
-      "summary": "Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade on Tuesday, Kitco reports, as investors positioned ahead of Wednesday's Fed decision and Wall Street recovered. Futures markets put about a 95% chance on a 25-basis-point hike, with the 2027 rate path in focus.",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "image_kind": "photo",
-      "breaking": false,
-      "rank": 8
     },
     {
       "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
@@ -313,7 +334,7 @@
       ],
       "breaking": false,
       "id": "ebe76c9245bcf861",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "79e2b9c691248387",
@@ -339,7 +360,7 @@
       "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "797443c8dc6089b8",
@@ -362,7 +383,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "46b84271c8055561",
@@ -386,7 +407,7 @@
       "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/46b84271c8055561.jpg",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "0985498a614e9865",
@@ -409,7 +430,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "790c5705956d2fe1",
@@ -433,29 +454,6 @@
         "fed",
         "global"
       ],
-      "breaking": false,
-      "rank": 14
-    },
-    {
-      "id": "7dfad7660d72ccec",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "tags": [
-        "silver",
-        "fed",
-        "global"
-      ],
-      "published_at": "2026-12-08T16:44:27Z",
-      "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-stalls-as-dollar-holds-firm-1650648",
-      "title": "Silver Price Forecast: Rebound Stalls as Dollar Holds Firm",
-      "summary": "Silver's rebound stalled as the dollar held near a 21-month high and Treasury yields hovered near 5% ahead of the Fed decision, FXEmpire reports. It notes Monday's low at $44.64 as a near-term level to watch after the reversal from $47.29.",
-      "image_url": null,
-      "image_kind": "none",
       "breaking": false,
       "rank": 15
     },
