@@ -1,12 +1,12 @@
-# Gold & Silver for Indian buyers · 2026-12-09T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-09T10:00Z
 
-> MCX bullion falls 0.5% by noon ahead of Fed decision
+> MCX gold eases in afternoon trade ahead of Fed decision
 
-MCX bullion fell 0.5% by late morning on Wednesday, with gold on track for a third straight session of losses ahead of the Fed decision tonight. MCX gold traded at ₹1,29,040 per 10 grams and silver at ₹1,57,784 per kg by noon, while spot gold rose 0.6% to $3,779.51 an ounce in Asian trade.
+MCX gold fell 0.17% to ₹1,29,541 per 10 grams in afternoon trade on Wednesday and MCX silver fell 0.22% to ₹1,58,340 per kg, as profit booking continued ahead of the Fed decision tonight. COMEX gold futures rose 0.22% to $3,805.50 an ounce, while spot gold had risen 0.6% to $3,779.51 earlier in Asian trade.
 
-- MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%.
-- MCX gold fell ₹717 to ₹1,29,040 per 10 grams and MCX silver fell ₹900 to ₹1,57,784 per kg by noon on Wednesday.
-- Spot gold rose 0.6% to $3,779.51 an ounce by 0408 GMT, with a 94% chance of a quarter-point Fed hike priced in.
+- MCX gold fell ₹216 to ₹1,29,541 per 10 grams in afternoon trade on Wednesday; MCX silver fell ₹343 to ₹1,58,340 per kg.
+- MCX bullion fell 0.5% by 11:58 am IST, with gold on track for a third straight session of losses ahead of the Fed decision.
+- COMEX gold futures rose 0.22% to $3,805.50 an ounce in afternoon trade, while COMEX silver eased 0.07% to $45.32.
 - China likely became the third-largest country holder of official gold reserves after adding 19.9 tonnes in November.
 - The Fed decides at 12:30 am IST on December 10 and US CPI lands at 7:00 pm IST that day; markets price a quarter-point hike.
 
@@ -21,15 +21,15 @@ MCX gold fell Rs 717 to Rs 1,29,040 per 10 g and silver fell Rs 900 to Rs 1,57,7
 - Watch the Fed decision at 12:30 am IST on December 10 and US CPI at 7:00 pm IST that day for the rate path.
 
 ## Trending
-- **MCX bullion slips by noon**: MCX bullion fell 0.5% by late morning, with gold at ₹1,29,040 per 10 grams and silver at ₹1,57,784 per kg ahead of the Fed decision tonight. (stories 3, 1, 8)
+- **MCX bullion eases by afternoon**: MCX gold fell 0.17% to ₹1,29,541 per 10 grams and silver fell 0.22% to ₹1,58,340 per kg in afternoon trade ahead of the Fed decision tonight. (stories 1, 3)
 - **Fed 2027 projections in focus**: Spot gold rose 0.6% to $3,779.51 an ounce, and analysts say the Fed's 2027 rate projections may matter more than tonight's expected quarter-point hike. (stories 2, 5, 6)
 - **China now third in gold reserves**: China likely overtook France and Italy after adding 19.9 tonnes in November, taking official holdings to 2,455.3 tonnes, with analysts expecting more accumulation. (stories 7, 12)
 - **Rupee firms in early trade**: The rupee rose 3 paise to 92.61 against the US dollar, helped by easing crude oil prices and US Treasury yields. (stories 10, 16)
-- **India ETF inflows vs global outflows**: Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow. (stories 12, 5)
+- **India ETF inflows vs global outflows**: Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow. (stories 5, 12)
 
 ## Stories
 1. [Gold price tracker, Dec 9: MCX gold declines to ₹1.29 lakh, silver trades lower; how are gold jewellery, ETFs moving today?](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-9-mcx-gold-mcx-silver-today-comex-gold-silver-prices-fall-ahead-of-us-fed-meeting-outcome-check-jewellery-stocks-today/liveblog-204695/) — *Upstox*, 2026-12-09T07:41:00Z
-   MCX gold traded 0.55% or ₹717 lower at ₹1,29,040 per 10 grams by late morning on Wednesday and MCX silver was 0.57% or ₹900 lower at ₹1,57,784 per kg at noon, Upstox reports, amid profit booking ahead of the Fed decision. US Treasury yields above 5% and the dollar index at 104.81 added pressure, while COMEX gold was flat near $3,759 an ounce.
+   MCX gold traded 0.17% or ₹216 lower at ₹1,29,541 per 10 grams in afternoon trade on Wednesday and MCX silver was 0.22% or ₹343 lower at ₹1,58,340 per kg, Upstox reports, amid profit booking ahead of the Fed decision. COMEX gold futures rose 0.22% to $3,805.50 an ounce while COMEX silver eased 0.07% to $45.32.
 2. [Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move](https://www.livemint.com/market/commodities/gold-price-outlook-why-the-feds-2027-rate-projections-could-decide-bullions-next-move-11796797502174.html) — *Mint*, 2026-12-09T06:43:36Z
    Spot gold rose 0.6% to $3,779.51 an ounce by 0408 GMT on Wednesday, Mint reports citing Reuters, with traders pricing a 94% chance of a 25-basis-point Fed hike tonight. Analysts say the Fed's 2027 rate projections, vote split and guidance may matter more for bullion than the decision itself.
 3. [MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up](https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up) — *Informist Media*, 2026-12-09T08:25:46Z
