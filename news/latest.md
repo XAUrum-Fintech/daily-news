@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-09T08:00Z
+# Gold & Silver for Indian buyers · 2026-12-09T09:00Z
 
-> MCX gold slips to ₹1,29,040 by noon ahead of Fed
+> MCX bullion falls 0.5% by noon ahead of Fed decision
 
-MCX gold fell ₹717 to ₹1,29,040 per 10 grams and silver fell ₹900 to ₹1,57,784 per kg by Wednesday noon amid profit booking ahead of the Fed decision tonight. US yields above 5% and a firmer dollar weighed on both metals, with the 2027 rate path in focus.
+MCX bullion fell 0.5% by late morning on Wednesday, with gold on track for a third straight session of losses ahead of the Fed decision tonight. MCX gold traded at ₹1,29,040 per 10 grams and silver at ₹1,57,784 per kg by noon, while spot gold rose 0.6% to $3,779.51 an ounce in Asian trade.
 
+- MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%.
 - MCX gold fell ₹717 to ₹1,29,040 per 10 grams and MCX silver fell ₹900 to ₹1,57,784 per kg by noon on Wednesday.
 - Spot gold rose 0.6% to $3,779.51 an ounce by 0408 GMT, with a 94% chance of a quarter-point Fed hike priced in.
 - China likely became the third-largest country holder of official gold reserves after adding 19.9 tonnes in November.
-- The rupee rose 3 paise to 92.61 against the US dollar in early trade, helped by easing crude oil prices and US yields.
 - The Fed decides at 12:30 am IST on December 10 and US CPI lands at 7:00 pm IST that day; markets price a quarter-point hike.
 
 ## Today's brief
@@ -21,29 +21,29 @@ MCX gold fell Rs 717 to Rs 1,29,040 per 10 g and silver fell Rs 900 to Rs 1,57,7
 - Watch the Fed decision at 12:30 am IST on December 10 and US CPI at 7:00 pm IST that day for the rate path.
 
 ## Trending
-- **MCX metals slip by noon**: MCX gold fell to ₹1,29,040 per 10 grams and silver to ₹1,57,784 per kg by Wednesday noon ahead of the Fed decision tonight. (stories 1, 7, 8)
-- **Fed 2027 projections in focus**: Spot gold rose 0.6% to $3,779.51 an ounce, and analysts say the Fed's 2027 rate projections may matter more than tonight's expected quarter-point hike. (stories 2, 4, 5)
-- **China now third in gold reserves**: China likely overtook France and Italy after adding 19.9 tonnes in November, taking official holdings to 2,455.3 tonnes, with analysts expecting more accumulation. (stories 6, 12)
+- **MCX bullion slips by noon**: MCX bullion fell 0.5% by late morning, with gold at ₹1,29,040 per 10 grams and silver at ₹1,57,784 per kg ahead of the Fed decision tonight. (stories 3, 1, 8)
+- **Fed 2027 projections in focus**: Spot gold rose 0.6% to $3,779.51 an ounce, and analysts say the Fed's 2027 rate projections may matter more than tonight's expected quarter-point hike. (stories 2, 5, 6)
+- **China now third in gold reserves**: China likely overtook France and Italy after adding 19.9 tonnes in November, taking official holdings to 2,455.3 tonnes, with analysts expecting more accumulation. (stories 7, 12)
 - **Rupee firms in early trade**: The rupee rose 3 paise to 92.61 against the US dollar, helped by easing crude oil prices and US Treasury yields. (stories 10, 16)
-- **India ETF inflows vs global outflows**: Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow. (stories 12, 4)
+- **India ETF inflows vs global outflows**: Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow. (stories 12, 5)
 
 ## Stories
 1. [Gold price tracker, Dec 9: MCX gold declines to ₹1.29 lakh, silver trades lower; how are gold jewellery, ETFs moving today?](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-9-mcx-gold-mcx-silver-today-comex-gold-silver-prices-fall-ahead-of-us-fed-meeting-outcome-check-jewellery-stocks-today/liveblog-204695/) — *Upstox*, 2026-12-09T07:41:00Z
    MCX gold traded 0.55% or ₹717 lower at ₹1,29,040 per 10 grams by late morning on Wednesday and MCX silver was 0.57% or ₹900 lower at ₹1,57,784 per kg at noon, Upstox reports, amid profit booking ahead of the Fed decision. US Treasury yields above 5% and the dollar index at 104.81 added pressure, while COMEX gold was flat near $3,759 an ounce.
 2. [Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move](https://www.livemint.com/market/commodities/gold-price-outlook-why-the-feds-2027-rate-projections-could-decide-bullions-next-move-11796797502174.html) — *Mint*, 2026-12-09T06:43:36Z
    Spot gold rose 0.6% to $3,779.51 an ounce by 0408 GMT on Wednesday, Mint reports citing Reuters, with traders pricing a 94% chance of a 25-basis-point Fed hike tonight. Analysts say the Fed's 2027 rate projections, vote split and guidance may matter more for bullion than the decision itself.
-3. [Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report](https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report) — *Kitco*, 2026-12-08T22:02:00Z
+3. [MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up](https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up) — *Informist Media*, 2026-12-09T08:25:46Z
+   MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.
+4. [Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report](https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report) — *Kitco*, 2026-12-08T22:02:00Z
    Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade on Tuesday, Kitco reports, as investors positioned ahead of Wednesday's Fed decision and Wall Street recovered. Futures markets put about a 95% chance on a 25-basis-point hike, with the 2027 rate path in focus.
-4. [Gold subdued as US Fed rate decision looms](https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms) — *Economic Times*, 2026-12-09T02:02:57Z
+5. [Gold subdued as US Fed rate decision looms](https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms) — *Economic Times*, 2026-12-09T02:02:57Z
    Spot gold was little changed at $3,755.69 an ounce early Wednesday and spot silver slipped 1.1% to $44.57, Reuters reports via Economic Times, as traders waited for the Fed decision due at 1900 GMT. Markets see a 95% chance of a 25-basis-point hike, with the 2027 rate path and Thursday's US CPI in focus.
-5. [Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-guidance-could-revive-the-rally-1650830) — *FXEmpire*, 2026-12-09T04:43:39Z
+6. [Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-guidance-could-revive-the-rally-1650830) — *FXEmpire*, 2026-12-09T04:43:39Z
    Gold traded around $3,760 an ounce and silver around $45.30 on Wednesday, FXEmpire reports, with markets pricing a 95% chance of a 25-basis-point Fed hike. The analysis says fewer 2027 rate increases than expected could pressure the dollar and yields and support both metals.
-6. [China set to become third-largest country holder of official gold reserves](https://www.kitco.com/news/off-the-wire/2026-12-07/china-set-become-third-largest-country-holder-official-gold-reserves) — *Kitco*, 2026-12-07T13:30:00Z
+7. [China set to become third-largest country holder of official gold reserves](https://www.kitco.com/news/off-the-wire/2026-12-07/china-set-become-third-largest-country-holder-official-gold-reserves) — *Kitco*, 2026-12-07T13:30:00Z
    China likely overtook France and Italy in official gold reserves after the People's Bank of China added 19.9 tonnes in November, taking holdings to 2,455.3 tonnes, Reuters reports via Kitco. Analysts expect Beijing to keep accumulating, as gold is still only about 8% of its total reserves.
-7. [COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T11:05:00Z
+8. [COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know](https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/) — *Upstox*, 2026-12-08T11:05:00Z
    MCX gold traded at ₹1,29,813 per 10 g by 6:44 pm IST on Tuesday, up 0.21% on the day, and silver rose 0.87% to ₹1,59,399 per kg, both up more than 5% so far in December after early highs of ₹1,30,432 and ₹1,61,295. Titan closed 3.43% higher and Kalyan Jewellers 2.45% as traders awaited the Fed's December 9 decision.
-8. [MCX gold, silver prices rise today; outlook and key levels for investors](https://www.cnbctv18.com/personal-finance/mcx-gold-silver-prices-rise-outlook-key-levels-for-investors-20050482.htm) — *CNBC-TV18*, 2026-12-08T07:24:35Z
-   MCX February gold futures rose 0.55% to about ₹1.30 lakh per 10 g and March silver futures gained 1.73% to about ₹1.60 lakh per kg on Tuesday, CNBC-TV18 reports, recovering from the previous session's losses. A softer dollar, easing US bond yields and central-bank buying supported prices ahead of the Fed decision, analysts said.
 9. [Gold steady ahead of Fed rate call, US inflation data](https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/) — *Reuters*, 2026-12-08T08:40:10Z
    Spot gold was little changed at $3,781.07 an ounce on Tuesday, holding below a nearly three-week high as traders awaited the Federal Reserve's December 9 decision and US inflation data on December 10. Markets price a 95% chance of a 25-basis-point hike, with a 5% chance of a larger 50-point move.
 10. [Rupee rises 3 paise to 92.61 against US dollar in early trade](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms) — *Economic Times*, 2026-12-09T05:06:31Z
