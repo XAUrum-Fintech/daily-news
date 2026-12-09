@@ -1,19 +1,19 @@
-# Gold & Silver for Indian buyers · 2026-12-09T20:00Z
+# Gold & Silver for Indian buyers · 2026-12-09T22:00Z
 
 > Gold slides near $3,720 as Fed hikes and signals more in 2027
 
-Spot gold fell about 1% to near $3,720 an ounce after the Federal Reserve raised its target range to 4.00%-4.25% and signalled further tightening in 2027, reversing earlier gains above $3,800 on weak US housing data. Silver slipped 0.25% to $44 an ounce. MCX gold had eased 0.12% to ₹1,29,600 per 10 grams by Wednesday evening IST, with silver flat at ₹1,58,570 per kg, before the decision.
+Spot gold fell about 1% to near $3,720 an ounce after the Federal Reserve raised its target range to 4.00%-4.25% and signalled further tightening in 2027, reversing earlier gains above $3,800 on weak US housing data. Silver slipped 0.25% to $44 an ounce. The dollar edged lower after touching its highest level in more than a year, while MCX bullion had eased ahead of the decision and the rupee closed nearly flat at 92.53 per dollar.
 
 - Spot gold fell about 1% to near $3,720 an ounce after the Fed raised rates to 4.00%-4.25% and signalled more tightening in 2027.
 - Silver slipped 0.25% to $44 an ounce by 2:17 pm ET, Mint reports, after gold had risen about 1% earlier in the session.
-- MCX gold eased 0.12% to ₹1,29,600 per 10 grams by 5:30 pm IST on Wednesday; silver was flat at ₹1,58,570 per kg.
+- The dollar edged lower after touching its highest level in more than a year, Mint reports, as officials pencilled in a further half-point of hikes in 2027.
 - The rupee closed nearly flat at 92.53 per dollar on Wednesday ahead of the Fed decision.
 - US CPI lands at 7:00 pm IST on December 10, the next major test for the rate path.
 
 ## Trending
 - **Fed hike knocks gold lower**: Spot gold fell about 1% to near $3,720 an ounce after the Fed raised rates to 4.00%-4.25% and signalled further tightening in 2027. (stories 1, 2)
-- **MCX bullion flat before decision**: MCX gold eased 0.12% to ₹1,29,600 per 10 grams by Wednesday evening IST and silver was flat at ₹1,58,570 per kg. (stories 3)
-- **Housing data lifted gold earlier**: Spot gold had risen more than 1% to $3,811.30 an ounce after US existing-home sales fell 6.2% in November, before the Fed reversal. (stories 4)
+- **Dollar whipsawed after Fed**: The dollar edged lower after touching its highest level in more than a year, with officials pencilling in a further half-point of hikes in 2027. (stories 3)
+- **MCX bullion eased before decision**: MCX bullion fell 0.5% by late morning IST on Wednesday, with gold headed for a third straight session of losses ahead of the Fed decision. (stories 7)
 - **Rupee ends flat before Fed**: The rupee closed nearly flat at 92.53 per dollar as caution before the Fed decision kept it rangebound. (stories 5, 11)
 - **Global gold ETF outflows in November**: Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, the World Gold Council reports. (stories 8)
 
@@ -22,8 +22,8 @@ Spot gold fell about 1% to near $3,720 an ounce after the Federal Reserve raised
    Spot gold fell to about $3,720 an ounce, down roughly 1% on the day, Kitco reports, after the Federal Reserve raised its target range to 4.00%-4.25% and signalled further tightening in 2027. Gold had traded above $3,760 before the decision and gave up its gains in the initial reaction.
 2. [US Fed meeting 25 bps rate hike decision impact on gold, silver rates - check latest price movement](https://www.livemint.com/market/stock-market-news/us-fed-meeting-25-bps-rate-hike-decision-impact-on-gold-silver-rates-check-latest-price-movement-11796844456709.html) — *Mint*, 2026-12-09T19:42:12Z
    Gold and silver turned lower after the Federal Reserve raised rates by 25 basis points and signalled further increases in 2027, Mint reports. Spot gold fell 0.8% to $3,726.48 an ounce by 2:17 pm ET after rising about 1% earlier, while silver slipped 0.25% to $44 an ounce; eight of 18 policymakers projected 75 basis points of hikes next year.
-3. [Gold, silver prices in focus as Fed announces policy today; two possible outcomes and their impact decoded](https://www.livemint.com/market/stock-market-news/gold-silver-prices-in-focus-as-fed-announces-policy-today-two-possible-outcomes-and-their-impact-decoded-11796817540478.html) — *Mint*, 2026-12-09T12:16:23Z
-   MCX gold futures traded 0.12% lower at ₹1,29,600 per 10 grams as of 5:30 pm IST on Wednesday, while silver futures were largely unchanged at ₹1,58,570 per kg, Mint reports, as traders awaited the Fed's final rate decision of the year. Markets priced a 94% chance of a quarter-point hike and a 6% chance of a half-point increase, according to CME FedWatch data cited in the report.
+3. [Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead](https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html) — *Mint*, 2026-12-09T21:46:08Z
+   The dollar edged lower after touching its highest level in more than a year, Mint reports, as the Federal Reserve raised rates and signalled further tightening in 2027. Fed officials pencilled in an additional half-point of hikes next year, and traders now focus on US consumer-price data on Thursday for the likely rate path.
 4. [Gold price pushes above $3,800 as US existing home sales drops 6.2% in November](https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november) — *Kitco*, 2026-12-09T15:01:00Z
    Spot gold last traded at $3,811.30 an ounce, up more than 1% on the day, Kitco reports, after US existing-home sales fell 6.2% in November to a 3.49 million annual rate. The weak housing data drew safe-haven demand ahead of the Fed decision.
 5. [Rupee ends flat, forward premiums slip with focus turning to Fed decision](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms) — *Economic Times*, 2026-12-09T10:34:06Z
