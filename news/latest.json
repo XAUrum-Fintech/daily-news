@@ -1,31 +1,60 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-09T00:00Z",
-  "generated_at": "2026-12-09T00:01:33Z",
+  "edition_id": "2026-12-09T03:00Z",
+  "generated_at": "2026-12-09T03:00:30Z",
   "window": {
-    "from": "2026-12-08T22:00:00Z",
-    "to": "2026-12-09T00:00:00Z"
+    "from": "2026-12-09T02:00:00Z",
+    "to": "2026-12-09T03:00:00Z"
   },
   "insights": {
-    "headline": "Gold retreats to $3,756 ahead of Fed decision",
-    "summary": "Spot gold fell 0.64% to $3,755.90 an ounce and silver fell 0.59% to $44.93 in late US trade, while MCX gold had traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening. Markets price a 25-basis-point Fed hike on December 9, and Metals Focus says tightening could weigh on gold for three to six months.",
+    "headline": "Gold steady at $3,756 ahead of Fed decision",
+    "summary": "Spot gold was little changed at $3,755.69 an ounce early Wednesday and silver slipped 1.1% to $44.57, while MCX gold had traded at ₹1,29,813 per 10 g on Tuesday evening. Traders see a 95% chance of a 25-basis-point Fed hike at 1900 GMT, with the dollar near a 21-month high.",
     "points": [
-      "Spot gold fell 0.64% to $3,755.90 and silver fell 0.59% to $44.93 in late US trade, Kitco reports, ahead of the Fed decision.",
-      "MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg by 6:44 pm IST, both up over 5% in December, per Upstox.",
-      "Metals Focus says Fed tightening could weigh on gold for three to six months, despite central-bank buying of 321 tonnes in Q3.",
-      "India's gold ETFs attracted $1 billion in November, a sixth straight monthly inflow, even as global gold ETFs saw $1.6 billion leave.",
-      "The Fed decides on rates on December 9 and US CPI lands December 10; markets price a quarter-point hike."
+      "Spot gold was little changed at $3,755.69 an ounce and silver slipped 1.1% to $44.57 early Wednesday, Reuters reports.",
+      "MCX gold traded at ₹1,29,813 per 10 g and silver at ₹1,59,399 per kg on Tuesday evening, both up over 5% in December.",
+      "The dollar index rose to 104.77, near its highest since March 2025, ahead of the Fed decision at 1900 GMT.",
+      "Rio Tinto agreed a $2.75 billion silver streaming deal with Franco-Nevada linked to its Kennecott operation in Utah.",
+      "The Fed decides at 12:30 am IST on December 10 and US CPI lands at 7:00 pm IST that day; markets price a quarter-point hike."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-09-0830",
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T03:00:30Z",
+      "slot": "morning",
+      "expires_at": "2026-12-09T08:00:00Z",
+      "headline": "Gold steady near $3,756 ahead of Fed decision",
+      "summary": "Spot gold was little changed at $3,755.69 an ounce and silver slipped to $44.57 before the Fed decision tonight.",
+      "bullets": [
+        {
+          "text": "Reuters says traders see a 95% chance of a quarter-point Fed hike, with the 2027 rate path and vote split in focus.",
+          "item_ids": [
+            "06441c2b48ad0755",
+            "b8b3b26f8b718b1c"
+          ]
+        },
+        {
+          "text": "MCX gold ended Tuesday evening up over 5% in December, while India's gold ETFs drew a sixth straight monthly inflow.",
+          "item_ids": [
+            "79e2b9c691248387",
+            "0985498a614e9865"
+          ]
+        },
+        {
+          "text": "Watch the Fed decision at 12:30 am IST on December 10 and US CPI at 7:00 pm IST that day for the rate path.",
+          "item_ids": []
+        }
+      ]
+    }
   },
   "trending": [
     {
-      "title": "Fed week: gold retreats below $3,800",
-      "summary": "Gold fell to $3,755.90 in late US trade and silver to $44.93, with traders cautious before the Fed decision on December 9 and US CPI on December 10.",
+      "title": "Fed decision day: gold steady below $3,800",
+      "summary": "Spot gold held at $3,755.69 an ounce and silver slipped to $44.57 early Wednesday, with traders pricing a 95% chance of a quarter-point Fed hike at 1900 GMT.",
       "item_ids": [
+        "06441c2b48ad0755",
         "b8b3b26f8b718b1c",
-        "797443c8dc6089b8",
-        "dfc9661ae7313fa1"
+        "797443c8dc6089b8"
       ]
     },
     {
@@ -38,27 +67,27 @@
       ]
     },
     {
-      "title": "Tightening headwind vs central-bank buying",
-      "summary": "Metals Focus says Fed tightening could weigh on gold for three to six months, while central banks bought 321 tonnes in Q3 and India's gold ETFs drew $1 billion in November.",
+      "title": "Dollar near 21-month high",
+      "summary": "The dollar index rose to 104.77, near Friday's 105.31 peak, keeping pressure on bullion and making dollar-priced gold costlier for Indian buyers.",
       "item_ids": [
-        "72b5574dd37af518",
-        "0985498a614e9865"
+        "c59f2ba901598aa5",
+        "7dfad7660d72ccec"
       ]
     },
     {
-      "title": "Festive demand held up as prices eased",
-      "summary": "Dhanteras-Diwali jewellery sales grew in value on higher volumes, and buyers returned to new jewellery as exchanges of old gold halved in November.",
+      "title": "Silver stream deal worth $2.75 billion",
+      "summary": "Rio Tinto will receive $2.75 billion upfront from Franco-Nevada for silver deliveries linked to Kennecott in Utah, effective January 1, 2027.",
       "item_ids": [
-        "8af9c5d9f3845f54",
-        "81bd151ee7a75d13"
+        "214b21a06b981456",
+        "7dfad7660d72ccec"
       ]
     },
     {
-      "title": "Rupee firms, RBI steps back",
-      "summary": "The rupee closed at a one-week high of 92.54 per dollar, and reports say the RBI has cut its offshore short dollar book by $15-20 billion after November's 3% rebound.",
+      "title": "India ETF inflows vs global outflows",
+      "summary": "Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow.",
       "item_ids": [
-        "3bbd07969a070db9",
-        "9bd9e1ce8248917f"
+        "0985498a614e9865",
+        "06441c2b48ad0755"
       ]
     }
   ],
@@ -89,6 +118,31 @@
       "rank": 1
     },
     {
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "published_at": "2026-12-09T02:02:57Z",
+      "title": "Gold subdued as US Fed rate decision looms",
+      "summary": "Spot gold was little changed at $3,755.69 an ounce early Wednesday and spot silver slipped 1.1% to $44.57, Reuters reports via Economic Times, as traders waited for the Fed decision due at 1900 GMT. Markets see a 95% chance of a 25-basis-point hike, with the 2027 rate path and Thursday's US CPI in focus.",
+      "image_url": null,
+      "image_kind": "none",
+      "breaking": false,
+      "id": "06441c2b48ad0755",
+      "rank": 2
+    },
+    {
       "id": "79e2b9c691248387",
       "source": "Upstox",
       "source_domain": "upstox.com",
@@ -112,7 +166,7 @@
       "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "dfc9661ae7313fa1",
@@ -138,7 +192,7 @@
       "image_url": null,
       "image_kind": "none",
       "breaking": false,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "beac8e9c4e870825",
@@ -164,7 +218,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "797443c8dc6089b8",
@@ -187,7 +241,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "1db38bf9b610a102",
@@ -213,7 +267,32 @@
       "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/1db38bf9b610a102.jpg",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "published_at": "2026-12-09T02:05:08Z",
+      "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+      "summary": "The US dollar index rose 0.1% to 104.77 on Wednesday, near Friday's 105.31 peak, its highest since March 2025, Reuters reports via Economic Times, ahead of the Fed decision. A firm dollar makes dollar-priced gold costlier for Indian buyers, and November US inflation data is due Thursday.",
+      "image_url": null,
+      "image_kind": "none",
+      "breaking": false,
+      "id": "c59f2ba901598aa5",
+      "rank": 8
     },
     {
       "id": "0985498a614e9865",
@@ -231,12 +310,12 @@
         "india",
         "global"
       ],
-      "category": "global",
+      "category": "mcx",
       "metals": [
         "gold"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "790c5705956d2fe1",
@@ -261,31 +340,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 8
-    },
-    {
-      "id": "f48dfa3d1ff7a3c9",
-      "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-stalls-below-3-800-within-a-near-term-bullish-structure-202612080944",
-      "breaking": false,
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "global",
-        "fed",
-        "comex"
-      ],
-      "published_at": "2026-12-08T09:44:45Z",
-      "title": "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure",
-      "summary": "Gold consolidated just below $3,800 on Tuesday after Monday's three-week high above $3,820, with downside attempts held above $3,755, FXStreet reports. Futures markets have fully priced a quarter-point Fed hike on Wednesday; ING analysts see little dollar upside from the announcement itself.",
-      "image_url": "https://editorial.fxsstatic.com/images/i/discover-50.png",
-      "image_kind": "photo",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "7dfad7660d72ccec",
@@ -308,7 +363,7 @@
       "image_url": null,
       "image_kind": "none",
       "breaking": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "72b5574dd37af518",
@@ -332,31 +387,6 @@
       "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/c34b135f-942d-472e-9f2c-043c2b053a41.jpeg",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 11
-    },
-    {
-      "id": "1016cbab0b64e18c",
-      "title": "Gold and Silver Futures Buying Could Hit $8.1B in January",
-      "summary": "Citi estimates index funds tracking the S&P GSCI and Bloomberg commodity indexes will buy about $5 billion of gold futures and $3.1 billion of silver futures during the annual January 8-14 rebalancing, based on December 1 prices. Societe Generale put the gold figure lower, at $3.3 billion; final flows depend on end-December prices.",
-      "url": "https://goldsilver.com/industry-news/goldsilver-news/gold-silver-futures-buying-january-2027/",
-      "source": "GoldSilver",
-      "source_domain": "goldsilver.com",
-      "publisher_id": "goldsilver",
-      "published_at": "2026-12-07T17:33:20Z",
-      "image_url": "https://goldsilver.com/wp-content/uploads/2026/12/gold-silver-futures-january-2027.jpg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "comex",
-        "global"
-      ],
-      "breaking": false,
       "rank": 12
     },
     {
@@ -366,7 +396,7 @@
       "source": "The Hindu BusinessLine",
       "source_domain": "thehindubusinessline.com",
       "publisher_id": "hindu-businessline",
-      "category": "global",
+      "category": "mcx",
       "metals": [
         "gold"
       ],
@@ -410,31 +440,26 @@
       "rank": 14
     },
     {
-      "id": "81bd151ee7a75d13",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "category": "mcx",
+      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
+      "source": "Rio Tinto",
+      "source_domain": "riotinto.com",
+      "publisher_id": "rio-tinto",
+      "category": "global",
       "metals": [
-        "gold"
+        "silver"
       ],
       "tags": [
-        "gold",
-        "india",
-        "mcx",
-        "jewellery"
+        "silver",
+        "global"
       ],
-      "published_at": "2026-12-08T00:00:00Z",
-      "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-%20-%20cosmetics-%20-%20jewellery/indias-gold-jewellery-market-sees-revival-as-prices-drop-sparking-demand-for-bridal-ornaments/articleshow/136540975.cms",
-      "title": "Gold swaps fade, new jewellery shines again",
-      "summary": "Exchanges of old jewellery fell to 12.5 tonnes in November, about half the roughly 25-tonne monthly average of January–October, IBJA data shows, as buyers returned to new jewellery with prices off their highs. Joyalukkas’ sales volume rose more than 25% in November, and exchanges were 30% of Jos Alukkas transactions against 50% earlier in the year.",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/81bd151ee7a75d13.jpg",
-      "image_kind": "photo",
+      "published_at": "2026-12-08T23:28:00Z",
+      "title": "Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada",
+      "summary": "Rio Tinto will receive $2.75 billion upfront from Franco-Nevada for silver deliveries linked to its Kennecott copper operation in Utah, the company announced. The long-term stream covers 95% of silver in Kennecott concentrate at 90% payability, with an economic effective date of January 1, 2027.",
+      "image_url": null,
+      "image_kind": "none",
       "breaking": false,
-      "rank": 15,
-      "related_urls": [
-        "https://timesofindia.indiatimes.com/business/india-business/indian-gold-buyers-are-back-as-prices-crash-from-rs-1-8-lakh-to-rs-1-25-lakh-per-10-gm-fewer-wedding-shoppers-are-exchanging-jewellery-and-exchanges-have-halved-from-nearly-25-tonnes-to-12-5-tonnes-in-november-as-families-return-to-buying-fresh-ornaments-and-heavier-bridal-pieces/articleshow/136551109.cms"
-      ]
+      "id": "214b21a06b981456",
+      "rank": 15
     },
     {
       "id": "958d10cb2e6be3c3",
@@ -482,29 +507,6 @@
       "image_kind": "none",
       "breaking": false,
       "rank": 17
-    },
-    {
-      "id": "44bf60bd69fc7ceb",
-      "title": "SGB 2021-22 Series VIII Completes Five Years: What Investors Get On Redemption",
-      "summary": "Sovereign Gold Bond 2021-22 Series VIII holders can opt for premature redemption on Monday, December 7, as the tranche completes five years. The RBI fixed the redemption price at Rs 12,613 per gram, against an issue price of Rs 4,791 - a gain of about 163%, or 166% for online subscribers who paid Rs 4,741. The price averages 999-purity gold closing prices for December 2-4, as published by IBJA.",
-      "url": "https://www.outlookmoney.com/invest/sgb-2021-22-series-viii-redemption-price-returns-interest",
-      "source": "Outlook Money",
-      "source_domain": "outlookmoney.com",
-      "publisher_id": "outlook-money",
-      "published_at": "2026-12-07T04:10:18Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/44bf60bd69fc7ceb.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "rbi",
-        "india"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 18
     }
   ]
 }
