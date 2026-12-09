@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-09T13:00Z",
-  "generated_at": "2026-12-09T13:00:31Z",
+  "edition_id": "2026-12-09T14:00Z",
+  "generated_at": "2026-12-09T14:02:31Z",
   "window": {
     "from": "2026-12-09T12:00:00Z",
-    "to": "2026-12-09T13:00:00Z"
+    "to": "2026-12-09T14:00:00Z"
   },
   "insights": {
     "headline": "MCX bullion flat by evening ahead of Fed decision",
@@ -13,7 +13,7 @@
       "MCX gold traded 0.12% lower at ₹1,29,600 per 10 grams by 5:30 pm IST; silver was flat at ₹1,58,570 per kg.",
       "Gold recovered to about $3,781 an ounce from $3,736 intraday as the dollar softened and US yields fell.",
       "The rupee closed nearly flat at 92.53 per dollar, with the one-year forward implied yield down to 4.59%.",
-      "China likely became the third-largest country holder of official gold reserves after adding 19.9 tonnes in November.",
+      "Indian silver ETFs closed about 1% lower on Wednesday and gold ETFs eased up to 0.1% after a sharp recent recovery.",
       "The Fed decides at 12:30 am IST on December 10 and US CPI lands at 7:00 pm IST that day."
     ],
     "brief": {
@@ -58,16 +58,14 @@
       "title": "Fed 2027 projections in focus",
       "summary": "Gold recovered to about $3,781 an ounce, and analysts say the Fed's 2027 rate projections may matter more than tonight's expected quarter-point hike.",
       "item_ids": [
-        "3065ff1b2d412cd0",
         "5f61003d13e973fd"
       ]
     },
     {
-      "title": "China now third in gold reserves",
-      "summary": "China likely overtook France and Italy after adding 19.9 tonnes in November, taking official holdings to 2,455.3 tonnes, with analysts expecting more accumulation.",
+      "title": "Indian bullion ETFs ease into Fed decision",
+      "summary": "Silver ETFs closed about 1% lower and gold ETFs eased up to 0.1% on Wednesday after a sharp recent recovery, as bullion steadied ahead of the Fed outcome.",
       "item_ids": [
-        "bb359c86febd5bb7",
-        "0985498a614e9865"
+        "da7591116a4ec5bb"
       ]
     },
     {
@@ -82,8 +80,7 @@
       "title": "India ETF inflows vs global outflows",
       "summary": "Global gold ETFs shed $1.6 billion in November, ending a four-month inflow streak, while India attracted $1 billion in a sixth straight monthly inflow.",
       "item_ids": [
-        "0985498a614e9865",
-        "3065ff1b2d412cd0"
+        "0985498a614e9865"
       ]
     }
   ],
@@ -142,27 +139,29 @@
       "breaking": false
     },
     {
-      "title": "Gold price outlook: Why the Fed's 2027 rate projections could decide bullion's next move",
-      "summary": "Spot gold rose 0.6% to $3,779.51 an ounce by 0408 GMT on Wednesday, Mint reports citing Reuters, with traders pricing a 94% chance of a 25-basis-point Fed hike tonight. Analysts say the Fed's 2027 rate projections, vote split and guidance may matter more for bullion than the decision itself.",
-      "url": "https://www.livemint.com/market/commodities/gold-price-outlook-why-the-feds-2027-rate-projections-could-decide-bullions-next-move-11796797502174.html",
+      "id": "da7591116a4ec5bb",
+      "rank": 3,
+      "title": "Gold, silver ETFs slip up to 1% ahead of US Fed policy decision today; what should investors watch?",
+      "summary": "Indian silver ETFs closed about 1% lower on Wednesday and gold ETFs eased up to 0.1%, Mint reports, after a sharp recent recovery in which silver ETFs gained more than 4% in a session and gold ETFs nearly 3%. The muted close came as international bullion prices steadied ahead of the Fed policy outcome due later today.",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-silver-etfs-slip-up-to-1-ahead-of-us-fed-policy-decision-today-what-should-investors-watch-11796820529291.html",
       "source": "Mint",
       "source_domain": "livemint.com",
       "publisher_id": "mint",
-      "published_at": "2026-12-09T06:43:36Z",
-      "image_url": null,
-      "image_kind": "none",
+      "published_at": "2026-12-09T13:39:44Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/da7591116a4ec5bb.jpg",
+      "image_kind": "photo",
       "tags": [
         "gold",
-        "fed",
-        "global"
+        "silver",
+        "india",
+        "fed"
       ],
-      "category": "global",
+      "category": "mcx",
       "metals": [
-        "gold"
+        "gold",
+        "silver"
       ],
-      "breaking": false,
-      "id": "3065ff1b2d412cd0",
-      "rank": 3
+      "breaking": false
     },
     {
       "id": "5f61003d13e973fd",
@@ -289,29 +288,6 @@
       "rank": 8
     },
     {
-      "title": "China set to become third-largest country holder of official gold reserves",
-      "summary": "China likely overtook France and Italy in official gold reserves after the People's Bank of China added 19.9 tonnes in November, taking holdings to 2,455.3 tonnes, Reuters reports via Kitco. Analysts expect Beijing to keep accumulating, as gold is still only about 8% of its total reserves.",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/china-set-become-third-largest-country-holder-official-gold-reserves",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-07T13:30:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/bb359c86febd5bb7.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "bb359c86febd5bb7",
-      "rank": 9
-    },
-    {
       "id": "79e2b9c691248387",
       "source": "Upstox",
       "source_domain": "upstox.com",
@@ -335,7 +311,7 @@
       "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 10
+      "rank": 9
     },
     {
       "id": "797443c8dc6089b8",
@@ -358,7 +334,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "46b84271c8055561",
@@ -382,7 +358,7 @@
       "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/46b84271c8055561.jpg",
       "image_kind": "photo",
       "breaking": false,
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "0985498a614e9865",
@@ -405,7 +381,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 12
     },
     {
       "id": "790c5705956d2fe1",
@@ -430,7 +406,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "7dfad7660d72ccec",
@@ -453,7 +429,7 @@
       "image_url": null,
       "image_kind": "none",
       "breaking": false,
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "3bbd07969a070db9",
@@ -478,7 +454,7 @@
       "summary": "The rupee appreciated 18 paise to close at 92.54 against the US dollar on Tuesday, a one-week high, aided by a stable dollar overseas and crude near $90 a barrel, The Hindu BusinessLine reports. Weak local equities and equity outflows capped gains ahead of the Fed's policy decision on Wednesday.",
       "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/3bbd07969a070db9.jpg",
       "image_kind": "photo",
-      "rank": 16
+      "rank": 15
     },
     {
       "id": "9bd9e1ce8248917f",
@@ -503,7 +479,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 16
     },
     {
       "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
@@ -525,7 +501,7 @@
       "image_kind": "none",
       "breaking": false,
       "id": "214b21a06b981456",
-      "rank": 18
+      "rank": 17
     },
     {
       "id": "8af9c5d9f3845f54",
@@ -548,7 +524,7 @@
       "image_url": null,
       "image_kind": "none",
       "breaking": false,
-      "rank": 19
+      "rank": 18
     }
   ]
 }
