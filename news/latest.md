@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-10T07:00Z
+# Gold & Silver for Indian buyers · 2026-12-10T08:00Z
 
 > MCX gold and silver dip after Fed hike as rupee firms
 
@@ -6,18 +6,18 @@ MCX gold fell 0.51% to an early low of Rs 1,29,409 per 10 grams and silver dropp
 
 - MCX gold hit Rs 1,29,409 per 10 grams and silver Rs 1,59,100 per kg in early Thursday trade after a weak open.
 - Spot gold fell 1.9% to $3,763.08 and silver 4.3% to $45.01 in Asia, reversing Wednesday's post-Fed rebound.
-- Gold ETFs drew Rs 9,077 crore and silver ETFs Rs 9,278 crore in November, AMFI data show via BizzBuzz.
+- Gold and silver ETFs each drew over Rs 9,000 crore of inflows in November, AMFI data show via Business Standard.
 - The rupee rose 12 paise to 92.46 a dollar on lower crude prices and restrained dollar demand.
 - US CPI lands at 7:00 pm IST on December 10, the next major test for the Fed rate path.
 
 ## Today's brief
 
-**Gold and silver rebound after Fed hike**
+**MCX bullion dips as Fed signals more hikes**
 
-Spot gold rose 1.96% to $3,832.10 and silver 4.20% to $46.85 as yields fell after the Fed raised rates.
+MCX gold fell to Rs 1,29,409 per 10 g and silver to Rs 1,59,100 per kg as spot gold slipped 1.9% after the Fed hike.
 
-- Kitco reports yields declined and the dollar eased after an initial fall, reversing losses from hawkish 2027 signals.
-- The rupee closed nearly flat at 92.53 a dollar, while MCX bullion had eased before the Fed decision.
+- Reuters reports investors assessed the Fed hike and signals of more tightening in 2027, reversing Wednesday’s rebound.
+- The rupee rose 12 paise to 92.46 a dollar, and gold and silver ETFs each drew over Rs 9,000 crore in November.
 - Watch US CPI at 7:00 pm IST today for the next read on the Fed rate path and pressure on yields.
 
 ## Trending
@@ -25,7 +25,7 @@ Spot gold rose 1.96% to $3,832.10 and silver 4.20% to $46.85 as yields fell afte
 - **Rupee finds support**: The rupee rose 12 paise to 92.46 per dollar on lower crude prices, restrained dollar demand and foreign inflows. (stories 3, 6, 7)
 - **Gold-loan relief sought**: CTI urged the RBI to halt auctions and grant six months of relief as falling prices strained borrowers. (stories 10)
 - **SGB redemption day**: The 2019-20 Series VII bond redeems at Rs 12,887 a gram, up 239.58% from its issue price before interest. (stories 11)
-- **Precious-metal ETF inflows surge**: Gold ETFs drew Rs 9,077 crore and silver ETFs Rs 9,278 crore in November, outpacing equity fund inflows. (stories 5)
+- **Precious-metal ETF inflows surge**: Gold and silver ETFs each attracted over Rs 9,000 crore in November even as equity fund inflows plunged 79%. (stories 5)
 
 ## Stories
 1. [Gold falls from 3-week high as markets assess Fed decision](https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/) — *Reuters*, 2026-12-10T02:09:25Z
@@ -36,8 +36,8 @@ Spot gold rose 1.96% to $3,832.10 and silver 4.20% to $46.85 as yields fell afte
    The rupee rose 12 paise to 92.46 per dollar in early trade on Thursday, The Hindu BusinessLine reports, after opening at 92.52. Lower crude oil prices and restrained dollar demand supported the currency after the Fed raised rates by 25 basis points, with traders saying the move was largely priced in.
 4. [Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report](https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm) — *Kitco*, 2026-12-09T22:11:00Z
    Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading on Wednesday, Kitco reports, as Treasury yields declined after the Federal Reserve raised its target range to 4.00%-4.25% and signalled more tightening in 2027. The rebound reversed gold's initial fall after the decision.
-5. [Mutual fund industry AUM climbs to record Rs 88.9 lakh crore in Nov: AMFI data](https://www.bizzbuzz.news/mutual-funds/mutual-fund-industry-aum-climbs-to-record-rs-889-lakh-crore-in-nov-amfi-data-1420125) — *BizzBuzz*, 2026-12-10T05:55:32Z
-   Gold ETFs drew Rs 9,077 crore and silver ETFs Rs 9,278 crore of net inflows in November, BizzBuzz reports citing AMFI data, among the highest across fund categories. Equity mutual fund inflows fell 79% to Rs 6,929 crore, while industry AUM rose to a record Rs 88.89 lakh crore.
+5. [Equity mutual fund inflows plunge 79% to ₹6,929 crore in November](https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html) — *Business Standard*, 2026-12-10T06:36:00Z
+   Gold and silver ETFs each attracted over Rs 9,000 crore of inflows in November, Business Standard reports citing AMFI data, even as equity mutual fund inflows plunged 79% to Rs 6,929 crore. Industry assets rose to Rs 88.89 lakh crore.
 6. [Rupee buoyed by flows, retreat in US yields despite hawkish Fed](https://www.reuters.com/world/india/rupee-buoyed-by-flows-retreat-us-yields-despite-hawkish-fed-2026-12-10/) — *Reuters*, 2026-12-10T02:28:54Z
    The rupee is expected to open marginally higher on Thursday after settling at 92.53 per dollar, Reuters reports, supported by falling US Treasury yields, sustained foreign inflows and exporter dollar selling. The 10-year US yield settled 6 basis points lower at 4.94% despite the Fed signalling two hikes in 2027.
 7. [Rupee gains, bond rally fades as markets weigh US Fed’s hawkish signals](https://www.livemint.com/market/rupee-gains-bond-rally-fades-as-markets-weigh-us-fed-s-hawkish-signals-11796881128976.html) — *Mint*, 2026-12-10T05:57:57Z
