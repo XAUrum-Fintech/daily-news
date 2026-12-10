@@ -1,305 +1,381 @@
 {
- "schema": "orob-news.v1",
- "edition_id": "2026-12-10T00:00Z",
- "generated_at": "2026-12-10T00:01:45Z",
- "window": {
-  "from": "2026-12-09T22:00:00Z",
-  "to": "2026-12-10T00:00:00Z"
- },
- "insights": {
-  "headline": "Gold rebounds near $3,832, silver surges after Fed hike",
-  "summary": "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading after the Federal Reserve raised rates to 4.00%-4.25%, Kitco reports, as Treasury yields declined. The dollar edged lower after touching its highest level in more than a year, while the rupee had closed nearly flat at 92.53 per dollar and MCX bullion eased ahead of the decision.",
-  "points": [
-   "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 after the Fed raised rates to 4.00%-4.25%.",
-   "The dollar edged lower after touching its highest level in more than a year, Mint reports, with more 2027 tightening signalled.",
-   "The rupee closed nearly flat at 92.53 per dollar on Wednesday ahead of the Fed decision.",
-   "China likely overtook France and Italy in official gold reserves after adding 19.9 tonnes in November.",
-   "US CPI lands at 7:00 pm IST on December 10, the next major test for the rate path."
+  "schema": "orob-news.v1",
+  "edition_id": "2026-12-10T02:00Z",
+  "generated_at": "2026-12-10T02:02:07Z",
+  "window": {
+    "from": "2026-12-10T00:00:00Z",
+    "to": "2026-12-10T02:00:00Z"
+  },
+  "insights": {
+    "headline": "Gold rebounds near $3,832, silver surges after Fed hike",
+    "summary": "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading after the Federal Reserve raised rates to 4.00%-4.25%, Kitco reports, as Treasury yields declined. The dollar edged lower after touching its highest level in more than a year, while the rupee had closed nearly flat at 92.53 per dollar and MCX bullion eased ahead of the decision.",
+    "points": [
+      "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 after the Fed raised rates to 4.00%-4.25%.",
+      "The dollar edged lower after touching its highest level in more than a year, Mint reports, with more 2027 tightening signalled.",
+      "CTI urged the RBI to halt gold-loan auctions, saying falling prices put 5.6 crore families at risk.",
+      "UBS retains a $65 silver forecast for late 2027, while HSBC warns silver can fall with equities in stress.",
+      "US CPI lands at 7:00 pm IST on December 10, the next major test for the rate path."
+    ],
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-10-0732",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T02:02:07Z",
+      "slot": "morning",
+      "expires_at": "2026-12-10T08:00:00Z",
+      "headline": "Gold and silver rebound after Fed hike",
+      "summary": "Spot gold rose 1.96% to $3,832.10 and silver 4.20% to $46.85 as yields fell after the Fed raised rates.",
+      "bullets": [
+        {
+          "text": "Kitco reports yields declined and the dollar eased after an initial fall, reversing losses from hawkish 2027 signals.",
+          "item_ids": [
+            "753948fc79f7e87d",
+            "454f670729680c88"
+          ]
+        },
+        {
+          "text": "The rupee closed nearly flat at 92.53 a dollar, while MCX bullion had eased before the Fed decision.",
+          "item_ids": [
+            "77e3ae58fa3abe88",
+            "eece834ffdfe3e4a"
+          ]
+        },
+        {
+          "text": "Watch US CPI at 7:00 pm IST today for the next read on the Fed rate path and pressure on yields.",
+          "item_ids": [
+            "454f670729680c88"
+          ]
+        }
+      ]
+    }
+  },
+  "trending": [
+    {
+      "title": "Bullion rebounds after Fed hike",
+      "summary": "Gold rose 1.96% to $3,832.10 and silver surged 4.20% to $46.85 as Treasury yields declined after the Fed raised rates.",
+      "item_ids": [
+        "753948fc79f7e87d"
+      ]
+    },
+    {
+      "title": "Dollar whipsawed after Fed",
+      "summary": "The dollar edged lower after touching its highest level in more than a year, with officials pencilling in more hikes in 2027.",
+      "item_ids": [
+        "454f670729680c88"
+      ]
+    },
+    {
+      "title": "Gold-loan relief sought",
+      "summary": "CTI urged the RBI to halt auctions and grant six months of relief as falling prices strained borrowers.",
+      "item_ids": [
+        "e44db20a2ffd1da4"
+      ]
+    },
+    {
+      "title": "Silver forecast held, risks flagged",
+      "summary": "UBS retains $65 silver for late 2027, while HSBC warns the metal can fall alongside equities.",
+      "item_ids": [
+        "db521c911d2d43f1"
+      ]
+    },
+    {
+      "title": "India gold ETF inflows stand out",
+      "summary": "Global gold ETFs shed $1.6 billion in November, but India attracted $1 billion in a sixth straight monthly inflow.",
+      "item_ids": [
+        "0985498a614e9865"
+      ]
+    }
   ],
-  "brief": null
- },
- "trending": [
-  {
-   "title": "Bullion rebounds after Fed hike",
-   "summary": "Gold rose 1.96% to $3,832.10 and silver surged 4.20% to $46.85 as Treasury yields declined after the Fed raised rates.",
-   "item_ids": [
-    "753948fc79f7e87d"
-   ]
-  },
-  {
-   "title": "Dollar whipsawed after Fed",
-   "summary": "The dollar edged lower after touching its highest level in more than a year, with officials pencilling in more hikes in 2027.",
-   "item_ids": [
-    "454f670729680c88"
-   ]
-  },
-  {
-   "title": "China passes France and Italy",
-   "summary": "China likely became the third-largest country holder of official gold after a 25th straight monthly purchase in November.",
-   "item_ids": [
-    "115df5da4d3c80ff"
-   ]
-  },
-  {
-   "title": "Rupee ends flat before Fed",
-   "summary": "The rupee closed nearly flat at 92.53 per dollar as caution before the Fed decision kept it rangebound.",
-   "item_ids": [
-    "77e3ae58fa3abe88",
-    "46b84271c8055561"
-   ]
-  },
-  {
-   "title": "India gold ETF inflows stand out",
-   "summary": "Global gold ETFs shed $1.6 billion in November, but India attracted $1 billion in a sixth straight monthly inflow.",
-   "item_ids": [
-    "0985498a614e9865"
-   ]
-  }
- ],
- "items": [
-  {
-   "id": "753948fc79f7e87d",
-   "rank": 1,
-   "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
-   "summary": "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading on Wednesday, Kitco reports, as Treasury yields declined after the Federal Reserve raised its target range to 4.00%-4.25% and signalled more tightening in 2027. The rebound reversed gold's initial fall after the decision.",
-   "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
-   "source": "Kitco",
-   "source_domain": "kitco.com",
-   "publisher_id": "kitco",
-   "published_at": "2026-12-09T22:11:00Z",
-   "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "454f670729680c88",
-   "rank": 2,
-   "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
-   "summary": "The dollar edged lower after touching its highest level in more than a year, Mint reports, as the Federal Reserve raised rates and signalled further tightening in 2027. Fed officials pencilled in an additional half-point of hikes next year, and traders now focus on US consumer-price data on Thursday for the likely rate path.",
-   "url": "https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-09T21:46:08Z",
-   "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
-   "image_kind": "photo",
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "77e3ae58fa3abe88",
-   "rank": 3,
-   "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
-   "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
-   "source": "Economic Times",
-   "source_domain": "economictimes.indiatimes.com",
-   "publisher_id": "economic-times",
-   "published_at": "2026-12-09T10:34:06Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/77e3ae58fa3abe88.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "rupee",
-    "india",
-    "fed",
-    "gold"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "eece834ffdfe3e4a",
-   "rank": 4,
-   "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
-   "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
-   "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
-   "source": "Informist Media",
-   "source_domain": "informistmedia.com",
-   "publisher_id": "informist-media",
-   "published_at": "2026-12-09T08:25:46Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "fed",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "0985498a614e9865",
-   "title": "November outflows end buying streak",
-   "summary": "Global physically-backed gold ETFs saw outflows of $1.6 billion in November, ending a four-month inflow streak, the World Gold Council reports, with holdings down 21 tonnes to 4,254 tonnes. India was the bright spot, attracting $1 billion in a sixth straight monthly inflow, the strongest since January, almost offsetting mainland China's $984 million outflow.",
-   "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-   "source": "World Gold Council",
-   "source_domain": "gold.org",
-   "publisher_id": "world-gold-council",
-   "published_at": "2026-12-08T12:00:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india",
-    "global"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 5
-  },
-  {
-   "id": "115df5da4d3c80ff",
-   "rank": 6,
-   "title": "China set to become third-largest country holder of official gold reserves",
-   "summary": "China has likely overtaken France and Italy in official gold reserves after the People's Bank of China added 19.9 tonnes in November, its 25th straight monthly increase, taking holdings to 2,455.3 tonnes, Kitco reports. Only the US, Germany and the IMF hold more, on Reuters calculations using World Gold Council data.",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-08/china-set-become-third-largest-country-holder-official-gold-reserves",
-   "source": "Kitco",
-   "source_domain": "kitco.com",
-   "publisher_id": "kitco",
-   "published_at": "2026-12-08T17:37:59Z",
-   "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/59662495-3bbd-453b-9656-ea01579dad11.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "central-banks",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "9bd9e1ce8248917f",
-   "title": "RBI will reduce offshore currency defence after rupee rally",
-   "summary": "The RBI has begun unwinding its currency intervention after the rupee's November rebound, The Hindu BusinessLine reports. Its overseas short dollar book has shrunk by about $15-20 billion since November to around $5 billion, as record foreign inflows and lower oil prices lifted the rupee about 3%.",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-will-reduce-offshore-currency-defence-after-rupee-rally/article71790782.ece",
-   "source": "The Hindu BusinessLine",
-   "source_domain": "thehindubusinessline.com",
-   "publisher_id": "hindu-businessline",
-   "published_at": "2026-12-08T09:51:56Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9bd9e1ce8248917f.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "rupee",
-    "rbi",
-    "gold",
-    "india"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 7
-  },
-  {
-   "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
-   "source": "Rio Tinto",
-   "source_domain": "riotinto.com",
-   "publisher_id": "rio-tinto",
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "tags": [
-    "silver",
-    "global"
-   ],
-   "published_at": "2026-12-08T23:28:00Z",
-   "title": "Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada",
-   "summary": "Rio Tinto will receive $2.75 billion upfront from Franco-Nevada for silver deliveries linked to its Kennecott copper operation in Utah, the company announced. The long-term stream covers 95% of silver in Kennecott concentrate at 90% payability, with an economic effective date of January 1, 2027.",
-   "image_url": null,
-   "image_kind": "none",
-   "breaking": false,
-   "id": "214b21a06b981456",
-   "rank": 8
-  },
-  {
-   "id": "79e2b9c691248387",
-   "source": "Upstox",
-   "source_domain": "upstox.com",
-   "publisher_id": "upstox",
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "fed",
-    "india"
-   ],
-   "published_at": "2026-12-08T11:05:00Z",
-   "url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/",
-   "title": "COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know",
-   "summary": "MCX gold traded at ₹1,29,813 per 10 g by 6:44 pm IST on Tuesday, up 0.21% on the day, and silver rose 0.87% to ₹1,59,399 per kg, both up more than 5% so far in December after early highs of ₹1,30,432 and ₹1,61,295. Titan closed 3.43% higher and Kalyan Jewellers 2.45% as traders awaited the Fed's December 9 decision.",
-   "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
-   "image_kind": "photo",
-   "breaking": false,
-   "rank": 9
-  },
-  {
-   "id": "46b84271c8055561",
-   "source": "Economic Times",
-   "source_domain": "economictimes.indiatimes.com",
-   "publisher_id": "economic-times",
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "tags": [
-    "rupee",
-    "india",
-    "gold"
-   ],
-   "published_at": "2026-12-09T05:06:31Z",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
-   "title": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
-   "summary": "The rupee rose 3 paise to 92.61 against the US dollar in early trade on Wednesday, Economic Times reports, helped by easing crude oil prices and US Treasury yields. A firmer rupee can partly offset international gold prices for Indian buyers.",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/46b84271c8055561.jpg",
-   "image_kind": "photo",
-   "breaking": false,
-   "rank": 10
-  }
- ]
+  "items": [
+    {
+      "id": "753948fc79f7e87d",
+      "rank": 1,
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+      "summary": "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading on Wednesday, Kitco reports, as Treasury yields declined after the Federal Reserve raised its target range to 4.00%-4.25% and signalled more tightening in 2027. The rebound reversed gold's initial fall after the decision.",
+      "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-09T22:11:00Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "454f670729680c88",
+      "rank": 2,
+      "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
+      "summary": "The dollar edged lower after touching its highest level in more than a year, Mint reports, as the Federal Reserve raised rates and signalled further tightening in 2027. Fed officials pencilled in an additional half-point of hikes next year, and traders now focus on US consumer-price data on Thursday for the likely rate path.",
+      "url": "https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-09T21:46:08Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "e44db20a2ffd1da4",
+      "title": "Gold loan crisis affects 5.6 crore families, CTI urges RBI to halt auctions, grant six-month relief",
+      "summary": "The Chamber of Trade and Industry has urged the RBI to halt gold-loan auctions and grant six months of relief, BizzBuzz reports, saying falling prices put 5.6 crore families at risk. It cites outstanding gold loans of Rs 23.3 lakh crore in September and estimates about 40% of accounts breached loan-to-value limits.",
+      "url": "https://www.bizzbuzz.news/banking/gold-loan-crisis-affects-56-crore-families-cti-urges-rbi-to-halt-auctions-grant-six-month-relief-1419944",
+      "source": "BizzBuzz",
+      "source_domain": "bizzbuzz.news",
+      "publisher_id": "bizzbuzz",
+      "published_at": "2026-12-09T05:42:37Z",
+      "image_url": "https://assets.bizzbuzz.news/h-upload/2026/12/09/2022981-gold-loans.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "rbi",
+        "india",
+        "jewellery"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
+      "id": "77e3ae58fa3abe88",
+      "rank": 4,
+      "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
+      "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-09T10:34:06Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/77e3ae58fa3abe88.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "rupee",
+        "india",
+        "fed",
+        "gold"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "eece834ffdfe3e4a",
+      "rank": 5,
+      "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
+      "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
+      "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
+      "source": "Informist Media",
+      "source_domain": "informistmedia.com",
+      "publisher_id": "informist-media",
+      "published_at": "2026-12-09T08:25:46Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "db521c911d2d43f1",
+      "title": "Silver Price Forecast: UBS Retains $65 As HSBC Flags Equity Risk",
+      "summary": "UBS retains a $65 silver forecast for late 2027, Exchange Rates UK reports, with $50 at end-March and $60 at end-June in its December grid. HSBC warns silver can fall alongside equities during market stress, complicating the recovery path.",
+      "url": "https://www.exchangerates.org.uk/news/47946/2026-12-09-silver-price-forecast-ubs-retains-65-as-hsbc-flags-equity-risk.html",
+      "source": "Exchange Rates UK",
+      "source_domain": "exchangerates.org.uk",
+      "publisher_id": "exchange-rates-uk",
+      "published_at": "2026-12-09T22:45:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
+      "id": "0985498a614e9865",
+      "title": "November outflows end buying streak",
+      "summary": "Global physically-backed gold ETFs saw outflows of $1.6 billion in November, ending a four-month inflow streak, the World Gold Council reports, with holdings down 21 tonnes to 4,254 tonnes. India was the bright spot, attracting $1 billion in a sixth straight monthly inflow, the strongest since January, almost offsetting mainland China's $984 million outflow.",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "source": "World Gold Council",
+      "source_domain": "gold.org",
+      "publisher_id": "world-gold-council",
+      "published_at": "2026-12-08T12:00:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "global"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 7
+    },
+    {
+      "id": "115df5da4d3c80ff",
+      "rank": 8,
+      "title": "China set to become third-largest country holder of official gold reserves",
+      "summary": "China has likely overtaken France and Italy in official gold reserves after the People's Bank of China added 19.9 tonnes in November, its 25th straight monthly increase, taking holdings to 2,455.3 tonnes, Kitco reports. Only the US, Germany and the IMF hold more, on Reuters calculations using World Gold Council data.",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-08/china-set-become-third-largest-country-holder-official-gold-reserves",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-08T17:37:59Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/59662495-3bbd-453b-9656-ea01579dad11.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "central-banks",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "9bd9e1ce8248917f",
+      "title": "RBI will reduce offshore currency defence after rupee rally",
+      "summary": "The RBI has begun unwinding its currency intervention after the rupee's November rebound, The Hindu BusinessLine reports. Its overseas short dollar book has shrunk by about $15-20 billion since November to around $5 billion, as record foreign inflows and lower oil prices lifted the rupee about 3%.",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-will-reduce-offshore-currency-defence-after-rupee-rally/article71790782.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-08T09:51:56Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/9bd9e1ce8248917f.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "rupee",
+        "rbi",
+        "gold",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 9
+    },
+    {
+      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
+      "source": "Rio Tinto",
+      "source_domain": "riotinto.com",
+      "publisher_id": "rio-tinto",
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "published_at": "2026-12-08T23:28:00Z",
+      "title": "Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada",
+      "summary": "Rio Tinto will receive $2.75 billion upfront from Franco-Nevada for silver deliveries linked to its Kennecott copper operation in Utah, the company announced. The long-term stream covers 95% of silver in Kennecott concentrate at 90% payability, with an economic effective date of January 1, 2027.",
+      "image_url": null,
+      "image_kind": "none",
+      "breaking": false,
+      "id": "214b21a06b981456",
+      "rank": 10
+    },
+    {
+      "id": "79e2b9c691248387",
+      "source": "Upstox",
+      "source_domain": "upstox.com",
+      "publisher_id": "upstox",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "published_at": "2026-12-08T11:05:00Z",
+      "url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/",
+      "title": "COMEX gold trades over $3,790 per ounce, silver rises 1%; what investors need to know",
+      "summary": "MCX gold traded at ₹1,29,813 per 10 g by 6:44 pm IST on Tuesday, up 0.21% on the day, and silver rose 0.87% to ₹1,59,399 per kg, both up more than 5% so far in December after early highs of ₹1,30,432 and ₹1,61,295. Titan closed 3.43% higher and Kalyan Jewellers 2.45% as traders awaited the Fed's December 9 decision.",
+      "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricetrackerdecember1.webp",
+      "image_kind": "photo",
+      "breaking": false,
+      "rank": 11
+    },
+    {
+      "id": "46b84271c8055561",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "rupee",
+        "india",
+        "gold"
+      ],
+      "published_at": "2026-12-09T05:06:31Z",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-3-paise-to-92-61-against-us-dollar-in-early-trade/articleshow/136580725.cms",
+      "title": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
+      "summary": "The rupee rose 3 paise to 92.61 against the US dollar in early trade on Wednesday, Economic Times reports, helped by easing crude oil prices and US Treasury yields. A firmer rupee can partly offset international gold prices for Indian buyers.",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/46b84271c8055561.jpg",
+      "image_kind": "photo",
+      "breaking": false,
+      "rank": 12
+    }
+  ]
 }
