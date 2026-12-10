@@ -1,10 +1,10 @@
-# Gold & Silver for Indian buyers · 2026-12-10T08:00Z
+# Gold & Silver for Indian buyers · 2026-12-10T09:00Z
 
-> MCX gold and silver dip after Fed hike as rupee firms
+> MCX bullion steadies near Rs 1.30 lakh after Fed hike
 
-MCX gold fell 0.51% to an early low of Rs 1,29,409 per 10 grams and silver dropped 1% to Rs 1,59,100 per kg on Thursday, Upstox reports, extending Asia's retreat after the Fed raised rates and signalled more tightening in 2027. Spot gold was down 1.9% at $3,763.08 and silver 4.3% at $45.01 earlier, while the rupee rose 12 paise to 92.46 per dollar. US CPI data is due at 7:00 pm IST.
+MCX gold recovered toward Rs 1.30 lakh per 10 grams by noon on Thursday after an early low of Rs 1,29,409, Upstox reports, while silver traded 0.74% lower at Rs 1,59,550 per kg. Spot gold was down 1.9% at $3,763.08 earlier and the rupee rose to 92.46 per dollar. US CPI data is due at 7:00 pm IST.
 
-- MCX gold hit Rs 1,29,409 per 10 grams and silver Rs 1,59,100 per kg in early Thursday trade after a weak open.
+- MCX silver traded 0.74% lower at Rs 1,59,550 per kg at noon; gold recovered toward Rs 1.30 lakh per 10 grams.
 - Spot gold fell 1.9% to $3,763.08 and silver 4.3% to $45.01 in Asia, reversing Wednesday's post-Fed rebound.
 - Gold and silver ETFs each drew over Rs 9,000 crore of inflows in November, AMFI data show via Business Standard.
 - The rupee rose 12 paise to 92.46 a dollar on lower crude prices and restrained dollar demand.
@@ -21,7 +21,7 @@ MCX gold fell to Rs 1,29,409 per 10 g and silver to Rs 1,59,100 per kg as spot g
 - Watch US CPI at 7:00 pm IST today for the next read on the Fed rate path and pressure on yields.
 
 ## Trending
-- **MCX dips after Fed hike**: MCX gold fell to Rs 1,29,409 per 10 grams and silver to Rs 1,59,100 per kg in early trade as Asia unwound Wednesday's rebound. (stories 2, 1)
+- **MCX steadies after Fed hike**: MCX gold recovered toward Rs 1.30 lakh per 10 grams by noon and silver traded at Rs 1,59,550 per kg as value buying emerged. (stories 2, 1)
 - **Rupee finds support**: The rupee rose 12 paise to 92.46 per dollar on lower crude prices, restrained dollar demand and foreign inflows. (stories 3, 6, 7)
 - **Gold-loan relief sought**: CTI urged the RBI to halt auctions and grant six months of relief as falling prices strained borrowers. (stories 10)
 - **SGB redemption day**: The 2019-20 Series VII bond redeems at Rs 12,887 a gram, up 239.58% from its issue price before interest. (stories 11)
@@ -30,8 +30,8 @@ MCX gold fell to Rs 1,29,409 per 10 g and silver to Rs 1,59,100 per kg as spot g
 ## Stories
 1. [Gold falls from 3-week high as markets assess Fed decision](https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/) — *Reuters*, 2026-12-10T02:09:25Z
    Spot gold fell 1.9% to $3,763.08 an ounce by 0155 GMT on Thursday, Reuters reports, retreating from Wednesday's three-week high as investors assessed the Fed's 25-basis-point hike and signals of more tightening in 2027. Spot silver fell 4.3% to $45.01 ahead of US CPI data due at 1330 GMT.
-2. [Gold price tracker, Dec 10: MCX gold and silver prices fall after weak open; what's next after US Fed rate hike?](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/) — *Upstox*, 2026-12-10T05:51:14Z
-   MCX gold fell 0.51% to an early low of Rs 1,29,409 per 10 grams on Thursday and silver dropped 1% to Rs 1,59,100 per kg, Upstox reports, after opening lower as investors weighed the Fed's hike and signals of two more increases in 2027. Global prices later steadied as value buying emerged after the pullback.
+2. [Gold price tracker, Dec 10: MCX gold at ₹1.30 lakh, silver down 1% after rate hike; how are jewellery stocks moving today?](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/) — *Upstox*, 2026-12-10T05:51:14Z
+   MCX silver was trading 0.74% lower at Rs 1,59,550 per kg in noon deals on Thursday, Upstox reports, after an early low of Rs 1,59,100, while MCX gold recovered toward Rs 1.30 lakh per 10 grams from an early low of Rs 1,29,409. Global prices steadied as value buying emerged after the Fed hike.
 3. [Rupee rises 12 paise to 92.46 against US dollar in early trade](https://www.thehindubusinessline.com/markets/forex/rupee-rises-12-paise-to-9246-against-us-dollar-in-early-trade/article71798329.ece) — *The Hindu BusinessLine*, 2026-12-10T04:24:05Z
    The rupee rose 12 paise to 92.46 per dollar in early trade on Thursday, The Hindu BusinessLine reports, after opening at 92.52. Lower crude oil prices and restrained dollar demand supported the currency after the Fed raised rates by 25 basis points, with traders saying the move was largely priced in.
 4. [Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report](https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm) — *Kitco*, 2026-12-09T22:11:00Z
