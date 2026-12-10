@@ -1,74 +1,49 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-10T18:00Z",
-  "generated_at": "2026-12-10T18:01:02Z",
+  "edition_id": "2026-12-10T20:00Z",
+  "generated_at": "2026-12-10T20:02:20Z",
   "window": {
-    "from": "2026-12-10T16:00:00Z",
-    "to": "2026-12-10T18:00:00Z"
+    "from": "2026-12-10T18:00:00Z",
+    "to": "2026-12-10T20:00:00Z"
   },
   "insights": {
-    "headline": "Gold dives 2.5% as dollar tests yearly highs after in-line US CPI",
-    "summary": "Gold dived 2.5% and pulled back below $3,750 an ounce as the dollar tested yearly highs, FXEmpire reports, while BullionVault put gold at $3,733 late in London. US consumer prices rose 3.7% in the year to November, matching expectations, and MCX gold eased 0.49% to Rs 1,29,440 per 10 grams.",
+    "headline": "Gold falls 3% to $3,710.80 as CPI reinforces hawkish Fed",
+    "summary": "Gold fell 3% to $3,710.80 an ounce after US CPI reinforced the Fed's hawkish stance, Kitco reports, extending a slide that took it below $3,750 as the dollar tested yearly highs. MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg.",
     "points": [
+      "Gold fell 3% to $3,710.80 an ounce after US CPI reinforced the Fed's hawkish stance, Kitco reports.",
       "Gold dived 2.5% below $3,750 an ounce as the dollar tested yearly highs, FXEmpire reports.",
-      "Gold slipped to $3,733 an ounce late in London and silver lost more than $3 from above $47, BullionVault reports.",
-      "US CPI rose 3.7% year on year in November and core CPI 2.9%, matching expectations, BeInCrypto reports.",
       "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.",
-      "The rupee closed at 92.7650 per dollar, down 0.25%, amid RBI intervention speculation, Economic Times reports."
+      "The World Gold Council says higher rates and a stronger dollar could push gold down 10%–15% in 2027.",
+      "China exported 285.43 tonnes of silver in October, down from 652.8 tonnes a year earlier."
     ],
-    "brief": {
-      "schema": "orob-brief.v1",
-      "brief_id": "2026-12-10-1830",
-      "date": "2026-12-10",
-      "generated_at": "2026-12-10T13:00:47Z",
-      "slot": "evening",
-      "expires_at": "2026-12-10T18:29:00Z",
-      "headline": "MCX bullion ends lower as Fed signals more hikes",
-      "summary": "MCX gold eased 0.49% to Rs 1,29,440 per 10 g and silver fell 1.29% to Rs 1,58,679 per kg after the Fed hike.",
-      "bullets": [
-        {
-          "text": "Reuters reports investors assessed the Fed hike and signals of more tightening in 2027, reversing Wednesday's rebound.",
-          "item_ids": [
-            "6813fcb42670dc37",
-            "76ba9635afe42d68"
-          ]
-        },
-        {
-          "text": "The rupee rose 12 paise to 92.46 a dollar, and gold and silver ETFs each drew over Rs 9,000 crore in November.",
-          "item_ids": [
-            "334c64062fcd3ebe",
-            "f3a0a4eed813d66b"
-          ]
-        },
-        {
-          "text": "Watch US CPI at 7:00 pm IST today for the next read on the Fed rate path and pressure on yields.",
-          "item_ids": [
-            "c196d6178e4575a5"
-          ]
-        }
-      ]
-    }
+    "brief": null
   },
   "trending": [
     {
-      "title": "Gold dives as dollar tests yearly highs",
-      "summary": "Gold fell 2.5% below $3,750 an ounce after in-line US CPI, with FedWatch putting January hike odds at 80.4%.",
+      "title": "Gold slides deeper after CPI",
+      "summary": "Gold fell 3% to $3,710.80 an ounce as in-line US CPI reinforced the Fed's hawkish stance and the dollar tested yearly highs.",
       "item_ids": [
-        "5858c2b4dba02ec7",
-        "c6446f2b48f125f1"
+        "330b179a70d7a033",
+        "5858c2b4dba02ec7"
       ]
     },
     {
-      "title": "Trump attacks rate-raising Fed",
-      "summary": "Gold slipped to $3,733 late in London as the dollar hit a 21-month high and President Trump attacked the Fed for raising rates.",
+      "title": "WGC maps gold's 2027 risks",
+      "summary": "The World Gold Council says macro conditions will drive gold in 2027, with central banks, China and India also playing their part.",
       "item_ids": [
-        "071acc84f9ab5fd1",
-        "76ba9635afe42d68"
+        "8690ce429931defe"
+      ]
+    },
+    {
+      "title": "China's silver exports halve",
+      "summary": "China exported 285.43 tonnes of silver in October, less than half the 652.8 tonnes a year earlier, tightening supply outside China.",
+      "item_ids": [
+        "0db0bc78e6af486e"
       ]
     },
     {
       "title": "MCX ends lower after Fed hike",
-      "summary": "MCX gold eased 0.49% and silver 1.29% in late trade as markets assessed more Fed tightening in 2027.",
+      "summary": "MCX gold eased 0.49% and silver 1.29% as markets assessed more Fed tightening in 2027.",
       "item_ids": [
         "c196d6178e4575a5",
         "6813fcb42670dc37"
@@ -81,38 +56,28 @@
         "9e1731ec9e054e83",
         "334c64062fcd3ebe"
       ]
-    },
-    {
-      "title": "Precious-metal ETF inflows surge",
-      "summary": "Gold and silver ETFs together attracted Rs 18,355 crore in November even as equity fund inflows plunged 79%.",
-      "item_ids": [
-        "f3a0a4eed813d66b",
-        "7a16344c33eb5c9f"
-      ]
     }
   ],
   "items": [
     {
-      "id": "071acc84f9ab5fd1",
-      "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed",
-      "summary": "Gold retreated from a three-week high and slipped to $3,733 an ounce late in London as the dollar rose to a 21-month high and President Trump attacked the Fed for raising rates, BullionVault reports. Silver lost more than $3 an ounce from above $47.",
-      "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-trading-fed-trump-inflation-121020261",
-      "source": "BullionVault",
-      "source_domain": "bullionvault.co.uk",
-      "publisher_id": "bullionvault",
-      "published_at": "2026-12-10T16:29:17Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/071acc84f9ab5fd1.jpg",
+      "id": "330b179a70d7a033",
+      "title": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake",
+      "summary": "Gold fell 3% to $3,710.80 an ounce after US CPI reinforced the Fed's hawkish stance, Kitco reports, while some analysts warned the central bank risks a policy mistake that could support bullion.",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-10T19:30:56Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/c7d9c239-badf-4dcd-afe5-845bde97534a.jpeg",
       "image_kind": "photo",
       "tags": [
         "gold",
-        "silver",
         "fed",
         "global"
       ],
       "category": "global",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
       "rank": 1
@@ -143,6 +108,31 @@
       "rank": 2
     },
     {
+      "id": "071acc84f9ab5fd1",
+      "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed",
+      "summary": "Gold retreated from a three-week high and slipped to $3,733 an ounce late in London as the dollar rose to a 21-month high and President Trump attacked the Fed for raising rates, BullionVault reports. Silver lost more than $3 an ounce from above $47.",
+      "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-trading-fed-trump-inflation-121020261",
+      "source": "BullionVault",
+      "source_domain": "bullionvault.co.uk",
+      "publisher_id": "bullionvault",
+      "published_at": "2026-12-10T16:29:17Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/071acc84f9ab5fd1.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
       "id": "c6446f2b48f125f1",
       "title": "Bitcoin and Gold Jump on US Inflation Data, But Gave It All Back in Minutes",
       "summary": "US consumer prices rose 3.7% in the year to November and core prices 2.9%, matching expectations, BeInCrypto reports. Spot gold jumped to $3,831.87 an ounce after the release, then slid to $3,780.41, below its pre-release level.",
@@ -161,31 +151,6 @@
       "category": "global",
       "metals": [
         "gold"
-      ],
-      "breaking": false,
-      "rank": 3
-    },
-    {
-      "id": "1db2040cf0f85c3b",
-      "title": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
-      "summary": "Spot gold traded near $3,771.60 an ounce, down 1.57%, and silver near $45.57, down 2.79%, in early US trade on Thursday, Kitco reports, as investors reacted to the Fed hike and projections for more tightening in 2027 despite moderating November US inflation.",
-      "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-10T13:58:36Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
       ],
       "breaking": false,
       "rank": 4
@@ -216,6 +181,53 @@
       "breaking": false
     },
     {
+      "id": "8690ce429931defe",
+      "title": "Macro will drive gold prices in 2027, but central banks, China and India will play their part – World Gold Council",
+      "summary": "The World Gold Council says macroeconomic conditions will be the largest driver of gold in 2027, with central-bank demand and developments in China and India also important; persistently higher rates and a stronger dollar could push gold down 10%–15%, it says.",
+      "url": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-10T18:48:28Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8690ce429931defe.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "central-banks",
+        "india",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
+      "id": "0db0bc78e6af486e",
+      "title": "Less Than Half as Much Silver Left China This October",
+      "summary": "China exported 285.43 tonnes of silver ingots in October, down from 652.8 tonnes a year earlier, as smelters found better prices at home and Indian buyers were held back by import rules, the analysis says.",
+      "url": "https://www.investorideas.com/news/2026/mining/12104-less-than-half-as-much-silver-left-china-this-october.asp",
+      "source": "InvestorIdeas",
+      "source_domain": "investorideas.com",
+      "publisher_id": "investorideas",
+      "published_at": "2026-12-10T19:29:50Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "india",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 7
+    },
+    {
       "id": "6813fcb42670dc37",
       "title": "Gold falls from 3-week high as markets assess Fed decision",
       "summary": "Spot gold fell 1.9% to $3,763.08 an ounce by 0155 GMT on Thursday, Reuters reports, retreating from Wednesday's three-week high as investors assessed the Fed's 25-basis-point hike and signals of more tightening in 2027. Spot silver fell 4.3% to $45.01 ahead of US CPI data due at 1330 GMT.",
@@ -238,7 +250,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "7a16344c33eb5c9f",
@@ -264,7 +276,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "ba171104f00e35e7",
@@ -290,11 +302,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 10
     },
     {
       "id": "76ba9635afe42d68",
-      "rank": 9,
+      "rank": 11,
       "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
       "summary": "Barclays now expects the Fed to raise rates by 25 basis points in January and again in March 2027 after Wednesday's hike to 4.00%-4.25%, Reuters reports, keeping borrowing costs elevated for longer.",
       "url": "https://www.reuters.com/markets/us/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-2026-12-10/",
@@ -318,30 +330,6 @@
       "breaking": false
     },
     {
-      "id": "8f0e2a4ad4d75aa2",
-      "title": "Gold delivers worst return in 10 years, down 16% in 11 months of 2026, says World Gold Council",
-      "summary": "Gold fell 16% in the first 11 months of 2026, its worst return in over a decade, the World Gold Council says via The Hindu BusinessLine. In India, prices fell 8% to Rs 1.25 lakh per 10 grams by end-November from Rs 1.37 lakh on January 1.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-delivers-worst-return-in-10-years-down-16-in-11-months-of-2026-says-world-gold-council/article71799605.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-10T12:55:53Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8f0e2a4ad4d75aa2.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "global",
-        "central-banks"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 10
-    },
-    {
       "id": "9e1731ec9e054e83",
       "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
       "summary": "The rupee closed at 92.7650 per dollar on Thursday, down 0.25% from 92.53 in the previous session, as heavy dollar demand from a state-run lender fuelled speculation of RBI intervention, Economic Times reports.",
@@ -363,7 +351,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "f09de38e46dceba7",
@@ -386,7 +374,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "334c64062fcd3ebe",
@@ -411,7 +399,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "f3a0a4eed813d66b",
@@ -435,7 +423,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14,
+      "rank": 15,
       "related_urls": [
         "https://upstox.com/news/personal-finance/mutual-funds/small-cap-funds-see-strong-inflows-gold-silver-etfs-attract-rs-18355-crore-what-are-experts-saying/article-204814/"
       ]
@@ -464,7 +452,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "e44db20a2ffd1da4",
@@ -488,7 +476,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "6db64cd95882809b",
@@ -511,11 +499,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "eece834ffdfe3e4a",
-      "rank": 18,
+      "rank": 19,
       "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
       "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
       "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
@@ -541,7 +529,7 @@
     },
     {
       "id": "77e3ae58fa3abe88",
-      "rank": 19,
+      "rank": 20,
       "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
       "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
@@ -563,28 +551,6 @@
         "silver"
       ],
       "breaking": false
-    },
-    {
-      "id": "db521c911d2d43f1",
-      "title": "Silver Price Forecast: UBS Retains $65 As HSBC Flags Equity Risk",
-      "summary": "UBS retains a $65 silver forecast for late 2027, Exchange Rates UK reports, with $50 at end-March and $60 at end-June in its December grid. HSBC warns silver can fall alongside equities during market stress, complicating the recovery path.",
-      "url": "https://www.exchangerates.org.uk/news/47946/2026-12-09-silver-price-forecast-ubs-retains-65-as-hsbc-flags-equity-risk.html",
-      "source": "Exchange Rates UK",
-      "source_domain": "exchangerates.org.uk",
-      "publisher_id": "exchange-rates-uk",
-      "published_at": "2026-12-09T22:45:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 20
     }
   ]
 }
