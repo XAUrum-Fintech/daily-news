@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-10T13:00Z",
-  "generated_at": "2026-12-10T13:00:47Z",
+  "edition_id": "2026-12-10T14:00Z",
+  "generated_at": "2026-12-10T14:02:17Z",
   "window": {
-    "from": "2026-12-10T11:00:00Z",
-    "to": "2026-12-10T13:00:00Z"
+    "from": "2026-12-10T12:00:00Z",
+    "to": "2026-12-10T14:00:00Z"
   },
   "insights": {
-    "headline": "MCX bullion ends lower after Fed hike; US CPI in focus",
-    "summary": "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg in late trade, Kotak Securities reports, after the Fed raised rates and signalled more hikes in 2027. US CPI data is due at 7:00 pm IST.",
+    "headline": "Gold gives back CPI jump as US inflation matches forecasts",
+    "summary": "US consumer prices rose 3.7% in the year to November and core prices 2.9%, matching expectations; spot gold jumped to $3,831.87 an ounce, then slid to $3,780.41, BeInCrypto reports. MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg in late trade, Kotak Securities reports.",
     "points": [
+      "US CPI rose 3.7% year on year in November and core CPI 2.9%, matching expectations, BeInCrypto reports.",
+      "Spot gold jumped to $3,831.87 an ounce after the CPI release, then slid to $3,780.41.",
       "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.",
-      "Spot gold fell 1.9% to $3,763.08 an ounce in Asia, reversing Wednesday's post-Fed rebound, Reuters reports.",
-      "Barclays expects Fed hikes in January and March 2027 after Wednesday's rise to 4.00%-4.25%, Reuters reports.",
-      "Gold and silver ETFs together drew Rs 18,355 crore in November, AMFI data show.",
-      "US CPI data is due at 7:00 pm IST, the next test for the Fed rate path."
+      "Barclays expects Fed hikes in January and March 2027 after Wednesday’s rise to 4.00%-4.25%, Reuters reports.",
+      "Gold fell 16% in the first 11 months of 2026, its worst return in over a decade, the World Gold Council says."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -51,11 +51,18 @@
   },
   "trending": [
     {
+      "title": "In-line US CPI, gold round trip",
+      "summary": "November US CPI matched expectations at 3.7% year on year; spot gold jumped, then slid below its pre-release level.",
+      "item_ids": [
+        "c6446f2b48f125f1",
+        "6813fcb42670dc37"
+      ]
+    },
+    {
       "title": "MCX ends lower after Fed hike",
       "summary": "MCX gold eased 0.49% and silver 1.29% in late trade as markets assessed more Fed tightening in 2027.",
       "item_ids": [
         "c196d6178e4575a5",
-        "6813fcb42670dc37",
         "76ba9635afe42d68"
       ]
     },
@@ -63,23 +70,15 @@
       "title": "2027 gold outlook",
       "summary": "The World Gold Council sees a possible 10%-20% gold gain in 2027 under weaker growth, or about 10% downside if rates stay higher.",
       "item_ids": [
-        "ba171104f00e35e7"
+        "ba171104f00e35e7",
+        "8f0e2a4ad4d75aa2"
       ]
     },
     {
       "title": "Silver pulls back from $47",
       "summary": "Silver eased toward $45 an ounce after its highest close since November 18, ahead of US CPI data.",
       "item_ids": [
-        "f09de38e46dceba7",
-        "6813fcb42670dc37"
-      ]
-    },
-    {
-      "title": "Rupee finds support",
-      "summary": "The rupee rose 12 paise to 92.46 per dollar on lower crude prices, restrained dollar demand and foreign inflows.",
-      "item_ids": [
-        "334c64062fcd3ebe",
-        "fbfaaab1bfb0799a"
+        "f09de38e46dceba7"
       ]
     },
     {
@@ -91,6 +90,29 @@
     }
   ],
   "items": [
+    {
+      "id": "c6446f2b48f125f1",
+      "title": "Bitcoin and Gold Jump on US Inflation Data, But Gave It All Back in Minutes",
+      "summary": "US consumer prices rose 3.7% in the year to November and core prices 2.9%, matching expectations, BeInCrypto reports. Spot gold jumped to $3,831.87 an ounce after the release, then slid to $3,780.41, below its pre-release level.",
+      "url": "https://beincrypto.com/us-inflation-bitcoin-gold-reverse/",
+      "source": "BeInCrypto",
+      "source_domain": "beincrypto.com",
+      "publisher_id": "beincrypto",
+      "published_at": "2026-12-10T13:45:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 1
+    },
     {
       "id": "6813fcb42670dc37",
       "title": "Gold falls from 3-week high as markets assess Fed decision",
@@ -114,11 +136,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "c196d6178e4575a5",
-      "rank": 2,
+      "rank": 3,
       "title": "Closing Bell, 10 December 2026: Domestic and Global Headwinds Drag Benchmarks Down",
       "summary": "MCX gold February futures traded at Rs 1,29,440 per 10 grams, down 0.49%, and silver March futures at Rs 1,58,679 per kg, down 1.29%, in late trade as a hawkish US Fed decision weighed on domestic markets, Kotak Securities reports.",
       "url": "https://www.kotaksecurities.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade",
@@ -165,11 +187,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "76ba9635afe42d68",
-      "rank": 4,
+      "rank": 5,
       "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
       "summary": "Barclays now expects the Fed to raise rates by 25 basis points in January and again in March 2027 after Wednesday's hike to 4.00%-4.25%, Reuters reports, keeping borrowing costs elevated for longer.",
       "url": "https://www.reuters.com/markets/us/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-2026-12-10/",
@@ -216,7 +238,31 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "id": "8f0e2a4ad4d75aa2",
+      "title": "Gold delivers worst return in 10 years, down 16% in 11 months of 2026, says World Gold Council",
+      "summary": "Gold fell 16% in the first 11 months of 2026, its worst return in over a decade, the World Gold Council says via The Hindu BusinessLine. In India, prices fell 8% to Rs 1.25 lakh per 10 grams by end-November from Rs 1.37 lakh on January 1.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-delivers-worst-return-in-10-years-down-16-in-11-months-of-2026-says-world-gold-council/article71799605.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-10T12:55:53Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8f0e2a4ad4d75aa2.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "global",
+        "central-banks"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 7
     },
     {
       "id": "334c64062fcd3ebe",
@@ -241,11 +287,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "753948fc79f7e87d",
-      "rank": 7,
+      "rank": 9,
       "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
       "summary": "Spot gold rose 1.96% to $3,832.10 an ounce and silver surged 4.20% to $46.85 in late US trading on Wednesday, Kitco reports, as Treasury yields declined after the Federal Reserve raised its target range to 4.00%-4.25% and signalled more tightening in 2027. The rebound reversed gold's initial fall after the decision.",
       "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
@@ -289,7 +335,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 10
     },
     {
       "id": "f3a0a4eed813d66b",
@@ -313,7 +359,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 9,
+      "rank": 11,
       "related_urls": [
         "https://upstox.com/news/personal-finance/mutual-funds/small-cap-funds-see-strong-inflows-gold-silver-etfs-attract-rs-18355-crore-what-are-experts-saying/article-204814/"
       ]
@@ -342,7 +388,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "e44db20a2ffd1da4",
@@ -366,7 +412,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "6db64cd95882809b",
@@ -389,11 +435,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "eece834ffdfe3e4a",
-      "rank": 13,
+      "rank": 15,
       "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
       "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
       "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
@@ -419,7 +465,7 @@
     },
     {
       "id": "77e3ae58fa3abe88",
-      "rank": 14,
+      "rank": 16,
       "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
       "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
@@ -462,11 +508,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 17
     },
     {
       "id": "115df5da4d3c80ff",
-      "rank": 16,
+      "rank": 18,
       "title": "China set to become third-largest country holder of official gold reserves",
       "summary": "China has likely overtaken France and Italy in official gold reserves after the People's Bank of China added 19.9 tonnes in November, its 25th straight monthly increase, taking holdings to 2,455.3 tonnes, Kitco reports. Only the US, Germany and the IMF hold more, on Reuters calculations using World Gold Council data.",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-08/china-set-become-third-largest-country-holder-official-gold-reserves",
@@ -486,28 +532,6 @@
         "gold"
       ],
       "breaking": false
-    },
-    {
-      "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-announces-2-75-billion-streaming-agreement-with-franco-nevada",
-      "source": "Rio Tinto",
-      "source_domain": "riotinto.com",
-      "publisher_id": "rio-tinto",
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "tags": [
-        "silver",
-        "global"
-      ],
-      "published_at": "2026-12-08T23:28:00Z",
-      "title": "Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada",
-      "summary": "Rio Tinto will receive $2.75 billion upfront from Franco-Nevada for silver deliveries linked to its Kennecott copper operation in Utah, the company announced. The long-term stream covers 95% of silver in Kennecott concentrate at 90% payability, with an economic effective date of January 1, 2027.",
-      "image_url": null,
-      "image_kind": "none",
-      "breaking": false,
-      "id": "214b21a06b981456",
-      "rank": 17
     }
   ]
 }
