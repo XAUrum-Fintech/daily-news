@@ -1,41 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-10T00:27:45Z",
-  "event_count": 50,
+  "generated_at": "2026-12-10T13:05:34Z",
+  "event_count": 49,
   "events": [
-    {
-      "id": "us-cpi-2026-09-11",
-      "kind": "us_cpi",
-      "title": "US inflation (CPI)",
-      "status": "released",
-      "scheduled_at": "2026-09-11T08:30:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "cpi_yoy",
-          "label": "Inflation, year on year",
-          "unit": "percent",
-          "actual": 3.4,
-          "forecast": null,
-          "previous": 3.4,
-          "previous_first_print": null
-        },
-        {
-          "key": "core_cpi_yoy",
-          "label": "Core inflation, year on year",
-          "unit": "percent",
-          "actual": 2.4,
-          "forecast": null,
-          "previous": 2.5,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "Consumer prices rose 3.4 percent in the year to August; core inflation was 2.4 percent.",
-      "forecast_source": null,
-      "source_url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
-      "published_at": "2026-10-04T17:59:13Z"
-    },
     {
       "id": "india-cpi-2026-09-14",
       "kind": "india_cpi",
