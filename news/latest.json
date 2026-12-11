@@ -1,22 +1,51 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-11T00:00Z",
-  "generated_at": "2026-12-11T00:15:32Z",
+  "edition_id": "2026-12-11T02:00Z",
+  "generated_at": "2026-12-11T02:18:40Z",
   "window": {
-    "from": "2026-12-10T22:00:00Z",
-    "to": "2026-12-11T00:00:00Z"
+    "from": "2026-12-11T00:00:00Z",
+    "to": "2026-12-11T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold falls 3.9% to $3,681.70 as Fed hike and stock selloff batter metals",
-    "summary": "Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, extending losses after the Fed's 25-basis-point hike to 4.00–4.25% and signals of more increases in 2027. MCX gold February futures eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg. Barclays now expects the Fed to raise rates again in January and March 2027, while the World Gold Council says macro conditions will drive gold in 2027.",
+    "headline": "Gold falls 3.9% to $3,681.70 as Fed hike sends dollar to 21-month high",
+    "summary": "Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, extending losses after the Fed's 25-basis-point hike to 4.00–4.25% and signals of more increases in 2027. The dollar hit a 21-month high as an AI-led equity rout drove haven demand. MCX gold February futures eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg. Barclays now expects the Fed to raise rates again in January and March 2027.",
     "points": [
       "Spot gold fell 3.9% to $3,681.70 an ounce and silver dropped 8% to $43.14 after the Fed's hike, Kitco reports.",
+      "The dollar hit a 21-month high, with the index at 105.63, as an AI-led equity rout drove haven demand, the Economic Times reports.",
       "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.",
       "Barclays expects the Fed to raise rates again in January and March 2027, Reuters reports.",
-      "Global gold ETFs saw $1.6bn of outflows in November, while Indian funds added $1bn, ActionForex reports.",
-      "China exported 285.43 tonnes of silver in October, down from 652.8 tonnes a year earlier."
+      "Global gold ETFs saw $1.6bn of outflows in November, while Indian funds added $1bn, ActionForex reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-11-0748",
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T02:18:40Z",
+      "slot": "morning",
+      "expires_at": "2026-12-11T08:00:00Z",
+      "headline": "Gold slides 3.9% as Fed hike lifts dollar",
+      "summary": "Spot gold fell 3.9% to $3,681.70 and silver 8% to $43.14 after the Fed hike; MCX gold eased to Rs 1,29,440 per 10 g.",
+      "bullets": [
+        {
+          "text": "The Fed's 25bp hike and signals of more rises in 2027, a stronger dollar and an equity rout drove the slide, Kitco and Reuters report.",
+          "item_ids": [
+            "9d367b38d3ec23a5",
+            "76ba9635afe42d68"
+          ]
+        },
+        {
+          "text": "Indian gold funds added $1bn in November on festive demand as global funds saw outflows; the rupee stayed under pressure.",
+          "item_ids": [
+            "b6e1390ba9dd323d",
+            "9e1731ec9e054e83"
+          ]
+        },
+        {
+          "text": "Watch: India CPI on Monday, Dec 14, at 16:00 IST; US core PCE lands Dec 23 at 19:00 IST.",
+          "item_ids": []
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -29,12 +58,12 @@
       ]
     },
     {
-      "title": "More hikes coming, banks say",
-      "summary": "Barclays expects two more Fed hikes by March 2027, and the World Gold Council says macro conditions will set gold's 2027 path, with a 10–20% rebound possible if the economy worsens.",
+      "title": "Dollar hits 21-month high as AI rout feeds haven bid",
+      "summary": "The dollar index steadied at 105.63, near a 21-month high, after its biggest daily gain of the year; Barclays expects two more Fed hikes by March 2027, and the rupee felt the pressure.",
       "item_ids": [
+        "2bc1dd4668e3ef30",
         "76ba9635afe42d68",
-        "8690ce429931defe",
-        "ba171104f00e35e7"
+        "9e1731ec9e054e83"
       ]
     },
     {
@@ -46,10 +75,11 @@
       ]
     },
     {
-      "title": "Silver supply tightens even as prices fall",
-      "summary": "China's silver exports halved in October, and Rio Tinto struck a $2.75bn silver-streaming deal to fund its Utah mine extension, even as silver prices slid.",
+      "title": "Silver's slide meets tight supply",
+      "summary": "Silver fell 8% to $43.14, almost twice gold's drop, yet supply signals stayed tight: Rio Tinto struck a $2.75bn silver-streaming deal and the Silver Institute still projects a 2026 deficit.",
       "item_ids": [
-        "0db0bc78e6af486e",
+        "9d367b38d3ec23a5",
+        "e7e82f9f656929d4",
         "0cfa36d6b1fd101c"
       ]
     }
@@ -84,8 +114,33 @@
       "rank": 1
     },
     {
+      "id": "2bc1dd4668e3ef30",
+      "title": "King dollar reigns as AI trade turns sour",
+      "summary": "The dollar flirted with a 21-month peak on Friday and was set for a seventh straight weekly gain, Reuters reports, after a rout in global equities drove investors to the greenback and US Treasuries. The dollar index steadied at 105.63, up nearly 0.7% for the week, as the AI-trade retreat coincided with sticky inflation and expectations of more Fed hikes.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-11T01:35:19Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/2bc1dd4668e3ef30.jpg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "rank": 2
+    },
+    {
       "id": "c196d6178e4575a5",
-      "rank": 2,
+      "rank": 3,
       "title": "Closing Bell, 10 December 2026: Domestic and Global Headwinds Drag Benchmarks Down",
       "summary": "MCX gold February futures traded at Rs 1,29,440 per 10 grams, down 0.49%, and silver March futures at Rs 1,58,679 per kg, down 1.29%, in late trade as a hawkish US Fed decision weighed on domestic markets, Kotak Securities reports.",
       "url": "https://www.kotaksecurities.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade",
@@ -129,11 +184,11 @@
         "global"
       ],
       "breaking": false,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "76ba9635afe42d68",
-      "rank": 4,
+      "rank": 5,
       "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
       "summary": "Barclays now expects the Fed to raise rates by 25 basis points in January and again in March 2027 after Wednesday's hike to 4.00%-4.25%, Reuters reports, keeping borrowing costs elevated for longer.",
       "url": "https://www.reuters.com/markets/us/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-2026-12-10/",
@@ -178,36 +233,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 5,
+      "rank": 6,
       "related_urls": [
-        "https://www.mining.com/gold-price-to-stay-rangebound-in-2027-report/"
+        "https://www.mining.com/gold-price-to-stay-rangebound-in-2027-report/",
+        "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html"
       ]
-    },
-    {
-      "id": "ba171104f00e35e7",
-      "title": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hikes in 2027?",
-      "summary": "MCX gold fell Rs 400 to Rs 1,29,701 per 10 grams and silver 1% to Rs 1,59,534 per kg on Thursday, Mint reports. The World Gold Council's 2027 outlook says gold could gain 10%-20% next year if weaker growth or financial stress brings lower rates and a softer dollar, or fall about 10% if rates and the dollar stay higher.",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-10T09:12:32Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ba171104f00e35e7.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 6
     },
     {
       "id": "b6e1390ba9dd323d",
@@ -282,29 +312,6 @@
       "rank": 9
     },
     {
-      "id": "0db0bc78e6af486e",
-      "title": "Less Than Half as Much Silver Left China This October",
-      "summary": "China exported 285.43 tonnes of silver ingots in October, down from 652.8 tonnes a year earlier, as smelters found better prices at home and Indian buyers were held back by import rules, the analysis says.",
-      "url": "https://www.investorideas.com/news/2026/mining/12104-less-than-half-as-much-silver-left-china-this-october.asp",
-      "source": "InvestorIdeas",
-      "source_domain": "investorideas.com",
-      "publisher_id": "investorideas",
-      "published_at": "2026-12-10T19:29:50Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "india",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 10
-    },
-    {
       "id": "0cfa36d6b1fd101c",
       "title": "Rio Tinto Backs Utah Copper Mine With $2.9 Billion Plan and Silver Financing",
       "summary": "Rio Tinto will spend $2.9 billion extending its Kennecott copper mine in Utah to at least 2041, The Financial reports, and has agreed a $2.75 billion silver-streaming deal with Franco-Nevada that largely funds the expansion. The project is expected to add 1 million tonnes of copper, 1.6 million ounces of gold and 15 million ounces of silver.",
@@ -326,7 +333,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "9e1731ec9e054e83",
@@ -350,7 +357,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "fbfaaab1bfb0799a",
@@ -376,7 +383,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 12
     },
     {
       "id": "f3a0a4eed813d66b",
@@ -400,7 +407,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14,
+      "rank": 13,
       "related_urls": [
         "https://upstox.com/news/personal-finance/mutual-funds/small-cap-funds-see-strong-inflows-gold-silver-etfs-attract-rs-18355-crore-what-are-experts-saying/article-204814/"
       ]
@@ -427,7 +434,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "6db64cd95882809b",
@@ -450,11 +457,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 16
+      "rank": 15
     },
     {
       "id": "eece834ffdfe3e4a",
-      "rank": 17,
+      "rank": 16,
       "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
       "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
       "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
@@ -470,31 +477,6 @@
         "mcx",
         "fed",
         "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "77e3ae58fa3abe88",
-      "rank": 18,
-      "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
-      "summary": "The rupee closed nearly flat at 92.53 per dollar on Wednesday, barely changed from 92.5350 previously, Reuters reports via Economic Times, as two-sided portfolio flows and caution before the Fed decision kept it rangebound. The one-year forward implied yield fell 7 basis points to 4.59%.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-09T10:34:06Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/77e3ae58fa3abe88.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "rupee",
-        "india",
-        "fed",
-        "gold"
       ],
       "category": "mcx",
       "metals": [
