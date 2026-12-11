@@ -1,70 +1,40 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-11T18:00Z",
- "generated_at": "2026-12-11T18:03:38Z",
+ "edition_id": "2026-12-11T20:00Z",
+ "generated_at": "2026-12-11T20:17:28Z",
  "window": {
-  "from": "2026-12-11T16:00:00Z",
-  "to": "2026-12-11T18:00:00Z"
+  "from": "2026-12-11T18:00:00Z",
+  "to": "2026-12-11T20:00:00Z"
  },
  "insights": {
-  "headline": "Gold steadies near $3,715 as Senate shutdown vote looms",
-  "summary": "Spot gold held near $3,712 on Friday after rebounding from an intraday low of $3,643 as the dollar eased from a 21-month high, with MCX gold at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon. The US Senate votes tonight on a stopgap funding bill ahead of a midnight deadline, with gold's next move hinging on the vote. Both metals remain set for weekly losses after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027, while Texas bought $500 million of bullion and lower prices drew Indian buyers back to coins and bars.",
+  "headline": "Gold rebounds to $3,727, still set for weekly loss",
+  "summary": "Spot gold rebounded 1.2% to $3,726.90 on Friday as the dollar and Treasury yields retreated, but stayed on track for a 1.7% weekly loss after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027. MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon, with the US Senate's funding vote deciding whether a shutdown is averted before the midnight deadline.",
   "points": [
-   "Spot gold held near $3,712 on Friday after an intraday low of $3,643, as the dollar eased from a 21-month high of 105.76 toward 105.00.",
-   "The US Senate votes on Friday on a stopgap funding bill ahead of a midnight deadline; gold futures traded at $3,715.60.",
-   "Gold is set for a weekly loss after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027.",
-   "MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon.",
+   "Spot gold rose 1.2% to $3,726.90 on Friday after touching $3,641, its lowest since December 4, as the dollar and Treasury yields retreated.",
+   "Gold stays on track for a 1.7% weekly loss after the Fed's 25bp hike to 4.00–4.25% and signals of more increases in 2027.",
+   "The US Senate votes on Friday on the House-passed funding bill ahead of a midnight deadline; February gold futures stood at $3,749.20.",
+   "MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon, both well off their morning lows.",
    "Silver rebounded 2.4% to $44.17 an ounce but stays about 64% below its January record of $121.79."
   ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-11-1836",
-   "date": "2026-12-11",
-   "generated_at": "2026-12-11T13:06:01Z",
-   "slot": "evening",
-   "expires_at": "2026-12-11T18:29:00Z",
-   "headline": "Gold steadies after Friday rebound, weekly loss stays",
-   "summary": "Spot gold held near $3,728 and MCX gold near Rs 1,28,179 per 10 g after the rebound; losses in view after the Fed hike.",
-   "bullets": [
-    {
-     "text": "The Fed's 25bp hike and signals of more rises lifted the dollar to a 21-month high; softer oil and yields eased pressure, Reuters says.",
-     "item_ids": [
-      "08d9fa0dc31d2448",
-      "9d367b38d3ec23a5",
-      "127ac5498e7d68b8"
-     ]
-    },
-    {
-     "text": "MCX gold and silver opened sharply lower on Friday, and Moody's warns the 25% crash from January's peak is straining gold-loan lenders.",
-     "item_ids": [
-      "b2474ea5f0a4cf62",
-      "d13c28b79338d981"
-     ]
-    },
-    {
-     "text": "Watch: India CPI on Monday, Dec 14, at 16:00 IST; US core PCE lands Dec 23 at 19:00 IST.",
-     "item_ids": []
-    }
-   ]
-  }
+  "brief": null
  },
  "trending": [
   {
-   "title": "Senate shutdown vote to decide gold's next move",
-   "summary": "The US Senate votes on Friday on the House-passed stopgap funding bill ahead of a midnight deadline, with gold futures at $3,715.60 and Friday's close set to decide the metal's next direction.",
+   "title": "Gold's Friday rebound, weekly loss intact",
+   "summary": "Spot gold rose 1.2% to $3,726.90 on Friday as the dollar and yields eased, but stayed on track for a 1.7% weekly loss after the Fed's hawkish hike.",
    "item_ids": [
-    "2aaeebcfcae7a401",
-    "127ac5498e7d68b8"
+    "762d764381705efc",
+    "08d9fa0dc31d2448",
+    "9d367b38d3ec23a5",
+    "2ab6ae90a218fb35"
    ]
   },
   {
-   "title": "Gold steadies after Friday rebound, weekly loss stays",
-   "summary": "Spot gold rebounded above $3,700 to near $3,712 from an intraday low of $3,643 as the dollar eased from a 21-month high, but the metal stays on track for a weekly loss after the Fed's hawkish hike.",
+   "title": "Senate funding vote to decide gold's next move",
+   "summary": "The US Senate votes on Friday on the House-passed funding bill ahead of a midnight deadline, with February gold futures at $3,749.20.",
    "item_ids": [
-    "08d9fa0dc31d2448",
-    "127ac5498e7d68b8",
-    "9d367b38d3ec23a5",
-    "2ab6ae90a218fb35"
+    "2aaeebcfcae7a401",
+    "762d764381705efc"
    ]
   },
   {
@@ -84,20 +54,27 @@
     "bb06f196c9f5944f",
     "b8d1504693632609"
    ]
+  },
+  {
+   "title": "Silver's slide tests $40 support",
+   "summary": "Silver rebounded 2.4% to $44.17 but faces $40 support after an 8% Thursday slide, with the Silver Institute forecasting a 35-million-ounce deficit for 2026.",
+   "item_ids": [
+    "0d9f6a78e342aa5c",
+    "c3f712d38eeedecd",
+    "d0834b2692ca58b0",
+    "7a434ef043e42c2b"
+   ]
   }
  ],
  "items": [
   {
-   "id": "127ac5498e7d68b8",
-   "title": "Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains",
-   "summary": "Gold rebounded above $3,700 on Friday, trading near $3,728 after an intraday low of $3,643, FXStreet reports, as the US dollar pulled back from a 21-month high of 105.76 toward 105.00 and Treasury yields and oil prices eased. The bounce follows Thursday's 4% slide, but the metal stays on track for a weekly loss with the Fed's hawkish outlook capping gains.",
-   "url": "https://www.fxstreet.com/NEWS/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-11T11:01:50Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/gold-march-03.jpg",
-   "image_kind": "photo",
+   "id": "762d764381705efc",
+   "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+   "summary": "Spot gold rose 1.2% to $3,726.90 an ounce by 1903 GMT on Friday as the dollar and Treasury yields retreated, Reuters reports, after touching $3,641, its lowest since December 4. Bullion stayed on track for a weekly loss of 1.7% with February futures up 0.1% at $3,749.20, as traders kept pricing further Fed rate hikes.",
+   "url": "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
    "category": "global",
    "metals": [
     "gold"
@@ -107,8 +84,10 @@
     "fed",
     "global"
    ],
+   "published_at": "2026-12-11T19:12:06Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/762d764381705efc.jpg",
+   "image_kind": "photo",
    "breaking": false,
-   "related_urls": [],
    "rank": 1
   },
   {
@@ -265,6 +244,29 @@
    "rank": 7
   },
   {
+   "id": "0d9f6a78e342aa5c",
+   "title": "Silver Weekly Price Forecast: $40 Support in Focus After a Rebound Fades",
+   "summary": "Silver is on course for a weekly decline with $40 in focus as the key support after the rebound faded, FXEmpire reports, with futures near $42.99 and a break below $40 seen opening the way toward $35. London inventories are moving lower and the Silver Institute forecasts a 35-million-ounce global deficit for 2026, the sixth straight annual shortfall.",
+   "url": "https://www.fxempire.com/forecasts/article/silver-weekly-price-forecast-40-support-in-focus-after-a-rebound-fades-1651711",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "category": "global",
+   "metals": [
+    "silver"
+   ],
+   "tags": [
+    "silver",
+    "fed",
+    "global"
+   ],
+   "published_at": "2026-12-11T18:02:46Z",
+   "image_url": null,
+   "image_kind": "none",
+   "breaking": false,
+   "rank": 8
+  },
+  {
    "id": "b2474ea5f0a4cf62",
    "title": "Gold price tracker, Dec 11: MCX gold falls to ₹1.25 lakh, silver tumbles 3%; COMEX rates crash after sticky US inflation data",
    "summary": "MCX gold fell around 1.7% to open at ₹1,26,228 per 10 grams on Friday and silver crashed over 3% to ₹1,51,434 per kg, Upstox reports, as weak global sentiment and profit booking hit domestic bullion after the US inflation data. COMEX gold was down over 2% near $3,665 an ounce and COMEX silver down 4% near $42.50.",
@@ -288,7 +290,7 @@
    "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricesfalldec11.webp",
    "image_kind": "photo",
    "breaking": false,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "22f68c7d776a0ba0",
@@ -313,35 +315,31 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 9
+   "rank": 10
   },
   {
-   "id": "e2d2bdcbd13a89ec",
-   "title": "LBMA and HKPMCCC Ltd sign GDL Licensing Agreement for new Hong Kong (SAR) Clearing Venue",
-   "summary": "Hong Kong's government-owned gold clearing company has signed a licensing agreement to use the LBMA's Good Delivery List for its new central clearing and settlement system, anchoring the hub to London's bullion standards. The system, in trial operation since July, is set to launch officially in the first quarter of 2027.",
-   "url": "https://www.lbma.org.uk/articles/lbma-and-hkpmccc-ltd-sign-gdl-licensing-agreement-for-new-hong-kong-sar-clearing-venue",
-   "source": "LBMA",
-   "source_domain": "lbma.org.uk",
-   "publisher_id": "lbma",
-   "published_at": "2026-12-11T07:00:00Z",
+   "id": "bb06f196c9f5944f",
+   "title": "Resilient ETF demand and central bank buying could cushion gold price in 2027",
+   "summary": "Gold-backed ETFs attracted nearly $40bn in the first 11 months of 2026 despite the sharp price correction, MiningMX reports citing the World Gold Council, and resilient investor demand plus continued central-bank buying could cushion gold in 2027. Central banks bought 675 tonnes in the first nine months of 2026, and the WGC sees more scope for recovery than further losses.",
+   "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
+   "source": "MiningMX",
+   "source_domain": "miningmx.com",
+   "publisher_id": "miningmx",
+   "published_at": "2026-12-11T10:30:56Z",
    "image_url": null,
    "image_kind": "none",
    "category": "global",
    "metals": [
-    "gold",
-    "silver"
+    "gold"
    ],
    "tags": [
     "gold",
-    "silver",
-    "global",
-    "central-banks"
+    "central-banks",
+    "global"
    ],
    "breaking": false,
-   "related_urls": [
-    "https://www.kitco.com/news/off-the-wire/2026-12-11/londons-gold-standards-gain-foothold-hong-kongs-new-trading-hub"
-   ],
-   "rank": 10
+   "related_urls": [],
+   "rank": 11
   },
   {
    "id": "c3f712d38eeedecd",
@@ -367,7 +365,7 @@
    "related_urls": [
     "https://financefeeds.com/silver-price-today-xag-usd-rebounds-dollar/"
    ],
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "b8d1504693632609",
@@ -391,7 +389,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "926032988ce2894f",
@@ -414,7 +412,7 @@
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/926032988ce2894f.jpg",
    "image_kind": "photo",
    "breaking": false,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "d13c28b79338d981",
@@ -437,33 +435,30 @@
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d13c28b79338d981.jpg",
    "image_kind": "photo",
    "breaking": false,
-   "rank": 14
+   "rank": 15
   },
   {
-   "id": "397ccbd6d95055a6",
-   "title": "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
-   "summary": "Shares of Titan, Kalyan Jewellers, PC Jeweller and other Indian jewellers fell sharply on Friday as gold and silver prices crashed, with Kalyan down more than 6% intraday to Rs 666.30 and PC Jeweller down 8.5%, as analysts blamed the Fed's rate hike and hawkish 2027 guidance for the weak bullion outlook and pressure on jewellers' inventory values.",
-   "url": "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-lalithaa-jewellery-stocks-dip-up-to-5-as-gold-silver-rate-crash-buy-or-wait-11796962402627.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-11T05:36:00Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/397ccbd6d95055a6.jpg",
-   "image_kind": "photo",
+   "breaking": false,
    "category": "mcx",
+   "id": "a7b56db4bebfc0dc",
+   "image_kind": "none",
+   "image_url": null,
    "metals": [
-    "gold",
-    "silver"
+    "gold"
    ],
+   "published_at": "2026-12-11T18:22:00Z",
+   "publisher_id": "ndtv-profit",
+   "source": "NDTV Profit",
+   "source_domain": "ndtvprofit.com",
+   "summary": "About 63% of India's gold loans come from tier-3 and smaller towns, NDTV Profit reports, where gold-backed credit is a lifeline for borrowers with limited access to other formal borrowing, stricter lending norms and rising borrowing needs keeping demand concentrated outside the big cities.",
    "tags": [
     "gold",
-    "silver",
-    "mcx",
-    "india"
+    "india",
+    "mcx"
    ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 15
+   "title": "63% Of India's Gold Loans Come From Tier-3+ Towns: Why Borrowers Have Nowhere Else To Turn",
+   "url": "https://www.ndtvprofit.com/economy/63-of-indias-gold-loans-come-from-tier-3-towns-why-borrowers-have-nowhere-else-to-turn-12452191",
+   "rank": 16
   },
   {
    "id": "b8fc28e3eef04ee0",
@@ -489,7 +484,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "7a434ef043e42c2b",
@@ -513,7 +508,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "808a910637be2c21",
@@ -536,7 +531,7 @@
     "mcx"
    ],
    "breaking": false,
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "220684d96bd747f0",
@@ -562,7 +557,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 19
+   "rank": 20
   },
   {
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
@@ -586,7 +581,7 @@
    "breaking": false,
    "related_urls": [],
    "id": "13c376bdfe0afe5f",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "82d5ca95e48606ce",
@@ -609,30 +604,6 @@
    "image_url": null,
    "image_kind": "none",
    "breaking": false,
-   "rank": 21
-  },
-  {
-   "id": "bb06f196c9f5944f",
-   "title": "Resilient ETF demand and central bank buying could cushion gold price in 2027",
-   "summary": "Gold-backed ETFs attracted nearly $40bn in the first 11 months of 2026 despite the sharp price correction, MiningMX reports citing the World Gold Council, and resilient investor demand plus continued central-bank buying could cushion gold in 2027. Central banks bought 675 tonnes in the first nine months of 2026, and the WGC sees more scope for recovery than further losses.",
-   "url": "https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/",
-   "source": "MiningMX",
-   "source_domain": "miningmx.com",
-   "publisher_id": "miningmx",
-   "published_at": "2026-12-11T10:30:56Z",
-   "image_url": null,
-   "image_kind": "none",
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "tags": [
-    "gold",
-    "central-banks",
-    "global"
-   ],
-   "breaking": false,
-   "related_urls": [],
    "rank": 22
   }
  ]
