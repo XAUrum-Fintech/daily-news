@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-11T16:00Z
+# Gold & Silver for Indian buyers · 2026-12-11T18:00Z
 
-> Gold steadies after Friday's rebound; Texas buys $500m of bullion
+> Gold steadies near $3,715 as Senate shutdown vote looms
 
-Spot gold steadied near $3,728 on Friday after rebounding from an intraday low of $3,643 as the dollar eased from a 21-month high, and silver recovered to about $44 — though both metals remain set for weekly losses after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027. MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon, while lower prices drew Indian buyers back to coins and bars. Texas bought $500 million of physical gold, and Hong Kong's clearing house signed up to London's Good Delivery standards.
+Spot gold held near $3,712 on Friday after rebounding from an intraday low of $3,643 as the dollar eased from a 21-month high, with MCX gold at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon. The US Senate votes tonight on a stopgap funding bill ahead of a midnight deadline, with gold's next move hinging on the vote. Both metals remain set for weekly losses after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027, while Texas bought $500 million of bullion and lower prices drew Indian buyers back to coins and bars.
 
-- Spot gold rose to about $3,728 on Friday after an intraday low of $3,643, as the dollar eased from a 21-month high of 105.76 toward 105.00.
-- Silver rebounded 2.4% to $44.17 an ounce, recovering from Friday's low near $42.53, though it stays about 64% below its January record of $121.79.
-- MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon, well off morning lows near Rs 1,26,228 and Rs 1,51,434.
-- Texas bought $500 million of physical gold — over 133,000 troy ounces — for its rainy-day fund, the first time the state has owned bullion.
-- Hong Kong's gold clearing house signed a licensing deal to use the LBMA Good Delivery List, anchoring its new system to London standards ahead of a 2027 launch.
+- Spot gold held near $3,712 on Friday after an intraday low of $3,643, as the dollar eased from a 21-month high of 105.76 toward 105.00.
+- The US Senate votes on Friday on a stopgap funding bill ahead of a midnight deadline; gold futures traded at $3,715.60.
+- Gold is set for a weekly loss after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027.
+- MCX gold stood at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg by Friday afternoon.
+- Silver rebounded 2.4% to $44.17 an ounce but stays about 64% below its January record of $121.79.
 
 ## Today's brief
 
@@ -22,45 +22,45 @@ Spot gold held near $3,728 and MCX gold near Rs 1,28,179 per 10 g after the rebo
 
 ## Trending
 
-- **Gold bounces back above $3,700 as dollar eases**: Spot gold rebounded above $3,700 to $3,728 from an intraday low of $3,643, and silver rose 2.4% above $44, as the dollar eased from a 21-month high — though both metals remain set for weekly losses. (stories 127ac5498e7d68b8, c3f712d38eeedecd, 9d367b38d3ec23a5, 08d9fa0dc31d2448)
+- **Senate shutdown vote to decide gold's next move**: The US Senate votes on Friday on the House-passed stopgap funding bill ahead of a midnight deadline, with gold futures at $3,715.60 and Friday's close set to decide the metal's next direction. (stories 2aaeebcfcae7a401, 127ac5498e7d68b8)
+- **Gold steadies after Friday rebound, weekly loss stays**: Spot gold rebounded above $3,700 to near $3,712 from an intraday low of $3,643 as the dollar eased from a 21-month high, but the metal stays on track for a weekly loss after the Fed's hawkish hike. (stories 08d9fa0dc31d2448, 127ac5498e7d68b8, 9d367b38d3ec23a5, 2ab6ae90a218fb35)
+- **India buys the dip as prices fall**: Lower prices are drawing Indian buyers back to coins and bars, with Mumbai spot gold at Rs 1.29 lakh per 10 g, even as silver's 64% slide from its record shows the correction's bite. (stories 22f68c7d776a0ba0, d0834b2692ca58b0, b2474ea5f0a4cf62)
 - **Texas joins the buyers with a $500m gold purchase**: Texas bought $500 million of physical gold for its rainy-day fund, saying it no longer trusts US fiat currency, while central-bank and ETF demand is seen cushioning gold into 2027. (stories 2d7784463ec449f5, bb06f196c9f5944f, b8d1504693632609)
-- **India buys the dip as prices fall**: Lower prices are drawing Indian buyers back to coins and bars, with Mumbai spot gold at Rs 1.29 lakh per 10 g, even as silver's 64% slide from its record shows the correction's bite. (stories 22f68c7d776a0ba0, d0834b2692ca58b0, 397ccbd6d95055a6, b2474ea5f0a4cf62)
-- **Hong Kong builds its bullion hub on London standards**: Hong Kong's new gold clearing house signed up to the LBMA Good Delivery List, embedding London's refiner standards in its system ahead of a launch in early 2027. (stories e2d2bdcbd13a89ec)
 
 ## Stories
 
 1. [Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains](https://www.fxstreet.com/NEWS/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101) — *FXStreet*, 2026-12-11T11:01:50Z
    Gold rebounded above $3,700 on Friday, trading near $3,728 after an intraday low of $3,643, FXStreet reports, as the US dollar pulled back from a 21-month high of 105.76 toward 105.00 and Treasury yields and oil prices eased. The bounce follows Thursday's 4% slide, but the metal stays on track for a weekly loss with the Fed's hawkish outlook capping gains.
 
-2. [Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can't be trusted](https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant) — *Kitco*, 2026-12-11T14:18:26Z
-   Texas has bought $500 million of physical gold for its rainy-day fund, state comptroller Don Huffines said, calling the metal a safe-haven hedge and diversification tool and questioning trust in US fiat currency. The 133,000-plus troy ounces arrived in five armoured shipments and will be stored at the Texas Bullion Depository — the first time in modern history the state has owned physical gold.
+2. [Gold's Near-Term Outlook Hinges on the Senate's Efforts to Avert a Shutdown](https://www.investing.com/analysis/golds-nearterm-outlook-hinges-on-the-senates-efforts-to-avert-a-shutdown-200693413) — *Investing.com*, 2026-12-11T16:15:00Z
+   The US Senate is expected to vote on Friday on the House-passed temporary funding bill ahead of a midnight Washington deadline to avert a partial government shutdown, Investing.com reports, with gold's near-term direction hinging on the vote and Friday's close. Gold futures traded at $3,715.60 after a high of $3,763.02 and a low of $3,662.35, while spot gold fell 0.97% on Friday.
 
 3. [Gold heads for weekly loss on firm dollar, Fed tightening outlook](https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/) — *Reuters*, 2026-12-11T06:54:29Z
    Spot gold fell 0.9% to $3,648 an ounce in early Asian trade on Friday, its lowest since December 4, and has lost 3.7% this week, Reuters reports. US gold futures slipped 2% to $3,669.50. The dollar flirted with a 21-month peak and was set for a seventh straight weekly gain; traders see a 77% chance of a January Fed hike. Spot silver lost 1.3% to $42.53.
 
-4. [Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff) — *Kitco*, 2026-12-10T22:18:19Z
+4. [Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can't be trusted](https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant) — *Kitco*, 2026-12-11T14:18:26Z
+   Texas has bought $500 million of physical gold for its rainy-day fund, state comptroller Don Huffines said, calling the metal a safe-haven hedge and diversification tool and questioning trust in US fiat currency. The 133,000-plus troy ounces arrived in five armoured shipments and will be stored at the Texas Bullion Depository — the first time in modern history the state has owned physical gold.
+
+5. [Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff) — *Kitco*, 2026-12-10T22:18:19Z
    Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, Kitco reports, as the Fed's 25-basis-point hike to 4.00–4.25%, signals of more increases in 2027 and a broad equity selloff drove heavy liquidation. November CPI fell 0.1% on the month, with annual inflation at 3.7%.
 
-5. [Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target](https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html) — *Mint*, 2026-12-11T09:51:38Z
+6. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
+   Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
+
+7. [Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target](https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html) — *Mint*, 2026-12-11T09:51:38Z
    Silver has fallen about 64% from its January record of $121.79 an ounce to around $43.60, Mint reports, with MCX silver near Rs 1,52,000 per kg — down nearly Rs 2,68,000 from its record Rs 4,20,048 — after sliding Rs 10,000 in two sessions since the Fed's 25bp hike. With no trigger in sight after soft US inflation data, experts say 2026 risks being silver's worst year since 1981.
-
-6. [Indian buyers snap up gold coins and bars as Fed rate hike lowers prices](https://www.industryodisha.com/business/indian-buyers-snap-up-gold-coins-and-bars-as-fed-rate-hike-lowers-prices) — *Industry Odisha*, 2026-12-11T04:41:51Z
-   Indian buyers are snapping up gold coins and bars after the US Federal Reserve's 25-basis-point hike pushed prices lower, with Mumbai spot gold at Rs 1.29 lakh per 10 g on Thursday and dealers reporting strong footfall since the previous evening. The report notes gold is down 16% in 2026 through November.
-
-7. [LBMA and HKPMCCC Ltd sign GDL Licensing Agreement for new Hong Kong (SAR) Clearing Venue](https://www.lbma.org.uk/articles/lbma-and-hkpmccc-ltd-sign-gdl-licensing-agreement-for-new-hong-kong-sar-clearing-venue) — *LBMA*, 2026-12-11T07:00:00Z
-   Hong Kong's government-owned gold clearing company has signed a licensing agreement to use the LBMA's Good Delivery List for its new central clearing and settlement system, anchoring the hub to London's bullion standards. The system, in trial operation since July, is set to launch officially in the first quarter of 2027.
 
 8. [Gold price tracker, Dec 11: MCX gold falls to ₹1.25 lakh, silver tumbles 3%; COMEX rates crash after sticky US inflation data](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-11-mcx-gold-mcx-silver-price-in-focus-comex-gold-silver-rates-fall-after-us-inflation-data-check-gold-jewellery-stocks/liveblog-204862/) — *Upstox*, 2026-12-11T03:28:35Z
    MCX gold fell around 1.7% to open at ₹1,26,228 per 10 grams on Friday and silver crashed over 3% to ₹1,51,434 per kg, Upstox reports, as weak global sentiment and profit booking hit domestic bullion after the US inflation data. COMEX gold was down over 2% near $3,665 an ounce and COMEX silver down 4% near $42.50.
 
-9. [Silver Price Today: XAG/USD Rebounds as the Dollar Retreats From a 21-Month High](https://financefeeds.com/silver-price-today-xag-usd-rebounds-dollar/) — *FinanceFeeds*, 2026-12-11T13:58:00Z
-   Silver rebounded to $43.99 an ounce on Friday, up 2.05% after dipping to $42.45 earlier in the session, as the dollar pulled back from a 21-month high of 105.76 toward 105.00. The metal is still down 14.6% over the month and about 39% this year, and sits below the $45.21 level it held before the Fed decision, with $44.45 the first resistance to clear.
+9. [Indian buyers snap up gold coins and bars as Fed rate hike lowers prices](https://www.industryodisha.com/business/indian-buyers-snap-up-gold-coins-and-bars-as-fed-rate-hike-lowers-prices) — *Industry Odisha*, 2026-12-11T04:41:51Z
+   Indian buyers are snapping up gold coins and bars after the US Federal Reserve's 25-basis-point hike pushed prices lower, with Mumbai spot gold at Rs 1.29 lakh per 10 g on Thursday and dealers reporting strong footfall since the previous evening. The report notes gold is down 16% in 2026 through November.
 
-10. [Silver Price Forecast: XAG/USD bounces back strongly as US Dollar retreats](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-bounces-back-strongly-as-us-dollar-retreats-202612111139) — *FXStreet*, 2026-12-11T11:39:06Z
+10. [LBMA and HKPMCCC Ltd sign GDL Licensing Agreement for new Hong Kong (SAR) Clearing Venue](https://www.lbma.org.uk/articles/lbma-and-hkpmccc-ltd-sign-gdl-licensing-agreement-for-new-hong-kong-sar-clearing-venue) — *LBMA*, 2026-12-11T07:00:00Z
+   Hong Kong's government-owned gold clearing company has signed a licensing agreement to use the LBMA's Good Delivery List for its new central clearing and settlement system, anchoring the hub to London's bullion standards. The system, in trial operation since July, is set to launch officially in the first quarter of 2027.
+
+11. [Silver Price Forecast: XAG/USD bounces back strongly as US Dollar retreats](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-bounces-back-strongly-as-us-dollar-retreats-202612111139) — *FXStreet*, 2026-12-11T11:39:06Z
    Silver rebounded 2.4% to trade above $44 an ounce in European trade on Friday, FXStreet reports, quoted at $44.17, as the dollar corrected from its 21-month high of 105.76 toward 105.00. Fed funds futures still price about 50 basis points of hikes next year, keeping the outlook uncertain, with resistance at $45.56 and support at $40.
-
-11. [Gold Price Forecast – A Brief Pullback Before Heading Higher](https://www.fxempire.com/forecasts/article/gold-price-forecast-a-brief-pullback-before-heading-higher-1651650) — *FXEmpire*, 2026-12-11T15:45:00Z
-   FXEmpire analyst AG Thorson sees gold's slide as a brief pullback before a turn higher, with prices possibly testing the $3,500–$3,600 area into mid-December if the move repeats the 2008 bottoming pattern, and silver possibly retesting $40. He expects metals to turn higher sometime next week, while warning that continued weakness beyond then would open the door to fresh lows.
 
 12. [Gold's 2027 Outlook: Upside Potential Outweighs Downside Risks](https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks) — *World Gold Council*, 2026-12-10T08:00:00Z
    The World Gold Council says gold could rebound 10-20% in 2027 if the economy weakens and rates fall, with larger gains under severe market stress; its base case is rangebound within about 5%. Stubborn inflation and a strong dollar could push gold down a further 10%, though a fall of more than 15% is unlikely, and central-bank buying should stay above the 700-tonne yearly average.
