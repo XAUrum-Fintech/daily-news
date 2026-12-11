@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-11T02:00Z",
-  "generated_at": "2026-12-11T02:18:40Z",
+  "edition_id": "2026-12-11T03:00Z",
+  "generated_at": "2026-12-11T03:02:53Z",
   "window": {
-    "from": "2026-12-11T00:00:00Z",
-    "to": "2026-12-11T02:00:00Z"
+    "from": "2026-12-11T02:00:00Z",
+    "to": "2026-12-11T03:00:00Z"
   },
   "insights": {
-    "headline": "Gold falls 3.9% to $3,681.70 as Fed hike sends dollar to 21-month high",
-    "summary": "Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, extending losses after the Fed's 25-basis-point hike to 4.00–4.25% and signals of more increases in 2027. The dollar hit a 21-month high as an AI-led equity rout drove haven demand. MCX gold February futures eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg. Barclays now expects the Fed to raise rates again in January and March 2027.",
+    "headline": "Gold slides to $3,650.79, set for weekly drop",
+    "summary": "Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week as the Fed's hike and signals of more increases in 2027 weigh on bullion; silver slid 1.1% to $42.63.",
     "points": [
+      "Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week, the Economic Times reports.",
       "Spot gold fell 3.9% to $3,681.70 an ounce and silver dropped 8% to $43.14 after the Fed's hike, Kitco reports.",
-      "The dollar hit a 21-month high, with the index at 105.63, as an AI-led equity rout drove haven demand, the Economic Times reports.",
+      "The rupee closed at 92.7650 per dollar as heavy dollar demand fuelled RBI intervention speculation, the Economic Times reports.",
       "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.",
-      "Barclays expects the Fed to raise rates again in January and March 2027, Reuters reports.",
-      "Global gold ETFs saw $1.6bn of outflows in November, while Indian funds added $1bn, ActionForex reports."
+      "Barclays expects the Fed to raise rates again in January and March 2027, Reuters reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -50,10 +50,10 @@
   "trending": [
     {
       "title": "Gold and silver hammered after Fed hike",
-      "summary": "Gold fell 3.9% to $3,681.70 and silver 8% to $43.14 in late US trading as the Fed's hike and signals of more increases in 2027 met a broad equity selloff; silver fell almost twice as fast as gold.",
+      "summary": "Gold fell 3.9% to $3,681.70 and silver 8% to $43.14 after the Fed's hike; on Friday spot gold slid further to $3,650.79, its lowest since Dec 4, and is down more than 3% for the week.",
       "item_ids": [
+        "d5280095906795b0",
         "9d367b38d3ec23a5",
-        "e7e82f9f656929d4",
         "e2dd828e2c9b37fa"
       ]
     },
@@ -61,7 +61,6 @@
       "title": "Dollar hits 21-month high as AI rout feeds haven bid",
       "summary": "The dollar index steadied at 105.63, near a 21-month high, after its biggest daily gain of the year; Barclays expects two more Fed hikes by March 2027, and the rupee felt the pressure.",
       "item_ids": [
-        "2bc1dd4668e3ef30",
         "76ba9635afe42d68",
         "9e1731ec9e054e83"
       ]
@@ -85,6 +84,32 @@
     }
   ],
   "items": [
+    {
+      "id": "d5280095906795b0",
+      "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+      "summary": "Spot gold fell 0.8% to $3,650.79 an ounce in early Asian trading on Friday, its lowest since Dec 4, and was down more than 3% for the week, as expectations of further Federal Reserve rate hikes weighed on bullion. Spot silver lost 1.1% to $42.63 an ounce, with platinum and palladium also headed for weekly declines.",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-11T02:30:57Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d5280095906795b0.jpg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 1
+    },
     {
       "id": "9d367b38d3ec23a5",
       "title": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report",
@@ -111,31 +136,6 @@
       "related_urls": [
         "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320"
       ],
-      "rank": 1
-    },
-    {
-      "id": "2bc1dd4668e3ef30",
-      "title": "King dollar reigns as AI trade turns sour",
-      "summary": "The dollar flirted with a 21-month peak on Friday and was set for a seventh straight weekly gain, Reuters reports, after a rout in global equities drove investors to the greenback and US Treasuries. The dollar index steadied at 105.63, up nearly 0.7% for the week, as the AI-trade retreat coincided with sticky inflation and expectations of more Fed hikes.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-11T01:35:19Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/2bc1dd4668e3ef30.jpg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "breaking": false,
       "rank": 2
     },
     {

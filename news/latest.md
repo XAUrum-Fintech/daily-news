@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-11T02:00Z
+# Gold & Silver for Indian buyers · 2026-12-11T03:00Z
 
 ## Today's brief
 **Gold slides 3.9% as Fed hike lifts dollar**
@@ -8,27 +8,27 @@ Spot gold fell 3.9% to $3,681.70 and silver 8% to $43.14 after the Fed hike; MCX
 - Indian gold funds added $1bn in November on festive demand as global funds saw outflows; the rupee stayed under pressure.
 - Watch: India CPI on Monday, Dec 14, at 16:00 IST; US core PCE lands Dec 23 at 19:00 IST.
 
-> Gold falls 3.9% to $3,681.70 as Fed hike sends dollar to 21-month high
+> Gold slides to $3,650.79, set for weekly drop
 
-Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, extending losses after the Fed's 25-basis-point hike to 4.00–4.25% and signals of more increases in 2027. The dollar hit a 21-month high as an AI-led equity rout drove haven demand. MCX gold February futures eased 0.49% to Rs 1,29,440 per 10 grams and silver fell 1.29% to Rs 1,58,679 per kg. Barclays now expects the Fed to raise rates again in January and March 2027.
+Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week as the Fed's hike and signals of more increases in 2027 weigh on bullion; silver slid 1.1% to $42.63.
 
+- Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week, the Economic Times reports.
 - Spot gold fell 3.9% to $3,681.70 an ounce and silver dropped 8% to $43.14 after the Fed's hike, Kitco reports.
-- The dollar hit a 21-month high, with the index at 105.63, as an AI-led equity rout drove haven demand, the Economic Times reports.
+- The rupee closed at 92.7650 per dollar as heavy dollar demand fuelled RBI intervention speculation, the Economic Times reports.
 - MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.
 - Barclays expects the Fed to raise rates again in January and March 2027, Reuters reports.
-- Global gold ETFs saw $1.6bn of outflows in November, while Indian funds added $1bn, ActionForex reports.
 
 ## Trending
-- **Gold and silver hammered after Fed hike**: Gold fell 3.9% to $3,681.70 and silver 8% to $43.14 in late US trading as the Fed's hike and signals of more increases in 2027 met a broad equity selloff; silver fell almost twice as fast as gold. (stories 1, 4, 8)
-- **Dollar hits 21-month high as AI rout feeds haven bid**: The dollar index steadied at 105.63, near a 21-month high, after its biggest daily gain of the year; Barclays expects two more Fed hikes by March 2027, and the rupee felt the pressure. (stories 2, 5, 11)
+- **Gold and silver hammered after Fed hike**: Gold fell 3.9% to $3,681.70 and silver 8% to $43.14 after the Fed's hike; on Friday spot gold slid further to $3,650.79, its lowest since Dec 4, and is down more than 3% for the week. (stories 1, 2, 8)
+- **Dollar hits 21-month high as AI rout feeds haven bid**: The dollar index steadied at 105.63, near a 21-month high, after its biggest daily gain of the year; Barclays expects two more Fed hikes by March 2027, and the rupee felt the pressure. (stories 5, 11)
 - **India buys the dip as ETFs cool**: Global gold ETFs saw $1.6bn of outflows in November, but Indian funds added $1bn on festive demand and dip buying; Indian gold and silver ETFs each drew over Rs 9,000 crore in November. (stories 7, 13)
-- **Silver's slide meets tight supply**: Silver fell 8% to $43.14, almost twice gold's drop, yet supply signals stayed tight: Rio Tinto struck a $2.75bn silver-streaming deal and the Silver Institute still projects a 2026 deficit. (stories 1, 4, 10)
+- **Silver's slide meets tight supply**: Silver fell 8% to $43.14, almost twice gold's drop, yet supply signals stayed tight: Rio Tinto struck a $2.75bn silver-streaming deal and the Silver Institute still projects a 2026 deficit. (stories 2, 4, 10)
 
 ## Stories
-1. [Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff) — *Kitco*, 2026-12-10T22:18:19Z
+1. [Gold heads for weekly drop as Fed signals more rate hikes](https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms) — *Economic Times*, 2026-12-11T02:30:57Z
+   Spot gold fell 0.8% to $3,650.79 an ounce in early Asian trading on Friday, its lowest since Dec 4, and was down more than 3% for the week, as expectations of further Federal Reserve rate hikes weighed on bullion. Spot silver lost 1.1% to $42.63 an ounce, with platinum and palladium also headed for weekly declines.
+2. [Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff) — *Kitco*, 2026-12-10T22:18:19Z
    Spot gold fell $150, or 3.9%, to $3,681.70 an ounce and silver dropped 8% to $43.14 in late US trading on Thursday, Kitco reports, as the Fed's 25-basis-point hike to 4.00–4.25%, signals of more increases in 2027 and a broad equity selloff drove heavy liquidation. November CPI fell 0.1% on the month, with annual inflation at 3.7%.
-2. [King dollar reigns as AI trade turns sour](https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms) — *Economic Times*, 2026-12-11T01:35:19Z
-   The dollar flirted with a 21-month peak on Friday and was set for a seventh straight weekly gain, Reuters reports, after a rout in global equities drove investors to the greenback and US Treasuries. The dollar index steadied at 105.63, up nearly 0.7% for the week, as the AI-trade retreat coincided with sticky inflation and expectations of more Fed hikes.
 3. [Closing Bell, 10 December 2026: Domestic and Global Headwinds Drag Benchmarks Down](https://www.kotaksecurities.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade) — *Kotak Securities*, 2026-12-10T10:15:00Z
    MCX gold February futures traded at Rs 1,29,440 per 10 grams, down 0.49%, and silver March futures at Rs 1,58,679 per kg, down 1.29%, in late trade as a hawkish US Fed decision weighed on domestic markets, Kotak Securities reports.
 4. [Will Silver Prices Go Down Further? Six Signals to Watch](https://goldsilver.com/industry-news/article/will-silver-prices-go-down-further/) — *GoldSilver*, 2026-12-10T20:28:00Z
