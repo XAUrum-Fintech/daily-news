@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-11T03:00Z",
-  "generated_at": "2026-12-11T03:02:53Z",
+  "edition_id": "2026-12-11T04:00Z",
+  "generated_at": "2026-12-11T04:15:05Z",
   "window": {
-    "from": "2026-12-11T02:00:00Z",
-    "to": "2026-12-11T03:00:00Z"
+    "from": "2026-12-11T03:00:00Z",
+    "to": "2026-12-11T04:00:00Z"
   },
   "insights": {
-    "headline": "Gold slides to $3,650.79, set for weekly drop",
-    "summary": "Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week as the Fed's hike and signals of more increases in 2027 weigh on bullion; silver slid 1.1% to $42.63.",
+    "headline": "Gold steadies after 4% rout; MCX gold opens at ₹1.26 lakh",
+    "summary": "Spot gold steadied near $3,685 after Thursday's near-4% plunge, then slipped to $3,650.79 in early Asian trading on Friday, its lowest since Dec 4; MCX gold opened 1.7% lower at ₹1,26,228 per 10 g and silver tumbled 3% to ₹1,51,434 per kg as sticky US inflation kept Fed hike bets alive.",
     "points": [
-      "Spot gold fell 0.8% to $3,650.79 an ounce on Friday, its lowest since Dec 4, and is down more than 3% for the week, the Economic Times reports.",
-      "Spot gold fell 3.9% to $3,681.70 an ounce and silver dropped 8% to $43.14 after the Fed's hike, Kitco reports.",
-      "The rupee closed at 92.7650 per dollar as heavy dollar demand fuelled RBI intervention speculation, the Economic Times reports.",
-      "MCX gold eased 0.49% to Rs 1,29,440 per 10 grams and silver 1.29% to Rs 1,58,679 per kg, Kotak Securities reports.",
-      "Barclays expects the Fed to raise rates again in January and March 2027, Reuters reports."
+      "Spot gold steadied near $3,685 after Thursday's near-4% plunge, its biggest one-day drop since September; core CPI stayed sticky.",
+      "MCX gold opened 1.7% lower at ₹1,26,228 per 10 g and silver crashed over 3% to ₹1,51,434 per kg on Friday morning.",
+      "The Fed raised rates 25bp to 4.00–4.25% and pencilled in 50bp more hikes in 2027; Barclays sees hikes in January and March.",
+      "Silver slid 8% to $43.14 on Thursday, its biggest one-day fall since May, and eased to $43.08 in early Asian trade.",
+      "Global gold ETFs saw $1.6bn of outflows in November, but Indian funds added $1bn on festive demand and dip buying."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -50,11 +50,12 @@
   "trending": [
     {
       "title": "Gold and silver hammered after Fed hike",
-      "summary": "Gold fell 3.9% to $3,681.70 and silver 8% to $43.14 after the Fed's hike; on Friday spot gold slid further to $3,650.79, its lowest since Dec 4, and is down more than 3% for the week.",
+      "summary": "Gold steadied near $3,685 after falling 3.9% and silver 8% on sticky US core CPI and the Fed hike; on Friday spot gold slid to $3,650.79, its lowest since Dec 4, and MCX gold opened 1.7% lower.",
       "item_ids": [
+        "88607839f6e8d808",
         "d5280095906795b0",
         "9d367b38d3ec23a5",
-        "e2dd828e2c9b37fa"
+        "b2474ea5f0a4cf62"
       ]
     },
     {
@@ -85,6 +86,31 @@
   ],
   "items": [
     {
+      "id": "88607839f6e8d808",
+      "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "summary": "Gold steadied near $3,685 an ounce after its biggest one-day drop since September, Bloomberg reports via Mint, as sticky US inflation cemented bets on more Fed hikes. Core CPI rose modestly in November, the dollar had its biggest rally since May 2025, and officials pencilled in 50bp more hikes in 2027. Spot gold was $3,683.24 in Singapore; silver eased to $43.08 after an 8% slide on Thursday.",
+      "url": "https://www.livemint.com/market/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets-11796947129856.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-10T23:58:49Z",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+      "image_kind": "photo",
+      "breaking": false,
+      "rank": 1
+    },
+    {
       "id": "d5280095906795b0",
       "title": "Gold heads for weekly drop as Fed signals more rate hikes",
       "summary": "Spot gold fell 0.8% to $3,650.79 an ounce in early Asian trading on Friday, its lowest since Dec 4, and was down more than 3% for the week, as expectations of further Federal Reserve rate hikes weighed on bullion. Spot silver lost 1.1% to $42.63 an ounce, with platinum and palladium also headed for weekly declines.",
@@ -108,7 +134,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "9d367b38d3ec23a5",
@@ -136,11 +162,37 @@
       "related_urls": [
         "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320"
       ],
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "id": "b2474ea5f0a4cf62",
+      "title": "Gold price tracker, Dec 11: MCX gold falls to ₹1.25 lakh, silver tumbles 3%; COMEX rates crash after sticky US inflation data",
+      "summary": "MCX gold fell around 1.7% to open at ₹1,26,228 per 10 grams on Friday and silver crashed over 3% to ₹1,51,434 per kg, Upstox reports, as weak global sentiment and profit booking hit domestic bullion after the US inflation data. COMEX gold was down over 2% near $3,665 an ounce and COMEX silver down 4% near $42.50.",
+      "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-11-mcx-gold-mcx-silver-price-in-focus-comex-gold-silver-rates-fall-after-us-inflation-data-check-gold-jewellery-stocks/liveblog-204862/",
+      "source": "Upstox",
+      "source_domain": "upstox.com",
+      "publisher_id": "upstox",
+      "published_at": "2026-12-11T03:28:35Z",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricesfalldec11.webp",
+      "image_kind": "photo",
+      "breaking": false,
+      "rank": 4
     },
     {
       "id": "c196d6178e4575a5",
-      "rank": 3,
+      "rank": 5,
       "title": "Closing Bell, 10 December 2026: Domestic and Global Headwinds Drag Benchmarks Down",
       "summary": "MCX gold February futures traded at Rs 1,29,440 per 10 grams, down 0.49%, and silver March futures at Rs 1,58,679 per kg, down 1.29%, in late trade as a hawkish US Fed decision weighed on domestic markets, Kotak Securities reports.",
       "url": "https://www.kotaksecurities.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade",
@@ -184,11 +236,11 @@
         "global"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "76ba9635afe42d68",
-      "rank": 5,
+      "rank": 7,
       "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
       "summary": "Barclays now expects the Fed to raise rates by 25 basis points in January and again in March 2027 after Wednesday's hike to 4.00%-4.25%, Reuters reports, keeping borrowing costs elevated for longer.",
       "url": "https://www.reuters.com/markets/us/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-2026-12-10/",
@@ -233,7 +285,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 6,
+      "rank": 8,
       "related_urls": [
         "https://www.mining.com/gold-price-to-stay-rangebound-in-2027-report/",
         "https://www.livemint.com/market/stock-market-news/gold-price-prediction-2027-10-downside-or-20-rally-for-mcx-gold-rate-as-us-fed-signals-50-bps-rate-hikes-in-2027-11796891039000.html"
@@ -260,7 +312,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "e2dd828e2c9b37fa",
@@ -283,33 +335,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 8
-    },
-    {
-      "id": "7a16344c33eb5c9f",
-      "title": "Gold price tracker, Dec 10: COMEX gold over $3,800/oz, silver falls after in-line US CPI",
-      "summary": "COMEX gold advanced 0.23% to $3,810.50 an ounce after US CPI rose 3.7% year on year in November, in line with expectations, Upstox reports, while COMEX silver eased 0.24% to $45.78. Gold and silver ETFs together attracted Rs 18,355 crore in November.",
-      "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/",
-      "source": "Upstox",
-      "source_domain": "upstox.com",
-      "publisher_id": "upstox",
-      "published_at": "2026-12-10T13:55:00Z",
-      "image_url": "https://assets.upstox.com/content/assets/images/news/gold-and-silver-rate-price.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "0cfa36d6b1fd101c",
@@ -333,7 +359,7 @@
         "global"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "9e1731ec9e054e83",
@@ -357,7 +383,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "fbfaaab1bfb0799a",
@@ -383,7 +409,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "f3a0a4eed813d66b",
@@ -407,7 +433,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13,
+      "rank": 14,
       "related_urls": [
         "https://upstox.com/news/personal-finance/mutual-funds/small-cap-funds-see-strong-inflows-gold-silver-etfs-attract-rs-18355-crore-what-are-experts-saying/article-204814/"
       ]
@@ -434,7 +460,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "6db64cd95882809b",
@@ -457,11 +483,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "eece834ffdfe3e4a",
-      "rank": 16,
+      "rank": 17,
       "title": "MCX iCOMDEX down; bullion down ahead of Fed meet; base metals, energy edge up",
       "summary": "MCX bullion fell 0.5% by 11:58 am IST on Wednesday, with the gold sub-index down 0.5% and silver down 0.7%, Informist reports, as gold headed for a third straight session of losses ahead of the Fed decision due at 12:30 am IST on Thursday. Investors also await US CPI data later on Thursday for clues on the Fed's rate path.",
       "url": "https://www.informistmedia.com/CommodityWire/66383/MCX-iCOMDEX-down-bullion-down-ahead-of-Fed-meet-base-metals-energy-edge-up",
@@ -484,6 +510,29 @@
         "silver"
       ],
       "breaking": false
+    },
+    {
+      "id": "82d5ca95e48606ce",
+      "title": "BIS seizes 573g unhallmarked gold jewellery in Hyderabad",
+      "summary": "Bureau of Indian Standards officials raided a jewellery shop at Gulzar Houz, Charminar, in Hyderabad and seized about 573 grams of gold jewellery — rings, chains, necklace sets, bangles and pendants — offered for sale without the mandatory BIS hallmark, in violation of the BIS Act, 2016 and hallmarking rules.",
+      "url": "https://hindudayashankar.com/crime/bis-hyderabad-raids-jewellery-shop-at-gulzar-house-charminar-for-hallmarking-violations/",
+      "source": "Hindu Daya Shankar",
+      "source_domain": "hindudayashankar.com",
+      "publisher_id": "hindu-daya-shankar",
+      "published_at": "2026-12-10T19:34:30Z",
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "image_url": null,
+      "image_kind": "none",
+      "breaking": false,
+      "rank": 18
     }
   ]
 }
