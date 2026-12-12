@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-12T13:00Z",
-  "generated_at": "2026-12-12T13:00:57Z",
+  "edition_id": "2026-12-12T14:00Z",
+  "generated_at": "2026-12-12T14:01:07Z",
   "window": {
-    "from": "2026-12-12T11:00:00Z",
-    "to": "2026-12-12T13:00:00Z"
+    "from": "2026-12-12T12:00:00Z",
+    "to": "2026-12-12T14:00:00Z"
   },
   "insights": {
     "headline": "Gold ends week lower despite Friday rebound; MCX silver down 5%",
-    "summary": "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. RBI data show India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, cushioning a fall in total forex reserves.",
+    "summary": "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. RBI data show India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, cushioning a fall in total forex reserves. The rupee strengthened 0.6% this week to 92.42 per dollar, HDFCSky reports.",
     "points": [
       "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.",
       "MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.",
-      "India's gold loan book tripled in three years, but falling prices now pressure borrowing capacity, Mint reports.",
-      "India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show.",
-      "China added about 19.9 tonnes in November, taking gold reserves to about 2,455.3 tonnes, reports say."
+      "MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver 5.18% to Rs 1,53,701 per kg, Marketcalls reports.",
+      "The rupee strengthened 0.6% this week to 92.42 per dollar as crude fell and FPI inflows topped $18 billion, HDFCSky reports.",
+      "India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -72,7 +72,8 @@
       "item_ids": [
         "ca87ce617373b748",
         "c3f712d38eeedecd",
-        "7a434ef043e42c2b"
+        "7a434ef043e42c2b",
+        "37379f2875910a41"
       ]
     },
     {
@@ -89,7 +90,8 @@
       "summary": "Gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, offsetting most of a $5.46 billion fall in foreign currency assets, RBI data show.",
       "item_ids": [
         "dc3e58ec58bccb1a",
-        "220684d96bd747f0"
+        "220684d96bd747f0",
+        "25d637f3744d1867"
       ]
     }
   ],
@@ -244,6 +246,61 @@
       "breaking": false
     },
     {
+      "id": "37379f2875910a41",
+      "title": "MCX Weekly: Silver Falls, Gas Jumps, Gold Dips",
+      "summary": "MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver plunged 5.18% to Rs 1,53,701 per kg, Marketcalls reports, with most of the damage on Thursday after the Fed hike. A firmer rupee, up 56 paise against the dollar, made MCX gold fall further than Comex gold.",
+      "url": "https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html",
+      "source": "Marketcalls",
+      "source_domain": "marketcalls.in",
+      "publisher_id": "marketcalls",
+      "published_at": "2026-12-12T13:00:00Z",
+      "image_url": "https://i0.wp.com/www.marketcalls.in/wp-content/uploads/2026/12/mcx-weekly-11-dec-2026-featured.jpg?fit=1536%2C688&ssl=1",
+      "image_kind": "photo",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "india",
+        "rupee",
+        "fed"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 7
+    },
+    {
+      "id": "25d637f3744d1867",
+      "title": "Rupee Gains Despite Fed Hike; Crude, FPIs Support",
+      "summary": "The rupee strengthened 0.6% this week to 92.42 per US dollar, HDFCSky reports, as a near-5% fall in Brent crude and over $18 billion of foreign portfolio inflows in November and December outweighed the Fed's signal of two more hikes in 2027. A firmer rupee lowers the landed cost of imported gold and silver for Indian buyers.",
+      "url": "https://hdfcsky.com/news/rupee-gains-0-6percent-to-92-42-as-18-billion-fpi-inflows-and-5percent-crude-crash-offset-feds-hawkish-2027-rate-signal",
+      "source": "HDFCSky",
+      "source_domain": "hdfcsky.com",
+      "publisher_id": "hdfc-sky",
+      "published_at": "2026-12-12T11:15:06Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "rupee",
+        "india",
+        "fed"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 8
+    },
+    {
       "id": "006ca39b88f0fd59",
       "title": "Year-Ender 2026: Which countries bought the most gold this year?",
       "summary": "Poland was the biggest central-bank gold buyer of 2026 through October with 140 tonnes, ahead of China's 129 tonnes and Uzbekistan's 63 tonnes, Upstox reports from World Gold Council data. Central banks added 40 tonnes in October, a seventh straight month of net buying, after a monthly high of 61 tonnes in September.",
@@ -265,11 +322,11 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "183e6bdc2cb8be54",
-      "rank": 8,
+      "rank": 10,
       "title": "China Boosts Gold Reserves: The Growing Role of Central Banks",
       "summary": "China added about 19.9 tonnes of gold in November, taking official reserves to about 2,455.3 tonnes and likely past France and Italy to third among country holders, FX News Group reports from official data. Central banks bought an estimated 675 tonnes in the first nine months of 2026, World Gold Council figures show.",
       "url": "https://fxnewsgroup.com/forex-news/institutional/china-boosts-gold-reserves-the-growing-role-of-central-banks/",
@@ -314,11 +371,11 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": "dc3e58ec58bccb1a",
-      "rank": 10,
+      "rank": 12,
       "title": "India's forex reserves decline despite USD 4.74 billion jump in gold reserves: RBI",
       "summary": "India's foreign exchange reserves fell $802 million to $698.59 billion in the week ended December 4, RBI data show, as foreign currency assets dropped $5.46 billion to $579.59 billion. The value of gold reserves jumped $4.74 billion to $95.93 billion, cushioning the fall and accounting for nearly 14% of total reserves.",
       "url": "https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm",
@@ -363,7 +420,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "c3f712d38eeedecd",
@@ -389,30 +446,7 @@
       "related_urls": [
         "https://financefeeds.com/silver-price-today-xag-usd-rebounds-dollar/"
       ],
-      "rank": 12
-    },
-    {
-      "breaking": false,
-      "category": "mcx",
-      "id": "a7b56db4bebfc0dc",
-      "image_kind": "none",
-      "image_url": null,
-      "metals": [
-        "gold"
-      ],
-      "published_at": "2026-12-11T18:22:00Z",
-      "publisher_id": "ndtv-profit",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "summary": "About 63% of India's gold loans come from tier-3 and smaller towns, NDTV Profit reports, where gold-backed credit is a lifeline for borrowers with limited access to other formal borrowing, stricter lending norms and rising borrowing needs keeping demand concentrated outside the big cities.",
-      "tags": [
-        "gold",
-        "india",
-        "mcx"
-      ],
-      "title": "63% Of India's Gold Loans Come From Tier-3+ Towns: Why Borrowers Have Nowhere Else To Turn",
-      "url": "https://www.ndtvprofit.com/economy/63-of-indias-gold-loans-come-from-tier-3-towns-why-borrowers-have-nowhere-else-to-turn-12452191",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "7a434ef043e42c2b",
@@ -436,29 +470,6 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 14
-    },
-    {
-      "id": "808a910637be2c21",
-      "title": "Wealth Multiplier: Household Gold Holdings Jump 5x Post-COVID; Equity Triples To Rs 70 Lakh Crore",
-      "summary": "Indian household gold holdings have risen fivefold since COVID to Rs 400 lakh crore, from Rs 80 lakh crore, while equity wealth has tripled to Rs 70 lakh crore, NDTV Profit reports citing SBI Funds Management data — the jump is mostly valuation gains from higher prices rather than fresh buying.",
-      "url": "https://www.ndtvprofit.com/economy/wealth-multiplier-household-gold-holdings-jump-5x-post-covid-equity-triples-to-rs-70-lakh-crore-12449900",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2026-12-11T10:21:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "india",
-        "mcx"
-      ],
-      "breaking": false,
       "rank": 15
     },
     {
