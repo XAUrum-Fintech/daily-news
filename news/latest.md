@@ -1,17 +1,27 @@
-# Gold & Silver for Indian buyers · 2026-12-12T00:00Z
+# Gold & Silver for Indian buyers · 2026-12-12T03:00Z
 
 > Gold reclaims $3,700 as oil slides 6% and yields ease; weekly loss looms
 
-Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% to its lowest since August and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027. MCX gold February futures closed at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg, both well off morning lows, while the US Senate's funding vote decides whether a shutdown is averted.
+Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027. MCX gold February futures closed at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg. Wall Street stayed split on gold's near-term path in Kitco's weekly survey, while Main Street kept a bullish bias.
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
 - MCX gold February futures closed at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg, Kotak Neo reports.
-- Gold stayed on track for a weekly loss after the Fed's hike to 4.00–4.25% and signals of more rises in 2027, FXEmpire reports.
+- Wall Street stayed split on gold after the hawkish Fed, while Main Street kept a bullish bias, Kitco reports.
 - Silver has fallen about 64% from its January record, with MCX silver near Rs 1,52,000 per kg, Mint reports.
-- The US Senate is due to vote on Friday's funding bill ahead of a midnight deadline to avert a shutdown, Investing reports.
+- Indian coin and bar demand picked up as the Fed hike lowered prices, Industry Odisha reports.
+
+## Today's brief
+
+**Gold reclaims $3,700 as oil slides, dollar eases**
+
+Spot gold rose 1.2% to $3,727 an ounce and silver to $43.67; MCX gold closed at Rs 1,28,179 per 10 g.
+
+- Kitco says falling oil eased inflation worries and yields retreated, though the Fed's hawkish path kept a weekly loss in view.
+- In India, coin and bar demand picked up as prices eased, while the rupee held near its previous close, reports say.
+- Watch India inflation data on Dec 14 at 4:00 pm IST; stories link firmer inflation to rate-rise expectations pressuring bullion.
 
 ## Trending
-- **Fed hike hangover**: The Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027 have gold on course for a weekly loss; the World Gold Council says macro conditions will drive gold in 2027. (stories 4, 1, 11)
+- **Fed hike hangover**: The Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027 have gold on course for a weekly loss; the World Gold Council says macro conditions will drive gold in 2027. (stories 3, 1, 4)
 - **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire puts gold's next resistance at $3,780–$3,800. (stories 1, 5, 10)
 - **Silver's deeper slide**: Silver has fallen 64% from its January record, with MCX silver near ₹1,52,000 per kg, though it rebounded 2.4% to $44.17 on Friday as the dollar eased. (stories 6, 10, 15)
 - **India buys the dip**: Indian buyers picked up gold coins and bars as the Fed hike lowered prices, while gold loans from smaller towns and household holdings stay in focus. (stories 8, 13, 16)
@@ -21,10 +31,10 @@ Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in la
    Spot gold rose $44.90, or 1.22%, to $3,727.10 an ounce and silver gained 1.52% to $43.67 in late US trading on Friday, Kitco reports, recovering part of Thursday's steep losses as crude oil fell about 6% to its lowest since August, Treasury yields edged lower and equities steadied. The Fed's hawkish outlook remains a headwind into year-end, and November CPI showed annual inflation easing to 3.7%.
 2. [Gold's Near-Term Outlook Hinges on the Senate's Efforts to Avert a Shutdown](https://www.investing.com/analysis/golds-nearterm-outlook-hinges-on-the-senates-efforts-to-avert-a-shutdown-200693413) — *Investing.com*, 2026-12-11T16:15:00Z
    The US Senate is expected to vote on Friday on the House-passed temporary funding bill ahead of a midnight Washington deadline to avert a partial government shutdown, Investing.com reports, with gold's near-term direction hinging on the vote and Friday's close. Gold futures traded at $3,715.60 after a high of $3,763.02 and a low of $3,662.35, while spot gold fell 0.97% on Friday.
-3. [Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can't be trusted](https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant) — *Kitco*, 2026-12-11T14:18:26Z
-   Texas has bought $500 million of physical gold for its rainy-day fund, state comptroller Don Huffines said, calling the metal a safe-haven hedge and diversification tool and questioning trust in US fiat currency. The 133,000-plus troy ounces arrived in five armoured shipments and will be stored at the Texas Bullion Depository — the first time in modern history the state has owned physical gold.
-4. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
+3. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
    Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
+4. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
+   Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
 5. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Oil Dives 5%](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-oil-dives-5-1651698) — *FXEmpire*, 2026-12-11T18:29:34Z
    Gold climbed back above $3,700 as oil prices fell 5% on rising supply, FXEmpire reports, with silver also moving higher on a weaker dollar and falling Treasury yields as it tries to settle above $44 an ounce. Gold's next resistance sits at $3,780–$3,800, while silver faces resistance at $44.50–$45.00 and platinum climbed back above $1,300.
 6. [Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target](https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html) — *Mint*, 2026-12-11T09:51:38Z
