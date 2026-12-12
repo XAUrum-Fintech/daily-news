@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-12T03:00Z
+# Gold & Silver for Indian buyers · 2026-12-12T04:00Z
 
 > Gold reclaims $3,700 as oil slides 6% and yields ease; weekly loss looms
 
@@ -8,7 +8,7 @@ Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in la
 - MCX gold February futures closed at Rs 1,28,179 per 10 g and silver at Rs 1,55,115 per kg, Kotak Neo reports.
 - Wall Street stayed split on gold after the hawkish Fed, while Main Street kept a bullish bias, Kitco reports.
 - Silver has fallen about 64% from its January record, with MCX silver near Rs 1,52,000 per kg, Mint reports.
-- Indian coin and bar demand picked up as the Fed hike lowered prices, Industry Odisha reports.
+- Gold fell to $3,662.35 intraday Friday before recovering above $3,679, FXEmpire reports; silver futures retreated to $43.50.
 
 ## Today's brief
 
@@ -22,7 +22,7 @@ Spot gold rose 1.2% to $3,727 an ounce and silver to $43.67; MCX gold closed at 
 
 ## Trending
 - **Fed hike hangover**: The Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027 have gold on course for a weekly loss; the World Gold Council says macro conditions will drive gold in 2027. (stories 3, 1, 4)
-- **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire puts gold's next resistance at $3,780–$3,800. (stories 1, 5, 10)
+- **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire says a close above $3,745 would improve recovery prospects. (stories 1, 5, 10)
 - **Silver's deeper slide**: Silver has fallen 64% from its January record, with MCX silver near ₹1,52,000 per kg, though it rebounded 2.4% to $44.17 on Friday as the dollar eased. (stories 6, 10, 15)
 - **India buys the dip**: Indian buyers picked up gold coins and bars as the Fed hike lowered prices, while gold loans from smaller towns and household holdings stay in focus. (stories 8, 13, 16)
 
@@ -35,8 +35,8 @@ Spot gold rose 1.2% to $3,727 an ounce and silver to $43.67; MCX gold closed at 
    Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
 4. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
    Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
-5. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Oil Dives 5%](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-oil-dives-5-1651698) — *FXEmpire*, 2026-12-11T18:29:34Z
-   Gold climbed back above $3,700 as oil prices fell 5% on rising supply, FXEmpire reports, with silver also moving higher on a weaker dollar and falling Treasury yields as it tries to settle above $44 an ounce. Gold's next resistance sits at $3,780–$3,800, while silver faces resistance at $44.50–$45.00 and platinum climbed back above $1,300.
+5. [Gold and Silver Hit Downside Targets. What Comes Next?](https://www.fxempire.com/forecasts/article/gold-and-silver-hit-downside-targets-what-comes-next-1651808) — *FXEmpire*, 2026-12-12T03:00:59Z
+   Gold fell to $3,662.35 intraday on Friday before buyers recovered ground above $3,679, FXEmpire reports, while silver futures retreated to $43.50 after meeting resistance. The analyst says a daily close below $3,679 would strengthen the downside case toward $3,600, while a close above $3,745 would improve recovery prospects.
 6. [Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target](https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html) — *Mint*, 2026-12-11T09:51:38Z
    Silver has fallen about 64% from its January record of $121.79 an ounce to around $43.60, Mint reports, with MCX silver near Rs 1,52,000 per kg — down nearly Rs 2,68,000 from its record Rs 4,20,048 — after sliding Rs 10,000 in two sessions since the Fed's 25bp hike. With no trigger in sight after soft US inflation data, experts say 2026 risks being silver's worst year since 1981.
 7. [Gold price tracker, Dec 11: MCX gold falls to ₹1.25 lakh, silver tumbles 3%; COMEX rates crash after sticky US inflation data](https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-11-mcx-gold-mcx-silver-price-in-focus-comex-gold-silver-rates-fall-after-us-inflation-data-check-gold-jewellery-stocks/liveblog-204862/) — *Upstox*, 2026-12-11T03:28:35Z
