@@ -134,6 +134,8 @@ VERIFIED_SCHEDULE = [
      "https://www.bls.gov/schedule/news_release/cpi.htm"),
     ("us_cpi", 2027, 3, 10, 8, 30, "-05:00",
      "https://www.bls.gov/schedule/2027/03_sched.htm"),
+    ("us_cpi", 2027, 4, 13, 8, 30, "-04:00",
+     "https://www.bls.gov/schedule/2027/04_sched_list.htm"),
     ("fed_rate", 2026, 10, 28, 14, 0, "-04:00",
      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"),
     ("fed_rate", 2026, 12, 9, 14, 0, "-05:00",
@@ -157,8 +159,9 @@ VERIFIED_SCHEDULE = [
     # entries with no past cutoff, so an aged-out entry comes back as a
     # phantom scheduled record with no result. Prune entries as they age out
     # (2026-11-28: pruned ism_mfg 2026-09-01 and ism_services 2026-09-03,
-    # both released records still inside retention at prune time; next:
-    # india_cpi 2026-09-14 ~Dec 13, us_core_pce 2026-09-30 ~Dec 29)
+    # both released records still inside retention at prune time;
+    # 2026-12-11: pruned india_cpi 2026-09-14 ahead of its ~Dec 13 age-out;
+    # next: us_core_pce 2026-09-30 ~Dec 29)
     # until step 2 gains a past cutoff.
     ("us_core_pce", 2026, 9, 30, 8, 30, "-04:00",
      "https://www.bea.gov/news/schedule"),
@@ -264,8 +267,6 @@ VERIFIED_SCHEDULE = [
     # India CPI: MoSPI Advance Release Calendar 2026-27 (12th, next working
     # day if a holiday, 4:00 pm IST). 2027 dates verified from the calendar
     # + the 12th/next-working-day rule 2026-11-14.
-    ("india_cpi", 2026, 9, 14, 16, 0, "+05:30",
-     "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf"),
     ("india_cpi", 2026, 10, 12, 16, 0, "+05:30",
      "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf"),
     ("india_cpi", 2026, 11, 12, 16, 0, "+05:30",
