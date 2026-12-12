@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-12T14:00Z
+# Gold & Silver for Indian buyers · 2026-12-12T18:00Z
 
 > Gold ends week lower despite Friday rebound; MCX silver down 5%
 
@@ -6,7 +6,7 @@ Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in la
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
 - MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.
-- MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver 5.18% to Rs 1,53,701 per kg, Marketcalls reports.
+- Gold is down nearly 31% from its early-2026 peak, yet ended higher in 36 of 46 years to 2025, FundsIndia data show.
 - The rupee strengthened 0.6% this week to 92.42 per dollar as crude fell and FPI inflows topped $18 billion, HDFCSky reports.
 - India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show.
 
@@ -22,7 +22,7 @@ Spot gold closed Friday at $3,727 an ounce, while MCX gold fell 2% this week and
 
 ## Trending
 - **Fed hike hangover**: The Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound. (stories 3, 1, 5)
-- **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire says a close above $3,745 would improve recovery prospects. (stories 1, 6, 14)
+- **31% below the peak**: Gold has fallen nearly 31% from its early-2026 record, Mint reports; FundsIndia data show such intra-year slides are common, with gold ending higher in 36 of 46 years to 2025. (stories 4, 1, 6)
 - **Silver's deeper slide**: Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike. (stories 2, 14, 15, 7)
 - **Central banks keep buying**: China added about 19.9 tonnes in November to reach 2,455.3 tonnes, while Poland led 2026 buying through October; resilient ETF demand could cushion gold in 2027. (stories 10, 9, 13)
 - **Gold cushions India's reserves**: Gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, offsetting most of a $5.46 billion fall in foreign currency assets, RBI data show. (stories 12, 16, 8)
@@ -34,8 +34,8 @@ Spot gold closed Friday at $3,727 an ounce, while MCX gold fell 2% this week and
    MCX gold fell about 2% this week and silver plunged more than 5%, Mint reports, as expectations of further US rate hikes, a stronger dollar and elevated Treasury yields weighed on bullion despite Friday's international rebound. February gold futures closed Friday at Rs 1,27,688 per 10 g and March silver at Rs 1,53,624 per kg, while spot gold rose 1.2% to $3,726.90 an ounce.
 3. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
    Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
-4. [Gold loan book triples in 3 years, but falling gold prices are threatening borrowing capacity: What lies ahead in 2027?](https://www.livemint.com/money/personal-finance/gold-loan-book-triples-in-3-years-but-falling-gold-prices-are-threatening-borrowing-capacity-what-lies-ahead-in-2027-11797068173591.html) — *Mint*, 2026-12-12T10:31:46Z
-   India's gold loan book has tripled in three years after the sharp rally in prices, but falling gold prices are now pressuring gold-backed borrowing capacity, Mint reports. Axis Capital expects gold-loan growth to moderate in 2027.
+4. [Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?](https://www.livemint.com/market/commodities/golds-2026-roller-coaster-prices-fall-31-from-peak-how-often-has-gold-crashed-but-still-ended-year-with-gains-11797091092423.html) — *Mint*, 2026-12-12T16:03:25Z
+   Gold has fallen nearly 31% from its early-2026 record high, Mint reports, citing a FundsIndia study that found 10-15% intra-year declines in almost every year since 1980, yet gold still ended higher in 36 of 46 years to 2025. MCX February gold closed Friday 0.11% higher at Rs 1,27,825 per 10 g.
 5. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
    Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
 6. [Gold and Silver Hit Downside Targets. What Comes Next?](https://www.fxempire.com/forecasts/article/gold-and-silver-hit-downside-targets-what-comes-next-1651808) — *FXEmpire*, 2026-12-12T03:00:59Z
