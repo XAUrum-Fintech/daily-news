@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-12T08:00Z
+# Gold & Silver for Indian buyers · 2026-12-12T09:00Z
 
 > Gold ends week lower despite Friday rebound; MCX silver down 5%
 
-Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. Jefferies' Christopher Wood says gold is bottoming around $3,500 an ounce.
+Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. RBI data show India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, cushioning a fall in total forex reserves.
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
 - MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.
 - Jefferies' Christopher Wood sees gold bottoming around $3,500 an ounce and favours bullion over Bitcoin, Mint reports.
-- Poland bought 140 tonnes of gold in 2026 through October, ahead of China's 129 tonnes, Upstox reports from WGC data.
+- India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show.
 - Indian buyers snapped up gold coins and bars after the Fed hike pushed prices lower, reports say.
 
 ## Today's brief
@@ -22,9 +22,10 @@ Spot gold rose 1.2% to $3,727 an ounce Friday, but MCX gold fell 2% this week an
 
 ## Trending
 - **Fed hike hangover**: The Fed's 25bp hike to 4.00–4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound. (stories 4, 1, 5)
-- **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire says a close above $3,745 would improve recovery prospects. (stories 1, 6, 11)
-- **Silver's deeper slide**: Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike. (stories 2, 11, 15)
-- **Central banks keep buying**: Poland added 140 tonnes and China 129 tonnes in 2026 through October, with central banks net buyers for seven straight months; resilient ETF demand could cushion gold in 2027. (stories 7, 10)
+- **Rebound watch: $3,700 holds**: Gold retook $3,700 as oil fell about 6% and yields eased, closing at $3,727.10, while silver recovered to $43.67; FXEmpire says a close above $3,745 would improve recovery prospects. (stories 1, 6, 12)
+- **Silver's deeper slide**: Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike. (stories 2, 12, 15)
+- **Central banks keep buying**: Poland added 140 tonnes and China 129 tonnes in 2026 through October, with central banks net buyers for seven straight months; resilient ETF demand could cushion gold in 2027. (stories 7, 11)
+- **Gold cushions India's reserves**: Gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, offsetting most of a $5.46 billion fall in foreign currency assets, RBI data show. (stories 10, 17)
 
 ## Stories
 1. [Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation) — *Kitco*, 2026-12-11T22:02:29Z
@@ -45,16 +46,16 @@ Spot gold rose 1.2% to $3,727 an ounce Friday, but MCX gold fell 2% this week an
    MCX gold fell around 1.7% to open at ₹1,26,228 per 10 grams on Friday and silver crashed over 3% to ₹1,51,434 per kg, Upstox reports, as weak global sentiment and profit booking hit domestic bullion after the US inflation data. COMEX gold was down over 2% near $3,665 an ounce and COMEX silver down 4% near $42.50.
 9. [Indian buyers snap up gold coins and bars as Fed rate hike lowers prices](https://www.industryodisha.com/business/indian-buyers-snap-up-gold-coins-and-bars-as-fed-rate-hike-lowers-prices) — *Industry Odisha*, 2026-12-11T04:41:51Z
    Indian buyers are snapping up gold coins and bars after the US Federal Reserve's 25-basis-point hike pushed prices lower, with Mumbai spot gold at Rs 1.29 lakh per 10 g on Thursday and dealers reporting strong footfall since the previous evening. The report notes gold is down 16% in 2026 through November.
-10. [Resilient ETF demand and central bank buying could cushion gold price in 2027](https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/) — *MiningMX*, 2026-12-11T10:30:56Z
+10. [India's forex reserves decline despite USD 4.74 billion jump in gold reserves: RBI](https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm) — *New Kerala*, 2026-12-11T12:29:00Z
+   India's foreign exchange reserves fell $802 million to $698.59 billion in the week ended December 4, RBI data show, as foreign currency assets dropped $5.46 billion to $579.59 billion. The value of gold reserves jumped $4.74 billion to $95.93 billion, cushioning the fall and accounting for nearly 14% of total reserves.
+11. [Resilient ETF demand and central bank buying could cushion gold price in 2027](https://miningmx.com/2026-12-10-gold-etf-demand-holds-up-despite-price-slump/) — *MiningMX*, 2026-12-11T10:30:56Z
    Gold-backed ETFs attracted nearly $40bn in the first 11 months of 2026 despite the sharp price correction, MiningMX reports citing the World Gold Council, and resilient investor demand plus continued central-bank buying could cushion gold in 2027. Central banks bought 675 tonnes in the first nine months of 2026, and the WGC sees more scope for recovery than further losses.
-11. [Silver Price Forecast: XAG/USD bounces back strongly as US Dollar retreats](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-bounces-back-strongly-as-us-dollar-retreats-202612111139) — *FXStreet*, 2026-12-11T11:39:06Z
+12. [Silver Price Forecast: XAG/USD bounces back strongly as US Dollar retreats](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-bounces-back-strongly-as-us-dollar-retreats-202612111139) — *FXStreet*, 2026-12-11T11:39:06Z
    Silver rebounded 2.4% to trade above $44 an ounce in European trade on Friday, FXStreet reports, quoted at $44.17, as the dollar corrected from its 21-month high of 105.76 toward 105.00. Fed funds futures still price about 50 basis points of hikes next year, keeping the outlook uncertain, with resistance at $45.56 and support at $40.
-12. [25% gold price crash isn't doom's call for Indian shadow lenders, but that's for just now](https://economictimes.indiatimes.com/industry/banking/finance/banking/25-gold-price-crash-isnt-dooms-call-for-indian-shadow-lenders-but-thats-for-just-now/articleshow/136644884.cms) — *Economic Times*, 2026-12-11T06:28:08Z
+13. [25% gold price crash isn't doom's call for Indian shadow lenders, but that's for just now](https://economictimes.indiatimes.com/industry/banking/finance/banking/25-gold-price-crash-isnt-dooms-call-for-indian-shadow-lenders-but-thats-for-just-now/articleshow/136644884.cms) — *Economic Times*, 2026-12-11T06:28:08Z
    India's rated gold-focused NBFCs can withstand a 25% crash in gold prices from the January peak in rupee terms, Moody's says, but a prolonged slump would amplify stress through defaults and lower recoveries. Gold is already down about 25% from its peak, including 12% in November; about 40% of gold loan portfolios had breached loan-to-value limits by Dec 4.
-13. [63% Of India's Gold Loans Come From Tier-3+ Towns: Why Borrowers Have Nowhere Else To Turn](https://www.ndtvprofit.com/economy/63-of-indias-gold-loans-come-from-tier-3-towns-why-borrowers-have-nowhere-else-to-turn-12452191) — *NDTV Profit*, 2026-12-11T18:22:00Z
+14. [63% Of India's Gold Loans Come From Tier-3+ Towns: Why Borrowers Have Nowhere Else To Turn](https://www.ndtvprofit.com/economy/63-of-indias-gold-loans-come-from-tier-3-towns-why-borrowers-have-nowhere-else-to-turn-12452191) — *NDTV Profit*, 2026-12-11T18:22:00Z
    About 63% of India's gold loans come from tier-3 and smaller towns, NDTV Profit reports, where gold-backed credit is a lifeline for borrowers with limited access to other formal borrowing, stricter lending norms and rising borrowing needs keeping demand concentrated outside the big cities.
-14. [Closing Bell, 11 December 2026: Benchmarks Recover From Early Selling Pressure; Close in Positive Territory](https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/) — *Kotak Neo*, 2026-12-11T10:55:16Z
-   The Sensex and Nifty recovered from early losses to close higher on Friday, Kotak Neo reports, with the Sensex up over 750 points at 84,605.19. MCX gold for February 2027 futures stood at Rs 1,28,179 per 10 g around 15:35, down 0.15%, and silver for March 2027 at Rs 1,55,115 per kg, down 0.68% — both well off their morning lows.
 15. [SilverBeES Under Pressure as Global Silver Prices Fall Over 8%. Check Reasons Behind the Decline](https://www.kotakneo.com/news/mutual-funds/silverbees-falls-over-4-percent-to-141-83-as-silver-prices-extend-losses-check-reasons-behind-the-fall/) — *Kotak Neo*, 2026-12-11T08:08:12Z
    Silver ETFs fell more than 4% on Friday, with Nippon India Silver ETF down 4.29% to ₹141.83 in morning trade, Kotak Neo reports, as global silver extended Thursday's 8% slide on a firm dollar and more Fed hikes. Weak industrial demand, including a paused US data-centre project, added to the pressure; Kotak Neo puts support at $42.20 an ounce.
 16. [Wealth Multiplier: Household Gold Holdings Jump 5x Post-COVID; Equity Triples To Rs 70 Lakh Crore](https://www.ndtvprofit.com/economy/wealth-multiplier-household-gold-holdings-jump-5x-post-covid-equity-triples-to-rs-70-lakh-crore-12449900) — *NDTV Profit*, 2026-12-11T10:21:00Z
