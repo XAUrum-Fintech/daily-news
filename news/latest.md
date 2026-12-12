@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-12T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-12T11:00Z
 
 > Gold ends week lower despite Friday rebound; MCX silver down 5%
 
@@ -6,7 +6,7 @@ Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in la
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
 - MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.
-- Moody's says gold's 25% fall from its January peak may make gold-loan approvals stricter, Mint reports.
+- India's gold loan book tripled in three years, but falling prices now pressure borrowing capacity, Mint reports.
 - India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show.
 - Indian buyers snapped up gold coins and bars after the Fed hike pushed prices lower, reports say.
 
@@ -34,8 +34,8 @@ Spot gold rose 1.2% to $3,727 an ounce Friday, but MCX gold fell 2% this week an
    MCX gold fell about 2% this week and silver plunged more than 5%, Mint reports, as expectations of further US rate hikes, a stronger dollar and elevated Treasury yields weighed on bullion despite Friday's international rebound. February gold futures closed Friday at Rs 1,27,688 per 10 g and March silver at Rs 1,53,624 per kg, while spot gold rose 1.2% to $3,726.90 an ounce.
 3. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
    Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
-4. [Gold loan approvals to become more difficult? Drop in gold prices, increases in defaults will weigh on lenders](https://www.livemint.com/money/gold-loan-approvals-to-become-more-difficult-drop-in-gold-prices-increases-in-defaults-will-weigh-on-lenders-11797065115578.html) — *Mint*, 2026-12-12T09:16:34Z
-   Moody's Ratings says gold's roughly 25% fall in rupee terms from its January peak, including 12% in November, has shrunk collateral values and pushed loan-to-value ratios higher, Mint reports. Lenders may seek part-repayments or extra gold, and Moody's expects stricter approvals, more conservative lending limits and higher provisions if prices stay depressed.
+4. [Gold loan book triples in 3 years, but falling gold prices are threatening borrowing capacity: What lies ahead in 2027?](https://www.livemint.com/money/personal-finance/gold-loan-book-triples-in-3-years-but-falling-gold-prices-are-threatening-borrowing-capacity-what-lies-ahead-in-2027-11797068173591.html) — *Mint*, 2026-12-12T10:31:46Z
+   India's gold loan book has tripled in three years after the sharp rally in prices, but falling gold prices are now pressuring gold-backed borrowing capacity, Mint reports. Axis Capital expects gold-loan growth to moderate in 2027.
 5. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
    Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
 6. [Gold and Silver Hit Downside Targets. What Comes Next?](https://www.fxempire.com/forecasts/article/gold-and-silver-hit-downside-targets-what-comes-next-1651808) — *FXEmpire*, 2026-12-12T03:00:59Z
