@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-13T08:00Z
+# Gold & Silver for Indian buyers · 2026-12-13T10:00Z
 
-> Gold rebounds Friday but heads for worst year since 2013; silver lags
+> Gold rebounds Friday but sits 29% below its 2026 peak; silver lags
 
-Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. Gold is down about 31% from its 2026 peak, Mint reports, while MCX silver fell 5.18% this week to Rs 1,53,701 per kg.
+Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. Gold is down nearly 29% from its 2026 peak, Mint reports, while MCX silver fell 5.18% this week to Rs 1,53,701 per kg.
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
-- Gold is down about 31% from its 2026 peak, on track for its worst year since 2013, Mint reports.
+- Gold is down nearly 29% from its 2026 peak; past peaks took about seven to 10 years to reclaim, Mint reports.
 - MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g; March silver plunged 5.18% to Rs 1,53,701 per kg.
-- The council sees gold rangebound in 2027 within about 5% in its baseline; India demand is near 800 tonnes a year.
+- November CPI and WPI, crude prices and FII flows will guide Indian markets this week, analysts told Business Standard.
 - A Mint SIP comparison shows gold down 1.64% and silver 14.35% over one year, against a 1.01% Nifty 50 fall.
 
 ## Today's brief
@@ -22,16 +22,16 @@ Spot gold ended Friday at $3,727.10 an ounce; MCX gold closed the week near Rs 1
 
 ## Trending
 - **Fed hike hangover**: The Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound. (stories 4, 1, 9)
-- **Worst year since 2013**: Gold is down about 31% from its 2026 peak and 16% in the first 11 months, Mint and BusinessLine report from World Gold Council data. (stories 2, 5)
-- **Silver's deeper slide**: Silver plunged 5.18% on MCX this week to Rs 1,53,701 per kg and is down 14.35% over one year in Mint's SIP comparison. (stories 12, 15)
-- **2027: rangebound baseline**: The World Gold Council sees gold largely rangebound in 2027, with India's roughly 800 tonnes of annual net demand and central-bank buying as supports. (stories 3, 14)
-- **Wedding demand revives**: With gold about 30% below its January record, heavier 22-carat bridal sets are returning and November jewellery volumes rose over 25%. (stories 11, 18)
+- **Long road back from peaks**: Gold is down nearly 29% from its 2026 peak and 16% in the first 11 months; Mint notes past record highs took seven to 10 years to reclaim. (stories 2, 5)
+- **Silver's deeper slide**: Silver plunged 5.18% on MCX this week to Rs 1,53,701 per kg and is down 14.35% over one year in Mint's SIP comparison. (stories 13, 15)
+- **Inflation data week ahead**: November CPI and WPI, crude oil and FII flows guide Indian markets this week, with ECB and Bank of Japan decisions also in focus. (stories 11, 10)
+- **Wedding demand revives**: With gold about 30% below its January record, heavier 22-carat bridal sets are returning and November jewellery volumes rose over 25%. (stories 12, 18)
 
 ## Stories
 1. [Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation) — *Kitco*, 2026-12-11T22:02:29Z
    Spot gold rose $44.90, or 1.22%, to $3,727.10 an ounce and silver gained 1.52% to $43.67 in late US trading on Friday, Kitco reports, recovering part of Thursday's steep losses as crude oil fell about 6% to its lowest since August, Treasury yields edged lower and equities steadied. The Fed's hawkish outlook remains a headwind into year-end, and November CPI showed annual inflation easing to 3.7%.
-2. [Gold bullion on track for worst performance since 2013, price fell 31%, another 15% dip likely—What should investors do?](https://www.livemint.com/money/gold-bullion-prices-fell-31-pc-from-peak-in-year-wgc-warn-15-pc-correction-worst-performance-2013-what-investors-outlook-11797135006517.html) — *Mint*, 2026-12-13T06:40:51Z
-   Gold is down about 31% from its 2026 peak and on track for its worst annual performance since 2013, Mint reports, despite spot gold rising 1.2% to $3,726.90 an ounce on Friday. The World Gold Council says a further 10-15% fall is possible if inflation stays stubborn, the Fed keeps rates higher and the dollar strengthens, while weaker growth and lower rates could lift prices 10-20%.
+2. [Bought gold at its peak in 2026? History shows how long you may have to wait for gold prices to reclaim record highs](https://www.livemint.com/market/commodities/bought-gold-at-its-peak-in-2026-history-shows-how-long-you-may-have-to-wait-for-gold-prices-to-reclaim-record-highs-11797154867681.html) — *Mint*, 2026-12-13T09:50:44Z
+   Gold has fallen nearly 29% from its 2026 peak, Mint reports, and past record highs took years to reclaim: about 10 years after the 1980 peak and roughly seven years after the 1996 and 2012 peaks. The history underlines how long recoveries from sharp corrections have taken in earlier cycles.
 3. [India demand could further aid rangebound gold in 2027: WGC](https://www.newindianexpress.com/business/2026/Dec/13/india-demand-could-further-aid-rangebound-gold-in-2027-wgc) — *The New Indian Express*, 2026-12-12T14:04:00Z
    The World Gold Council's 2027 outlook sees gold largely rangebound next year, around 5% either side of current levels in its baseline, with India demand, investment flows and central-bank buying key influences. India accounts for about 800 tonnes of annual net gold demand, the council says, while rupee gold fell 6% in the year to November 30.
 4. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
@@ -48,14 +48,14 @@ Spot gold ended Friday at $3,727.10 an ounce; MCX gold closed the week near Rs 1
    Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
 10. [Oil prices slump 6% to lowest since August on easing Iran war concerns](https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html) — *Business Standard*, 2026-12-13T03:48:06Z
    Brent crude settled at $84.77 a barrel, down 6%, and US WTI at $77.20, down 5.75%, both at their lowest since August as Iran-war risk premium eased and inventories rose, Business Standard reports. Cheaper oil has tempered inflation concerns that were weighing on bullion after the Fed hike.
-11. [Gold gets lighter on wallet, heavier on brides](https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece) — *The Hindu BusinessLine*, 2026-12-12T15:26:16Z
+11. [CPI, WPI inflation, crude oil prices, FII flows to guide markets this week](https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html) — *Business Standard*, 2026-12-13T09:18:40Z
+   November CPI and WPI inflation, crude oil prices and foreign investor flows will guide Indian markets this week, Business Standard reports analysts as saying, with European Central Bank and Bank of Japan policy decisions also in focus for global liquidity, currencies and capital flows.
+12. [Gold gets lighter on wallet, heavier on brides](https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece) — *The Hindu BusinessLine*, 2026-12-12T15:26:16Z
    With gold nearly 30% below its January peak of Rs 1.80 lakh per 10 g, heavier traditional 22-carat bridal jewellery is back in favour, The Hindu BusinessLine reports. Jewellery sales volumes rose over 25% in November, IBJA president Prithviraj Kothari said, and jewellers expect the shift to lift volumes 10-15%.
-12. [MCX Weekly: Silver Falls, Gas Jumps, Gold Dips](https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html) — *Marketcalls*, 2026-12-12T13:00:00Z
+13. [MCX Weekly: Silver Falls, Gas Jumps, Gold Dips](https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html) — *Marketcalls*, 2026-12-12T13:00:00Z
    MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver plunged 5.18% to Rs 1,53,701 per kg, Marketcalls reports, with most of the damage on Thursday after the Fed hike. A firmer rupee, up 56 paise against the dollar, made MCX gold fall further than Comex gold.
-13. [Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report](https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms) — *Economic Times*, 2026-12-12T08:22:00Z
+14. [Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report](https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms) — *Economic Times*, 2026-12-12T08:22:00Z
    Jefferies strategist Christopher Wood still prefers gold over Bitcoin and sees the metal bottoming around $3,500 an ounce after its November intraday low of $3,427, Economic Times reports. Wood removed Bitcoin from a dollar pension portfolio in January and says he would reconsider only if gold were still above $5,000.
-14. [Year-Ender 2026: Which countries bought the most gold this year?](https://upstox.com/news/personal-finance/commodities/year-ender-2026-which-countries-bought-the-most-gold-this-year-1/article-204935/) — *Upstox*, 2026-12-12T04:22:15Z
-   Poland was the biggest central-bank gold buyer of 2026 through October with 140 tonnes, ahead of China's 129 tonnes and Uzbekistan's 63 tonnes, Upstox reports from World Gold Council data. Central banks added 40 tonnes in October, a seventh straight month of net buying, after a monthly high of 61 tonnes in September.
 15. [SIP in 2026: Equity, gold, silver and crypto compared – Which asset delivered the highest returns over one year?](https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html) — *Mint*, 2026-12-13T07:27:17Z
    A Rs 10,000 monthly SIP comparison for 2026 puts the Nifty 50 ahead of gold and silver, Mint reports: over one year gold fell 1.64% and silver 14.35%, against a 1.01% Nifty 50 decline. Over six months gold fell 19.44% and silver 42.06%, while the Sensex gained 13.79%, using IBJA rates to December 4 and equity data to December 7.
 16. [Bought Physical Silver Online? Augmont’s Buyback Update Has Reddit Investors Talking](https://www.ndtvprofit.com/trending/bought-physical-silver-online-augmont-s-buyback-update-has-reddit-investors-talking-12455153) — *NDTV Profit*, 2026-12-12T15:02:31Z
