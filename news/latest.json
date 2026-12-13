@@ -1,404 +1,430 @@
 {
-  "schema": "orob-news.v1",
-  "edition_id": "2026-12-13T00:00Z",
-  "generated_at": "2026-12-13T00:04:55Z",
-  "window": {
-    "from": "2026-12-12T22:00:00Z",
-    "to": "2026-12-13T00:00:00Z"
-  },
-  "insights": {
-    "headline": "Gold ends week lower despite Friday rebound; MCX silver down 5%",
-    "summary": "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. With prices about 30% below the January record, heavier 22-carat bridal sets are returning and November jewellery volumes rose over 25%, BusinessLine reports.",
-    "points": [
-      "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.",
-      "MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.",
-      "Poland led 2026 central-bank gold buying through October with 140 tonnes, Upstox reports from council data.",
-      "PL Capital expects range-bound gold and silver trading for two to three months after the Fed hike, Mint reports.",
-      "Jewellery volumes rose over 25% in November as heavier 22-carat bridal sets returned, BusinessLine reports."
-    ],
-    "brief": null
-  },
-  "trending": [
-    {
-      "title": "Fed hike hangover",
-      "summary": "The Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound.",
-      "item_ids": [
-        "2ab6ae90a218fb35",
-        "2d30bfb66e8ef2ec",
-        "3c829f2aa98db96d"
-      ]
-    },
-    {
-      "title": "Silver's deeper slide",
-      "summary": "Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike.",
-      "item_ids": [
-        "ca87ce617373b748",
-        "7a434ef043e42c2b",
-        "37379f2875910a41"
-      ]
-    },
-    {
-      "title": "Central banks keep buying",
-      "summary": "Poland led 2026 central-bank buying through October, and Texas spent nearly $500 million of rainy-day funds on over 133,000 ounces of gold bars.",
-      "item_ids": [
-        "006ca39b88f0fd59",
-        "c8e2b5f1c22e52e4"
-      ]
-    },
-    {
-      "title": "Wedding demand revives",
-      "summary": "With gold about 30% below its January record, heavier 22-carat bridal sets are returning, November jewellery volumes rose over 25%, and Odisha showrooms report inquiries climbing.",
-      "item_ids": [
-        "3e57537d02deb87e",
-        "fd5b13b5c2f652b3",
-        "22f68c7d776a0ba0"
-      ]
-    }
+ "schema": "orob-news.v1",
+ "edition_id": "2026-12-13T03:00Z",
+ "generated_at": "2026-12-13T03:00:47Z",
+ "window": {
+  "from": "2026-12-13T02:00:00Z",
+  "to": "2026-12-13T03:00:00Z"
+ },
+ "insights": {
+  "headline": "Gold ends week lower despite Friday rebound; MCX silver down 5%",
+  "summary": "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. With prices about 30% below the January record, heavier 22-carat bridal sets are returning and November jewellery volumes rose over 25%, BusinessLine reports.",
+  "points": [
+   "Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.",
+   "MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.",
+   "Poland led 2026 central-bank gold buying through October with 140 tonnes, Upstox reports from council data.",
+   "Jewellery volumes rose over 25% in November as heavier 22-carat bridal sets returned, BusinessLine reports.",
+   "Gold fell 16% in 11 months of 2026, its worst in a decade, BusinessLine reports from council data."
   ],
-  "items": [
+  "brief": {
+   "schema": "orob-brief.v1",
+   "date": "2026-12-13",
+   "slot": "morning",
+   "brief_id": "2026-12-13-0830",
+   "generated_at": "2026-12-13T03:00:47Z",
+   "expires_at": "2026-12-13T08:00:00Z",
+   "headline": "Gold rebounds Friday, still down for week after Fed hike",
+   "summary": "Spot gold rose 1.2% to $3,727.10 an ounce and MCX gold ended near Rs 1,27,688 per 10 g after the Fed hike.",
+   "bullets": [
     {
-      "id": "2d30bfb66e8ef2ec",
-      "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report",
-      "summary": "Spot gold rose $44.90, or 1.22%, to $3,727.10 an ounce and silver gained 1.52% to $43.67 in late US trading on Friday, Kitco reports, recovering part of Thursday's steep losses as crude oil fell about 6% to its lowest since August, Treasury yields edged lower and equities steadied. The Fed's hawkish outlook remains a headwind into year-end, and November CPI showed annual inflation easing to 3.7%.",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-11T22:02:29Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1022_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html",
-        "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms"
-      ],
-      "rank": 1
+     "text": "Kitco says falling oil and easier Treasury yields lifted bullion on Friday, though the hawkish Fed outlook remains a headwind.",
+     "item_ids": [
+      "2d30bfb66e8ef2ec",
+      "2ab6ae90a218fb35"
+     ]
     },
     {
-      "id": "ca87ce617373b748",
-      "rank": 2,
-      "title": "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
-      "summary": "MCX gold fell about 2% this week and silver plunged more than 5%, Mint reports, as expectations of further US rate hikes, a stronger dollar and elevated Treasury yields weighed on bullion despite Friday's international rebound. February gold futures closed Friday at Rs 1,27,688 per 10 g and March silver at Rs 1,53,624 per kg, while spot gold rose 1.2% to $3,726.90 an ounce.",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-12T05:21:03Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ca87ce617373b748.jpg",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india",
-        "fed"
-      ],
-      "breaking": false
+     "text": "BusinessLine reports heavier bridal sets returning in India as prices sit well below the January record, lifting jewellery volumes.",
+     "item_ids": [
+      "3e57537d02deb87e",
+      "ca87ce617373b748"
+     ]
     },
     {
-      "id": "2ab6ae90a218fb35",
-      "title": "Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold",
-      "summary": "Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-11T17:37:32Z",
-      "image_url": null,
-      "image_kind": "none",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 3
-    },
-    {
-      "id": "934e0d5d8224b3dc",
-      "title": "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
-      "summary": "PL Capital expects gold and silver to trade range-bound over the next two to three months as markets absorb the Fed rate hike, with longer-term drivers still supportive, Mint reports. MCX February gold closed Friday 0.11% higher at Rs 1,27,825 per 10 g, and the brokerage cites continued central-bank buying as support.",
-      "url": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-12T10:45:34Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/934e0d5d8224b3dc.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 4
-    },
-    {
-      "id": "c8e2b5f1c22e52e4",
-      "rank": 5,
-      "title": "Texas taps rainy-day fund for $500m gold buy",
-      "summary": "Texas has spent nearly $500 million from its rainy-day fund on more than 133,000 ounces of gold in 334 bars, under 2% of the $27.5 billion Economic Stabilization Fund, Mining.com reports. Comptroller Don Huffines said the purchase diversifies state investments and insures against currency devaluation; the bars will be stored at the Texas Bullion Depository.",
-      "url": "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/",
-      "source": "MINING.COM",
-      "source_domain": "mining.com",
-      "publisher_id": "mining-com",
-      "published_at": "2026-12-11T19:22:00Z",
-      "image_url": "https://www.mining.com/wp-content/uploads/2026/06/AdobeStock_993107916-scaled-e1782137694200.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "central-banks"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3c829f2aa98db96d",
-      "rank": 6,
-      "title": "Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
-      "summary": "Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.",
-      "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-11T23:15:22Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3e57537d02deb87e",
-      "title": "Gold gets lighter on wallet, heavier on brides",
-      "summary": "With gold nearly 30% below its January peak of Rs 1.80 lakh per 10 g, heavier traditional 22-carat bridal jewellery is back in favour, The Hindu BusinessLine reports. Jewellery sales volumes rose over 25% in November, IBJA president Prithviraj Kothari said, and jewellers expect the shift to lift volumes 10-15%.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-12T15:26:16Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/3e57537d02deb87e.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "festive",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 7
-    },
-    {
-      "id": "37379f2875910a41",
-      "title": "MCX Weekly: Silver Falls, Gas Jumps, Gold Dips",
-      "summary": "MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver plunged 5.18% to Rs 1,53,701 per kg, Marketcalls reports, with most of the damage on Thursday after the Fed hike. A firmer rupee, up 56 paise against the dollar, made MCX gold fall further than Comex gold.",
-      "url": "https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html",
-      "source": "Marketcalls",
-      "source_domain": "marketcalls.in",
-      "publisher_id": "marketcalls",
-      "published_at": "2026-12-12T13:00:00Z",
-      "image_url": "https://i0.wp.com/www.marketcalls.in/wp-content/uploads/2026/12/mcx-weekly-11-dec-2026-featured.jpg?fit=1536%2C688&ssl=1",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india",
-        "rupee",
-        "fed"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 8
-    },
-    {
-      "id": "8747d8dc1af6301a",
-      "title": "Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report",
-      "summary": "Jefferies strategist Christopher Wood still prefers gold over Bitcoin and sees the metal bottoming around $3,500 an ounce after its November intraday low of $3,427, Economic Times reports. Wood removed Bitcoin from a dollar pension portfolio in January and says he would reconsider only if gold were still above $5,000.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-12T08:22:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8747d8dc1af6301a.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 9
-    },
-    {
-      "id": "006ca39b88f0fd59",
-      "title": "Year-Ender 2026: Which countries bought the most gold this year?",
-      "summary": "Poland was the biggest central-bank gold buyer of 2026 through October with 140 tonnes, ahead of China's 129 tonnes and Uzbekistan's 63 tonnes, Upstox reports from World Gold Council data. Central banks added 40 tonnes in October, a seventh straight month of net buying, after a monthly high of 61 tonnes in September.",
-      "url": "https://upstox.com/news/personal-finance/commodities/year-ender-2026-which-countries-bought-the-most-gold-this-year-1/article-204935/",
-      "source": "Upstox",
-      "source_domain": "upstox.com",
-      "publisher_id": "upstox",
-      "published_at": "2026-12-12T04:22:15Z",
-      "image_url": "https://assets.upstox.com/content/assets/images/news/top-10-gold-buying-countries.webp",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 10
-    },
-    {
-      "id": "22f68c7d776a0ba0",
-      "title": "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
-      "summary": "Indian buyers are snapping up gold coins and bars after the US Federal Reserve's 25-basis-point hike pushed prices lower, with Mumbai spot gold at Rs 1.29 lakh per 10 g on Thursday and dealers reporting strong footfall since the previous evening. The report notes gold is down 16% in 2026 through November.",
-      "url": "https://www.industryodisha.com/business/indian-buyers-snap-up-gold-coins-and-bars-as-fed-rate-hike-lowers-prices",
-      "source": "Industry Odisha",
-      "source_domain": "industryodisha.com",
-      "publisher_id": "industry-odisha",
-      "published_at": "2026-12-11T04:41:51Z",
-      "image_url": "https://www.industryodisha.com/media-file/1218",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "mcx",
-        "india",
-        "fed"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 11
-    },
-    {
-      "id": "dc3e58ec58bccb1a",
-      "rank": 12,
-      "title": "India's forex reserves decline despite USD 4.74 billion jump in gold reserves: RBI",
-      "summary": "India's foreign exchange reserves fell $802 million to $698.59 billion in the week ended December 4, RBI data show, as foreign currency assets dropped $5.46 billion to $579.59 billion. The value of gold reserves jumped $4.74 billion to $95.93 billion, cushioning the fall and accounting for nearly 14% of total reserves.",
-      "url": "https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm",
-      "source": "New Kerala",
-      "source_domain": "newkerala.com",
-      "publisher_id": "new-kerala",
-      "published_at": "2026-12-11T12:29:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "rbi",
-        "rupee",
-        "india",
-        "central-banks"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "7a434ef043e42c2b",
-      "title": "SilverBeES Under Pressure as Global Silver Prices Fall Over 8%. Check Reasons Behind the Decline",
-      "summary": "Silver ETFs fell more than 4% on Friday, with Nippon India Silver ETF down 4.29% to ₹141.83 in morning trade, Kotak Neo reports, as global silver extended Thursday's 8% slide on a firm dollar and more Fed hikes. Weak industrial demand, including a paused US data-centre project, added to the pressure; Kotak Neo puts support at $42.20 an ounce.",
-      "url": "https://www.kotakneo.com/news/mutual-funds/silverbees-falls-over-4-percent-to-141-83-as-silver-prices-extend-losses-check-reasons-behind-the-fall/",
-      "source": "Kotak Neo",
-      "source_domain": "kotakneo.com",
-      "publisher_id": "kotak-neo",
-      "published_at": "2026-12-11T08:08:12Z",
-      "image_url": "https://www.kotakneo.com/uploads/Silver_Bees_Falls_Over_4_Percent_3c8aafb0f2.webp",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "silver"
-      ],
-      "tags": [
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 13
-    },
-    {
-      "id": "fd5b13b5c2f652b3",
-      "title": "Gold Prices Fall 30% From Record, Wedding Jewellery Demand Revives in Odisha",
-      "summary": "Jewellery showrooms across Odisha report reviving wedding demand as gold trades roughly 30% below its January record, Industry Odisha reports. In Bhubaneswar, 24-carat gold costs about Rs 1.28 lakh per 10 g and 22-carat jewellery gold Rs 1.15-1.18 lakh, drawing back families who had deferred purchases.",
-      "url": "https://www.industryodisha.com/odisha-1/gold-prices-fall-30-from-record-wedding-jewellery-demand-revives-in-odisha",
-      "source": "Industry Odisha",
-      "source_domain": "industryodisha.com",
-      "publisher_id": "industry-odisha",
-      "published_at": "2026-12-12T08:18:54Z",
-      "image_url": "https://www.industryodisha.com/media-file/1235",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "festive",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 14
+     "text": "No major macro release is due today; US core PCE on Dec 23 at 7:00 pm IST is the next calendar test for rate expectations.",
+     "item_ids": []
     }
-  ]
+   ]
+  }
+ },
+ "trending": [
+  {
+   "title": "Fed hike hangover",
+   "summary": "The Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound.",
+   "item_ids": [
+    "2ab6ae90a218fb35",
+    "2d30bfb66e8ef2ec",
+    "3c829f2aa98db96d"
+   ]
+  },
+  {
+   "title": "Silver's deeper slide",
+   "summary": "Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike.",
+   "item_ids": [
+    "ca87ce617373b748",
+    "37379f2875910a41"
+   ]
+  },
+  {
+   "title": "Central banks keep buying",
+   "summary": "Poland led 2026 central-bank buying through October, and Texas spent nearly $500 million of rainy-day funds on over 133,000 ounces of gold bars.",
+   "item_ids": [
+    "006ca39b88f0fd59",
+    "c8e2b5f1c22e52e4"
+   ]
+  },
+  {
+   "title": "Wedding demand revives",
+   "summary": "With gold about 30% below its January record, heavier 22-carat bridal sets are returning, November jewellery volumes rose over 25%, and Odisha showrooms report inquiries climbing.",
+   "item_ids": [
+    "3e57537d02deb87e",
+    "fd5b13b5c2f652b3",
+    "22f68c7d776a0ba0"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "2d30bfb66e8ef2ec",
+   "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report",
+   "summary": "Spot gold rose $44.90, or 1.22%, to $3,727.10 an ounce and silver gained 1.52% to $43.67 in late US trading on Friday, Kitco reports, recovering part of Thursday's steep losses as crude oil fell about 6% to its lowest since August, Treasury yields edged lower and equities steadied. The Fed's hawkish outlook remains a headwind into year-end, and November CPI showed annual inflation easing to 3.7%.",
+   "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+   "source": "Kitco",
+   "source_domain": "kitco.com",
+   "publisher_id": "kitco",
+   "published_at": "2026-12-11T22:02:29Z",
+   "image_url": "https://images.kitco.com/img/extract_0_0_1022_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+   "image_kind": "photo",
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "tags": [
+    "gold",
+    "silver",
+    "fed",
+    "global"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "ca87ce617373b748",
+   "rank": 2,
+   "title": "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed?",
+   "summary": "MCX gold fell about 2% this week and silver plunged more than 5%, Mint reports, as expectations of further US rate hikes, a stronger dollar and elevated Treasury yields weighed on bullion despite Friday's international rebound. February gold futures closed Friday at Rs 1,27,688 per 10 g and March silver at Rs 1,53,624 per kg, while spot gold rose 1.2% to $3,726.90 an ounce.",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2026-12-12T05:21:03Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ca87ce617373b748.jpg",
+   "image_kind": "photo",
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india",
+    "fed"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "2ab6ae90a218fb35",
+   "title": "Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold",
+   "summary": "Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.",
+   "url": "https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2026-12-11T17:37:32Z",
+   "image_url": null,
+   "image_kind": "none",
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "tags": [
+    "gold",
+    "fed",
+    "global"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 3
+  },
+  {
+   "id": "8f0e2a4ad4d75aa2",
+   "title": "Gold delivers worst return in 10 years, down 16% in 11 months of 2026, says World Gold Council",
+   "summary": "Gold fell 16% in the first 11 months of 2026, its weakest performance in a decade, with Indian prices down 8%, The Hindu BusinessLine reports from World Gold Council data. The council outlines four factors shaping the outlook for 2027.",
+   "url": "https://www.thehindubusinessline.com/markets/gold/gold-delivers-worst-return-in-10-years-down-16-in-11-months-of-2026-says-world-gold-council/article71799605.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2026-12-12T15:52:50Z",
+   "image_url": null,
+   "image_kind": "none",
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "tags": [
+    "gold",
+    "india",
+    "global"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 4
+  },
+  {
+   "id": "847a681d590b537a",
+   "title": "Gold's 2026 roller coaster: Prices fall 31% from peak - How often has gold crashed but still ended year with gains?",
+   "summary": "Gold hit a record high in early 2026 before falling nearly 31% from its peak, Mint reports. Historical data show gold finished higher in 36 of 46 years from 1980 to 2025 despite frequent temporary declines.",
+   "url": "https://www.livemint.com/market/commodities/golds-2026-roller-coaster-prices-fall-31-from-peak-how-often-has-gold-crashed-but-still-ended-year-with-gains-11797091092423.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2026-12-12T16:03:25Z",
+   "image_url": null,
+   "image_kind": "none",
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "tags": [
+    "gold",
+    "global"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 5
+  },
+  {
+   "id": "c8e2b5f1c22e52e4",
+   "rank": 6,
+   "title": "Texas taps rainy-day fund for $500m gold buy",
+   "summary": "Texas has spent nearly $500 million from its rainy-day fund on more than 133,000 ounces of gold in 334 bars, under 2% of the $27.5 billion Economic Stabilization Fund, Mining.com reports. Comptroller Don Huffines said the purchase diversifies state investments and insures against currency devaluation; the bars will be stored at the Texas Bullion Depository.",
+   "url": "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/",
+   "source": "MINING.COM",
+   "source_domain": "mining.com",
+   "publisher_id": "mining-com",
+   "published_at": "2026-12-11T19:22:00Z",
+   "image_url": "https://www.mining.com/wp-content/uploads/2026/06/AdobeStock_993107916-scaled-e1782137694200.jpeg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global",
+    "central-banks"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "3c829f2aa98db96d",
+   "rank": 7,
+   "title": "Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
+   "summary": "Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.",
+   "url": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+   "source": "Kitco",
+   "source_domain": "kitco.com",
+   "publisher_id": "kitco",
+   "published_at": "2026-12-11T23:15:22Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "3e57537d02deb87e",
+   "title": "Gold gets lighter on wallet, heavier on brides",
+   "summary": "With gold nearly 30% below its January peak of Rs 1.80 lakh per 10 g, heavier traditional 22-carat bridal jewellery is back in favour, The Hindu BusinessLine reports. Jewellery sales volumes rose over 25% in November, IBJA president Prithviraj Kothari said, and jewellers expect the shift to lift volumes 10-15%.",
+   "url": "https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2026-12-12T15:26:16Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/3e57537d02deb87e.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "festive",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 8
+  },
+  {
+   "id": "37379f2875910a41",
+   "title": "MCX Weekly: Silver Falls, Gas Jumps, Gold Dips",
+   "summary": "MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver plunged 5.18% to Rs 1,53,701 per kg, Marketcalls reports, with most of the damage on Thursday after the Fed hike. A firmer rupee, up 56 paise against the dollar, made MCX gold fall further than Comex gold.",
+   "url": "https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html",
+   "source": "Marketcalls",
+   "source_domain": "marketcalls.in",
+   "publisher_id": "marketcalls",
+   "published_at": "2026-12-12T13:00:00Z",
+   "image_url": "https://i0.wp.com/www.marketcalls.in/wp-content/uploads/2026/12/mcx-weekly-11-dec-2026-featured.jpg?fit=1536%2C688&ssl=1",
+   "image_kind": "photo",
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india",
+    "rupee",
+    "fed"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 9
+  },
+  {
+   "id": "8747d8dc1af6301a",
+   "title": "Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report",
+   "summary": "Jefferies strategist Christopher Wood still prefers gold over Bitcoin and sees the metal bottoming around $3,500 an ounce after its November intraday low of $3,427, Economic Times reports. Wood removed Bitcoin from a dollar pension portfolio in January and says he would reconsider only if gold were still above $5,000.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms",
+   "source": "Economic Times",
+   "source_domain": "economictimes.indiatimes.com",
+   "publisher_id": "economic-times",
+   "published_at": "2026-12-12T08:22:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8747d8dc1af6301a.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 10
+  },
+  {
+   "id": "006ca39b88f0fd59",
+   "title": "Year-Ender 2026: Which countries bought the most gold this year?",
+   "summary": "Poland was the biggest central-bank gold buyer of 2026 through October with 140 tonnes, ahead of China's 129 tonnes and Uzbekistan's 63 tonnes, Upstox reports from World Gold Council data. Central banks added 40 tonnes in October, a seventh straight month of net buying, after a monthly high of 61 tonnes in September.",
+   "url": "https://upstox.com/news/personal-finance/commodities/year-ender-2026-which-countries-bought-the-most-gold-this-year-1/article-204935/",
+   "source": "Upstox",
+   "source_domain": "upstox.com",
+   "publisher_id": "upstox",
+   "published_at": "2026-12-12T04:22:15Z",
+   "image_url": "https://assets.upstox.com/content/assets/images/news/top-10-gold-buying-countries.webp",
+   "image_kind": "photo",
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "tags": [
+    "gold",
+    "central-banks",
+    "global"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 11
+  },
+  {
+   "id": "22f68c7d776a0ba0",
+   "title": "Indian buyers snap up gold coins and bars as Fed rate hike lowers prices",
+   "summary": "Indian buyers are snapping up gold coins and bars after the US Federal Reserve's 25-basis-point hike pushed prices lower, with Mumbai spot gold at Rs 1.29 lakh per 10 g on Thursday and dealers reporting strong footfall since the previous evening. The report notes gold is down 16% in 2026 through November.",
+   "url": "https://www.industryodisha.com/business/indian-buyers-snap-up-gold-coins-and-bars-as-fed-rate-hike-lowers-prices",
+   "source": "Industry Odisha",
+   "source_domain": "industryodisha.com",
+   "publisher_id": "industry-odisha",
+   "published_at": "2026-12-11T04:41:51Z",
+   "image_url": "https://www.industryodisha.com/media-file/1218",
+   "image_kind": "photo",
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "tags": [
+    "gold",
+    "mcx",
+    "india",
+    "fed"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 12
+  },
+  {
+   "id": "dc3e58ec58bccb1a",
+   "rank": 13,
+   "title": "India's forex reserves decline despite USD 4.74 billion jump in gold reserves: RBI",
+   "summary": "India's foreign exchange reserves fell $802 million to $698.59 billion in the week ended December 4, RBI data show, as foreign currency assets dropped $5.46 billion to $579.59 billion. The value of gold reserves jumped $4.74 billion to $95.93 billion, cushioning the fall and accounting for nearly 14% of total reserves.",
+   "url": "https://www.newkerala.com/news/a/indias-forex-reserves-decline-despite-usd-474-billion-692.htm",
+   "source": "New Kerala",
+   "source_domain": "newkerala.com",
+   "publisher_id": "new-kerala",
+   "published_at": "2026-12-11T12:29:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "rbi",
+    "rupee",
+    "india",
+    "central-banks"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "fd5b13b5c2f652b3",
+   "title": "Gold Prices Fall 30% From Record, Wedding Jewellery Demand Revives in Odisha",
+   "summary": "Jewellery showrooms across Odisha report reviving wedding demand as gold trades roughly 30% below its January record, Industry Odisha reports. In Bhubaneswar, 24-carat gold costs about Rs 1.28 lakh per 10 g and 22-carat jewellery gold Rs 1.15-1.18 lakh, drawing back families who had deferred purchases.",
+   "url": "https://www.industryodisha.com/odisha-1/gold-prices-fall-30-from-record-wedding-jewellery-demand-revives-in-odisha",
+   "source": "Industry Odisha",
+   "source_domain": "industryodisha.com",
+   "publisher_id": "industry-odisha",
+   "published_at": "2026-12-12T08:18:54Z",
+   "image_url": "https://www.industryodisha.com/media-file/1235",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "festive",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 14
+  }
+ ]
 }
