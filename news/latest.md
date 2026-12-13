@@ -1,21 +1,20 @@
-# Gold & Silver for Indian buyers · 2026-12-12T22:00Z
+# Gold & Silver for Indian buyers · 2026-12-13T00:00Z
 
 > Gold ends week lower despite Friday rebound; MCX silver down 5%
 
-Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. PL Capital sees range-bound trading near term, while Odisha jewellers report wedding demand reviving as prices sit about 30% below the January record.
+Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in late US trading on Friday as crude oil fell about 6% and Treasury yields eased, but bullion stayed on track for a weekly loss after the Fed's 25bp hike to 4.00-4.25%. On MCX, gold fell about 2% this week to Rs 1,27,688 per 10 g and silver plunged more than 5% to Rs 1,53,624 per kg, Mint reports. With prices about 30% below the January record, heavier 22-carat bridal sets are returning and November jewellery volumes rose over 25%, BusinessLine reports.
 
 - Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 as oil fell about 6%, Kitco reports.
 - MCX gold fell about 2% this week to Rs 1,27,688 per 10 g and silver over 5% to Rs 1,53,624 per kg, Mint reports.
-- Gold fell 16% through November, its worst return in more than a decade, the World Gold Council says.
+- Poland led 2026 central-bank gold buying through October with 140 tonnes, Upstox reports from council data.
 - PL Capital expects range-bound gold and silver trading for two to three months after the Fed hike, Mint reports.
-- India's gold reserves jumped $4.74 billion to $95.93 billion in the week ended December 4, RBI data show.
+- Jewellery volumes rose over 25% in November as heavier 22-carat bridal sets returned, BusinessLine reports.
 
 ## Trending
-- **Fed hike hangover**: The Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound. (stories 3, 1, 7)
-- **Worst year in a decade**: Gold fell 16% through November, its worst return in more than a decade, the World Gold Council says, with macro conditions set to drive 2027. (stories 4, 5, 9)
+- **Fed hike hangover**: The Fed's 25bp hike to 4.00-4.25% and signals of more rises in 2027 have gold on course for a weekly loss despite Friday's rebound. (stories 3, 1, 6)
 - **Silver's deeper slide**: Silver plunged more than 5% on MCX this week to Rs 1,53,624 per kg despite Friday's rebound, Mint reports, after sliding sharply since the Fed hike. (stories 2, 13, 8)
-- **Central banks keep buying**: Poland led 2026 central-bank buying through October, and Texas spent nearly $500 million of rainy-day funds on over 133,000 ounces of gold bars. (stories 10, 6)
-- **Wedding demand revives**: With gold about 30% below its January record, Odisha showrooms report wedding jewellery inquiries climbing again, Industry Odisha reports. (stories 14, 11)
+- **Central banks keep buying**: Poland led 2026 central-bank buying through October, and Texas spent nearly $500 million of rainy-day funds on over 133,000 ounces of gold bars. (stories 10, 5)
+- **Wedding demand revives**: With gold about 30% below its January record, heavier 22-carat bridal sets are returning, November jewellery volumes rose over 25%, and Odisha showrooms report inquiries climbing. (stories 7, 14, 11)
 
 ## Stories
 1. [Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation) — *Kitco*, 2026-12-11T22:02:29Z
@@ -24,14 +23,14 @@ Spot gold rose 1.2% to $3,727.10 an ounce and silver gained 1.5% to $43.67 in la
    MCX gold fell about 2% this week and silver plunged more than 5%, Mint reports, as expectations of further US rate hikes, a stronger dollar and elevated Treasury yields weighed on bullion despite Friday's international rebound. February gold futures closed Friday at Rs 1,27,688 per 10 g and March silver at Rs 1,53,624 per kg, while spot gold rose 1.2% to $3,726.90 an ounce.
 3. [Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold](https://www.fxempire.com/forecasts/article/gold-weekly-forecast-fed-rate-outlook-threatens-a-recovery-in-gold-1651703) — *FXEmpire*, 2026-12-11T17:37:32Z
    Gold is heading for a losing week after the Fed's 25bp hike to 4.00–4.25% and signals that policy may stay restrictive, FXEmpire reports, with any recovery facing resistance between $3,800 and $4,000. Physically backed gold ETFs lost a net $1.6 billion in November; the next tests are Tuesday's producer prices and Wednesday's retail sales. Gold traded near $3,712.
-4. [Macro will drive gold prices in 2027, but central banks, China and India will play their part – World Gold Council](https://www.miningdiscovery.com/news/macro-will-drive-gold-prices-in-2027-but-central-banks-china-and-india-will-play-their-part-world-gold-council) — *Mining Discovery*, 2026-12-11T00:00:00Z
-   Gold fell 16% through November 2026, its worst return in more than a decade, as a stronger dollar, higher rates and shifting investor sentiment weighed, the World Gold Council says in its 2027 outlook. Robust investment demand from Asia and Europe and continued central-bank buying cushioned the decline, and the council says 2027 will hinge mainly on the global macroeconomic environment.
-5. [Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels](https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html) — *Mint*, 2026-12-12T10:45:34Z
+4. [Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels](https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html) — *Mint*, 2026-12-12T10:45:34Z
    PL Capital expects gold and silver to trade range-bound over the next two to three months as markets absorb the Fed rate hike, with longer-term drivers still supportive, Mint reports. MCX February gold closed Friday 0.11% higher at Rs 1,27,825 per 10 g, and the brokerage cites continued central-bank buying as support.
-6. [Texas taps rainy-day fund for $500m gold buy](https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/) — *MINING.COM*, 2026-12-11T19:22:00Z
+5. [Texas taps rainy-day fund for $500m gold buy](https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/) — *MINING.COM*, 2026-12-11T19:22:00Z
    Texas has spent nearly $500 million from its rainy-day fund on more than 133,000 ounces of gold in 334 bars, under 2% of the $27.5 billion Economic Stabilization Fund, Mining.com reports. Comptroller Don Huffines said the purchase diversifies state investments and insures against currency devaluation; the bars will be stored at the Texas Bullion Depository.
-7. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
+6. [Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700](https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main) — *Kitco*, 2026-12-11T23:15:22Z
    Wall Street analysts stayed divided on gold's near-term path in Kitco's weekly survey after the Fed's hike and signals of more tightening in 2027, while Main Street retained a bullish bias as spot gold held above $3,700 an ounce following Friday's rebound from a $3,640.90 weekly low.
+7. [Gold gets lighter on wallet, heavier on brides](https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece) — *The Hindu BusinessLine*, 2026-12-12T15:26:16Z
+   With gold nearly 30% below its January peak of Rs 1.80 lakh per 10 g, heavier traditional 22-carat bridal jewellery is back in favour, The Hindu BusinessLine reports. Jewellery sales volumes rose over 25% in November, IBJA president Prithviraj Kothari said, and jewellers expect the shift to lift volumes 10-15%.
 8. [MCX Weekly: Silver Falls, Gas Jumps, Gold Dips](https://www.marketcalls.in/commodities/mcx-weekly-silver-falls-gas-jumps-gold-dips.html) — *Marketcalls*, 2026-12-12T13:00:00Z
    MCX February gold fell 1.79% this week to Rs 1,27,825 per 10 g and March silver plunged 5.18% to Rs 1,53,701 per kg, Marketcalls reports, with most of the damage on Thursday after the Fed hike. A firmer rupee, up 56 paise against the dollar, made MCX gold fall further than Comex gold.
 9. [Gold, Bitcoin, Nvidia & more: What Jefferies' Chris Wood said in his latest GREED & fear report](https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms) — *Economic Times*, 2026-12-12T08:22:00Z
