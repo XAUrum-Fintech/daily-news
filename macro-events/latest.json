@@ -1,32 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-13T00:27:53Z",
+  "generated_at": "2026-12-13T11:05:44Z",
   "event_count": 49,
   "events": [
-    {
-      "id": "india-cpi-2026-09-14",
-      "kind": "india_cpi",
-      "title": "India inflation (CPI)",
-      "status": "released",
-      "scheduled_at": "2026-09-14T16:00:00+05:30",
-      "scheduled_tz": "Asia/Kolkata",
-      "metrics": [
-        {
-          "key": "cpi_yoy",
-          "label": "CPI, year on year",
-          "unit": "percent",
-          "actual": 4.82,
-          "forecast": null,
-          "previous": 4.45,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "Indian consumer prices rose 4.82 percent in the year to August.",
-      "forecast_source": null,
-      "source_url": "https://www.mospi.gov.in/uploads/documents/productChartTable/1789491079168-Press%20Release%20of%20CPI%20for%20August%202026.pdf",
-      "published_at": "2026-09-14T10:30:00Z"
-    },
     {
       "id": "fed-2026-09-16",
       "kind": "fed_rate",
@@ -1069,6 +1045,20 @@
       "title": "India inflation (CPI)",
       "status": "scheduled",
       "scheduled_at": "2027-03-12T16:00:00+05:30",
+      "scheduled_tz": "Asia/Kolkata",
+      "metrics": [],
+      "revisions": [],
+      "summary": "How much Indian consumer prices rose over the past year.",
+      "forecast_source": null,
+      "source_url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "india-cpi-2027-04-12",
+      "kind": "india_cpi",
+      "title": "India inflation (CPI)",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-12T16:00:00+05:30",
       "scheduled_tz": "Asia/Kolkata",
       "metrics": [],
       "revisions": [],
