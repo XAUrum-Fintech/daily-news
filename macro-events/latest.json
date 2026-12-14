@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-14T00:28:00Z",
+  "generated_at": "2026-12-14T10:47:56Z",
   "event_count": 49,
   "events": [
     {
@@ -1001,15 +1001,25 @@
       "id": "india-cpi-2026-12-14",
       "kind": "india_cpi",
       "title": "India inflation (CPI)",
-      "status": "scheduled",
+      "status": "released",
       "scheduled_at": "2026-12-14T16:00:00+05:30",
       "scheduled_tz": "Asia/Kolkata",
-      "metrics": [],
+      "metrics": [
+        {
+          "key": "cpi_yoy",
+          "label": "CPI, year on year",
+          "unit": "percent",
+          "actual": 6.17,
+          "forecast": null,
+          "previous": 6.09,
+          "previous_first_print": null
+        }
+      ],
       "revisions": [],
-      "summary": "How much Indian consumer prices rose over the past year.",
+      "summary": "Indian consumer prices rose 6.17 percent in the year to November.",
       "forecast_source": null,
       "source_url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf",
-      "published_at": null
+      "published_at": "2026-12-14T10:47:56Z"
     },
     {
       "id": "india-cpi-2027-01-12",
