@@ -1,454 +1,482 @@
 {
-  "schema": "orob-news.v1",
-  "edition_id": "2026-12-14T14:00Z",
-  "generated_at": "2026-12-14T14:03:41Z",
-  "window": {
-    "from": "2026-12-14T12:00:00Z",
-    "to": "2026-12-14T14:00:00Z"
-  },
-  "insights": {
-    "headline": "Silver leads MCX slide as oil rebound revives Fed hike fears",
-    "summary": "MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per kg by Monday evening, Upstox reports, while spot gold fell 1.2% and silver 2.6% as an oil rebound revived Fed hike fears, Reuters reports. India November retail inflation rose to 6.17%, above the RBI band, and the rupee closed firmer at 92.18 per dollar.",
-    "points": [
-      "MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per kg by Monday evening, Upstox reports.",
-      "Spot gold fell 1.2% and silver 2.6% on Monday as an oil rebound revived Fed hike fears, Reuters reports.",
-      "India November retail inflation was 6.17%, up from 6.09% in October and below a 6.3% poll, Reuters reports.",
-      "The rupee rose 0.26% to close at 92.18 per dollar, a two-week high, Economic Times reports.",
-      "Gold faces support at $3,700 as markets price an 85% chance of a January Fed hike, FXEmpire reports."
-    ],
-    "brief": {
-      "schema": "orob-brief.v1",
-      "brief_id": "2026-12-14-1837",
-      "date": "2026-12-14",
-      "generated_at": "2026-12-14T13:07:40Z",
-      "slot": "evening",
-      "expires_at": "2026-12-14T18:29:00Z",
-      "headline": "Silver leads day's slide as Fed fears return",
-      "summary": "MCX gold fell 0.59% to Rs 1,26,940 per 10 g and silver 0.94% to Rs 1,52,180 per kg, BusinessLine reports.",
-      "bullets": [
-        {
-          "text": "Reuters says an oil rebound revived inflation worries and Fed hike expectations, extending last week's slide, silver falling faster.",
-          "item_ids": [
-            "106d54240997ea94",
-            "97afb24da70c515e"
-          ]
-        },
-        {
-          "text": "November inflation stayed above the RBI band, Reuters reports, while a firmer rupee on inflows cushioned domestic prices.",
-          "item_ids": [
-            "715424ba6fc945f5",
-            "22e3ee816420bef7"
-          ]
-        },
-        {
-          "text": "Watch US producer prices on Tuesday; a hotter print could firm Fed tightening expectations and pressure bullion, stories say.",
-          "item_ids": [
-            "4ba2dd5b8cdeb8f9"
-          ]
-        }
-      ]
-    }
-  },
-  "trending": [
-    {
-      "title": "Silver leads the slide",
-      "summary": "MCX silver fell 1.90% to Rs 1,50,700 per kg and gold 1.02% to Rs 1,26,387 per 10 g by Monday evening, while spot silver fell 2.6% as an oil rebound revived Fed hike fears.",
-      "item_ids": [
-        "2a062c47619b93b3",
-        "106d54240997ea94"
-      ]
-    },
-    {
-      "title": "Inflation above the RBI band",
-      "summary": "November retail inflation rose to 6.17%, below the 6.3% poll but above the RBI tolerance band, keeping tightening expectations in focus.",
-      "item_ids": [
-        "715424ba6fc945f5"
-      ]
-    },
-    {
-      "title": "Rupee firms on inflows",
-      "summary": "The rupee closed at 92.18 per dollar, a two-week high, as stock inflows outweighed a stronger dollar and eased domestic price pressure.",
-      "item_ids": [
-        "22e3ee816420bef7"
-      ]
-    },
-    {
-      "title": "$3,700 support in focus",
-      "summary": "FXEmpire says dollar strength and further Fed hike expectations threaten gold support at $3,700, with futures near $3,730.",
-      "item_ids": [
-        "b72788b9fc047eae",
-        "217bf9b8fd10ce86"
-      ]
-    }
+ "schema": "orob-news.v1",
+ "edition_id": "2026-12-14T16:00Z",
+ "generated_at": "2026-12-14T16:00:41Z",
+ "window": {
+  "from": "2026-12-14T14:00:00Z",
+  "to": "2026-12-14T16:00:00Z"
+ },
+ "insights": {
+  "headline": "Silver leads MCX and Delhi slide as Fed hike fears build",
+  "summary": "MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per kg by Monday evening, Upstox reports, while Delhi gold fell Rs 1,400 to Rs 1,30,400 and silver Rs 4,800 to Rs 1,53,200 per kg, PTI reports. Spot gold fell 1.2% and silver 2.6% as an oil rebound and hawkish Fed comments revived hike fears, Reuters reports.",
+  "points": [
+   "MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per kg by Monday evening, Upstox reports.",
+   "Delhi gold fell Rs 1,400 to Rs 1,30,400 per 10 g and silver Rs 4,800 to Rs 1,53,200 per kg, PTI reports.",
+   "Spot gold fell 1.2% and silver 2.6% on Monday as an oil rebound revived Fed hike fears, Reuters reports.",
+   "St. Louis Fed President Musalem told CNBC a few more rate increases are needed through the spring, Reuters reports.",
+   "India November retail inflation was 6.17%, above the RBI band, while the rupee closed firmer at 92.18 per dollar."
   ],
-  "items": [
+  "brief": {
+   "schema": "orob-brief.v1",
+   "brief_id": "2026-12-14-1837",
+   "date": "2026-12-14",
+   "generated_at": "2026-12-14T13:07:40Z",
+   "slot": "evening",
+   "expires_at": "2026-12-14T18:29:00Z",
+   "headline": "Silver leads day's slide as Fed fears return",
+   "summary": "MCX gold fell 0.59% to Rs 1,26,940 per 10 g and silver 0.94% to Rs 1,52,180 per kg, BusinessLine reports.",
+   "bullets": [
     {
-      "title": "MCX silver falls 1.9% as gold drops to Rs 1.26 lakh",
-      "summary": "MCX gold was down 1.02% at Rs 1,26,387 per 10 grams and silver fell 1.90% to Rs 1,50,700 per kg by 5:37 pm IST on Monday, Upstox reports from exchange data, as India's November retail inflation stayed above the RBI tolerance level and Fed hike expectations weighed.",
-      "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/",
-      "source": "Upstox",
-      "source_domain": "upstox.com",
-      "publisher_id": "upstox",
-      "published_at": "2026-12-14T13:42:52Z",
-      "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricesilver4214.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "2a062c47619b93b3",
-      "rank": 1
+     "text": "Reuters says an oil rebound revived inflation worries and Fed hike expectations, extending last week's slide, silver falling faster.",
+     "item_ids": [
+      "106d54240997ea94",
+      "97afb24da70c515e"
+     ]
     },
     {
-      "title": "Silver leads bullion slide as Fed outlook weighs",
-      "summary": "Gold and silver traded lower on MCX on Monday, extending last week's losses as expectations of further Fed rate hikes and a stronger dollar weighed, The Hindu BusinessLine reports. MCX gold was around Rs 1,26,940 per 10 grams, down 0.59%, and silver fell 0.94% to about Rs 1,52,180 per kg. Silver lost about 5.4% last week against gold's roughly 2% fall.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-14T07:30:47Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/gmzi4u/article71813171.ece/alternates/LANDSCAPE_1200/IMG_bl19_page1_rromo_2_1_LDGQLKHA.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "97afb24da70c515e",
-      "rank": 2
+     "text": "November inflation stayed above the RBI band, Reuters reports, while a firmer rupee on inflows cushioned domestic prices.",
+     "item_ids": [
+      "715424ba6fc945f5",
+      "22e3ee816420bef7"
+     ]
     },
     {
-      "title": "Gold falls as rising oil prices stoke rate hike fears",
-      "summary": "Spot gold fell 1.2% and silver 2.6% on Monday as a rebound in oil prices from four-month lows reinforced inflation worries and expectations of further Fed rate hikes, Reuters reports. Traders await US producer prices on Tuesday, with markets pricing over 82% odds of a January quarter-point hike, Reuters says.",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-14T11:10:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "106d54240997ea94",
-      "rank": 3
-    },
-    {
-      "title": "India's November retail inflation at 6.17% on-year",
-      "summary": "India's annual retail inflation was 6.17% in November, up from 6.09% in October and below the 6.3% a Reuters poll had projected, government data showed on Monday. The print stays above the RBI's 2% to 6% tolerance band, keeping further tightening in focus for domestic bullion.",
-      "url": "https://www.reuters.com/world/india/indias-november-retail-inflation-617-on-year-2026-12-14/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-14T10:30:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "india",
-        "rbi",
-        "gold"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "715424ba6fc945f5",
-      "rank": 4
-    },
-    {
-      "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
-      "summary": "The rupee rose 0.26% to close at 92.18 per dollar on Monday after reaching a two-week high, Economic Times reports, as stock inflows and dollar sales outweighed a stronger US dollar. A firmer rupee eases one source of pressure on domestic gold and silver prices.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-14T10:27:27Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/22e3ee816420bef7.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "rupee",
-        "india"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "22e3ee816420bef7",
-      "rank": 5
-    },
-    {
-      "id": "4b7cdde589af8cc5",
-      "title": "Gold, silver prices under pressure: Key factors investors should watch this week",
-      "summary": "Gold and silver stayed under pressure on Monday after weekly losses, CNBC-TV18 reports: MCX February gold fell Rs 2,554, or 2%, last week and March silver 5.4%, while spot gold was little changed near $3,726 an ounce early in the session. US inflation data, the dollar and central-bank decisions this week are the drivers to watch.",
-      "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-under-pressure-factors-investors-should-watch-20053754.htm",
-      "source": "CNBC-TV18",
-      "source_domain": "cnbctv18.com",
-      "publisher_id": "cnbc-tv18",
-      "published_at": "2026-12-14T01:50:42Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4b7cdde589af8cc5.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "comex",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 6
-    },
-    {
-      "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
-      "summary": "Gold lost 16% through November after its record run ended, as higher interest rates and a stronger US dollar weighed, Economic Times reports, citing the World Gold Council. The council sees gold moving about 5% either way in 2027 if consensus expectations hold, with a further fall if rates stay high and a rebound if conditions deteriorate.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-14T11:03:24Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/273077ff4870fe26.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "central-banks"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "273077ff4870fe26",
-      "rank": 7
-    },
-    {
-      "title": "Gold faces $3,700 breakdown risk after Fed signals more hikes",
-      "summary": "Gold struggled despite easing real yields as dollar strength and expectations of further Fed hikes threatened support at $3,700, FXEmpire reports. Markets price an 85% chance of a January hike, it says, citing CME FedWatch via Reuters, while futures traded near $3,730.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-faces-3700-breakdown-risk-after-fed-signals-more-hikes-1652112",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-14T13:40:44Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "b72788b9fc047eae",
-      "rank": 8
-    },
-    {
-      "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
-      "summary": "The Bank of Korea bought 350 kilograms of domestically produced gold on Monday, its first physical purchase in 13 years, Seoul Economic Daily reports. The deal, paid in won for metal that would otherwise have been exported, lifts its holdings to 104.75 tonnes from 104.4 tonnes and extends this year's run of central-bank buying.",
-      "url": "https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase",
-      "source": "Seoul Economic Daily",
-      "source_domain": "en.sedaily.com",
-      "publisher_id": "seoul-economic-daily",
-      "published_at": "2026-12-14T11:41:00Z",
-      "image_url": "https://wimg.sedaily.com/news/cms/2026/12/14/rcv.YNA.20260113.PYH2026011311870001300_P1.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "5dd8bcb6fdbe19a8",
-      "rank": 9
-    },
-    {
-      "title": "Gold Recovery Falters, 3,700 Support in Focus",
-      "summary": "Gold's recovery attempt faltered on Monday, with the $3,700 an ounce support level in focus, Investing.com analysis says, as expectations of further Fed rate rises and a firm dollar kept pressure on bullion after last week's slide.",
-      "url": "https://www.investing.com/analysis/gold-recovery-falters-3700-support-in-focus-200693492",
-      "source": "Investing.com",
-      "source_domain": "investing.com",
-      "publisher_id": "investing",
-      "published_at": "2026-12-14T08:10:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "comex",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "217bf9b8fd10ce86",
-      "rank": 10
-    },
-    {
-      "id": "87ea273f0f70247e",
-      "rank": 11,
-      "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-      "summary": "Analysts expect gold and silver to stay volatile next week as investors track US inflation data, Fed guidance, the dollar and central-bank decisions in Britain, the euro area and Japan, Business Standard reports. MCX February gold fell 2% this week to about Rs 1.27 lakh per 10 g and March silver fell 5.4% to about Rs 1.53 lakh per kg, after the Fed raised rates to 4-4.25%.",
-      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
-      "source": "Business Standard",
-      "source_domain": "business-standard.com",
-      "publisher_id": "business-standard",
-      "published_at": "2026-12-13T14:14:10Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/87ea273f0f70247e.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "comex",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4ba2dd5b8cdeb8f9",
-      "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
-      "summary": "FXEmpire puts gold near $3,726 an ounce early on Monday ahead of Tuesday's US producer prices, with a break below $3,570 support risking $3,400-$3,500 in its forecast and a recovery above $3,850 opening $3,900-$4,000. For silver it flags $42.50 as the level whose loss risks $38-$40.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-hike-bets-weigh-ahead-of-us-ppi-1651963",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-14T05:07:24Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "comex",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 12
-    },
-    {
-      "id": "d224ac2607ec79c1",
-      "title": "Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth",
-      "summary": "Gold has corrected about 30% from its January 2026 peak, and ICICI Securities says Titan's same-store sales growth could turn negative near minus 3% in the March quarter while Kalyan Jewellers slows to about 1%, NDTV Profit reports. Prices near Rs 1,25,000 per 10 g would be about 17% lower year on year, with a possible earnings miss of 5-7 percentage points.",
-      "url": "https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2026-12-14T04:53:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 13
-    },
-    {
-      "id": "c90598025483974b",
-      "rank": 14,
-      "title": "Gold Price Outlook: Why MCX Near Rs 1.28 Lakh And $3,854 On COMEX Are Make-Or-Break Levels",
-      "summary": "Gold rebounded from its November 25 low of $3,426.81 to about $3,728 an ounce on December 11, but NDTV Profit reports selling near $3,853-$3,870 leaves COMEX resistance at $3,840-$3,870 and support at $3,700-$3,670. MCX gold, down about 2% to Rs 1,27,688 per 10 g, faces resistance at Rs 1,28,000 with support at Rs 1,27,300, while MCX silver fell about 5.4% to Rs 1,53,624 per kg.",
-      "url": "https://www.ndtvprofit.com/markets/gold-price-outlook-why-mcx-near-rs-1-28-lakh-and-3-854-on-comex-are-make-or-break-levels-12458987",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2026-12-13T17:04:28Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "comex",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "14aa931b0b551077",
-      "rank": 15,
-      "title": "Gold price prediction: 24K gold in India may average ₹1.38 lakh in 2027 and rise to ₹1.74 lakh by 2030",
-      "summary": "PrimeXBT forecasts average 24K gold in India rising from Rs 1,27,500 per 10 g in December 2026 to Rs 1,38,800 in 2027 and Rs 1,73,600 by 2030, Mint reports, assuming the rupee near 95 per dollar from 2027 and import duty and GST unchanged. The ranges are wide, from Rs 1,11,100 to Rs 1,66,600 for 2027, after IBJA 999 gold fell about 17% from September 4 to Rs 1,27,241 on December 11.",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-prediction-24k-gold-in-india-may-average-1-38-lakh-in-2027-and-rise-to-1-74-lakh-by-2030-11797174657918.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-13T16:02:16Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/14aa931b0b551077.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "rupee",
-        "import-duty"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
+     "text": "Watch US producer prices on Tuesday; a hotter print could firm Fed tightening expectations and pressure bullion, stories say.",
+     "item_ids": [
+      "4ba2dd5b8cdeb8f9"
+     ]
     }
-  ]
+   ]
+  }
+ },
+ "trending": [
+  {
+   "title": "Silver leads the slide",
+   "summary": "MCX silver fell 1.90% to Rs 1,50,700 per kg and Delhi silver plunged Rs 4,800 to Rs 1,53,200 per kg, while spot silver fell 2.6% as Fed hike fears returned.",
+   "item_ids": [
+    "2a062c47619b93b3",
+    "397136dda4f9797b",
+    "106d54240997ea94"
+   ]
+  },
+  {
+   "title": "Hawkish Fed talk builds",
+   "summary": "Musalem told CNBC a few more rate increases are needed through the spring, Reuters reports, after an oil rebound revived inflation worries.",
+   "item_ids": [
+    "106d54240997ea94"
+   ]
+  },
+  {
+   "title": "Inflation above the RBI band",
+   "summary": "November retail inflation rose to 6.17%, below the 6.3% poll but above the RBI tolerance band, keeping tightening expectations in focus.",
+   "item_ids": [
+    "715424ba6fc945f5"
+   ]
+  },
+  {
+   "title": "Rupee firms on inflows",
+   "summary": "The rupee closed at 92.18 per dollar, a two-week high, as stock inflows outweighed a stronger dollar and eased domestic price pressure.",
+   "item_ids": [
+    "22e3ee816420bef7"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "title": "MCX silver falls 1.9% as gold drops to Rs 1.26 lakh",
+   "summary": "MCX gold was down 1.02% at Rs 1,26,387 per 10 grams and silver fell 1.90% to Rs 1,50,700 per kg by 5:37 pm IST on Monday, Upstox reports from exchange data, as India's November retail inflation stayed above the RBI tolerance level and Fed hike expectations weighed.",
+   "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/",
+   "source": "Upstox",
+   "source_domain": "upstox.com",
+   "publisher_id": "upstox",
+   "published_at": "2026-12-14T13:42:52Z",
+   "image_url": "https://assets.upstox.com/content/assets/images/news/goldpricesilver4214.webp",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "2a062c47619b93b3",
+   "rank": 1
+  },
+  {
+   "id": "397136dda4f9797b",
+   "rank": 2,
+   "title": "Gold falls Rs 1,400 to Rs 1.30 lakh per 10 gm; silver declines Rs 4,800 per kg",
+   "summary": "Delhi gold fell Rs 1,400 to Rs 1,30,400 per 10 grams for a third session and silver plunged Rs 4,800 to Rs 1,53,200 per kg on Monday, PTI reports, citing the All India Sarafa Association. A stronger rupee at 92.19 per dollar and spot gold down 1.11% to $3,689.91 an ounce weighed, with silver down 2.22% to $42.87.",
+   "url": "https://thesentimes.com/gold-falls-rs-1400-to-rs-1-30-lakh-per-10-gm-silver-declines-rs-4800-per-kg/",
+   "source": "The Sen Times",
+   "source_domain": "thesentimes.com",
+   "publisher_id": "sen-times",
+   "published_at": "2026-12-14T13:27:55Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "india",
+    "rupee"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "title": "Silver leads bullion slide as Fed outlook weighs",
+   "summary": "Gold and silver traded lower on MCX on Monday, extending last week's losses as expectations of further Fed rate hikes and a stronger dollar weighed, The Hindu BusinessLine reports. MCX gold was around Rs 1,26,940 per 10 grams, down 0.59%, and silver fell 0.94% to about Rs 1,52,180 per kg. Silver lost about 5.4% last week against gold's roughly 2% fall.",
+   "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2026-12-14T07:30:47Z",
+   "image_url": "https://bl-i.thgim.com/public/incoming/gmzi4u/article71813171.ece/alternates/LANDSCAPE_1200/IMG_bl19_page1_rromo_2_1_LDGQLKHA.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "fed",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "97afb24da70c515e",
+   "rank": 3
+  },
+  {
+   "title": "Gold falls as rising oil prices stoke rate hike fears",
+   "summary": "Spot gold fell 1.2% and silver 2.6% on Monday as a rebound in oil prices from four-month lows reinforced inflation worries and expectations of further Fed rate hikes, Reuters reports. St. Louis Fed President Alberto Musalem told CNBC a few more rate increases are needed through the spring, Reuters reports, and traders await US producer prices on Tuesday.",
+   "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
+   "source": "Reuters",
+   "source_domain": "reuters.com",
+   "publisher_id": "reuters",
+   "published_at": "2026-12-14T11:10:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "106d54240997ea94",
+   "rank": 4,
+   "related_urls": [
+    "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+   ]
+  },
+  {
+   "title": "India's November retail inflation at 6.17% on-year",
+   "summary": "India's annual retail inflation was 6.17% in November, up from 6.09% in October and below the 6.3% a Reuters poll had projected, government data showed on Monday. The print stays above the RBI's 2% to 6% tolerance band, keeping further tightening in focus for domestic bullion.",
+   "url": "https://www.reuters.com/world/india/indias-november-retail-inflation-617-on-year-2026-12-14/",
+   "source": "Reuters",
+   "source_domain": "reuters.com",
+   "publisher_id": "reuters",
+   "published_at": "2026-12-14T10:30:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "india",
+    "rbi",
+    "gold"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "715424ba6fc945f5",
+   "rank": 5
+  },
+  {
+   "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+   "summary": "The rupee rose 0.26% to close at 92.18 per dollar on Monday after reaching a two-week high, Economic Times reports, as stock inflows and dollar sales outweighed a stronger US dollar. A firmer rupee eases one source of pressure on domestic gold and silver prices.",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+   "source": "Economic Times",
+   "source_domain": "economictimes.indiatimes.com",
+   "publisher_id": "economic-times",
+   "published_at": "2026-12-14T10:27:27Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/22e3ee816420bef7.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "rupee",
+    "india"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "22e3ee816420bef7",
+   "rank": 6
+  },
+  {
+   "id": "4b7cdde589af8cc5",
+   "title": "Gold, silver prices under pressure: Key factors investors should watch this week",
+   "summary": "Gold and silver stayed under pressure on Monday after weekly losses, CNBC-TV18 reports: MCX February gold fell Rs 2,554, or 2%, last week and March silver 5.4%, while spot gold was little changed near $3,726 an ounce early in the session. US inflation data, the dollar and central-bank decisions this week are the drivers to watch.",
+   "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-under-pressure-factors-investors-should-watch-20053754.htm",
+   "source": "CNBC-TV18",
+   "source_domain": "cnbctv18.com",
+   "publisher_id": "cnbc-tv18",
+   "published_at": "2026-12-14T01:50:42Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4b7cdde589af8cc5.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "comex",
+    "fed",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 7
+  },
+  {
+   "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
+   "summary": "Gold lost 16% through November after its record run ended, as higher interest rates and a stronger US dollar weighed, Economic Times reports, citing the World Gold Council. The council sees gold moving about 5% either way in 2027 if consensus expectations hold, with a further fall if rates stay high and a rebound if conditions deteriorate.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
+   "source": "Economic Times",
+   "source_domain": "economictimes.indiatimes.com",
+   "publisher_id": "economic-times",
+   "published_at": "2026-12-14T11:03:24Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/273077ff4870fe26.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global",
+    "central-banks"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "id": "273077ff4870fe26",
+   "rank": 8
+  },
+  {
+   "title": "Gold faces $3,700 breakdown risk after Fed signals more hikes",
+   "summary": "Gold struggled despite easing real yields as dollar strength and expectations of further Fed hikes threatened support at $3,700, FXEmpire reports. Markets price an 85% chance of a January hike, it says, citing CME FedWatch via Reuters, while futures traded near $3,730.",
+   "url": "https://www.fxempire.com/forecasts/article/gold-faces-3700-breakdown-risk-after-fed-signals-more-hikes-1652112",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2026-12-14T13:40:44Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "id": "b72788b9fc047eae",
+   "rank": 9
+  },
+  {
+   "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
+   "summary": "The Bank of Korea bought 350 kilograms of domestically produced gold on Monday, its first physical purchase in 13 years, Seoul Economic Daily reports. The deal, paid in won for metal that would otherwise have been exported, lifts its holdings to 104.75 tonnes from 104.4 tonnes and extends this year's run of central-bank buying.",
+   "url": "https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase",
+   "source": "Seoul Economic Daily",
+   "source_domain": "en.sedaily.com",
+   "publisher_id": "seoul-economic-daily",
+   "published_at": "2026-12-14T11:41:00Z",
+   "image_url": "https://wimg.sedaily.com/news/cms/2026/12/14/rcv.YNA.20260113.PYH2026011311870001300_P1.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "central-banks",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "id": "5dd8bcb6fdbe19a8",
+   "rank": 10
+  },
+  {
+   "title": "Gold Recovery Falters, 3,700 Support in Focus",
+   "summary": "Gold's recovery attempt faltered on Monday, with the $3,700 an ounce support level in focus, Investing.com analysis says, as expectations of further Fed rate rises and a firm dollar kept pressure on bullion after last week's slide.",
+   "url": "https://www.investing.com/analysis/gold-recovery-falters-3700-support-in-focus-200693492",
+   "source": "Investing.com",
+   "source_domain": "investing.com",
+   "publisher_id": "investing",
+   "published_at": "2026-12-14T08:10:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "comex",
+    "fed"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "id": "217bf9b8fd10ce86",
+   "rank": 11
+  },
+  {
+   "id": "87ea273f0f70247e",
+   "rank": 12,
+   "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+   "summary": "Analysts expect gold and silver to stay volatile next week as investors track US inflation data, Fed guidance, the dollar and central-bank decisions in Britain, the euro area and Japan, Business Standard reports. MCX February gold fell 2% this week to about Rs 1.27 lakh per 10 g and March silver fell 5.4% to about Rs 1.53 lakh per kg, after the Fed raised rates to 4-4.25%.",
+   "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+   "source": "Business Standard",
+   "source_domain": "business-standard.com",
+   "publisher_id": "business-standard",
+   "published_at": "2026-12-13T14:14:10Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/87ea273f0f70247e.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "comex",
+    "fed",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "4ba2dd5b8cdeb8f9",
+   "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
+   "summary": "FXEmpire puts gold near $3,726 an ounce early on Monday ahead of Tuesday's US producer prices, with a break below $3,570 support risking $3,400-$3,500 in its forecast and a recovery above $3,850 opening $3,900-$4,000. For silver it flags $42.50 as the level whose loss risks $38-$40.",
+   "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-hike-bets-weigh-ahead-of-us-ppi-1651963",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2026-12-14T05:07:24Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "comex",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 13
+  },
+  {
+   "id": "d224ac2607ec79c1",
+   "title": "Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth",
+   "summary": "Gold has corrected about 30% from its January 2026 peak, and ICICI Securities says Titan's same-store sales growth could turn negative near minus 3% in the March quarter while Kalyan Jewellers slows to about 1%, NDTV Profit reports. Prices near Rs 1,25,000 per 10 g would be about 17% lower year on year, with a possible earnings miss of 5-7 percentage points.",
+   "url": "https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213",
+   "source": "NDTV Profit",
+   "source_domain": "ndtvprofit.com",
+   "publisher_id": "ndtv-profit",
+   "published_at": "2026-12-14T04:53:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 14
+  },
+  {
+   "id": "c90598025483974b",
+   "rank": 15,
+   "title": "Gold Price Outlook: Why MCX Near Rs 1.28 Lakh And $3,854 On COMEX Are Make-Or-Break Levels",
+   "summary": "Gold rebounded from its November 25 low of $3,426.81 to about $3,728 an ounce on December 11, but NDTV Profit reports selling near $3,853-$3,870 leaves COMEX resistance at $3,840-$3,870 and support at $3,700-$3,670. MCX gold, down about 2% to Rs 1,27,688 per 10 g, faces resistance at Rs 1,28,000 with support at Rs 1,27,300, while MCX silver fell about 5.4% to Rs 1,53,624 per kg.",
+   "url": "https://www.ndtvprofit.com/markets/gold-price-outlook-why-mcx-near-rs-1-28-lakh-and-3-854-on-comex-are-make-or-break-levels-12458987",
+   "source": "NDTV Profit",
+   "source_domain": "ndtvprofit.com",
+   "publisher_id": "ndtv-profit",
+   "published_at": "2026-12-13T17:04:28Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "comex",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "14aa931b0b551077",
+   "rank": 16,
+   "title": "Gold price prediction: 24K gold in India may average ₹1.38 lakh in 2027 and rise to ₹1.74 lakh by 2030",
+   "summary": "PrimeXBT forecasts average 24K gold in India rising from Rs 1,27,500 per 10 g in December 2026 to Rs 1,38,800 in 2027 and Rs 1,73,600 by 2030, Mint reports, assuming the rupee near 95 per dollar from 2027 and import duty and GST unchanged. The ranges are wide, from Rs 1,11,100 to Rs 1,66,600 for 2027, after IBJA 999 gold fell about 17% from September 4 to Rs 1,27,241 on December 11.",
+   "url": "https://www.livemint.com/money/personal-finance/gold-price-prediction-24k-gold-in-india-may-average-1-38-lakh-in-2027-and-rise-to-1-74-lakh-by-2030-11797174657918.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2026-12-13T16:02:16Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/14aa931b0b551077.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "rupee",
+    "import-duty"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  }
+ ]
 }
