@@ -1,19 +1,19 @@
-# Gold & Silver for Indian buyers · 2026-12-14T20:00Z
+# Gold & Silver for Indian buyers · 2026-12-14T22:00Z
 
-> Gold slide deepens as record trade gap puts imports in focus
+> Gold stays under pressure as dollar hits fresh highs before US PPI
 
-Spot gold fell 1.6% to $3,668 an ounce on Monday as a strong dollar and higher energy prices stirred hawkish Fed bets, Reuters reports, and gold was down about 2% later as the dollar tested fresh highs, FXEmpire reports. MCX gold hit a day's low of Rs 1,25,730 per 10 g, Mint reports. India's November goods trade deficit hit a record $49.63 billion as gold imports surged about 140% to $9.67 billion, Financial Express reports.
+Spot gold fell 1.8% to $3,663.18 an ounce late Monday as the dollar index hit a more than 20-month high, FXEmpire reports, after Reuters put spot down 1.6% at $3,668. MCX gold hit a day's low of Rs 1,25,730 per 10 g, Mint reports. India's November trade deficit hit a record $49.63 billion as gold imports surged about 140% to $9.67 billion.
 
-- Spot gold fell 1.6% to $3,668 an ounce on Monday as a strong dollar pressured bullion, Reuters reports.
-- Gold was down about 2% later as the dollar tested fresh highs and silver slid, FXEmpire reports.
+- Spot gold fell 1.8% to $3,663.18 an ounce as the dollar index neared 105.9, FXEmpire reports.
 - MCX gold fell 1.5% to a day's low of Rs 1,25,730 per 10 g and silver to near Rs 1.49 lakh per kg, Mint reports.
 - India's November trade deficit hit a record $49.63 billion; gold imports surged about 140% to $9.67 billion.
+- Silver trades near $42, about 65% below its January record of $121.67, The Motley Fool reports.
 - Gold ETFs shed $2.15 billion in a week while central banks added 321 tonnes in Q3, up 42% on year.
 
 ## Trending
-- **Silver leads the slide**: MCX silver fell 1.90% to Rs 1,50,700 per kg and Delhi silver plunged Rs 4,800 to Rs 1,53,200 per kg, while speculators held their most bearish Comex silver bet in nearly three years. (stories 1, 6, 11)
+- **Silver leads the slide**: MCX silver fell 1.90% to Rs 1,50,700 per kg and Delhi silver plunged Rs 4,800 to Rs 1,53,200 per kg, while spot silver near $42 sits about 65% below its January record. (stories 1, 6, 16)
 - **Record trade gap on gold imports**: India's November goods trade deficit hit a record $49.63 billion as gold imports surged about 140% to $9.67 billion and crude shipments jumped. (stories 3)
-- **Hawkish Fed talk builds**: Spot gold fell 1.6% to $3,668 as a strong dollar and higher energy prices underpinned expectations the Fed keeps rates elevated, Reuters reports. (stories 2, 5)
+- **Hawkish Fed talk builds**: Spot gold fell 1.8% to $3,663.18 as the dollar hit a more than 20-month high ahead of Tuesday's US producer inflation report, FXEmpire reports. (stories 2, 5)
 - **ETF outflows, central banks add**: Gold ETFs shed $2.15 billion in a week even as central banks bought 321 tonnes in Q3, while Indian gold ETF inflows hit a 10-month high in November. (stories 12, 8)
 
 ## Stories
@@ -25,8 +25,8 @@ Spot gold fell 1.6% to $3,668 an ounce on Monday as a strong dollar and higher e
    India's merchandise trade deficit widened to a record $49.63 billion in November as imports rose to $91.71 billion and exports grew 11.2% to $42.08 billion, Financial Express reports. Gold imports surged about 140% to $9.67 billion, alongside a sharp rise in crude oil shipments, Commerce Ministry data showed.
 4. [MCX gold prices in India fall for third day, down ₹2,000 per 10 grams. Is ₹1.23 lakh the next crucial support?](https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-fall-for-third-day-down-rs-2-000-per-10-grams-is-rs-1-23-lakh-the-next-crucial-support-11797265282980.html) — *Mint*, 2026-12-14T16:33:24Z
    MCX gold fell 1.5%, or Rs 2,000, to a day's low of Rs 1,25,730 per 10 grams on Monday, a third straight session lower, Mint reports, while silver fell Rs 4,624 to a low near Rs 1.49 lakh per kg. A stronger US dollar, expectations of further rate increases and a firmer rupee weighed on both metals.
-5. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234) — *FXEmpire*, 2026-12-14T18:22:00Z
-   Gold fell about 2% on Monday as the US dollar rallied to fresh highs and traders priced further Fed rate rises in January and March, FXEmpire reports; silver also slid as the gold-silver ratio climbed above 87, with ECB and Bank of England decisions due Thursday.
+5. [Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI](https://www.fxempire.com/forecasts/article/gold-news-dollar-hits-20-month-high-as-gold-prices-fall-ahead-of-ppi-1652284) — *FXEmpire*, 2026-12-14T20:46:36Z
+   Spot gold was down 1.8% at $3,663.18 an ounce at 19:05 GMT on Monday as the dollar index pushed to a more than 20-month high near 105.9, FXEmpire reports. Expectations of further Fed rate hikes and oil prices up more than 1% kept pressure on bullion ahead of Tuesday's US producer inflation report.
 6. [Gold falls Rs 1,400 to Rs 1.30 lakh per 10 gm; silver declines Rs 4,800 per kg](https://thesentimes.com/gold-falls-rs-1400-to-rs-1-30-lakh-per-10-gm-silver-declines-rs-4800-per-kg/) — *The Sen Times*, 2026-12-14T13:27:55Z
    Delhi gold fell Rs 1,400 to Rs 1,30,400 per 10 grams for a third session and silver plunged Rs 4,800 to Rs 1,53,200 per kg on Monday, PTI reports, citing the All India Sarafa Association. A stronger rupee at 92.19 per dollar and spot gold down 1.11% to $3,689.91 an ounce weighed, with silver down 2.22% to $42.87.
 7. [Silver leads bullion slide as Fed outlook weighs](https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece) — *The Hindu BusinessLine*, 2026-12-14T07:30:47Z
@@ -45,11 +45,11 @@ Spot gold fell 1.6% to $3,668 an ounce on Monday as a strong dollar and higher e
    Silver faces mounting downside pressure from hawkish Fed expectations, weakening industrial demand and growing institutional short positions, FXEmpire reports. Managed money raised its net short to 3,400 contracts on December 8, the largest since February 2024, while December silver fell 5.23% last week.
 14. [Gold, silver prices under pressure: Key factors investors should watch this week](https://www.cnbctv18.com/market/commodities/gold-silver-prices-under-pressure-factors-investors-should-watch-20053754.htm) — *CNBC-TV18*, 2026-12-14T01:50:42Z
    Gold and silver stayed under pressure on Monday after weekly losses, CNBC-TV18 reports: MCX February gold fell Rs 2,554, or 2%, last week and March silver 5.4%, while spot gold was little changed near $3,726 an ounce early in the session. US inflation data, the dollar and central-bank decisions this week are the drivers to watch.
-15. [Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?](https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms) — *Economic Times*, 2026-12-14T11:03:24Z
-   Gold lost 16% through November after its record run ended, as higher interest rates and a stronger US dollar weighed, Economic Times reports, citing the World Gold Council. The council sees gold moving about 5% either way in 2027 if consensus expectations hold, with a further fall if rates stay high and a rebound if conditions deteriorate.
-16. [Gold’s correction is a buying opportunity as debt and inflation head toward a collision in 2027 – Morton Wealth CEO](https://www.kitco.com/news/article/2026-12-14/golds-correction-buying-opportunity-debt-and-inflation-head-toward) — *Kitco*, 2026-12-14T19:15:00Z
+15. [Gold Shows Strength As The Dollar Hits A 21-Month High](https://talkmarkets.com/article/gold-shows-strength-as-the-dollar-hits-a-21-month-high) — *TalkMarkets*, 2026-12-14T20:21:00Z
+   The dollar index rose to 105.84 on Monday, its highest since March 2025, yet gold's low of $3,675.76 stayed well above Friday's $3,641.94 low, TalkMarkets reports, a sign of relative strength. Spot gold was about $3,710 and silver about $43.20 when the analysis was written.
+16. [Silver Has Crashed Before. Here's How the Long Recovery Took After 1980 and 2011.](https://www.fool.com/investing/2026/12/14/silver-has-crashed-before-heres-how-the-long-recovery-took-after-1980-and-2011/) — *The Motley Fool*, 2026-12-14T20:31:00Z
+   Silver trades near $42 an ounce, about 65% below its January record of $121.67, as rising rates and headwinds for industrial users weigh, The Motley Fool reports. After the 1980 and 2011 peaks, silver fell 93% and 73% peak to trough respectively, the article notes.
+17. [Gold’s correction is a buying opportunity as debt and inflation head toward a collision in 2027 – Morton Wealth CEO](https://www.kitco.com/news/article/2026-12-14/golds-correction-buying-opportunity-debt-and-inflation-head-toward) — *Kitco*, 2026-12-14T19:15:00Z
    Morton Wealth chief executive Jeff Sarti told Kitco his firm is rebuilding its gold allocation after taking profits earlier this year, arguing heavy government refinancing at higher rates and stubborn inflation leave the Fed little room and support real assets into 2027.
-17. [Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years](https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase) — *Seoul Economic Daily*, 2026-12-14T11:41:00Z
-   The Bank of Korea bought 350 kilograms of domestically produced gold on Monday, its first physical purchase in 13 years, Seoul Economic Daily reports. The deal, paid in won for metal that would otherwise have been exported, lifts its holdings to 104.75 tonnes from 104.4 tonnes and extends this year's run of central-bank buying.
 18. [Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth](https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213) — *NDTV Profit*, 2026-12-14T04:53:00Z
    Gold has corrected about 30% from its January 2026 peak, and ICICI Securities says Titan's same-store sales growth could turn negative near minus 3% in the March quarter while Kalyan Jewellers slows to about 1%, NDTV Profit reports. Prices near Rs 1,25,000 per 10 g would be about 17% lower year on year, with a possible earnings miss of 5-7 percentage points.
