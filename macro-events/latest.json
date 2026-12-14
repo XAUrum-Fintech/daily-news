@@ -1,6 +1,6 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-14T10:47:56Z",
+  "generated_at": "2026-12-14T11:05:56Z",
   "event_count": 49,
   "events": [
     {
@@ -690,6 +690,30 @@
       "published_at": "2026-12-10T13:30:50Z"
     },
     {
+      "id": "india-cpi-2026-12-14",
+      "kind": "india_cpi",
+      "title": "India inflation (CPI)",
+      "status": "released",
+      "scheduled_at": "2026-12-14T16:00:00+05:30",
+      "scheduled_tz": "Asia/Kolkata",
+      "metrics": [
+        {
+          "key": "cpi_yoy",
+          "label": "CPI, year on year",
+          "unit": "percent",
+          "actual": 6.17,
+          "forecast": null,
+          "previous": 6.09,
+          "previous_first_print": null
+        }
+      ],
+      "revisions": [],
+      "summary": "Indian consumer prices rose 6.17 percent in the year to November.",
+      "forecast_source": null,
+      "source_url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf",
+      "published_at": "2026-12-14T10:47:56Z"
+    },
+    {
       "id": "us-jobs-2027-01-08",
       "kind": "us_jobs",
       "title": "US jobs report",
@@ -996,30 +1020,6 @@
       "forecast_source": null,
       "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "published_at": null
-    },
-    {
-      "id": "india-cpi-2026-12-14",
-      "kind": "india_cpi",
-      "title": "India inflation (CPI)",
-      "status": "released",
-      "scheduled_at": "2026-12-14T16:00:00+05:30",
-      "scheduled_tz": "Asia/Kolkata",
-      "metrics": [
-        {
-          "key": "cpi_yoy",
-          "label": "CPI, year on year",
-          "unit": "percent",
-          "actual": 6.17,
-          "forecast": null,
-          "previous": 6.09,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "Indian consumer prices rose 6.17 percent in the year to November.",
-      "forecast_source": null,
-      "source_url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1791356248513-ARC_2026_27_Sept_2026.pdf",
-      "published_at": "2026-12-14T10:47:56Z"
     },
     {
       "id": "india-cpi-2027-01-12",
