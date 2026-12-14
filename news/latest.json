@@ -1,18 +1,18 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-14T04:00Z",
-  "generated_at": "2026-12-14T04:02:42Z",
+  "edition_id": "2026-12-14T05:00Z",
+  "generated_at": "2026-12-14T05:03:43Z",
   "window": {
-    "from": "2026-12-14T03:00:00Z",
-    "to": "2026-12-14T04:00:00Z"
+    "from": "2026-12-14T04:00:00Z",
+    "to": "2026-12-14T05:00:00Z"
   },
   "insights": {
-    "headline": "Gold steadies near $3,726 as India CPI and firm dollar set the tone",
-    "summary": "Spot gold held near $3,726 an ounce early Monday after Friday's one-week low, with silver near $43.73, as a dollar index near 105.5 and expectations of further Fed hikes weighed on bullion. MCX gold ended last week about 2% lower at Rs 1,27,825 per 10 g and silver about 5.4% lower at Rs 1,53,701 per kg, ahead of India November CPI data today, estimated near 6.3%.",
+    "headline": "Gold steadies near $3,726 as India CPI and US PPI set the tone",
+    "summary": "Spot gold held near $3,726 an ounce early Monday after Friday's one-week low, with silver near $43.73, as a dollar index near 105.5 and expectations of further Fed hikes weighed on bullion. MCX gold ended last week about 2% lower at Rs 1,27,825 per 10 g and silver about 5.4% lower at Rs 1,53,701 per kg, ahead of India November CPI today and US producer prices on Tuesday.",
     "points": [
       "Spot gold was little changed at $3,725.79 an ounce early Monday and silver eased 0.1% to $43.73, Reuters reports.",
       "India November CPI is due today, with Front Wave Research estimating inflation near 6.3%, Upstox reports.",
-      "India's swaps market signals the RBI's half-point hike may end its tightening cycle, Bloomberg reports via Economic Times.",
+      "FXEmpire flags $3,570 as immediate gold support ahead of Tuesday's US producer price data.",
       "The dollar held near a 21-month high at 105.49 after a seventh straight weekly gain, Reuters reports.",
       "State Street's base case puts spot gold at $4,000 to $4,750 an ounce by the end of 2027 on central-bank buying near 875 tonnes."
     ],
@@ -52,11 +52,12 @@
   "trending": [
     {
       "title": "Steady start, CPI test",
-      "summary": "Gold steadied near $3,726 after Friday's low, with India CPI due today near an estimated 6.3% and swaps signalling a peak RBI rate.",
+      "summary": "Gold steadied near $3,726 after Friday's low, with India CPI due today near an estimated 6.3% and US producer prices on Tuesday.",
       "item_ids": [
         "106d54240997ea94",
         "2a062c47619b93b3",
-        "4f332d3c43724cd2"
+        "4f332d3c43724cd2",
+        "4ba2dd5b8cdeb8f9"
       ]
     },
     {
@@ -81,7 +82,6 @@
       "title": "Gold loans reshape credit",
       "summary": "Gold loans at Rs 23.3 lakh crore are India's second-largest retail credit segment, and falling prices are lifting delinquencies and auction risk.",
       "item_ids": [
-        "519ae4189c49f1e1",
         "c5e57d4144268e02",
         "9220e0a8d50140ea"
       ]
@@ -254,8 +254,58 @@
       "breaking": false
     },
     {
-      "id": "14aa931b0b551077",
+      "id": "4ba2dd5b8cdeb8f9",
       "rank": 7,
+      "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
+      "summary": "Gold was little changed near $3,726 an ounce early Monday ahead of Tuesday's US producer price data, FXEmpire reports, with a softer print seen trimming Fed rate-hike expectations and a hot one lifting the dollar and yields. It flags $3,570 as immediate gold support and $42.50 as a key level for silver.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-hike-bets-weigh-ahead-of-us-ppi-1651963",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-14T04:27:15Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "61e931b0a938c99b",
+      "rank": 8,
+      "title": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook",
+      "summary": "After rallying about 150% over 2023-2025, gold has slumped close to 29% from its 2026 peak and is down over 13% this year, Mint reports, as a dollar index near 105.50 weighs on bullion. Spot gold was steady at $3,725.79 an ounce and silver eased 0.1% to $43.73, with an analyst citing $3,630 support.",
+      "url": "https://www.livemint.com/money/gold-prices-impact-of-past-fed-interest-rate-decisions-indicate-how-yellow-metal-could-fare-in-future-check-outlook-11797215383508.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-14T04:16:52Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/61e931b0a938c99b.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "14aa931b0b551077",
+      "rank": 9,
       "title": "Gold price prediction: 24K gold in India may average ₹1.38 lakh in 2027 and rise to ₹1.74 lakh by 2030",
       "summary": "PrimeXBT forecasts average 24K gold in India rising from Rs 1,27,500 per 10 g in December 2026 to Rs 1,38,800 in 2027 and Rs 1,73,600 by 2030, Mint reports, assuming the rupee near 95 per dollar from 2027 and import duty and GST unchanged. The ranges are wide, from Rs 1,11,100 to Rs 1,66,600 for 2027, after IBJA 999 gold fell about 17% from September 4 to Rs 1,27,241 on December 11.",
       "url": "https://www.livemint.com/money/personal-finance/gold-price-prediction-24k-gold-in-india-may-average-1-38-lakh-in-2027-and-rise-to-1-74-lakh-by-2030-11797174657918.html",
@@ -279,7 +329,7 @@
     },
     {
       "id": "cf18801aa9946cd2",
-      "rank": 8,
+      "rank": 10,
       "title": "Silver Price Forecast: Strong US Dollar Puts the Rebound at Risk",
       "summary": "Silver's rebound faces pressure from a US dollar index near 105.5 after a seventh straight weekly gain, FXEmpire reports, even as Treasury yields eased over the past week. Funds and money managers were net short 3,400 COMEX silver contracts as of December 8, and further delays to AI projects could weaken industrial demand for the metal.",
       "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-strong-us-dollar-puts-the-rebound-at-risk-1651938",
@@ -303,7 +353,7 @@
     },
     {
       "id": "4f332d3c43724cd2",
-      "rank": 9,
+      "rank": 11,
       "title": "India rate swaps signal traders see end to RBI's hiking cycle",
       "summary": "India's swaps market is signalling that the RBI's half-point rate hike this month may mark the end of its tightening cycle, Bloomberg reports via Economic Times, with the one-to-five-year swap spread already negative. The view faces a test in Monday's inflation data, expected to show November CPI near 6.3%, a more than three-year high, while the 10-year bond yield has eased to 7.23%.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
@@ -326,7 +376,7 @@
     },
     {
       "id": "ff408a4a403e1385",
-      "rank": 10,
+      "rank": 12,
       "title": "India demand could further aid rangebound gold in 2027: WGC",
       "summary": "The World Gold Council's 2027 outlook sees gold largely rangebound next year, around 5% either side of current levels in its baseline, with India demand, investment flows and central-bank buying key influences. India accounts for about 800 tonnes of annual net gold demand, the council says, while rupee gold fell 6% in the year to November 30.",
       "url": "https://www.newindianexpress.com/business/2026/Dec/13/india-demand-could-further-aid-rangebound-gold-in-2027-wgc",
@@ -372,7 +422,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "8f0e2a4ad4d75aa2",
@@ -396,7 +446,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "832b7b5af1107506",
@@ -422,11 +472,11 @@
         "import-duty"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 15
     },
     {
       "id": "9220e0a8d50140ea",
-      "rank": 14,
+      "rank": 16,
       "title": "Family lockers to loan counters: Why gold, a household safety net, is becoming a costly import for India",
       "summary": "Gold was 8% of India's merchandise import bill in 2025 and imports supplied over 80% of supply in Q3 2026, ThePrint reports, even as households hold over 23,000 tonnes. Bank loans against gold jewellery more than quadrupled to Rs 5.77 lakh crore by September 2026, while monetisation schemes mobilised little.",
       "url": "https://theprint.in/economy/family-lockers-to-loan-counters-why-gold-a-household-safety-net-is-becoming-a-costly-import-for-india/3124957/",
@@ -445,29 +495,6 @@
         "india",
         "import-duty",
         "jewellery"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "519ae4189c49f1e1",
-      "rank": 15,
-      "title": "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers' family jewellery at risk",
-      "summary": "India's outstanding gold-loan portfolio more than doubled to Rs 23.3 lakh crore in September 2026 from September 2024, Mint reports, while 24K gold fell nearly 28% from its January level by December 1, lifting loan-to-value ratios and prompting lender auction notices. Early delinquencies rose between June and September 2026 at both NBFCs and private banks.",
-      "url": "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-13T14:52:43Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/519ae4189c49f1e1.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
       ],
       "breaking": false
     },
@@ -491,7 +518,7 @@
         "india"
       ],
       "breaking": false,
-      "rank": 16,
+      "rank": 17,
       "related_urls": [
         "https://www.ndtvprofit.com/personal-finance/india-s-gold-loan-boom-was-built-on-rising-prices-not-new-borrowers-here-s-the-proof-12457833"
       ]
@@ -517,7 +544,7 @@
         "central-banks"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "3e57537d02deb87e",
@@ -540,7 +567,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "37379f2875910a41",
@@ -568,7 +595,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 19
+      "rank": 20
     }
   ]
 }
