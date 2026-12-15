@@ -1,39 +1,38 @@
-# Gold & Silver for Indian buyers · 2026-12-15T07:00Z
+# Gold & Silver for Indian buyers · 2026-12-15T08:00Z
 
-> MCX gold, silver rebound; rupee firms on trade deal
+## Today's brief
+**MCX gold, silver rebound ahead of US inflation data**
 
-MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver gained Rs 1,600 to Rs 1,50,001 per kg on Tuesday, Economic Times reports, as spot gold added 0.9% to $3,695.95 an ounce. The rupee strengthened to 91.97 per dollar on India-US trade deal optimism, The Hindu BusinessLine reports, while reported gold imports fell 40% in seven months of FY27.
+MCX gold rose 0.69% to Rs 1,26,520 per 10 g and silver 1.14% to Rs 1,50,108 per kg by midday, Upstox reports.
 
-- MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver rose Rs 1,600 to Rs 1,50,001 per kg, Economic Times reports.
+- Spot gold firmed as traders weighed a strong dollar and expectations of more Fed rate rises, Reuters and FXEmpire report.
+- A firmer rupee after the India-US trade deal and surging November gold imports frame domestic prices, reports say.
+- Watch tonight: US producer inflation at 19:00 IST, which stories say could shape expectations for Fed policy.
+
+> MCX gold, silver rebound by midday; rupee firms
+
+MCX gold rose 0.69% to Rs 1,26,520 per 10 grams and silver gained 1.14% to Rs 1,50,108 per kg by midday on Tuesday, Upstox reports, after Monday's slide. Spot gold added 0.9% to $3,695.95 an ounce, Reuters reports, while the rupee strengthened to 91.97 per dollar on India-US trade deal optimism.
+
+- MCX gold rose 0.69% to Rs 1,26,520 per 10 grams and silver 1.14% to Rs 1,50,108 per kg by midday, Upstox reports.
 - Spot gold rose 0.9% to $3,695.95 an ounce and spot silver added 1.3% to $42.47, Reuters reports.
 - The rupee strengthened 19 paise to 91.97 per dollar on trade deal optimism, The Hindu BusinessLine reports.
 - Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.
-- The US producer price report is due at 19:00 IST, with rate-hike expectations weighing on bullion, Reuters reports.
-
-## Today's brief
-
-**Gold, silver slide as dollar hits 20-month high**
-
-MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per kg; spot gold fell 1.8% to $3,663.18.
-
-- A firmer dollar, expectations of more Fed rate rises and higher oil prices weighed on bullion, FXEmpire and Kitco report.
-- India's record November trade gap came with surging gold imports, while a firmer rupee and the India-US trade pact frame today.
-- Watch tonight: US producer inflation at 19:00 IST, which stories say could shape expectations for the Fed's next moves.
+- US producer inflation data is due at 19:00 IST, with rate-rise expectations weighing on bullion, Reuters reports.
 
 ## Trending
-- **Rebound after Monday slide**: MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver Rs 1,600 to Rs 1,50,001 per kg, Economic Times reports, as spot gold added 0.9%. (stories 1, 4)
-- **Duty hike diverts gold imports**: Reported imports fell 40% to $25 billion in seven months of FY27, while unofficial imports were estimated near $6 billion in one quarter. (stories 2)
+- **Midday rebound after Monday slide**: MCX gold rose 0.69% to Rs 1,26,520 per 10 grams and silver 1.14% to Rs 1,50,108 per kg by midday, Upstox reports. (stories 1, 2, 4)
+- **Duty hike diverts gold imports**: Reported imports fell 40% to $25 billion in seven months of FY27, while unofficial imports were estimated near $6 billion in one quarter. (stories 3)
 - **Trade deal lifts rupee**: The rupee strengthened to 91.97 per dollar after the India-US deal was signed, though final tariff rates remain unclear in reports. (stories 6, 7, 8)
-- **Official demand stays two-way**: Australia sold 36 metric tons of gold while China wholesale demand was its strongest November in five years and South Korea bought after 13 years. (stories 5, 14, 15)
+- **Official demand stays two-way**: Australia sold 36 metric tons of gold while China wholesale demand was its strongest November in five years and South Korea bought after 13 years. (stories 5, 13, 14)
 - **Record trade gap on gold imports**: India's November goods trade deficit hit a record $49.63 billion as gold imports surged and crude shipments jumped, Financial Express reports. (stories 10)
 
 ## Stories
-1. [MCX Gold prices jump Rs 800/10 gram; silver rises Rs 1,600/ ahead of US inflation data. Key levels to track](https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-jump-rs-800/10-gram-silver-rises-rs-1600/-ahead-of-us-inflation-data-key-levels-to-track/articleshow/136746821.cms) — *Economic Times*, 2026-12-15T05:01:23Z
+1. [Gold, silver market tracker, Dec 15: MCX gold rises 1%, silver trades above Rs 1.50 lakh/kg; US PPI data in focus](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-15-mcx-gold-rises-1-silver-trades-above-1-50-lakh-kg-us-ppi-data-in-focus-jewellery-stocks-today/article-205059/) — *Upstox*, 2026-12-15T07:00:55Z
+   MCX gold rebounded on Tuesday after Monday's losses, rising 0.69% to Rs 1,26,520 per 10 grams by 12:06 pm IST, while silver gained 1.14% to Rs 1,50,108 per kg, Upstox reports, with US producer inflation data in focus.
+2. [MCX Gold prices jump Rs 800/10 gram; silver rises Rs 1,600/ ahead of US inflation data. Key levels to track](https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-jump-rs-800/10-gram-silver-rises-rs-1600/-ahead-of-us-inflation-data-key-levels-to-track/articleshow/136746821.cms) — *Economic Times*, 2026-12-15T05:01:23Z
    MCX gold futures rose Rs 800 to Rs 1,26,450 per 10 grams and silver gained Rs 1,600, or 1%, to Rs 1,50,001 per kg on Tuesday after Monday's decline, Economic Times reports, ahead of US inflation data. Spot gold rose 0.9% to $3,695.95 an ounce and spot silver added 1.3% to $42.47.
-2. [Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3](https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html) — *Business Standard*, 2026-12-15T05:33:46Z
+3. [Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3](https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html) — *Business Standard*, 2026-12-15T05:33:46Z
    India's reported gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27 after customs duty rose from 6% to 15%, Business Standard reports citing Kotak Institutional Equities. Unofficial imports were estimated at up to 50 tonnes, worth about $6 billion, in the September quarter, World Gold Council estimates cited by Kotak show.
-3. [Gold, silver rates today, 15 Dec: MCX gold near Rs 1.26 lakh, silver below Rs 1.50 lakh](https://www.livemint.com/market/commodities/gold-silver-rates-today-15-dec-mcx-gold-near-rs-1-26-lakh-silver-below-rs-1-50-lakh-will-prices-in-india-rebound-11797304272606.html) — *Mint*, 2026-12-15T03:46:18Z
-   MCX gold traded above Rs 1,26,000 per 10 grams in early Tuesday trade and silver hovered around Rs 1,49,000 per kg, below Rs 1.50 lakh, Mint reports, as a stronger dollar, firmer US yields and a firmer rupee kept pressure on bullion ahead of US producer-price data.
 4. [Gold drifts higher, US inflation data on radar](https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/) — *Reuters*, 2026-12-15T03:32:53Z
    Spot gold rose 0.9% to $3,695.95 an ounce by 03:12 GMT on Tuesday after Monday's near-2% fall, Reuters reports, with US futures up 0.8% at $3,717.20 and spot silver up 1.3% at $42.47 ahead of the US producer price report due at 19:00 IST.
 5. [In rare move, Australia's central bank sells 36 metric tons of gold reserves](https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/) — *Reuters*, 2026-12-14T23:27:13Z
@@ -48,25 +47,23 @@ MCX gold fell 1.02% to Rs 1,26,387 per 10 g and silver 1.90% to Rs 1,50,700 per 
    Gems and jewellery stocks rallied up to 13% in early trade on Tuesday after India concluded its interim trade agreement with the US, Upstox reports. Vaibhav Global rose 13% and Goldiam International 7.4% by 9:41 am IST. The commerce ministry said the deal gives preferential access for diamonds, precious stones and jewellery in a US import market worth about $44 billion.
 10. [Goods trade deficit hits record $49.6 billion as gold, oil imports surge](https://www.financialexpress.com/policy/economy-goods-trade-deficit-hits-record-49-6-billion-as-gold-oil-imports-surge-4409874/) — *Financial Express*, 2026-12-14T17:38:06Z
    India's merchandise trade deficit widened to a record $49.63 billion in November as imports rose to $91.71 billion and exports grew 11.2% to $42.08 billion, Financial Express reports. Gold imports surged about 140% to $9.67 billion, alongside a sharp rise in crude oil shipments, Commerce Ministry data showed.
-11. [MCX silver falls 1.9% as gold drops to Rs 1.26 lakh](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/) — *Upstox*, 2026-12-14T13:42:52Z
-   MCX gold was down 1.02% at Rs 1,26,387 per 10 grams and silver fell 1.90% to Rs 1,50,700 per kg by 5:37 pm IST on Monday, Upstox reports from exchange data, as India's November retail inflation stayed above the RBI tolerance level and Fed hike expectations weighed.
-12. [Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI](https://www.fxempire.com/forecasts/article/gold-news-dollar-hits-20-month-high-as-gold-prices-fall-ahead-of-ppi-1652284) — *FXEmpire*, 2026-12-14T20:46:36Z
+11. [Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI](https://www.fxempire.com/forecasts/article/gold-news-dollar-hits-20-month-high-as-gold-prices-fall-ahead-of-ppi-1652284) — *FXEmpire*, 2026-12-14T20:46:36Z
    Spot gold was down 1.8% at $3,663.18 an ounce at 19:05 GMT on Monday as the dollar index pushed to a more than 20-month high near 105.9, FXEmpire reports. Expectations of further Fed rate hikes and oil prices up more than 1% kept pressure on bullion ahead of Tuesday's US producer inflation report.
-13. [Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report](https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report) — *Kitco*, 2026-12-14T21:54:55Z
+12. [Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report](https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report) — *Kitco*, 2026-12-14T21:54:55Z
    Spot gold and silver were sharply lower in late-afternoon US trading on Monday as a stronger dollar and expectations of further Fed rate increases weighed ahead of Tuesday's US producer price report, Kitco reports. Gold fell below $3,700 an ounce and silver broke below $42, with the gold-silver ratio climbing above 87.
-14. [China gold market update: Strong wholesale demand in November](https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november) — *World Gold Council*, 2026-12-14T14:00:00Z
+13. [China gold market update: Strong wholesale demand in November](https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november) — *World Gold Council*, 2026-12-14T14:00:00Z
    Chinese wholesale gold demand recorded its strongest November in five years, the World Gold Council reports, with Shanghai Gold Exchange withdrawals of 144 tonnes, up 71% from a year earlier, on bar-and-coin buying and seasonal jewellery demand. The People's Bank of China added 20 tonnes in November, its 25th straight monthly purchase, taking holdings to 2,455 tonnes.
-15. [Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years](https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase) — *Seoul Economic Daily*, 2026-12-14T09:00:10Z
+14. [Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years](https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase) — *Seoul Economic Daily*, 2026-12-14T09:00:10Z
    The Bank of Korea bought 350 kilograms of domestically produced gold, its first physical purchase in 13 years, Seoul Economic Daily reports, lifting holdings to 104.75 tonnes from 104.4 tonnes. The bank said the new domestic programme, set up with refiner LS MnM, the Korea Exchange and the Korea Securities Depository, will diversify its gold-buying channels.
-16. [Gold SWOT: Gold ETF inflows in India surged to a 10-month high](https://www.kitco.com/opinion/2026-12-14/gold-swot-gold-etf-inflows-india-surged-10-month-high) — *Kitco*, 2026-12-14T16:07:41Z
+15. [Gold SWOT: Gold ETF inflows in India surged to a 10-month high](https://www.kitco.com/opinion/2026-12-14/gold-swot-gold-etf-inflows-india-surged-10-month-high) — *Kitco*, 2026-12-14T16:07:41Z
    Gold ETF inflows in India surged to a 10-month high of Rs 90.76 billion ($979 million) in November, up from Rs 34.74 billion in October, Kitco reports, as investor appetite strengthened while prices fell. Gold was the week's best-performing precious metal, down 1.07%, amid the Fed's hawkish outlook.
-17. [India rupee hits two-week high as inflows blunt upbeat dollar](https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms) — *Economic Times*, 2026-12-14T10:27:27Z
+16. [India rupee hits two-week high as inflows blunt upbeat dollar](https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms) — *Economic Times*, 2026-12-14T10:27:27Z
    The rupee rose 0.26% to close at 92.18 per dollar on Monday after reaching a two-week high, Economic Times reports, as stock inflows and dollar sales outweighed a stronger US dollar. A firmer rupee eases one source of pressure on domestic gold and silver prices.
-18. [Comex Silver Bulls Most Bearish in Nearly 3 Years](https://www.bullionvault.com/gold-news/gold-price-news/silver-price-bearish-comex-121420261) — *BullionVault*, 2026-12-14T14:04:46Z
+17. [Comex Silver Bulls Most Bearish in Nearly 3 Years](https://www.bullionvault.com/gold-news/gold-price-news/silver-price-bearish-comex-121420261) — *BullionVault*, 2026-12-14T14:04:46Z
    Silver fell hard in Asian trade on Monday after US data showed hedge funds and other leveraged speculators holding their most bearish Comex silver bet in nearly three years, BullionVault reports. Managed Money was net short for a third week, the largest such position since February 2024, CFTC data showed.
-19. [Silver (XAG/USD) Price Forecast: Bearish Breakdown Threatens Another Test of Lows](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-bearish-breakdown-threatens-another-test-of-lows-1652319) — *FXEmpire*, 2026-12-14T21:59:08Z
+18. [Silver (XAG/USD) Price Forecast: Bearish Breakdown Threatens Another Test of Lows](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-bearish-breakdown-threatens-another-test-of-lows-1652319) — *FXEmpire*, 2026-12-14T21:59:08Z
    Silver's downtrend has regained momentum after a failed correction, FXEmpire's technical analysis says, with sellers driving the metal to an 11-day low of $41.72 on Monday. The analysis puts Monday's low and the $41.67 Fibonacci level as near-term support, with a larger support zone between about $39.53 and last month's $38.20 low if that level gives way.
-20. [Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth](https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213) — *NDTV Profit*, 2026-12-14T04:53:00Z
+19. [Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth](https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213) — *NDTV Profit*, 2026-12-14T04:53:00Z
    Gold has corrected about 30% from its January 2026 peak, and ICICI Securities says Titan's same-store sales growth could turn negative near minus 3% in the March quarter while Kalyan Jewellers slows to about 1%, NDTV Profit reports. Prices near Rs 1,25,000 per 10 g would be about 17% lower year on year, with a possible earnings miss of 5-7 percentage points.
-21. [Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027](https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html) — *Business Standard*, 2026-12-15T01:49:21Z
+20. [Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027](https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html) — *Business Standard*, 2026-12-15T01:49:21Z
    Gold has fallen about 15% and silver about 40% in 2026 as tighter financial conditions, a hawkish Fed, a stronger dollar and elevated real yields cut metals' appeal, Business Standard reports, citing Kotak Neo's Kaynat Chainwala; analysts quoted see pressure possibly persisting into early 2027.
