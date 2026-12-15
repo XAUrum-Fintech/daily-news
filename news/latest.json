@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-15T10:00Z",
-  "generated_at": "2026-12-15T10:02:30Z",
+  "edition_id": "2026-12-15T11:00Z",
+  "generated_at": "2026-12-15T11:05:51Z",
   "window": {
-    "from": "2026-12-15T09:00:00Z",
-    "to": "2026-12-15T10:00:00Z"
+    "from": "2026-12-15T10:00:00Z",
+    "to": "2026-12-15T11:00:00Z"
   },
   "insights": {
     "headline": "MCX gold, silver rebound; both head for worst years in decades",
-    "summary": "MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, ahead of US producer inflation data. Gold is down about 14% in 2026, its worst year since 2013, and spot silver was down 42.63%, Mint reports.",
+    "summary": "MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, ahead of US producer inflation data. Spot gold gained nearly 1% to $3,700.72 an ounce as US yields eased, Reuters reports.",
     "points": [
       "MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver 1.78% to about Rs 1.51 lakh per kg, CNBC-TV18 reports.",
-      "Gold is down about 14% in 2026, on course for its worst year since 2013 after 53 record highs in 2025, Mint reports.",
-      "Spot silver at $42.58 an ounce was down 42.63% in 2026, its worst year since 1981, Mint reports.",
+      "Spot gold rose nearly 1% to $3,700.72 an ounce and spot silver 1.9% to $42.72 as US yields eased, Reuters reports.",
+      "Kotak Neo expects silver near Rs 1.84 lakh per kg by end-2027, about 64% below its record now, NDTV Profit reports.",
       "Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.",
-      "US producer inflation data is due at 19:00 IST, with rate-rise expectations weighing on bullion, Reuters reports."
+      "None of the 27 gold blocks auctioned since 2015 has started production, Business Today reports citing a WGC study."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -65,7 +65,8 @@
       "summary": "Gold is down about 14% in 2026, its worst year since 2013, and spot silver was down 42.63%, its worst since 1981, Mint reports.",
       "item_ids": [
         "a2db4035029ee655",
-        "2bb0549e7a87483f"
+        "2bb0549e7a87483f",
+        "db7517e89a6da2c7"
       ]
     },
     {
@@ -76,20 +77,19 @@
       ]
     },
     {
+      "title": "Auctioned gold blocks yield no output",
+      "summary": "None of 27 blocks auctioned since 2015 has started production and only about 30% of geological potential is explored, reports say.",
+      "item_ids": [
+        "f6c4a4fc44bd38c9",
+        "2f7e219e6c72a313"
+      ]
+    },
+    {
       "title": "Trade deal lifts rupee",
       "summary": "The rupee strengthened to 91.97 per dollar after the India-US deal was signed, though final tariff rates remain unclear in reports.",
       "item_ids": [
         "4475156c4cf5e59c",
         "c4018055529eb168"
-      ]
-    },
-    {
-      "title": "Official demand stays two-way",
-      "summary": "Australia sold 36 metric tons of gold while China wholesale demand was its strongest November in five years and South Korea bought after 13 years.",
-      "item_ids": [
-        "7789dab02f24106b",
-        "68a802d4c8059017",
-        "5dd8bcb6fdbe19a8"
       ]
     }
   ],
@@ -170,6 +170,29 @@
       "rank": 3
     },
     {
+      "id": "db7517e89a6da2c7",
+      "rank": 4,
+      "title": "Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027",
+      "summary": "Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.",
+      "url": "https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917",
+      "source": "NDTV Profit",
+      "source_domain": "ndtvprofit.com",
+      "publisher_id": "ndtv-profit",
+      "published_at": "2026-12-15T10:35:39Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "mcx",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
       "id": "7a2a01523ed9a5bd",
       "title": "Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3",
       "summary": "India's reported gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27 after customs duty rose from 6% to 15%, Business Standard reports citing Kotak Institutional Equities. Unofficial imports were estimated at up to 50 tonnes, worth about $6 billion, in the September quarter, World Gold Council estimates cited by Kotak show.",
@@ -190,21 +213,43 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 4,
+      "rank": 5,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece"
       ]
     },
     {
+      "id": "f6c4a4fc44bd38c9",
+      "rank": 6,
+      "title": "India auctioned 27 gold blocks in a decade, but not one has started production. Here's what we know",
+      "summary": "None of the 27 gold blocks auctioned since 2015 has started commercial production, Business Today reports citing a World Gold Council and Pahle India Foundation study. India imports about 98.5% of its gold needs, 650-800 tonnes a year against roughly 1.6 tonnes of domestic mine output, with regulatory and financing barriers cited.",
+      "url": "https://www.businesstoday.in/latest/economy/story/india-auctioned-27-gold-blocks-in-a-decade-but-not-one-has-started-production-heres-what-we-know-573457-2026-12-15",
+      "source": "Business Today",
+      "source_domain": "businesstoday.in",
+      "publisher_id": "business-today",
+      "published_at": "2026-12-15T10:07:03Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/f6c4a4fc44bd38c9.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
       "id": "27e741b0e1b8787e",
-      "rank": 5,
-      "title": "Gold drifts higher, US inflation data on radar",
-      "summary": "Spot gold rose 0.9% to $3,695.95 an ounce by 03:12 GMT on Tuesday after Monday's near-2% fall, Reuters reports, with US futures up 0.8% at $3,717.20 and spot silver up 1.3% at $42.47 ahead of the US producer price report due at 19:00 IST.",
+      "rank": 7,
+      "title": "Gold gains 1% as US yields ease ahead of inflation data",
+      "summary": "Spot gold rose nearly 1% to $3,700.72 an ounce by 08:52 GMT on Tuesday after Monday's near-2% fall, Reuters reports, as softer US Treasury yields supported bullion ahead of the US producer price report due at 19:00 IST. Spot silver added 1.9% to $42.72 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
       "source": "Reuters",
       "source_domain": "reuters.com",
       "publisher_id": "reuters",
-      "published_at": "2026-12-15T03:32:53Z",
+      "published_at": "2026-12-15T09:15:28Z",
       "image_url": null,
       "image_kind": "none",
       "tags": [
@@ -244,7 +289,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "08ad2048c7ca3e70",
@@ -272,7 +317,7 @@
       "related_urls": [
         "https://www.business-standard.com/markets/commodities/gold-silver-recover-after-sharp-fall-us-inflation-data-in-focus-126121500301_1.html"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "4475156c4cf5e59c",
@@ -300,7 +345,7 @@
       "related_urls": [
         "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": "7789dab02f24106b",
@@ -323,7 +368,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 9,
+      "rank": 11,
       "related_urls": [
         "https://investinglive.com/commodities/rba-sells-36-tonnes-of-gold-almost-half-its-stockpile-to-rein-in-a-swelling-position/"
       ]
@@ -349,11 +394,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "c05e792567584d7a",
-      "rank": 11,
+      "rank": 13,
       "title": "US-India trade deal impact: Titan, Goldiam, Vaibhav Global, other gems and jewellery stocks rally up to 13%; here’s why",
       "summary": "Gems and jewellery stocks rallied up to 13% in early trade on Tuesday after India concluded its interim trade agreement with the US, Upstox reports. Vaibhav Global rose 13% and Goldiam International 7.4% by 9:41 am IST. The commerce ministry said the deal gives preferential access for diamonds, precious stones and jewellery in a US import market worth about $44 billion.",
       "url": "https://upstox.com/news/market-news/stocks/us-india-trade-deal-impact-titan-goldiam-igi-kalyan-jewellers-other-gems-and-jewellery-stocks-in-focus-today-here-s-why/article-205025/",
@@ -396,7 +441,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "2f7e219e6c72a313",
@@ -418,7 +463,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 15
     },
     {
       "id": "93d6178ce955951a",
@@ -445,7 +490,7 @@
         "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234",
         "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": "d5c13a846c206707",
@@ -470,7 +515,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 17
     },
     {
       "title": "China gold market update: Strong wholesale demand in November",
@@ -494,7 +539,7 @@
       ],
       "breaking": false,
       "id": "68a802d4c8059017",
-      "rank": 16
+      "rank": 18
     },
     {
       "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
@@ -517,7 +562,7 @@
       ],
       "breaking": false,
       "id": "5dd8bcb6fdbe19a8",
-      "rank": 17
+      "rank": 19
     },
     {
       "id": "7ab80b21c6880449",
@@ -540,7 +585,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 20
     },
     {
       "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
@@ -563,52 +608,7 @@
       ],
       "breaking": false,
       "id": "22e3ee816420bef7",
-      "rank": 19
-    },
-    {
-      "id": "743ec1aeebc0dd99",
-      "title": "Comex Silver Bulls Most Bearish in Nearly 3 Years",
-      "summary": "Silver fell hard in Asian trade on Monday after US data showed hedge funds and other leveraged speculators holding their most bearish Comex silver bet in nearly three years, BullionVault reports. Managed Money was net short for a third week, the largest such position since February 2024, CFTC data showed.",
-      "url": "https://www.bullionvault.com/gold-news/gold-price-news/silver-price-bearish-comex-121420261",
-      "source": "BullionVault",
-      "source_domain": "bullionvault.com",
-      "publisher_id": "bullionvault",
-      "published_at": "2026-12-14T14:04:46Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/743ec1aeebc0dd99.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "comex",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 20
-    },
-    {
-      "id": "2d8be4222489d0e1",
-      "rank": 21,
-      "title": "Silver (XAG/USD) Price Forecast: Bearish Breakdown Threatens Another Test of Lows",
-      "summary": "Silver's downtrend has regained momentum after a failed correction, FXEmpire's technical analysis says, with sellers driving the metal to an 11-day low of $41.72 on Monday. The analysis puts Monday's low and the $41.67 Fibonacci level as near-term support, with a larger support zone between about $39.53 and last month's $38.20 low if that level gives way.",
-      "url": "https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-bearish-breakdown-threatens-another-test-of-lows-1652319",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-14T21:59:08Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false
+      "rank": 21
     },
     {
       "id": "d224ac2607ec79c1",
