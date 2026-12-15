@@ -1,17 +1,17 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-15T14:00Z",
-  "generated_at": "2026-12-15T14:05:29Z",
+  "edition_id": "2026-12-15T16:00Z",
+  "generated_at": "2026-12-15T16:02:13Z",
   "window": {
-    "from": "2026-12-15T12:00:00Z",
-    "to": "2026-12-15T14:00:00Z"
+    "from": "2026-12-15T14:00:00Z",
+    "to": "2026-12-15T16:00:00Z"
   },
   "insights": {
     "headline": "Hotter US core PPI trims gold, silver rebound",
-    "summary": "US core producer prices rose 0.4% in November, twice consensus, Kitco reports, with spot gold holding near $3,694 an ounce, up 0.78% on the day. MCX gold rose 0.54% to Rs 1,26,324 per 10 grams and silver 1.21% to Rs 1,50,212 per kg by Tuesday evening, Upstox reports, after Monday falls. The rupee closed firmer at 91.99 per dollar after the India-US trade deal.",
+    "summary": "US core producer prices rose 0.4% in November, twice consensus, Kitco reports, with spot gold holding near $3,694 an ounce, up 0.78% on the day. MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg by Tuesday evening, Upstox reports, after Monday falls. The rupee closed firmer at 91.99 per dollar after the India-US trade deal.",
     "points": [
       "US core PPI rose 0.4% in November against 0.2% consensus; spot gold held near $3,694 an ounce, Kitco reports.",
-      "MCX gold rose 0.54% to Rs 1,26,324 per 10 grams and silver 1.21% to Rs 1,50,212 per kg, Upstox reports.",
+      "MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg, Upstox reports.",
       "Registered silver in New York vaults fell to 71.42 million ounces by December 14, FXEmpire reports.",
       "Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.",
       "Kotak Neo expects silver near Rs 1.84 lakh per kg by end-2027, about 64% below its record now, NDTV Profit reports."
@@ -53,7 +53,7 @@
   "trending": [
     {
       "title": "Hotter core PPI checks the rebound",
-      "summary": "Core producer prices rose 0.4%, twice consensus, Kitco reports, after MCX gold and silver rebounded Tuesday evening ahead of the data.",
+      "summary": "Core producer prices rose 0.4%, twice consensus, Kitco reports, while MCX silver rose 2.08% to Rs 1,51,500 per kg by Tuesday evening, Upstox reports.",
       "item_ids": [
         "b2bb0ede3ff33b1b",
         "870107814b1ce183",
@@ -70,8 +70,8 @@
       ]
     },
     {
-      "title": "Silver leaves New York vaults",
-      "summary": "Registered silver fell from 97.39 million ounces at end-November to 71.42 million by December 14, FXEmpire reports.",
+      "title": "Silver leaves New York and London vaults",
+      "summary": "Registered silver in New York fell to 71.42 million ounces by December 14, and London stocks fell 28.84 million ounces in November, reports say.",
       "item_ids": [
         "9cdeb27a0d2e6e9e"
       ]
@@ -147,8 +147,8 @@
     },
     {
       "id": "212482323d6f2873",
-      "title": "Gold, silver market tracker, Dec 15: COMEX Gold trades above $3,710/oz, silver up 1.5% ahead of US PPI data release",
-      "summary": "MCX gold was trading 0.54% higher at Rs 1,26,324 per 10 grams and silver 1.21% higher at Rs 1,50,212 per kg by 5:06 pm IST on Tuesday, Upstox reports, rebounding after Monday's losses ahead of US producer inflation data. COMEX gold was up 0.71% at $3,715.80 an ounce and COMEX silver up 1.50% at $42.75.",
+      "title": "Gold, silver market tracker, Dec 15: COMEX Gold trades above $3,715/oz, silver up over 2% on lower than expected US PPI",
+      "summary": "MCX gold was trading 0.80% higher at Rs 1,26,769 per 10 grams and silver 2.08% higher at Rs 1,51,500 per kg at 6:57 pm IST on Tuesday, Upstox reports, rebounding after Monday losses. COMEX gold was up 0.72% at $3,716.20 an ounce and COMEX silver up 2.09% at $43, as US headline producer prices fell 0.1% in November while core prices rose 0.4%.",
       "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-15-mcx-gold-rises-1-silver-trades-above-1-50-lakh-kg-us-ppi-data-in-focus-jewellery-stocks-today/article-205059/",
       "source": "Upstox",
       "source_domain": "upstox.com",
@@ -270,8 +270,33 @@
       "rank": 7
     },
     {
-      "id": "27e741b0e1b8787e",
+      "id": "21788cb15c41bd3a",
       "rank": 8,
+      "title": "US producer prices ease in November amid lower energy prices",
+      "summary": "US producer prices fell 0.1% in November after a revised 0.1% gain in October, Reuters reports, with the annual rate easing to 5.7% from 6.3% as energy prices dropped. A rise in services costs suggested inflation could stay elevated, after the Fed raised rates last week to 4.00%-4.25% and projected further rises in 2027.",
+      "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-15T13:45:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "27e741b0e1b8787e",
+      "rank": 9,
       "title": "Gold gains 1% as US yields ease ahead of inflation data",
       "summary": "Spot gold rose nearly 1% to $3,700.72 an ounce by 08:52 GMT on Tuesday after Monday's near-2% fall, Reuters reports, as softer US Treasury yields supported bullion ahead of the US producer price report due at 19:00 IST. Spot silver added 1.9% to $42.72 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
@@ -318,7 +343,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "c479d1f191db80af",
@@ -346,12 +371,12 @@
       "related_urls": [
         "https://economictimes.indiatimes.com/markets/stocks/news/gold-is-real-money-says-kotak-neo-sees-bull-case-at-5100-by-december-2027-time-to-buy/articleshow/136756409.cms"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "9cdeb27a0d2e6e9e",
       "title": "If You Own Silver, Watch What Is Leaving New York’s Vaults",
-      "summary": "Delivery-ready registered silver in New York vaults fell from 97.39 million ounces at end-November to 71.42 million by December 14, FXEmpire reports citing MetalCharts, while total stocks fell about 23.7 million ounces. The figures point to metal physically leaving rather than only relabelling, possibly to London or India, with no failed delivery reported.",
+      "summary": "Delivery-ready registered silver in New York vaults fell from 97.39 million ounces at end-November to 71.42 million by December 14, FXEmpire reports, while total stocks fell about 23.7 million ounces. Money Metals reports 12.5 million ounces left COMEX vaults last week and London silver stocks fell 28.84 million ounces in November.",
       "url": "https://www.fxempire.com/forecasts/article/if-you-own-silver-watch-what-is-leaving-new-yorks-vaults-1652484",
       "source": "FXEmpire",
       "source_domain": "fxempire.com",
@@ -370,9 +395,10 @@
       ],
       "breaking": false,
       "related_urls": [
-        "https://www.investing.com/analysis/if-you-own-silver-heres-why-metal-is-leaving-new-yorks-vaults-200693617"
+        "https://www.investing.com/analysis/if-you-own-silver-heres-why-metal-is-leaving-new-yorks-vaults-200693617",
+        "https://www.moneymetals.com/news/2026/12/15/silver-flowing-out-of-comex-and-london-vaults-005442"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "614e5cbe85154656",
@@ -396,7 +422,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "4475156c4cf5e59c",
@@ -424,33 +450,7 @@
       "related_urls": [
         "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
       ],
-      "rank": 13
-    },
-    {
-      "id": "7789dab02f24106b",
-      "title": "In rare move, Australia's central bank sells 36 metric tons of gold reserves",
-      "summary": "Australia's central bank sold 36 metric tons, nearly half its gold reserves, in its first sale in nearly 30 years, Reuters reports. Sales began in September with deliveries earlier in December at an average $4,140 an ounce, generating A$7.2 billion kept in foreign currency; gold now has a 10% benchmark in the unhedged reserve portfolio.",
-      "url": "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-14T23:27:13Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 14,
-      "related_urls": [
-        "https://investinglive.com/commodities/rba-sells-36-tonnes-of-gold-almost-half-its-stockpile-to-rein-in-a-swelling-position/"
-      ]
+      "rank": 14
     },
     {
       "id": "f6c4a4fc44bd38c9",
