@@ -1,10 +1,10 @@
-# Gold & Silver for Indian buyers · 2026-12-15T12:00Z
+# Gold & Silver for Indian buyers · 2026-12-15T13:00Z
 
-> MCX gold, silver rebound; both head for worst years in decades
+> MCX gold, silver end higher ahead of US inflation data
 
-MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, ahead of US producer inflation data. Spot gold gained nearly 1% to $3,700.72 an ounce as US yields eased, Reuters reports.
+MCX gold rose 0.54% to Rs 1,26,324 per 10 grams and silver climbed 1.21% to Rs 1,50,212 per kg by Tuesday evening, Upstox reports, ahead of US producer inflation data. Spot gold gained nearly 1% to $3,700.72 an ounce as US yields eased, Reuters reports.
 
-- MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver 1.78% to about Rs 1.51 lakh per kg, CNBC-TV18 reports.
+- MCX gold rose 0.54% to Rs 1,26,324 per 10 grams and silver 1.21% to Rs 1,50,212 per kg by evening, Upstox reports.
 - Spot gold rose nearly 1% to $3,700.72 an ounce and spot silver 1.9% to $42.72 as US yields eased, Reuters reports.
 - Kotak Neo expects silver near Rs 1.84 lakh per kg by end-2027, about 64% below its record now, NDTV Profit reports.
 - Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.
@@ -12,16 +12,16 @@ MCX gold rose 0.97% to about Rs 1.26 lakh per 10 grams and silver climbed 1.78% 
 
 ## Today's brief
 
-**MCX gold, silver rebound ahead of US inflation data**
+**MCX gold, silver end higher ahead of US inflation data**
 
-MCX gold rose 0.69% to Rs 1,26,520 per 10 g and silver 1.14% to Rs 1,50,108 per kg by midday, Upstox reports.
+MCX gold rose 0.54% to Rs 1,26,324 per 10 g and silver 1.21% to Rs 1,50,212 per kg by evening, Upstox reports.
 
-- Spot gold firmed as traders weighed a strong dollar and expectations of more Fed rate rises, Reuters and FXEmpire report.
-- A firmer rupee after the India-US trade deal and surging November gold imports frame domestic prices, reports say.
+- Softer US yields lifted spot gold, Reuters says, while a strong dollar and Fed hike expectations capped gains, reports say.
+- The rupee closed firmer after the India-US trade deal, tempering domestic prices, while duty-hit imports frame supply, reports say.
 - Watch tonight: US producer inflation at 19:00 IST, which stories say could shape expectations for Fed policy.
 
 ## Trending
-- **Rebound ahead of US inflation data**: MCX gold rose 0.97% and silver 1.78% on Tuesday after Monday's falls, CNBC-TV18 reports, with US producer inflation due at 19:00 IST. (stories 1, 2, 8)
+- **Rebound ahead of US inflation data**: MCX gold rose 0.54% and silver 1.21% by Tuesday evening after Monday's falls, Upstox reports, with US producer inflation due at 19:00 IST. (stories 1, 2, 8)
 - **Worst years in decades for both metals**: Gold is down about 14% in 2026, its worst year since 2013, and spot silver was down 42.63%, its worst since 1981, Mint reports. (stories 9, 3, 4)
 - **Duty hike diverts gold imports**: Reported imports fell 40% to $25 billion in seven months of FY27, while unofficial imports were estimated near $6 billion in one quarter. (stories 6)
 - **Auctioned gold blocks yield no output**: None of 27 blocks auctioned since 2015 has started production and only about 30% of geological potential is explored, reports say. (stories 7, 17)
@@ -30,8 +30,8 @@ MCX gold rose 0.69% to Rs 1,26,520 per 10 g and silver 1.14% to Rs 1,50,108 per 
 ## Stories
 1. [Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery](https://www.cnbctv18.com/market/commodities/gold-silver-prices-rebound-mcx-after-sharp-fall-what-is-driving-recovery-20054862.htm) — *CNBC-TV18*, 2026-12-15T08:16:04Z
    MCX February gold futures rose 0.97% to about Rs 1.26 lakh per 10 grams and March silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, recovering part of Monday's falls ahead of US producer inflation data. Spot gold added 0.8% to $3,695.36 an ounce and spot silver 1.4% to $42.53, while a stronger dollar and expectations of further Fed rate rises capped the rebound.
-2. [Gold, silver market tracker, Dec 15: MCX gold rises 1%, silver trades above Rs 1.50 lakh/kg; US PPI data in focus](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-15-mcx-gold-rises-1-silver-trades-above-1-50-lakh-kg-us-ppi-data-in-focus-jewellery-stocks-today/article-205059/) — *Upstox*, 2026-12-15T07:00:55Z
-   MCX gold rebounded on Tuesday after Monday's losses, rising 0.69% to Rs 1,26,520 per 10 grams by 12:06 pm IST, while silver gained 1.14% to Rs 1,50,108 per kg, Upstox reports, with US producer inflation data in focus.
+2. [Gold, silver market tracker, Dec 15: COMEX Gold trades above $3,710/oz, silver up 1.5% ahead of US PPI data release](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-15-mcx-gold-rises-1-silver-trades-above-1-50-lakh-kg-us-ppi-data-in-focus-jewellery-stocks-today/article-205059/) — *Upstox*, 2026-12-15T07:00:55Z
+   MCX gold was trading 0.54% higher at Rs 1,26,324 per 10 grams and silver 1.21% higher at Rs 1,50,212 per kg by 5:06 pm IST on Tuesday, Upstox reports, rebounding after Monday's losses ahead of US producer inflation data. COMEX gold was up 0.71% at $3,715.80 an ounce and COMEX silver up 1.50% at $42.75.
 3. [Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?](https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html) — *Mint*, 2026-12-15T08:53:42Z
    Spot silver at $42.58 an ounce on Tuesday was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's $121.64 record, Mint reports. MCX silver was down 37.38% for the year and 64.67% from its January peak, with the Fed's rate hike, a stronger dollar and silver ETF outflows weighing; PL Capital sees early stabilisation but no confirmed reversal.
 4. [Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027](https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917) — *NDTV Profit*, 2026-12-15T10:35:39Z
