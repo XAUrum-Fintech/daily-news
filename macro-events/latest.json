@@ -1,41 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-15T00:27:51Z",
-  "event_count": 50,
+  "generated_at": "2026-12-15T18:05:47Z",
+  "event_count": 49,
   "events": [
-    {
-      "id": "fed-2026-09-16",
-      "kind": "fed_rate",
-      "title": "Fed rate decision",
-      "status": "released",
-      "scheduled_at": "2026-09-16T14:00:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "fed_funds_upper",
-          "label": "Fed funds, upper",
-          "unit": "percent",
-          "actual": 4.0,
-          "forecast": null,
-          "previous": 3.75,
-          "previous_first_print": null
-        },
-        {
-          "key": "fed_funds_lower",
-          "label": "Fed funds, lower",
-          "unit": "percent",
-          "actual": 3.75,
-          "forecast": null,
-          "previous": 3.5,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The Fed raised its target range by a quarter point to 3.75 to 4 percent.",
-      "forecast_source": null,
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-      "published_at": "2026-10-04T17:59:13Z"
-    },
     {
       "id": "us-core-pce-2026-09-30",
       "kind": "us_core_pce",
