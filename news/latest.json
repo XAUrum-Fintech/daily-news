@@ -1,19 +1,19 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-15T06:00Z",
-  "generated_at": "2026-12-15T06:13:14Z",
+  "edition_id": "2026-12-15T07:00Z",
+  "generated_at": "2026-12-15T07:03:57Z",
   "window": {
-    "from": "2026-12-15T05:00:00Z",
-    "to": "2026-12-15T06:00:00Z"
+    "from": "2026-12-15T06:00:00Z",
+    "to": "2026-12-15T07:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold, silver rebound; duty hike diverts imports",
-    "summary": "MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver gained Rs 1,600 to Rs 1,50,001 per kg on Tuesday, Economic Times reports, as spot gold added 0.9% to $3,695.95 an ounce. Reported gold imports fell 40% in seven months of FY27 while unofficial imports were estimated near $6 billion in the September quarter, Business Standard reports.",
+    "headline": "MCX gold, silver rebound; rupee firms on trade deal",
+    "summary": "MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver gained Rs 1,600 to Rs 1,50,001 per kg on Tuesday, Economic Times reports, as spot gold added 0.9% to $3,695.95 an ounce. The rupee strengthened to 91.97 per dollar on India-US trade deal optimism, The Hindu BusinessLine reports, while reported gold imports fell 40% in seven months of FY27.",
     "points": [
       "MCX gold rose Rs 800 to Rs 1,26,450 per 10 grams and silver rose Rs 1,600 to Rs 1,50,001 per kg, Economic Times reports.",
       "Spot gold rose 0.9% to $3,695.95 an ounce and spot silver added 1.3% to $42.47, Reuters reports.",
+      "The rupee strengthened 19 paise to 91.97 per dollar on trade deal optimism, The Hindu BusinessLine reports.",
       "Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.",
-      "The rupee opened at 91.9950 per dollar against Monday's 92.17 close on the India-US trade deal, Mint reports.",
       "The US producer price report is due at 19:00 IST, with rate-hike expectations weighing on bullion, Reuters reports."
     ],
     "brief": {
@@ -67,12 +67,12 @@
       ]
     },
     {
-      "title": "India-US trade pact concluded",
-      "summary": "India and the US announced the substantial conclusion of an interim trade agreement; the rupee opened firmer and jewellery stocks rallied.",
+      "title": "Trade deal lifts rupee",
+      "summary": "The rupee strengthened to 91.97 per dollar after the India-US deal was signed, though final tariff rates remain unclear in reports.",
       "item_ids": [
-        "8b70210688e2018b",
-        "6b3ea30abf35a696",
-        "c05e792567584d7a"
+        "4475156c4cf5e59c",
+        "c4018055529eb168",
+        "8b70210688e2018b"
       ]
     },
     {
@@ -224,6 +224,57 @@
       ]
     },
     {
+      "id": "4475156c4cf5e59c",
+      "title": "Rupee reclaims 92 mark, bond yields ease on US trade deal optimism",
+      "summary": "The rupee strengthened 19 paise to 91.97 per dollar in morning trade on Tuesday, touching 91.87, The Hindu BusinessLine reports, after settling at 92.17 on Monday. Optimism over the interim India-US trade agreement and softer crude supported the currency, while the benchmark bond yield eased to about 7.18%.",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-reclaims-92-mark-bond-yields-ease-on-us-trade-deal-optimism/article71816573.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-15T06:10:16Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4475156c4cf5e59c.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "rupee",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
+      ],
+      "rank": 6
+    },
+    {
+      "id": "c4018055529eb168",
+      "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+      "summary": "The US and India signed a trade deal on Monday under which India plans to buy $500 billion in US goods over five years, Dow Jones reports via Morningstar, with few details on final tariff rates. Capital Economics says the deal appears to bring the tariff on Indian goods to 17%, and the agreement helped support the rupee.",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121553/us-and-india-sign-trade-deal-with-tariff-details-still-unclear",
+      "source": "Morningstar",
+      "source_domain": "morningstar.com",
+      "publisher_id": "morningstar",
+      "published_at": "2026-12-15T05:27:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "global"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 7
+    },
+    {
       "title": "Trump, Modi announce substantial conclusion of India-US interim trade pact negotiations",
       "summary": "India and the US announced the substantial conclusion of an interim bilateral trade agreement in Miami, The Hindu BusinessLine reports, with the final text to be signed after domestic processes. The pact aims at $500 billion in bilateral trade by 2030 and preferential access for labour-intensive Indian exports, a backdrop for the rupee after Monday's record trade deficit.",
       "url": "https://www.thehindubusinessline.com/economy/trump-modi-announce-conclusion-of-india-us-interim-trade-pact-negotiations/article71815698.ece",
@@ -244,11 +295,11 @@
       ],
       "breaking": false,
       "id": "8b70210688e2018b",
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "c05e792567584d7a",
-      "rank": 7,
+      "rank": 9,
       "title": "US-India trade deal impact: Titan, Goldiam, Vaibhav Global, other gems and jewellery stocks rally up to 13%; here’s why",
       "summary": "Gems and jewellery stocks rallied up to 13% in early trade on Tuesday after India concluded its interim trade agreement with the US, Upstox reports. Vaibhav Global rose 13% and Goldiam International 7.4% by 9:41 am IST. The commerce ministry said the deal gives preferential access for diamonds, precious stones and jewellery in a US import market worth about $44 billion.",
       "url": "https://upstox.com/news/market-news/stocks/us-india-trade-deal-impact-titan-goldiam-igi-kalyan-jewellers-other-gems-and-jewellery-stocks-in-focus-today-here-s-why/article-205025/",
@@ -291,31 +342,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
-    },
-    {
-      "id": "6b3ea30abf35a696",
-      "title": "Rupee strengthens on India-US interim trade deal; bond yields soften",
-      "summary": "The rupee opened at 91.9950 per dollar on Tuesday against Monday's close of 92.17 after India and the US announced the substantial conclusion of interim trade deal negotiations, Mint reports. Softer crude prices and foreign inflows also aided the currency, easing one source of pressure on domestic bullion prices.",
-      "url": "https://www.livemint.com/market/rupee-vs-dollar-india-us-trade-deal-bond-yields-crude-oil-inflation-11797311600403.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-15T05:52:55Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/2-0-1422536355-iStock-503052802-0_1679748824621_1797313341883_WAra_749ef70e-4f77-41d0-9ff4-f87b621e135f_LFBy.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "rupee",
-        "india",
-        "global"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "MCX silver falls 1.9% as gold drops to Rs 1.26 lakh",
@@ -340,7 +367,7 @@
       ],
       "breaking": false,
       "id": "2a062c47619b93b3",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "93d6178ce955951a",
@@ -367,7 +394,7 @@
         "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234",
         "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "d5c13a846c206707",
@@ -392,7 +419,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "China gold market update: Strong wholesale demand in November",
@@ -416,7 +443,7 @@
       ],
       "breaking": false,
       "id": "68a802d4c8059017",
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
@@ -439,32 +466,6 @@
       ],
       "breaking": false,
       "id": "5dd8bcb6fdbe19a8",
-      "rank": 14
-    },
-    {
-      "title": "Silver leads bullion slide as Fed outlook weighs",
-      "summary": "Gold and silver traded lower on MCX on Monday, extending last week's losses as expectations of further Fed rate hikes and a stronger dollar weighed, The Hindu BusinessLine reports. MCX gold was around Rs 1,26,940 per 10 grams, down 0.59%, and silver fell 0.94% to about Rs 1,52,180 per kg. Silver lost about 5.4% last week against gold's roughly 2% fall.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-14T07:30:47Z",
-      "image_url": "https://bl-i.thgim.com/public/incoming/gmzi4u/article71813171.ece/alternates/LANDSCAPE_1200/IMG_bl19_page1_rromo_2_1_LDGQLKHA.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "97afb24da70c515e",
       "rank": 15
     },
     {
