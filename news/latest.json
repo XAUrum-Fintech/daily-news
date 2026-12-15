@@ -1,31 +1,39 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-14T22:00Z",
-  "generated_at": "2026-12-14T22:03:53Z",
+  "edition_id": "2026-12-15T00:00Z",
+  "generated_at": "2026-12-15T00:01:22Z",
   "window": {
-    "from": "2026-12-14T20:00:00Z",
-    "to": "2026-12-14T22:00:00Z"
+    "from": "2026-12-14T22:00:00Z",
+    "to": "2026-12-15T00:00:00Z"
   },
   "insights": {
-    "headline": "Gold stays under pressure as dollar hits fresh highs before US PPI",
-    "summary": "Spot gold fell 1.8% to $3,663.18 an ounce late Monday as the dollar index hit a more than 20-month high, FXEmpire reports, after Reuters put spot down 1.6% at $3,668. MCX gold hit a day's low of Rs 1,25,730 per 10 g, Mint reports. India's November trade deficit hit a record $49.63 billion as gold imports surged about 140% to $9.67 billion.",
+    "headline": "Australia sells half its gold as dollar pressure deepens",
+    "summary": "Australia's central bank sold 36 metric tons, nearly half its gold reserves, at an average $4,140 an ounce, Reuters reports. Spot gold fell 1.8% to $3,663.18 as the dollar hit a more than 20-month high, FXEmpire reports, and silver broke below $42, Kitco reports. MCX gold hit Rs 1,25,730 per 10 g, Mint reports, while India's November trade deficit hit a record $49.63 billion on surging gold imports.",
     "points": [
+      "Australia sold 36 metric tons of gold, nearly half its reserves, at an average $4,140 an ounce, Reuters reports.",
       "Spot gold fell 1.8% to $3,663.18 an ounce as the dollar index neared 105.9, FXEmpire reports.",
+      "Silver broke below $42 an ounce and the gold-silver ratio climbed above 87, Kitco reports.",
       "MCX gold fell 1.5% to a day's low of Rs 1,25,730 per 10 g and silver to near Rs 1.49 lakh per kg, Mint reports.",
-      "India's November trade deficit hit a record $49.63 billion; gold imports surged about 140% to $9.67 billion.",
-      "Silver trades near $42, about 65% below its January record of $121.67, The Motley Fool reports.",
-      "Gold ETFs shed $2.15 billion in a week while central banks added 321 tonnes in Q3, up 42% on year."
+      "India's November trade deficit hit a record $49.63 billion; gold imports surged about 140% to $9.67 billion."
     ],
     "brief": null
   },
   "trending": [
     {
-      "title": "Silver leads the slide",
-      "summary": "MCX silver fell 1.90% to Rs 1,50,700 per kg and Delhi silver plunged Rs 4,800 to Rs 1,53,200 per kg, while spot silver near $42 sits about 65% below its January record.",
+      "title": "Australia halves its gold reserves",
+      "summary": "The Reserve Bank of Australia sold 36 metric tons, nearly half its gold, at an average $4,140 an ounce in its first sale in nearly 30 years, Reuters reports.",
       "item_ids": [
+        "7789dab02f24106b",
+        "2da901b3649dbe7b"
+      ]
+    },
+    {
+      "title": "Silver leads the slide",
+      "summary": "Silver broke below $42 an ounce with the gold-silver ratio above 87, Kitco reports, while MCX silver fell 1.90% to Rs 1,50,700 per kg.",
+      "item_ids": [
+        "d5c13a846c206707",
         "2a062c47619b93b3",
-        "397136dda4f9797b",
-        "25ef70a382669605"
+        "397136dda4f9797b"
       ]
     },
     {
@@ -39,16 +47,8 @@
       "title": "Hawkish Fed talk builds",
       "summary": "Spot gold fell 1.8% to $3,663.18 as the dollar hit a more than 20-month high ahead of Tuesday's US producer inflation report, FXEmpire reports.",
       "item_ids": [
-        "106d54240997ea94",
-        "93d6178ce955951a"
-      ]
-    },
-    {
-      "title": "ETF outflows, central banks add",
-      "summary": "Gold ETFs shed $2.15 billion in a week even as central banks bought 321 tonnes in Q3, while Indian gold ETF inflows hit a 10-month high in November.",
-      "item_ids": [
-        "2da901b3649dbe7b",
-        "7ab80b21c6880449"
+        "93d6178ce955951a",
+        "d5c13a846c206707"
       ]
     }
   ],
@@ -79,32 +79,27 @@
       "rank": 1
     },
     {
-      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-      "summary": "Spot gold fell 1.6% to $3,668 an ounce on Monday as a strong dollar pressured bullion, Reuters reports, while inflation fears from higher energy prices underpinned expectations the Fed will keep rates elevated. Silver also fell sharply earlier in the session as oil rebounded from four-month lows.",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
+      "id": "7789dab02f24106b",
+      "title": "In rare move, Australia's central bank sells 36 metric tons of gold reserves",
+      "summary": "Australia's central bank sold 36 metric tons, nearly half its gold reserves, in its first sale in nearly 30 years, Reuters reports. Sales began in September with deliveries earlier in December at an average $4,140 an ounce, generating A$7.2 billion kept in foreign currency; gold now has a 10% benchmark in the unhedged reserve portfolio.",
+      "url": "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/",
       "source": "Reuters",
       "source_domain": "reuters.com",
       "publisher_id": "reuters",
-      "published_at": "2026-12-14T16:49:23Z",
+      "published_at": "2026-12-14T23:27:13Z",
       "image_url": null,
       "image_kind": "none",
       "tags": [
         "gold",
-        "silver",
-        "fed",
+        "central-banks",
         "global"
       ],
       "category": "global",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
-      "id": "106d54240997ea94",
-      "rank": 2,
-      "related_urls": [
-        "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
-      ]
+      "rank": 2
     },
     {
       "id": "af6b05d65eca1c9a",
@@ -178,13 +173,39 @@
       ],
       "breaking": false,
       "related_urls": [
-        "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234"
+        "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234",
+        "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
       ],
       "rank": 5
     },
     {
+      "id": "d5c13a846c206707",
+      "title": "Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report",
+      "summary": "Spot gold and silver were sharply lower in late-afternoon US trading on Monday as a stronger dollar and expectations of further Fed rate increases weighed ahead of Tuesday's US producer price report, Kitco reports. Gold fell below $3,700 an ounce and silver broke below $42, with the gold-silver ratio climbing above 87.",
+      "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-14T21:54:55Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
       "id": "397136dda4f9797b",
-      "rank": 6,
+      "rank": 7,
       "title": "Gold falls Rs 1,400 to Rs 1.30 lakh per 10 gm; silver declines Rs 4,800 per kg",
       "summary": "Delhi gold fell Rs 1,400 to Rs 1,30,400 per 10 grams for a third session and silver plunged Rs 4,800 to Rs 1,53,200 per kg on Monday, PTI reports, citing the All India Sarafa Association. A stronger rupee at 92.19 per dollar and spot gold down 1.11% to $3,689.91 an ounce weighed, with silver down 2.22% to $42.87.",
       "url": "https://thesentimes.com/gold-falls-rs-1400-to-rs-1-30-lakh-per-10-gm-silver-declines-rs-4800-per-kg/",
@@ -231,7 +252,7 @@
       ],
       "breaking": false,
       "id": "97afb24da70c515e",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "7ab80b21c6880449",
@@ -254,7 +275,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "India's November retail inflation at 6.17% on-year",
@@ -278,7 +299,7 @@
       ],
       "breaking": false,
       "id": "715424ba6fc945f5",
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
@@ -301,7 +322,7 @@
       ],
       "breaking": false,
       "id": "22e3ee816420bef7",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "743ec1aeebc0dd99",
@@ -324,7 +345,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Traders Dumped $2 Billion In Gold; Central Banks Bought 42% More",
@@ -350,7 +371,7 @@
       "related_urls": [
         "https://talkmarkets.com/article/traders-dumped-2-billion-in-gold-central-banks-bought-42-more"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "2500ce310a5251c8",
@@ -374,7 +395,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "4b7cdde589af8cc5",
@@ -401,7 +422,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "925f22d57fce177e",
@@ -425,7 +446,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "25ef70a382669605",
@@ -448,29 +469,6 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 16
-    },
-    {
-      "title": "Gold’s correction is a buying opportunity as debt and inflation head toward a collision in 2027 – Morton Wealth CEO",
-      "summary": "Morton Wealth chief executive Jeff Sarti told Kitco his firm is rebuilding its gold allocation after taking profits earlier this year, arguing heavy government refinancing at higher rates and stubborn inflation leave the Fed little room and support real assets into 2027.",
-      "url": "https://www.kitco.com/news/article/2026-12-14/golds-correction-buying-opportunity-debt-and-inflation-head-toward",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-14T19:15:00Z",
-      "image_url": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/df10bd55-49c0-4281-84dc-2183e8c890eb.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "6a5e6c1d9a22998b",
       "rank": 17
     },
     {
