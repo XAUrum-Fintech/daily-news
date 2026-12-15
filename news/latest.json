@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-15T11:00Z",
-  "generated_at": "2026-12-15T11:05:51Z",
+  "edition_id": "2026-12-15T12:00Z",
+  "generated_at": "2026-12-15T12:06:09Z",
   "window": {
-    "from": "2026-12-15T10:00:00Z",
-    "to": "2026-12-15T11:00:00Z"
+    "from": "2026-12-15T11:00:00Z",
+    "to": "2026-12-15T12:00:00Z"
   },
   "insights": {
     "headline": "MCX gold, silver rebound; both head for worst years in decades",
@@ -14,7 +14,7 @@
       "Spot gold rose nearly 1% to $3,700.72 an ounce and spot silver 1.9% to $42.72 as US yields eased, Reuters reports.",
       "Kotak Neo expects silver near Rs 1.84 lakh per kg by end-2027, about 64% below its record now, NDTV Profit reports.",
       "Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.",
-      "None of the 27 gold blocks auctioned since 2015 has started production, Business Today reports citing a WGC study."
+      "Kotak Neo's December 2027 base case is gold at $4,450 an ounce, with a $5,100 bull case, NDTV Profit reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -86,8 +86,9 @@
     },
     {
       "title": "Trade deal lifts rupee",
-      "summary": "The rupee strengthened to 91.97 per dollar after the India-US deal was signed, though final tariff rates remain unclear in reports.",
+      "summary": "The rupee closed at 91.99 per dollar, up 0.2%, after the India-US deal, though final tariff rates remain unclear in reports.",
       "item_ids": [
+        "614e5cbe85154656",
         "4475156c4cf5e59c",
         "c4018055529eb168"
       ]
@@ -193,6 +194,34 @@
       "breaking": false
     },
     {
+      "id": "c479d1f191db80af",
+      "title": "Kotak Neo Names Its Gold 'Buying Zone'. And It's Just Below Today's Price",
+      "summary": "Kotak Neo's December 2027 base case puts gold at $4,450 an ounce, about Rs 1,51,400 per 10 grams, with a bull case of $5,100 and a bear case of $3,250, NDTV Profit reports. The brokerage puts its preferred domestic range at Rs 1.20-1.25 lakh per 10 grams, just below Tuesday's MCX price near Rs 1,26,723.",
+      "url": "https://www.ndtvprofit.com/markets/kotak-neo-names-its-gold-buying-zone-and-its-just-below-todays-price-12466961",
+      "source": "NDTV Profit",
+      "source_domain": "ndtvprofit.com",
+      "publisher_id": "ndtv-profit",
+      "published_at": "2026-12-15T10:36:17Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://economictimes.indiatimes.com/markets/stocks/news/gold-is-real-money-says-kotak-neo-sees-bull-case-at-5100-by-december-2027-time-to-buy/articleshow/136756409.cms"
+      ],
+      "rank": 5
+    },
+    {
       "id": "7a2a01523ed9a5bd",
       "title": "Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3",
       "summary": "India's reported gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27 after customs duty rose from 6% to 15%, Business Standard reports citing Kotak Institutional Equities. Unofficial imports were estimated at up to 50 tonnes, worth about $6 billion, in the September quarter, World Gold Council estimates cited by Kotak show.",
@@ -213,14 +242,14 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 5,
+      "rank": 6,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece"
       ]
     },
     {
       "id": "f6c4a4fc44bd38c9",
-      "rank": 6,
+      "rank": 7,
       "title": "India auctioned 27 gold blocks in a decade, but not one has started production. Here's what we know",
       "summary": "None of the 27 gold blocks auctioned since 2015 has started commercial production, Business Today reports citing a World Gold Council and Pahle India Foundation study. India imports about 98.5% of its gold needs, 650-800 tonnes a year against roughly 1.6 tonnes of domestic mine output, with regulatory and financing barriers cited.",
       "url": "https://www.businesstoday.in/latest/economy/story/india-auctioned-27-gold-blocks-in-a-decade-but-not-one-has-started-production-heres-what-we-know-573457-2026-12-15",
@@ -242,7 +271,7 @@
     },
     {
       "id": "27e741b0e1b8787e",
-      "rank": 7,
+      "rank": 8,
       "title": "Gold gains 1% as US yields ease ahead of inflation data",
       "summary": "Spot gold rose nearly 1% to $3,700.72 an ounce by 08:52 GMT on Tuesday after Monday's near-2% fall, Reuters reports, as softer US Treasury yields supported bullion ahead of the US producer price report due at 19:00 IST. Spot silver added 1.9% to $42.72 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
@@ -289,7 +318,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "08ad2048c7ca3e70",
@@ -317,7 +346,7 @@
       "related_urls": [
         "https://www.business-standard.com/markets/commodities/gold-silver-recover-after-sharp-fall-us-inflation-data-in-focus-126121500301_1.html"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "4475156c4cf5e59c",
@@ -345,7 +374,31 @@
       "related_urls": [
         "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
       ],
-      "rank": 10
+      "rank": 11
+    },
+    {
+      "id": "614e5cbe85154656",
+      "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+      "summary": "The rupee closed at 91.99 per dollar on Tuesday, up 0.2% from 92.18, as foreign investors kept buying local stocks and the interim India-US trade deal lifted uncertainty, Economic Times reports. Traders cited in the report see trade deals and equity inflows keeping the bias toward further rupee gains, a firmer currency that tempers domestic bullion prices.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-15T10:57:03Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/614e5cbe85154656.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "rupee",
+        "india",
+        "gold"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 12
     },
     {
       "id": "7789dab02f24106b",
@@ -368,7 +421,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 11,
+      "rank": 13,
       "related_urls": [
         "https://investinglive.com/commodities/rba-sells-36-tonnes-of-gold-almost-half-its-stockpile-to-rein-in-a-swelling-position/"
       ]
@@ -394,11 +447,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 14
     },
     {
       "id": "c05e792567584d7a",
-      "rank": 13,
+      "rank": 15,
       "title": "US-India trade deal impact: Titan, Goldiam, Vaibhav Global, other gems and jewellery stocks rally up to 13%; here’s why",
       "summary": "Gems and jewellery stocks rallied up to 13% in early trade on Tuesday after India concluded its interim trade agreement with the US, Upstox reports. Vaibhav Global rose 13% and Goldiam International 7.4% by 9:41 am IST. The commerce ministry said the deal gives preferential access for diamonds, precious stones and jewellery in a US import market worth about $44 billion.",
       "url": "https://upstox.com/news/market-news/stocks/us-india-trade-deal-impact-titan-goldiam-igi-kalyan-jewellers-other-gems-and-jewellery-stocks-in-focus-today-here-s-why/article-205025/",
@@ -441,7 +494,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 14
+      "rank": 16
     },
     {
       "id": "2f7e219e6c72a313",
@@ -463,7 +516,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 15
+      "rank": 17
     },
     {
       "id": "93d6178ce955951a",
@@ -490,7 +543,7 @@
         "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234",
         "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": "d5c13a846c206707",
@@ -515,7 +568,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 19
     },
     {
       "title": "China gold market update: Strong wholesale demand in November",
@@ -539,7 +592,7 @@
       ],
       "breaking": false,
       "id": "68a802d4c8059017",
-      "rank": 18
+      "rank": 20
     },
     {
       "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
@@ -562,7 +615,7 @@
       ],
       "breaking": false,
       "id": "5dd8bcb6fdbe19a8",
-      "rank": 19
+      "rank": 21
     },
     {
       "id": "7ab80b21c6880449",
@@ -579,52 +632,6 @@
         "gold",
         "india",
         "fed"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 20
-    },
-    {
-      "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
-      "summary": "The rupee rose 0.26% to close at 92.18 per dollar on Monday after reaching a two-week high, Economic Times reports, as stock inflows and dollar sales outweighed a stronger US dollar. A firmer rupee eases one source of pressure on domestic gold and silver prices.",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-14T10:27:27Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/22e3ee816420bef7.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "rupee",
-        "india"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "22e3ee816420bef7",
-      "rank": 21
-    },
-    {
-      "id": "d224ac2607ec79c1",
-      "title": "Titan, Kalyan Jewellers Face A Gold Price Reality Check. Why Next Quarter May Hurt Same-Store Sales Growth",
-      "summary": "Gold has corrected about 30% from its January 2026 peak, and ICICI Securities says Titan's same-store sales growth could turn negative near minus 3% in the March quarter while Kalyan Jewellers slows to about 1%, NDTV Profit reports. Prices near Rs 1,25,000 per 10 g would be about 17% lower year on year, with a possible earnings miss of 5-7 percentage points.",
-      "url": "https://www.ndtvprofit.com/markets/jewellery-stocks-titan-kalyan-jewellers-face-gold-price-reality-check-why-next-quarter-may-hurt-sss-growth-gold-rate-today-commodity-prices-12460213",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2026-12-14T04:53:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
       ],
       "category": "mcx",
       "metals": [
