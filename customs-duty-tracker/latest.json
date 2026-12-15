@@ -1,8 +1,8 @@
 {
   "schema": "customs-tracker.v4",
-  "generated_at": "2026-12-03T15:55:17Z",
+  "generated_at": "2026-12-15T17:07:37Z",
   "duty_rate": 0.15,
-  "row_count": 78,
+  "row_count": 79,
   "source_notes": "Tariff values: CBIC 'Fixation of Tariff Value' notifications amending 36/2001-Customs (N.T.). Exchange rates: ICEGATE ERAM notifications. London fix: LBMA gold PM / silver price.",
   "columns": [
     "Published",
@@ -2136,6 +2136,33 @@
       "source_url": "https://foservices.icegate.gov.in/#/services/notifyPublishScreen",
       "source_kind": "portal",
       "notice_url": "https://foservices.icegate.gov.in/#/services/notifyPublishScreen",
+      "duty_rate": 0.15
+    },
+    {
+      "published": "2026-12-15",
+      "effective": "2026-12-16",
+      "event": "Tariff value",
+      "tariff_notification": "107/2026-Customs (N.T.)",
+      "eram_notification": null,
+      "duty_notification": null,
+      "gold_tariff_usd_10g": 1185.0,
+      "silver_tariff_usd_kg": 1398.0,
+      "usd_inr_import": 93.7,
+      "usd_inr_export": 92.0,
+      "gold_london_fix_usd_oz": null,
+      "gold_tariff_usd_troy_oz": 3685.762001,
+      "silver_london_fix_usd_oz": null,
+      "silver_tariff_usd_troy_oz": 43.482661,
+      "fix_date": null,
+      "gold_value_inr_kg": 11103450.0,
+      "gold_duty_inr_kg": 1665517.5,
+      "gold_duty_change_inr_kg": 22488.0,
+      "silver_value_inr_kg": 130992.6,
+      "silver_duty_inr_kg": 19648.89,
+      "silver_duty_change_inr_kg": -618.42,
+      "source_url": "https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications",
+      "source_kind": "notice",
+      "notice_url": "https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications",
       "duty_rate": 0.15
     }
   ]
