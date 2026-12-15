@@ -192,9 +192,25 @@ def main():
     filled_portal = skipped = 0
     cbic_ok = cbic_probe()
 
+    # Verified official notice links collected from the CBIC portal
+    # (the API is firewall-blocked from this network, so these are
+    # gathered in the live browser; see the file's note). Consulted
+    # before the API and the mirror, keyed by "NN/YYYY".
+    official_links = {}
+    links_path = os.path.join(args.tracker_dir, "official-notice-links.json")
+    if os.path.exists(links_path):
+        with open(links_path) as f:
+            official_links = json.load(f).get("links", {})
+
     def official_then_mirror(number, categories, year):
-        """(url, origin) for a notification: official CBIC PDF first,
-        caalley mirror fallback. origin is 'official', 'mirror', or None."""
+        """(url, origin) for a notification: verified official link file
+        first, then official CBIC PDF, caalley mirror fallback.
+        origin is 'official', 'mirror', or None."""
+        m = re.match(r"\s*(\d{1,3})\s*/\s*(\d{4})", number or "")
+        if m:
+            url = official_links.get(f"{int(m.group(1)):02d}/{m.group(2)}")
+            if url:
+                return url, "official"
         if cbic_ok and number:
             url = cbic_find_pdf(number, categories, year)
             if url:
@@ -209,9 +225,10 @@ def main():
     for r in rows:
         r = dict(r)
         is_mirror = "caalley.com" in (r.get("source_url") or "")
-        # Official links always win: mirror rows are re-checked against
-        # CBIC whenever it is reachable. Other filled rows are done.
-        if r.get("source_url") and not (is_mirror and cbic_ok):
+        # Official links always win: mirror rows are re-checked whenever
+        # CBIC is reachable or the verified-links file covers them.
+        # Other filled rows are done.
+        if r.get("source_url") and not (is_mirror and (cbic_ok or official_links)):
             skipped += 1
         elif r["event"] == "Exchange rate":
             url = None
