@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-15T16:00Z",
-  "generated_at": "2026-12-15T16:02:13Z",
+  "edition_id": "2026-12-15T18:00Z",
+  "generated_at": "2026-12-15T18:00:17Z",
   "window": {
-    "from": "2026-12-15T14:00:00Z",
-    "to": "2026-12-15T16:00:00Z"
+    "from": "2026-12-15T16:00:00Z",
+    "to": "2026-12-15T18:00:00Z"
   },
   "insights": {
     "headline": "Hotter US core PPI trims gold, silver rebound",
-    "summary": "US core producer prices rose 0.4% in November, twice consensus, Kitco reports, with spot gold holding near $3,694 an ounce, up 0.78% on the day. MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg by Tuesday evening, Upstox reports, after Monday falls. The rupee closed firmer at 91.99 per dollar after the India-US trade deal.",
+    "summary": "US core producer prices rose 0.4% in November, twice consensus, Kitco reports, with spot gold holding near $3,694 an ounce, up 0.78% on the day. MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg by Tuesday evening, Upstox reports, after Monday falls. Australia's central bank disclosed selling 36 tonnes of gold, its first sale since 1997.",
     "points": [
       "US core PPI rose 0.4% in November against 0.2% consensus; spot gold held near $3,694 an ounce, Kitco reports.",
       "MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg, Upstox reports.",
-      "Registered silver in New York vaults fell to 71.42 million ounces by December 14, FXEmpire reports.",
-      "Unofficial gold imports were estimated at up to 50 tonnes, about $6 billion, in the September quarter, Business Standard reports.",
-      "Kotak Neo expects silver near Rs 1.84 lakh per kg by end-2027, about 64% below its record now, NDTV Profit reports."
+      "Australia's central bank sold 36 tonnes of gold at an average $4,140 an ounce, its first sale since 1997, reports say.",
+      "RBI fixed SGB 2020-21 Series III premature redemption at Rs 12,624 per unit for December 16, 2026.",
+      "Registered silver in New York vaults fell to 71.42 million ounces by December 14, FXEmpire reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -61,6 +61,14 @@
       ]
     },
     {
+      "title": "Australia sells gold as others accumulate",
+      "summary": "The RBA sold 36 tonnes, nearly half its reserves, at an average $4,140 an ounce, while China wholesale demand stayed strong in November, reports say.",
+      "item_ids": [
+        "ffa7b13788fef113",
+        "68a802d4c8059017"
+      ]
+    },
+    {
       "title": "Worst years in decades for both metals",
       "summary": "Gold is down about 14% in 2026, its worst year since 2013, and spot silver was down 42.63%, its worst since 1981, Mint reports.",
       "item_ids": [
@@ -81,15 +89,6 @@
       "summary": "Reported imports fell 40% to $25 billion in seven months of FY27, while unofficial imports were estimated near $6 billion in one quarter.",
       "item_ids": [
         "7a2a01523ed9a5bd"
-      ]
-    },
-    {
-      "title": "Trade deal lifts rupee",
-      "summary": "The rupee closed at 91.99 per dollar, up 0.2%, after the India-US deal, though final tariff rates remain unclear in reports.",
-      "item_ids": [
-        "614e5cbe85154656",
-        "4475156c4cf5e59c",
-        "c4018055529eb168"
       ]
     }
   ],
@@ -172,6 +171,32 @@
       "rank": 3
     },
     {
+      "title": "Australia central bank sells almost half its gold",
+      "summary": "The Reserve Bank of Australia sold about 36 tonnes of gold at an average $4,140 an ounce, cutting holdings to about 44 tonnes from 80 tonnes held since 1997, The Northern Miner reports. It was the bank's first gold sale in nearly three decades; proceeds of A$7.2 billion were reinvested in foreign currencies and gold now has a 10% benchmark share of unhedged reserves.",
+      "url": "https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/",
+      "source": "The Northern Miner",
+      "source_domain": "northernminer.com",
+      "publisher_id": "northern-miner",
+      "published_at": "2026-12-15T15:43:23Z",
+      "image_url": "https://www.northernminer.com/wp-content/uploads/2026/12/AdobeStock_291248810-scaled-1.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "central-banks"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/"
+      ],
+      "id": "ffa7b13788fef113",
+      "rank": 4
+    },
+    {
       "id": "2bb0549e7a87483f",
       "title": "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?",
       "summary": "Spot silver at $42.58 an ounce on Tuesday was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's $121.64 record, Mint reports. MCX silver was down 37.38% for the year and 64.67% from its January peak, with the Fed's rate hike, a stronger dollar and silver ETF outflows weighing; PL Capital sees early stabilisation but no confirmed reversal.",
@@ -193,11 +218,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "db7517e89a6da2c7",
-      "rank": 5,
+      "rank": 6,
       "title": "Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027",
       "summary": "Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.",
       "url": "https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917",
@@ -239,10 +264,34 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 6,
+      "rank": 7,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece"
       ]
+    },
+    {
+      "title": "Premature redemption under Sovereign Gold Bond Scheme: SGB 2020-21 Series III due on December 16, 2026",
+      "summary": "The RBI fixed the premature redemption price for Sovereign Gold Bond 2020-21 Series III at Rs 12,624 per unit for redemption due on December 16, 2026, based on the average IBJA closing price of 999-purity gold over December 11, 14 and 15. Moneycontrol reports online subscribers who paid Rs 4,627 per gram earn about 16.7% CAGR, excluding the 2.5% annual interest.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
+      "source": "RBI",
+      "source_domain": "rbi.org.in",
+      "publisher_id": "rbi",
+      "published_at": "2026-12-15T12:50:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "rbi"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "id": "9564458218feac89",
+      "rank": 8
     },
     {
       "id": "0081baea255f5143",
@@ -267,11 +316,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "21788cb15c41bd3a",
-      "rank": 8,
+      "rank": 10,
       "title": "US producer prices ease in November amid lower energy prices",
       "summary": "US producer prices fell 0.1% in November after a revised 0.1% gain in October, Reuters reports, with the annual rate easing to 5.7% from 6.3% as energy prices dropped. A rise in services costs suggested inflation could stay elevated, after the Fed raised rates last week to 4.00%-4.25% and projected further rises in 2027.",
       "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
@@ -296,7 +345,7 @@
     },
     {
       "id": "27e741b0e1b8787e",
-      "rank": 9,
+      "rank": 11,
       "title": "Gold gains 1% as US yields ease ahead of inflation data",
       "summary": "Spot gold rose nearly 1% to $3,700.72 an ounce by 08:52 GMT on Tuesday after Monday's near-2% fall, Reuters reports, as softer US Treasury yields supported bullion ahead of the US producer price report due at 19:00 IST. Spot silver added 1.9% to $42.72 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
@@ -343,7 +392,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "c479d1f191db80af",
@@ -371,7 +420,7 @@
       "related_urls": [
         "https://economictimes.indiatimes.com/markets/stocks/news/gold-is-real-money-says-kotak-neo-sees-bull-case-at-5100-by-december-2027-time-to-buy/articleshow/136756409.cms"
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": "9cdeb27a0d2e6e9e",
@@ -398,7 +447,32 @@
         "https://www.investing.com/analysis/if-you-own-silver-heres-why-metal-is-leaving-new-yorks-vaults-200693617",
         "https://www.moneymetals.com/news/2026/12/15/silver-flowing-out-of-comex-and-london-vaults-005442"
       ],
-      "rank": 12
+      "rank": 14
+    },
+    {
+      "title": "What followed when Gold ignored the Dollar's new highs",
+      "summary": "Spot gold held near $3,709 an ounce and silver near $43.10 while the US dollar index reached about 106.11, its highest since March 2025, FXStreet analysis reports. In similar cases since 2000 where gold held above its lows as the dollar made new highs, gold was higher 10 sessions later in 18 of 28 cases, the analysis found.",
+      "url": "https://www.fxstreet.com/analysis/what-followed-when-gold-ignored-the-dollars-new-highs-202612151729",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-12-15T17:29:00Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/gold-01.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "id": "fb13725e7ad17d21",
+      "rank": 15
     },
     {
       "id": "614e5cbe85154656",
@@ -422,7 +496,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 16
     },
     {
       "id": "4475156c4cf5e59c",
@@ -450,11 +524,11 @@
       "related_urls": [
         "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": "f6c4a4fc44bd38c9",
-      "rank": 15,
+      "rank": 18,
       "title": "India auctioned 27 gold blocks in a decade, but not one has started production. Here's what we know",
       "summary": "None of the 27 gold blocks auctioned since 2015 has started commercial production, Business Today reports citing a World Gold Council and Pahle India Foundation study. India imports about 98.5% of its gold needs, 650-800 tonnes a year against roughly 1.6 tonnes of domestic mine output, with regulatory and financing barriers cited.",
       "url": "https://www.businesstoday.in/latest/economy/story/india-auctioned-27-gold-blocks-in-a-decade-but-not-one-has-started-production-heres-what-we-know-573457-2026-12-15",
@@ -495,30 +569,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 16
-    },
-    {
-      "id": "c05e792567584d7a",
-      "rank": 17,
-      "title": "US-India trade deal impact: Titan, Goldiam, Vaibhav Global, other gems and jewellery stocks rally up to 13%; here’s why",
-      "summary": "Gems and jewellery stocks rallied up to 13% in early trade on Tuesday after India concluded its interim trade agreement with the US, Upstox reports. Vaibhav Global rose 13% and Goldiam International 7.4% by 9:41 am IST. The commerce ministry said the deal gives preferential access for diamonds, precious stones and jewellery in a US import market worth about $44 billion.",
-      "url": "https://upstox.com/news/market-news/stocks/us-india-trade-deal-impact-titan-goldiam-igi-kalyan-jewellers-other-gems-and-jewellery-stocks-in-focus-today-here-s-why/article-205025/",
-      "source": "Upstox",
-      "source_domain": "upstox.com",
-      "publisher_id": "upstox",
-      "published_at": "2026-12-15T02:32:12Z",
-      "image_url": "https://assets.upstox.com/content/assets/images/news/pngs-reva-diamond-jewellery-q3-results-share-price.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
+      "rank": 19
     },
     {
       "id": "af6b05d65eca1c9a",
@@ -542,7 +593,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 20
     },
     {
       "id": "2f7e219e6c72a313",
@@ -564,7 +615,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 19
+      "rank": 21
     },
     {
       "id": "93d6178ce955951a",
@@ -591,32 +642,7 @@
         "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-as-dollar-tests-new-highs-1652234",
         "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
       ],
-      "rank": 20
-    },
-    {
-      "id": "d5c13a846c206707",
-      "title": "Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report",
-      "summary": "Spot gold and silver were sharply lower in late-afternoon US trading on Monday as a stronger dollar and expectations of further Fed rate increases weighed ahead of Tuesday's US producer price report, Kitco reports. Gold fell below $3,700 an ounce and silver broke below $42, with the gold-silver ratio climbing above 87.",
-      "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-14T21:54:55Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "title": "China gold market update: Strong wholesale demand in November",
@@ -640,29 +666,6 @@
       ],
       "breaking": false,
       "id": "68a802d4c8059017",
-      "rank": 22
-    },
-    {
-      "title": "Bank of Korea buys 350 kg of domestic gold, first purchase in 13 years",
-      "summary": "The Bank of Korea bought 350 kilograms of domestically produced gold, its first physical purchase in 13 years, Seoul Economic Daily reports, lifting holdings to 104.75 tonnes from 104.4 tonnes. The bank said the new domestic programme, set up with refiner LS MnM, the Korea Exchange and the Korea Securities Depository, will diversify its gold-buying channels.",
-      "url": "https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase",
-      "source": "Seoul Economic Daily",
-      "source_domain": "en.sedaily.com",
-      "publisher_id": "seoul-economic-daily",
-      "published_at": "2026-12-14T09:00:10Z",
-      "image_url": "https://wimg.sedaily.com/news/cms/2026/12/14/rcv.YNA.20260113.PYH2026011311870001300_P1.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "central-banks",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "5dd8bcb6fdbe19a8",
       "rank": 23
     }
   ]
