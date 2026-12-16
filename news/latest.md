@@ -1,45 +1,45 @@
-# Gold & Silver for Indian buyers · 2026-12-16T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-16T11:00Z
 
-> MCX gold near Rs 1,25,476, silver down 2.4% as Fed bets weigh
+> MCX gold near Rs 1,25,650, silver near Rs 1,48,900 as dollar firms
 
-MCX February gold futures were down 1.32% at Rs 1,25,476 per 10 grams by 3:05 pm IST on Wednesday and March silver 2.43% at Rs 1,48,478 per kg, Upstox reports, after intraday lows of Rs 1,25,210 and Rs 1,48,300. Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports, as traders priced an 82% chance of a January Fed hike. The rupee eased 11 paise to 92.10 per dollar in early trade, The Hindu BusinessLine reports.
+MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports, after February gold fell 1.32% to Rs 1,25,476 and March silver 2.43% to Rs 1,48,478 by 3:05 pm IST, Upstox reports. Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports, as traders priced an 82% chance of a January Fed hike.
 
-- MCX gold was down 1.32% at Rs 1,25,476 per 10 grams and silver 2.43% at Rs 1,48,478 per kg by 3:05 pm IST, Upstox reports.
+- MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports.
 - Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports.
 - Goldman Sachs moved its final Fed hike call to January from March after Williams' remarks, Reuters reports.
-- MCX gold was about 30% below its 2026 peak and silver about 61% below its record on December 16, Mint reports.
+- Uzbekistan's Muruntau mine plans to raise gold output by 30% over three years, adding about 600,000 ounces a year.
 - CBIC set the gold tariff value at $1,185 per 10 grams and silver at $1,398 per kg from December 16, 2026.
 
 ## Today's brief
 
-**MCX gold and silver slide further by midday**
+**MCX gold and silver stay lower as dollar firms**
 
-MCX gold fell 1.03% to Rs 1,25,839 per 10 g and silver 1.97% to Rs 1,49,180 per kg, Upstox reports.
+MCX gold was near Rs 1,25,650 per 10 g and silver near Rs 1,48,900 per kg by afternoon, Mint reports.
 
-- Reports link the slide to firm January Fed hike odds abroad and a stronger dollar, with US yields near 4.9%.
+- Reports link the slide to firm January Fed hike odds and a stronger dollar, with US yields near 4.9%.
 - The rupee eased to 92.10 per dollar in early trade, while the higher CBIC gold tariff value takes effect today.
 - US retail sales due at 7:00 pm IST are the next test of the Fed path, reports say; a firm print could pressure bullion.
 
 ## Trending
-- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82%, and MCX gold fell 1.32% to Rs 1,25,476 per 10 grams, reports say.
+- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82%, and MCX gold traded near Rs 1,25,650 per 10 grams, reports say.
 - **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as reported imports stay diverted by the 15% duty.
-- **Central banks diverge on gold**: State Street forecasts about 876 tonnes of central-bank gold buying in 2027 and Korea bought gold after 13 years, while Australia sold 36 tonnes, reports say.
+- **Central banks and miners diverge on gold**: State Street forecasts about 876 tonnes of central-bank gold buying in 2027 while Australia sold 36 tonnes, and Muruntau plans 30% more output, reports say.
 - **Gold and silver head for worst years in over a decade**: MCX gold was about 30% below its 2026 peak and silver about 61% below its record on December 16, Mint reports, with volatility expected into 2027.
 - **Silver supply and vault stocks tighten**: Registered silver in New York fell to 71.42 million ounces by December 14, and Australia's Bowdens silver project was refused consent over lead risks.
 
 ## Stories
 1. [Gold, silver market tracker, Dec 16: MCX gold drops to ₹1.25 lakh, silver tumbles over 2%; key details to know](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-16-mcx-gold-drops-to-1-25-lakh-silver-tumbles-1-9-key-details-to-know/article-205142/) — *Upstox*, 2026-12-16T08:32:59Z
    MCX February gold futures were down 1.32% at Rs 1,25,476 per 10 grams by 3:05 pm IST on Wednesday, after an intraday low of Rs 1,25,210, Upstox reports. March silver traded 2.43% lower at Rs 1,48,478 per kg after touching Rs 1,48,300, mirroring weaker international prices.
-2. [Gold slips on Fed rate-hike bets](https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/) — *Reuters*, 2026-12-16T02:10:54Z
+2. [Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?](https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html) — *Mint*, 2026-12-16T10:31:54Z
+   MCX gold was oscillating around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports, after both opened lower as a strong US dollar and hawkish Fed comments weighed. Experts cited by Mint said the metals held above support at Rs 1,24,000 per 10 grams and Rs 1,47,500 per kg despite the dollar index crossing 106.
+3. [Gold slips on Fed rate-hike bets](https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/) — *Reuters*, 2026-12-16T02:10:54Z
    Spot gold fell 0.5% to $3,686.46 an ounce by 0130 GMT on Wednesday and spot silver lost 1.1% to $42.35, Reuters reports, as expectations of further Fed rate hikes weighed on non-yielding bullion. Traders put an 82% chance on a January hike, CME FedWatch shows, after last week's rise to 4.00%-4.25%.
-3. [Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks](https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/) — *Reuters*, 2026-12-16T05:00:00Z
+4. [Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks](https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/) — *Reuters*, 2026-12-16T05:00:00Z
    Goldman Sachs moved its call for the final Fed rate hike of the current cycle to January from March after New York Fed President John Williams warned inflation remained persistently too high, Reuters reports. Most peers still expect hikes through March, while traders put an 82% chance on a January rise, CME FedWatch shows.
-4. [$3,650: Has Gold found a temporary floor?](https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345) — *FXStreet*, 2026-12-16T03:45:00Z
+5. [$3,650: Has Gold found a temporary floor?](https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345) — *FXStreet*, 2026-12-16T03:45:00Z
    Gold gave back part of Tuesday's rebound in Asia on Wednesday as the $3,700 level gave way again amid renewed US dollar buying and a cautious market tone, FXStreet reports. It traded near $3,684.66 an ounce, just above the 21-day average near $3,674.61, with US retail sales and PMI data due later in the day.
-5. [Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset) — *Kitco*, 2026-12-15T23:13:08Z
+6. [Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset) — *Kitco*, 2026-12-15T23:13:08Z
    Spot gold rose 1.03% to $3,702.80 an ounce and silver gained 1.97% to $42.65 in late US trade on Tuesday, Kitco reports, as falling crude oil prices and weaker equities offset hotter-than-expected US core producer inflation. Markets still priced a greater than 80% chance of another Fed rate rise in January, the report says, after last week's increase to 4.00%-4.25%.
-6. [Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch ₹1.30 lakh again? Here's what experts say](https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html) — *Mint*, 2026-12-16T07:27:07Z
-   Gold traded near Rs 1.26 lakh per 10 grams on Wednesday after touching nearly Rs 1.30 lakh last week, Mint reports, as markets priced over an 80% chance of another Fed rate hike in January and the US 10-year Treasury yield stayed near 4.9%. Analysts cited by Mint put MCX support at Rs 1,25,000 per 10 grams and resistance at Rs 1,28,500-1,29,000.
 7. [Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery](https://www.cnbctv18.com/market/commodities/gold-silver-prices-rebound-mcx-after-sharp-fall-what-is-driving-recovery-20054862.htm) — *CNBC-TV18*, 2026-12-15T08:16:04Z
    MCX February gold futures rose 0.97% to about Rs 1.26 lakh per 10 grams and March silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, recovering part of Monday's falls ahead of US producer inflation data. Spot gold added 0.8% to $3,695.36 an ounce and spot silver 1.4% to $42.53, while a stronger dollar and expectations of further Fed rate rises capped the rebound.
 8. [CBIC raises gold tariff value to $1,185 per 10 grams from December 16](https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications) — *CBIC*, 2026-12-15T12:00:00Z
@@ -50,8 +50,8 @@ MCX gold fell 1.03% to Rs 1,25,839 per 10 g and silver 1.97% to Rs 1,49,180 per 
    The RBI fixed premature redemption of Sovereign Gold Bond 2020-21 Series III at Rs 12,624 per unit for December 16, Economic Times reports, about 173% above the Rs 4,627 per gram online issue price before interest. The bonds also paid 2.50% fixed annual interest on the initial investment, the report says.
 11. [Australia central bank sells almost half its gold](https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/) — *The Northern Miner*, 2026-12-15T15:43:23Z
    The Reserve Bank of Australia sold about 36 tonnes of gold at an average $4,140 an ounce, cutting holdings to about 44 tonnes from 80 tonnes held since 1997, The Northern Miner reports. It was the bank's first gold sale in nearly three decades; proceeds of A$7.2 billion were reinvested in foreign currencies and gold now has a 10% benchmark share of unhedged reserves.
-12. [Bank of Korea Buys 350 kg of Domestic Gold, First Purchase in 13 Years](https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase) — *Seoul Economic Daily*, 2026-12-14T12:00:00Z
-   The Bank of Korea bought 350 kilograms of domestically produced gold, its first physical purchase in 13 years, lifting holdings to 104.75 tonnes, Seoul Economic Daily reports. The bank plans to keep buying local metal to raise gold's share of reserves over time, as central banks worldwide step up purchases amid geopolitical uncertainty.
+12. [Uzbekistan's Muruntau mine to boost gold output by 30% over three years](https://cryptobriefing.com/uzbekistans-muruntau-mine-to-boost-gold-output-by-30-over-three-years/) — *Crypto Briefing*, 2026-12-16T10:06:30Z
+   Uzbekistan's Muruntau mine, described as the world's largest open-pit gold mine, plans to raise gold production by 30% over the next three years, Crypto Briefing reports, citing Bloomberg. The increase would add about 600,000 ounces to annual output of more than 2 million ounces.
 13. [Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-strong-dollar-keeps-sellers-in-control-1652748) — *FXEmpire*, 2026-12-16T04:26:04Z
    Gold and silver stayed under pressure as the US dollar held near a 21-month high and traders priced an 82% chance of a January Fed rate hike, FXEmpire reports. It says US retail sales due today could reinforce tightening expectations if strong, while softer data could ease pressure on bullion in the short term.
 14. [Rupee falls by 11 paise to 92.10 against US dollar in early trade](https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece) — *The Hindu BusinessLine*, 2026-12-16T04:55:46Z
