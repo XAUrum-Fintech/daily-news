@@ -1,4 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-16T04:00Z
+# Gold & Silver for Indian buyers · 2026-12-16T05:00Z
+
+> Gold slips below $3,700 as strong dollar and Fed hike bets weigh
+
+Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35 in early Asian trade, Reuters reports, as traders priced an 82% chance of a January Fed hike after sticky US producer prices. The dollar held near a 21-month high, FXEmpire reports, with US retail sales due today the next test. CBIC's higher gold tariff value of $1,185 per 10 grams takes effect today, with silver cut to $1,398 per kg.
+
+- Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports.
+- Traders put an 82% chance on a January Fed hike, CME FedWatch shows, Reuters reports.
+- The US dollar held near a 21-month high, keeping pressure on gold and silver, FXEmpire reports.
+- CBIC set the gold tariff value at $1,185 per 10 grams and silver at $1,398 per kg from December 16, 2026.
+- India meets nearly 98.5% of its fresh gold needs through imports, BW Retail World reports, citing a WGC-backed study.
 
 ## Today's brief
 
@@ -10,21 +20,11 @@ Spot gold fell 0.5% to $3,686 an ounce, silver 1.1% to $42.35, as traders priced
 - CBIC's higher gold tariff value takes effect today, and SGB Series III redemption is fixed at Rs 12,624 a unit, reports say.
 - US retail sales due later today are the next test of the Fed path; a BofA survey shows managers now call gold undervalued.
 
-> Gold slips below $3,700 as January Fed hike bets outweigh lower oil
-
-Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35 in early Asian trade, Reuters reports, as traders priced an 82% chance of a January Fed hike after sticky US producer prices. That trimmed Tuesday's rebound, when MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg, Upstox reports. CBIC's higher gold tariff value of $1,185 per 10 grams takes effect today, with silver cut to $1,398 per kg.
-
-- Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports.
-- Traders put an 82% chance on a January Fed hike, CME FedWatch shows, Reuters reports.
-- MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg on Tuesday, Upstox reports.
-- CBIC set the gold tariff value at $1,185 per 10 grams and silver at $1,398 per kg from December 16, 2026.
-- State Street forecasts central banks will buy about 876 tonnes of gold in 2027, InvestingLive reports.
-
 ## Trending
-- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82%, Reuters reports, trimming Tuesday's oil-led rebound. (stories 1, 3, 2)
-- **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as reported imports stay diverted by the 15% duty. (stories 6, 13)
-- **Central banks keep buying gold into 2027**: State Street forecasts about 876 tonnes of central-bank gold buying in 2027, while Australia sold 36 tonnes, nearly half its reserves, reports say. (stories 10, 8)
-- **Silver's worst year since 1981**: Spot silver was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's record, Mint reports. (stories 11, 12)
+- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82% and the dollar held near a 21-month high, reports say. (stories 1, 3, 9)
+- **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as reported imports stay diverted by the 15% duty. (stories 6, 14, 25)
+- **Central banks keep buying gold into 2027**: State Street forecasts about 876 tonnes of central-bank gold buying in 2027, while Australia sold 36 tonnes, nearly half its reserves, reports say. (stories 8, 11)
+- **Silver's worst year since 1981**: Spot silver was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's record, Mint reports. (stories 12, 13)
 - **Silver supply and vault stocks tighten**: Registered silver in New York fell to 71.42 million ounces by December 14, and Australia's Bowdens silver project was refused consent over lead risks. (stories 18, 19)
 
 ## Stories
@@ -44,22 +44,22 @@ Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35 in early Asi
    The RBI fixed the premature redemption price for Sovereign Gold Bond 2020-21 Series III at Rs 12,624 per unit for redemption due on December 16, 2026, Upstox reports, based on average IBJA closing prices of 999-purity gold over December 11, 14 and 15. The bonds were issued at Rs 4,677 per gram in June 2020, excluding the 2.5% annual interest.
 8. [Australia central bank sells almost half its gold](https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/) — *The Northern Miner*, 2026-12-15T15:43:23Z
    The Reserve Bank of Australia sold about 36 tonnes of gold at an average $4,140 an ounce, cutting holdings to about 44 tonnes from 80 tonnes held since 1997, The Northern Miner reports. It was the bank's first gold sale in nearly three decades; proceeds of A$7.2 billion were reinvested in foreign currencies and gold now has a 10% benchmark share of unhedged reserves.
-9. [Fund managers flip on gold: record share now say it is undervalued, BofA survey shows](https://investinglive.com/commodities/fund-managers-flip-on-gold-record-share-now-say-it-is-undervalued-bofa-survey-shows/) — *InvestingLive*, 2026-12-16T02:33:44Z
+9. [Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control](https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-strong-dollar-keeps-sellers-in-control-1652748) — *FXEmpire*, 2026-12-16T04:26:04Z
+   Gold and silver stayed under pressure as the US dollar held near a 21-month high and traders priced an 82% chance of a January Fed rate hike, FXEmpire reports. It says US retail sales due today could reinforce tightening expectations if strong, while softer data could ease pressure on bullion in the short term.
+10. [Fund managers flip on gold: record share now say it is undervalued, BofA survey shows](https://investinglive.com/commodities/fund-managers-flip-on-gold-record-share-now-say-it-is-undervalued-bofa-survey-shows/) — *InvestingLive*, 2026-12-16T02:33:44Z
    A record net 33% of fund managers called gold undervalued in Bank of America's December survey of 161 managers with $464 billion in assets, InvestingLive reports, less than a year after a majority named it the most crowded trade. A net 48% also called the dollar overvalued.
-10. [State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips](https://investinglive.com/commodities/state-street-sees-central-banks-buying-876-tonnes-of-gold-in-2027-as-dollar-share-slips/) — *InvestingLive*, 2026-12-16T01:52:07Z
+11. [State Street sees central banks buying 876 tonnes of gold in 2027 as dollar share slips](https://investinglive.com/commodities/state-street-sees-central-banks-buying-876-tonnes-of-gold-in-2027-as-dollar-share-slips/) — *InvestingLive*, 2026-12-16T01:52:07Z
    State Street forecasts central banks will buy about 876 tonnes of gold in 2027, InvestingLive reports, as a World Gold Council survey found 84% of respondents expect gold's share of global reserves to rise over five years. That is below the 1,072-tonne annual average of 2022 to 2024 but well above the 473 tonnes averaged from 2010 to 2021.
-11. [Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?](https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html) — *Mint*, 2026-12-15T08:53:42Z
+12. [Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?](https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html) — *Mint*, 2026-12-15T08:53:42Z
    Spot silver at $42.58 an ounce on Tuesday was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's $121.64 record, Mint reports. MCX silver was down 37.38% for the year and 64.67% from its January peak, with the Fed's rate hike, a stronger dollar and silver ETF outflows weighing; PL Capital sees early stabilisation but no confirmed reversal.
-12. [Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027](https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917) — *NDTV Profit*, 2026-12-15T10:35:39Z
+13. [Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027](https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917) — *NDTV Profit*, 2026-12-15T10:35:39Z
    Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.
-13. [Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3](https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html) — *Business Standard*, 2026-12-15T05:33:46Z
+14. [Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3](https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html) — *Business Standard*, 2026-12-15T05:33:46Z
    India's reported gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27 after customs duty rose from 6% to 15%, Business Standard reports citing Kotak Institutional Equities. Unofficial imports were estimated at up to 50 tonnes, worth about $6 billion, in the September quarter, World Gold Council estimates cited by Kotak show.
-14. [Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027](https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms) — *Economic Times*, 2026-12-15T12:55:07Z
+15. [Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027](https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms) — *Economic Times*, 2026-12-15T12:55:07Z
    The Fed raised rates by 25 basis points and signalled two further increases in 2027, reinforcing its inflation-fighting stance, Economic Times reports. Higher-for-longer rates could strengthen the dollar, lift bond yields and pressure gold, silver, crude oil and industrial metals into 2027, the report says, amid growth concerns.
-15. [US producer prices ease in November amid lower energy prices](https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/) — *Reuters*, 2026-12-15T13:45:00Z
+16. [US producer prices ease in November amid lower energy prices](https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/) — *Reuters*, 2026-12-15T13:45:00Z
    US producer prices fell 0.1% in November after a revised 0.1% gain in October, Reuters reports, with the annual rate easing to 5.7% from 6.3% as energy prices dropped. A rise in services costs suggested inflation could stay elevated, after the Fed raised rates last week to 4.00%-4.25% and projected further rises in 2027.
-16. [Gold rebounds as dollar retreats from yearly highs; silver tries to settle above $43](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-dollar-retreats-from-yearly-highs-1652628) — *FXEmpire*, 2026-12-15T18:00:49Z
-   Gold rebounded toward $3,700 an ounce as the US dollar pulled back from yearly highs despite a hotter core producer-price reading, FXEmpire reports. Silver gained ground as the gold-silver ratio eased toward 86, with the metal trying to settle back above $43 an ounce.
 17. [Kotak Neo Names Its Gold 'Buying Zone'. And It's Just Below Today's Price](https://www.ndtvprofit.com/markets/kotak-neo-names-its-gold-buying-zone-and-its-just-below-todays-price-12466961) — *NDTV Profit*, 2026-12-15T10:36:17Z
    Kotak Neo's December 2027 base case puts gold at $4,450 an ounce, about Rs 1,51,400 per 10 grams, with a bull case of $5,100 and a bear case of $3,250, NDTV Profit reports. The brokerage puts its preferred domestic range at Rs 1.20-1.25 lakh per 10 grams, just below Tuesday's MCX price near Rs 1,26,723.
 18. [If You Own Silver, Watch What Is Leaving New York’s Vaults](https://www.fxempire.com/forecasts/article/if-you-own-silver-watch-what-is-leaving-new-yorks-vaults-1652484) — *FXEmpire*, 2026-12-15T12:47:42Z
@@ -76,5 +76,5 @@ Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35 in early Asi
    The US and India signed a trade deal on Monday under which India plans to buy $500 billion in US goods over five years, Dow Jones reports via Morningstar, with few details on final tariff rates. Capital Economics says the deal appears to bring the tariff on Indian goods to 17%, and the agreement helped support the rupee.
 24. [Goods trade deficit hits record $49.6 billion as gold, oil imports surge](https://www.financialexpress.com/policy/economy-goods-trade-deficit-hits-record-49-6-billion-as-gold-oil-imports-surge-4409874/) — *Financial Express*, 2026-12-14T17:38:06Z
    India's merchandise trade deficit widened to a record $49.63 billion in November as imports rose to $91.71 billion and exports grew 11.2% to $42.08 billion, Financial Express reports. Gold imports surged about 140% to $9.67 billion, alongside a sharp rise in crude oil shipments, Commerce Ministry data showed.
-25. [India has explored only 30% of gold potential: WGC](https://www.thehindubusinessline.com/markets/gold/india-has-explored-only-30-of-gold-potential-wgc/article71816991.ece) — *The Hindu BusinessLine*, 2026-12-15T07:54:00Z
-   India has explored only about 30% of its obvious geological potential for gold with modern techniques and produces about 1.6 tonnes a year while importing 650-800 tonnes, The Hindu BusinessLine reports, citing a World Gold Council and Pahle India Foundation report. The import bill reached $71.98 billion in FY26, and the report proposes six policy priorities to develop domestic mining.
+25. [India Imports 98.5% Of Its Gold As Mining Reforms Fail To Deliver](https://bwretailworld.com/sector/fashion-lifestyle/jewellery/india-imports-98-5-of-its-gold-as-mining-reforms-fail-to-deliver) — *BW Retail World*, 2026-12-16T03:45:19Z
+   India meets nearly 98.5% of its fresh gold needs through imports and produces about 1.6 tonnes a year, despite identified resources of 607.26 tonnes, BW Retail World reports, citing a Pahle India Foundation and World Gold Council study. None of the 27 gold and secondary-metal blocks auctioned since 2015 had started operations as of December 2026, the report says.
