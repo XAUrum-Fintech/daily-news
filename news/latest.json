@@ -1,31 +1,62 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-16T00:00Z",
-  "generated_at": "2026-12-16T00:05:05Z",
+  "edition_id": "2026-12-16T02:00Z",
+  "generated_at": "2026-12-16T02:04:48Z",
   "window": {
-    "from": "2026-12-15T22:00:00Z",
-    "to": "2026-12-16T00:00:00Z"
+    "from": "2026-12-16T00:00:00Z",
+    "to": "2026-12-16T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold reclaims $3,700 as oil falls; silver gains nearly 2% in US trade",
-    "summary": "Spot gold rose 1.03% to $3,702.80 an ounce and silver gained 1.97% to $42.65 in late US trade, Kitco reports, as falling oil prices offset hotter US core producer inflation. MCX gold had risen 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg by Tuesday evening, Upstox reports. CBIC's higher gold tariff value of $1,185 per 10 grams takes effect on December 16, with silver cut to $1,398 per kg.",
+    "headline": "Gold steadies near $3,700 as lower oil offsets sticky US inflation",
+    "summary": "Spot gold held near $3,700 an ounce in early Asian trade after Tuesday's 1% rise, Mint reports, as oil near a four-month low offset sticky US producer inflation and Fed officials signalling further tightening. MCX gold had risen 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg on Tuesday evening, Upstox reports. CBIC's higher gold tariff value of $1,185 per 10 grams takes effect today, with silver cut to $1,398 per kg.",
     "points": [
-      "Spot gold rose 1.03% to $3,702.80 an ounce and silver gained 1.97% to $42.65 in late US trade, Kitco reports.",
-      "US core producer prices rose 0.4% in November, twice consensus, while headline PPI fell 0.1%, reports say.",
+      "Spot gold held near $3,700 an ounce after a 1% Tuesday rise, with oil near a four-month low, Mint reports.",
+      "New York Fed President John Williams said some further tightening would be needed, Mint reports.",
       "MCX gold rose 0.80% to Rs 1,26,769 per 10 grams and silver 2.08% to Rs 1,51,500 per kg, Upstox reports.",
       "CBIC set the gold tariff value at $1,185 per 10 grams and silver at $1,398 per kg from December 16, 2026.",
       "Australia sold 36 tonnes of gold, while South Korea bought 350 kg, its first physical purchase in 13 years."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-16-0734",
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T02:04:48Z",
+      "slot": "morning",
+      "expires_at": "2026-12-16T08:00:00Z",
+      "headline": "Gold holds near $3,700 as Fed hike fears cap rebound",
+      "summary": "Spot gold held near $3,700 an ounce after Tuesday's 1% rise; MCX gold was Rs 1,26,769 per 10 g.",
+      "bullets": [
+        {
+          "text": "Mint reports lower oil eased inflation worries, but sticky US producer prices and Fed officials pointing to more tightening capped gains.",
+          "item_ids": [
+            "b432975bd0eb4a31",
+            "f8ddb5d3ada5a1a5"
+          ]
+        },
+        {
+          "text": "CBIC's higher gold tariff value takes effect today, while the rupee's rise earlier this week softened import costs, reports say.",
+          "item_ids": [
+            "a0ed60121b553b5f",
+            "4475156c4cf5e59c"
+          ]
+        },
+        {
+          "text": "US retail sales due later today are the next test of the Fed path, and the SGB Series III redemption falls due today.",
+          "item_ids": [
+            "b432975bd0eb4a31",
+            "9564458218feac89"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
-      "title": "Rebound holds despite hotter core PPI",
-      "summary": "Gold reclaimed $3,700 an ounce in late US trade as oil fell, Kitco reports, while MCX silver rose 2.08% to Rs 1,51,500 per kg, Upstox reports.",
+      "title": "Rebound steadies near $3,700",
+      "summary": "Gold held near $3,700 an ounce in Asian trade after Tuesday's 1% rise, Mint reports, while MCX silver rose 2.08% to Rs 1,51,500 per kg, Upstox reports.",
       "item_ids": [
+        "b432975bd0eb4a31",
         "f8ddb5d3ada5a1a5",
-        "bd13a5d21e8eb096",
-        "870107814b1ce183",
         "212482323d6f2873"
       ]
     },
@@ -47,19 +78,19 @@
       ]
     },
     {
-      "title": "Worst years in decades for both metals",
-      "summary": "Gold is down about 14% in 2026, its worst year since 2013, and spot silver was down 42.63%, its worst since 1981, Mint reports.",
+      "title": "Silver's worst year since 1981",
+      "summary": "Spot silver was down 42.63% in 2026, its worst calendar year since 1981, and about 65% below January's record, Mint reports.",
       "item_ids": [
-        "a2db4035029ee655",
         "2bb0549e7a87483f",
         "db7517e89a6da2c7"
       ]
     },
     {
-      "title": "Silver leaves New York and London vaults",
-      "summary": "Registered silver in New York fell to 71.42 million ounces by December 14, and London stocks fell 28.84 million ounces in November, reports say.",
+      "title": "Silver supply and vault stocks tighten",
+      "summary": "Registered silver in New York fell to 71.42 million ounces by December 14, and Australia's Bowdens silver project was refused consent over lead risks.",
       "item_ids": [
-        "9cdeb27a0d2e6e9e"
+        "9cdeb27a0d2e6e9e",
+        "7a5874f63f0d26f5"
       ]
     }
   ],
@@ -94,6 +125,29 @@
       ]
     },
     {
+      "id": "b432975bd0eb4a31",
+      "rank": 2,
+      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+      "summary": "Spot gold held near $3,700 an ounce in early Asian trade on Wednesday after a 1% rise on Tuesday erased almost half of Monday's losses, Mint reports citing Bloomberg. Oil was close to a four-month low and the dollar near a 20-month high, while New York Fed President John Williams said some further tightening would be needed; US retail sales are due later on Wednesday.",
+      "url": "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-16T00:21:57Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
       "id": "870107814b1ce183",
       "title": "Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery",
       "summary": "MCX February gold futures rose 0.97% to about Rs 1.26 lakh per 10 grams and March silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, recovering part of Monday's falls ahead of US producer inflation data. Spot gold added 0.8% to $3,695.36 an ounce and spot silver 1.4% to $42.53, while a stronger dollar and expectations of further Fed rate rises capped the rebound.",
@@ -116,7 +170,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "212482323d6f2873",
@@ -142,7 +196,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "a0ed60121b553b5f",
@@ -168,7 +222,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Australia central bank sells almost half its gold",
@@ -194,7 +248,7 @@
         "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/"
       ],
       "id": "ffa7b13788fef113",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "2bb0549e7a87483f",
@@ -218,11 +272,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "db7517e89a6da2c7",
-      "rank": 7,
+      "rank": 8,
       "title": "Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027",
       "summary": "Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.",
       "url": "https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917",
@@ -264,7 +318,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 8,
+      "rank": 9,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece"
       ]
@@ -291,7 +345,7 @@
       "breaking": false,
       "related_urls": [],
       "id": "9564458218feac89",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "0081baea255f5143",
@@ -316,11 +370,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "21788cb15c41bd3a",
-      "rank": 11,
+      "rank": 12,
       "title": "US producer prices ease in November amid lower energy prices",
       "summary": "US producer prices fell 0.1% in November after a revised 0.1% gain in October, Reuters reports, with the annual rate easing to 5.7% from 6.3% as energy prices dropped. A rise in services costs suggested inflation could stay elevated, after the Fed raised rates last week to 4.00%-4.25% and projected further rises in 2027.",
       "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
@@ -345,7 +399,7 @@
     },
     {
       "id": "bd13a5d21e8eb096",
-      "rank": 12,
+      "rank": 13,
       "title": "Gold rebounds as dollar retreats from yearly highs; silver tries to settle above $43",
       "summary": "Gold rebounded toward $3,700 an ounce as the US dollar pulled back from yearly highs despite a hotter core producer-price reading, FXEmpire reports. Silver gained ground as the gold-silver ratio eased toward 86, with the metal trying to settle back above $43 an ounce.",
       "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-dollar-retreats-from-yearly-highs-1652628",
@@ -369,7 +423,7 @@
     },
     {
       "id": "27e741b0e1b8787e",
-      "rank": 13,
+      "rank": 14,
       "title": "Gold gains 1% as US yields ease ahead of inflation data",
       "summary": "Spot gold rose nearly 1% to $3,700.72 an ounce by 08:52 GMT on Tuesday after Monday's near-2% fall, Reuters reports, as softer US Treasury yields supported bullion ahead of the US producer price report due at 19:00 IST. Spot silver added 1.9% to $42.72 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
@@ -394,29 +448,6 @@
       "related_urls": [
         "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms"
       ]
-    },
-    {
-      "id": "a2db4035029ee655",
-      "title": "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?",
-      "summary": "Gold is down about 14% in 2026 and on course for its first annual decline in four years, its worst year since 2013, Mint reports, after gaining more than 60% in 2025 and setting 53 all-time highs. The reversal has come despite continued uncertainty across financial markets, the report says.",
-      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-down-14-in-2026-ytd-can-gold-recover-from-its-worst-year-since-2013-should-you-still-buy-11797317390284.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-15T07:13:21Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a2db4035029ee655.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 14
     },
     {
       "id": "c479d1f191db80af",
@@ -475,6 +506,28 @@
       "rank": 16
     },
     {
+      "id": "7a5874f63f0d26f5",
+      "rank": 17,
+      "title": "Lead Concerns Halt Silver Mines' Bowdens Project",
+      "summary": "New South Wales' Independent Planning Commission refused consent for Silver Mines' Bowdens silver project near Lue, citing lead exposure risk for the village and its school and unreliable water for dust suppression, Investing News Network reports. The deposit holds ore reserves of 93.5 million ounces of silver, and the company says it will assess legal and regulatory pathways.",
+      "url": "https://investingnews.com/bowdens-silver-project-refused/",
+      "source": "Investing News Network",
+      "source_domain": "investingnews.com",
+      "publisher_id": "investing-news-network",
+      "published_at": "2026-12-15T19:45:04Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/7a5874f63f0d26f5.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
       "id": "614e5cbe85154656",
       "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
       "summary": "The rupee closed at 91.99 per dollar on Tuesday, up 0.2% from 92.18, as foreign investors kept buying local stocks and the interim India-US trade deal lifted uncertainty, Economic Times reports. Traders cited in the report see trade deals and equity inflows keeping the bias toward further rupee gains, a firmer currency that tempers domestic bullion prices.",
@@ -496,7 +549,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "4475156c4cf5e59c",
@@ -524,11 +577,11 @@
       "related_urls": [
         "https://www.reuters.com/world/india/us-india-trade-deal-lift-rupee-ballooning-trade-deficit-dollar-pose-risks-2026-12-15/"
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "f6c4a4fc44bd38c9",
-      "rank": 19,
+      "rank": 20,
       "title": "India auctioned 27 gold blocks in a decade, but not one has started production. Here's what we know",
       "summary": "None of the 27 gold blocks auctioned since 2015 has started commercial production, Business Today reports citing a World Gold Council and Pahle India Foundation study. India imports about 98.5% of its gold needs, 650-800 tonnes a year against roughly 1.6 tonnes of domestic mine output, with regulatory and financing barriers cited.",
       "url": "https://www.businesstoday.in/latest/economy/story/india-auctioned-27-gold-blocks-in-a-decade-but-not-one-has-started-production-heres-what-we-know-573457-2026-12-15",
@@ -572,7 +625,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "af6b05d65eca1c9a",
@@ -596,7 +649,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "2f7e219e6c72a313",
@@ -618,7 +671,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 22
+      "rank": 23
     },
     {
       "title": "China gold market update: Strong wholesale demand in November",
@@ -642,11 +695,11 @@
       ],
       "breaking": false,
       "id": "68a802d4c8059017",
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "9ae147e8d7071dfd",
-      "rank": 24,
+      "rank": 25,
       "title": "Gold outlook 2027: Gold remains the ultimate diversifier, but investors need patience – Robert Gottlieb",
       "summary": "Robert Gottlieb told Kitco gold's diversification role remains intact for 2027 despite a correction of more than 30% from record highs, with rising US rates the main headwind. He expects central-bank demand, led by China, to stay a key support, while silver's industrial exposure leaves it more exposed to a weaker economy.",
       "url": "https://www.kitco.com/news/article/2026-12-15/gold-outlook-2027-gold-remains-ultimate-diversifier-investors-need-patience",
@@ -672,7 +725,7 @@
     },
     {
       "id": "5dd8bcb6fdbe19a8",
-      "rank": 25,
+      "rank": 26,
       "title": "Bank of Korea Buys 350 kg of Domestic Gold, First Purchase in 13 Years",
       "summary": "The Bank of Korea bought 350 kg of domestically produced gold, its first physical purchase in 13 years, lifting holdings to 104.75 tonnes from 104.4 tonnes, Seoul Economic Daily reports. The bank paid in won for metal that producers had planned to export and said it plans to keep adding domestic gold steadily to raise gold's share of reserves over time.",
       "url": "https://en.sedaily.com/economy/2026/12/14/bank-of-korea-buys-350-kg-of-domestic-gold-first-purchase",
