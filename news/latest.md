@@ -1,30 +1,30 @@
-# Gold & Silver for Indian buyers · 2026-12-16T12:00Z
+# Gold & Silver for Indian buyers · 2026-12-16T13:00Z
 
 > MCX gold near Rs 1,25,650, silver near Rs 1,48,900 as dollar firms
 
-MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports, after February gold fell 1.32% to Rs 1,25,476 and March silver 2.43% to Rs 1,48,478 by 3:05 pm IST, Upstox reports. Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports, as traders priced an 82% chance of a January Fed hike.
+MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday, Mint reports, after February gold fell 1.32% to Rs 1,25,476 and March silver 2.43% to Rs 1,48,478 by 3:05 pm IST, Upstox reports. Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports, as traders priced an 82% chance of a January Fed hike.
 
-- MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports.
+- MCX gold was around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday, Mint reports.
 - Spot gold fell 0.5% to $3,686.46 an ounce and silver 1.1% to $42.35, Reuters reports.
+- Indian gold ETFs drew over $1 billion in November inflows, Economic Times reports.
 - The rupee weakened 12 paise to settle at 92.11 per US dollar on Wednesday, Economic Times reports.
-- Goldman Sachs moved its final Fed hike call to January from March after Williams' remarks, Reuters reports.
 - CBIC set the gold tariff value at $1,185 per 10 grams and silver at $1,398 per kg from December 16, 2026.
 
 ## Today's brief
 
-**MCX gold and silver stay lower as dollar firms**
+**MCX gold and silver end lower as dollar firms**
 
-MCX gold was near Rs 1,25,650 per 10 g and silver near Rs 1,48,900 per kg by afternoon, Mint reports.
+MCX gold was near Rs 1,25,650 per 10 g and silver near Rs 1,48,900 per kg on Wednesday, Mint reports.
 
-- Reports link the slide to firm January Fed hike odds and a stronger dollar, with US yields near 4.9%.
-- The rupee settled at 92.11 per dollar, while the higher CBIC gold tariff value takes effect today.
-- US retail sales due at 7:00 pm IST are the next test of the Fed path, reports say; a firm print could pressure bullion.
+- Reports link the slide to firm January Fed hike odds and a stronger dollar, with spot gold lower, Reuters says.
+- Indian gold ETFs drew over $1 billion in November, Economic Times reports, while the rupee settled at 92.11.
+- US retail sales due at 7:00 pm IST could reinforce Fed tightening expectations if firm, FXEmpire reports.
 
 ## Trending
-- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82%, and MCX gold traded near Rs 1,25,650 per 10 grams, reports say. (stories 2, 3, 4)
-- **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as reported imports stay diverted by the 15% duty. (stories 8, 20, 26)
+- **Fed hike bets cap the rebound**: Spot gold slipped 0.5% to $3,686.46 an ounce as January hike odds reached 82%, and MCX gold traded near Rs 1,25,650 per 10 grams, reports say. (stories 2, 4, 5)
+- **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as reported imports stay diverted by the 15% duty. (stories 9, 20, 26)
 - **Central banks and miners diverge on gold**: State Street forecasts about 876 tonnes of central-bank gold buying in 2027 while Australia sold 36 tonnes, and Muruntau plans 30% more output, reports say. (stories 17, 11, 12)
-- **Gold and silver head for worst years in over a decade**: MCX gold was about 30% below its 2026 peak and silver about 61% below its record on December 16, Mint reports, with volatility expected into 2027. (stories 18, 19)
+- **Indian gold ETF inflows buck the global slide**: Indian gold ETFs drew over $1 billion in November, the most since January, Economic Times reports, as prices sat about 30% below their peaks. (stories 3, 18)
 - **Silver tests support as dollar rally weighs**: Spot silver was testing a $42.75 to $41.67 retracement zone, FXEmpire reports, and support at $42.28 an ounce, an Investing analysis says. (stories 15, 24, 22)
 
 ## Stories
@@ -32,22 +32,22 @@ MCX gold was near Rs 1,25,650 per 10 g and silver near Rs 1,48,900 per kg by aft
    MCX February gold futures were down 1.32% at Rs 1,25,476 per 10 grams by 3:05 pm IST on Wednesday, after an intraday low of Rs 1,25,210, Upstox reports. March silver traded 2.43% lower at Rs 1,48,478 per kg after touching Rs 1,48,300, mirroring weaker international prices.
 2. [Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?](https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html) — *Mint*, 2026-12-16T10:31:54Z
    MCX gold was oscillating around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports, after both opened lower as a strong US dollar and hawkish Fed comments weighed. Experts cited by Mint said the metals held above support at Rs 1,24,000 per 10 grams and Rs 1,47,500 per kg despite the dollar index crossing 106.
-3. [Gold slips on Fed rate-hike bets](https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/) — *Reuters*, 2026-12-16T02:10:54Z
+3. [Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms) — *Economic Times*, 2026-12-16T12:40:41Z
+   Indian gold ETFs drew more than $1 billion in net inflows in November, the most since January's $2.5 billion, Economic Times reports, even as global bullion prices sat about 30% below their all-time peaks. Gold and silver ETFs together drew over Rs 18,000 crore, the report says.
+4. [Gold slips on Fed rate-hike bets](https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/) — *Reuters*, 2026-12-16T02:10:54Z
    Spot gold fell 0.5% to $3,686.46 an ounce by 0130 GMT on Wednesday and spot silver lost 1.1% to $42.35, Reuters reports, as expectations of further Fed rate hikes weighed on non-yielding bullion. Traders put an 82% chance on a January hike, CME FedWatch shows, after last week's rise to 4.00%-4.25%.
-4. [Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks](https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/) — *Reuters*, 2026-12-16T05:00:00Z
+5. [Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks](https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/) — *Reuters*, 2026-12-16T05:00:00Z
    Goldman Sachs moved its call for the final Fed rate hike of the current cycle to January from March after New York Fed President John Williams warned inflation remained persistently too high, Reuters reports. Most peers still expect hikes through March, while traders put an 82% chance on a January rise, CME FedWatch shows.
-5. [$3,650: Has Gold found a temporary floor?](https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345) — *FXStreet*, 2026-12-16T03:45:00Z
+6. [$3,650: Has Gold found a temporary floor?](https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345) — *FXStreet*, 2026-12-16T03:45:00Z
    Gold gave back part of Tuesday's rebound in Asia on Wednesday as the $3,700 level gave way again amid renewed US dollar buying and a cautious market tone, FXStreet reports. It traded near $3,684.66 an ounce, just above the 21-day average near $3,674.61, with US retail sales and PMI data due later in the day.
-6. [Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset) — *Kitco*, 2026-12-15T23:13:08Z
+7. [Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report](https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset) — *Kitco*, 2026-12-15T23:13:08Z
    Spot gold rose 1.03% to $3,702.80 an ounce and silver gained 1.97% to $42.65 in late US trade on Tuesday, Kitco reports, as falling crude oil prices and weaker equities offset hotter-than-expected US core producer inflation. Markets still priced a greater than 80% chance of another Fed rate rise in January, the report says, after last week's increase to 4.00%-4.25%.
-7. [Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery](https://www.cnbctv18.com/market/commodities/gold-silver-prices-rebound-mcx-after-sharp-fall-what-is-driving-recovery-20054862.htm) — *CNBC-TV18*, 2026-12-15T08:16:04Z
+8. [Gold, silver prices rebound on MCX after sharp fall: What is driving the recovery](https://www.cnbctv18.com/market/commodities/gold-silver-prices-rebound-mcx-after-sharp-fall-what-is-driving-recovery-20054862.htm) — *CNBC-TV18*, 2026-12-15T08:16:04Z
    MCX February gold futures rose 0.97% to about Rs 1.26 lakh per 10 grams and March silver climbed 1.78% to about Rs 1.51 lakh per kg on Tuesday, CNBC-TV18 reports, recovering part of Monday's falls ahead of US producer inflation data. Spot gold added 0.8% to $3,695.36 an ounce and spot silver 1.4% to $42.53, while a stronger dollar and expectations of further Fed rate rises capped the rebound.
-8. [CBIC raises gold tariff value to $1,185 per 10 grams from December 16](https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications) — *CBIC*, 2026-12-15T12:00:00Z
+9. [CBIC raises gold tariff value to $1,185 per 10 grams from December 16](https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications) — *CBIC*, 2026-12-15T12:00:00Z
    India's CBIC raised the customs tariff value of gold from $1,169 to $1,185 per 10 grams and cut silver from $1,442 to $1,398 per kg under notification 107/2026-Customs (N.T.) dated December 15, effective December 16. At the unchanged exchange rate, gold import duty works out to about Rs 16,655 per 10 grams, while silver duty eases to Rs 19,648.89 per kg.
-9. [Sovereign gold bond premature redemption today: RBI announces ₹12,624 per unit for SGB 2020-21 Series III; check investor gains](https://upstox.com/news/personal-finance/latest-updates/sovereign-gold-bond-redemption-today-december-16-rbi-announces-rs-12624-per-unit-for-sgb-2020-21-series-3-check-investor-gains/article-205101/) — *Upstox*, 2026-12-16T02:36:04Z
+10. [Sovereign gold bond premature redemption today: RBI announces ₹12,624 per unit for SGB 2020-21 Series III; check investor gains](https://upstox.com/news/personal-finance/latest-updates/sovereign-gold-bond-redemption-today-december-16-rbi-announces-rs-12624-per-unit-for-sgb-2020-21-series-3-check-investor-gains/article-205101/) — *Upstox*, 2026-12-16T02:36:04Z
    The RBI fixed the premature redemption price for Sovereign Gold Bond 2020-21 Series III at Rs 12,624 per unit for redemption due on December 16, 2026, Upstox reports, based on average IBJA closing prices of 999-purity gold over December 11, 14 and 15. The bonds were issued at Rs 4,677 per gram in June 2020, excluding the 2.5% annual interest.
-10. [173% return on SGB premature redemption: Gold bond turns Rs 1 lakh investment into Rs 2.73 lakh](https://economictimes.indiatimes.com/wealth/invest/173-return-on-sgb-premature-redemption-gold-bond-turns-rs-1-lakh-investment-into-rs-2-73-lakh/articleshow/136780479.cms) — *Economic Times*, 2026-12-16T06:46:50Z
-   The RBI fixed premature redemption of Sovereign Gold Bond 2020-21 Series III at Rs 12,624 per unit for December 16, Economic Times reports, about 173% above the Rs 4,627 per gram online issue price before interest. The bonds also paid 2.50% fixed annual interest on the initial investment, the report says.
 11. [Australia central bank sells almost half its gold](https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/) — *The Northern Miner*, 2026-12-15T15:43:23Z
    The Reserve Bank of Australia sold about 36 tonnes of gold at an average $4,140 an ounce, cutting holdings to about 44 tonnes from 80 tonnes held since 1997, The Northern Miner reports. It was the bank's first gold sale in nearly three decades; proceeds of A$7.2 billion were reinvested in foreign currencies and gold now has a 10% benchmark share of unhedged reserves.
 12. [Uzbekistan's Muruntau mine to boost gold output by 30% over three years](https://cryptobriefing.com/uzbekistans-muruntau-mine-to-boost-gold-output-by-30-over-three-years/) — *Crypto Briefing*, 2026-12-16T10:06:30Z
