@@ -1,19 +1,19 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-16T20:00Z",
-  "generated_at": "2026-12-16T20:02:50Z",
+  "edition_id": "2026-12-16T22:00Z",
+  "generated_at": "2026-12-16T22:02:00Z",
   "window": {
-    "from": "2026-12-16T18:00:00Z",
-    "to": "2026-12-16T20:00:00Z"
+    "from": "2026-12-16T20:00:00Z",
+    "to": "2026-12-16T22:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold ends near Rs 1,25,301, silver Rs 1,48,267 as dollar firms",
-    "summary": "MCX gold traded at Rs 1,25,301 per 10 grams at 5:30 pm IST on Wednesday, down about 1.4%, and March silver fell 2.5% to Rs 1,48,267 per kg, Mint reports. Spot gold slid 1.60% to $3,643.50 an ounce and silver 1.54% to $42.00 in early US trade, Kitco reports, as the dollar tested yearly highs, FXEmpire reports.",
+    "headline": "Dollar at 21-month high keeps MCX gold near Rs 1,25,301, silver Rs 1,48,267",
+    "summary": "MCX gold traded at Rs 1,25,301 per 10 grams at 5:30 pm IST on Wednesday, down about 1.4%, and March silver fell 2.5% to Rs 1,48,267 per kg, Mint reports. The dollar index rose 0.49% to 106.35, its highest since March 2025, as January Fed hike odds reached 82.7%.",
     "points": [
       "MCX gold was Rs 1,25,301 per 10 grams and March silver Rs 1,48,267 per kg at 5:30 pm IST Wednesday, Mint reports.",
+      "The dollar index rose 0.49% to 106.35, a 21-month high, with January Fed hike odds at 82.7%, reports say.",
       "Spot gold slid 1.60% to $3,643.50 an ounce and silver 1.54% to $42.00 in early US trade, Kitco reports.",
-      "Gold headed toward $3,600 as the dollar tested yearly highs after flat US retail sales, FXEmpire reports.",
-      "Indian gold ETFs drew over $1 billion in November inflows, Economic Times reports.",
+      "Commerzbank forecasts gold at $4,100 an ounce and silver at $50 by end-2027, Kitco reports.",
       "CBIC raised the gold tariff value to $1,185 per 10 grams and cut silver to $1,398 per kg from December 16."
     ],
     "brief": null
@@ -21,11 +21,20 @@
   "trending": [
     {
       "title": "Dollar highs deepen the bullion slide",
-      "summary": "MCX gold fell about 1.4% to Rs 1,25,301 per 10 grams and silver 2.5% to Rs 1,48,267 per kg, Mint reports, as the dollar tested yearly highs, FXEmpire reports.",
+      "summary": "MCX gold fell about 1.4% to Rs 1,25,301 per 10 grams and silver 2.5% to Rs 1,48,267 per kg, Mint reports, as the dollar index hit 106.35.",
       "item_ids": [
         "d6ce91f55879b9d5",
-        "434c6bfa91de00f9",
+        "94d1d30035a78f54",
         "0be19cbcad924b11"
+      ]
+    },
+    {
+      "title": "2027 outlooks see recovery after the slide",
+      "summary": "Commerzbank forecasts gold at $4,100 and silver at $50 by end-2027, while State Street sees central banks buying about 876 tonnes of gold in 2027.",
+      "item_ids": [
+        "d1b6cb142e04c57e",
+        "b2e2cb16ed6b7529",
+        "db7517e89a6da2c7"
       ]
     },
     {
@@ -34,14 +43,6 @@
       "item_ids": [
         "a0ed60121b553b5f",
         "7a2a01523ed9a5bd"
-      ]
-    },
-    {
-      "title": "Central banks and miners diverge on gold",
-      "summary": "State Street forecasts about 876 tonnes of central-bank gold buying in 2027 while Australia sold 36 tonnes, reports say.",
-      "item_ids": [
-        "b2e2cb16ed6b7529",
-        "ffa7b13788fef113"
       ]
     },
     {
@@ -118,26 +119,24 @@
       "rank": 2
     },
     {
-      "id": "33bbf860e2296783",
-      "title": "Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?",
-      "summary": "MCX gold was oscillating around Rs 1,25,650 per 10 grams and silver around Rs 1,48,900 per kg on Wednesday afternoon, Mint reports, after both opened lower as a strong US dollar and hawkish Fed comments weighed. Experts cited by Mint said the metals held above support at Rs 1,24,000 per 10 grams and Rs 1,47,500 per kg despite the dollar index crossing 106.",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html",
+      "id": "94d1d30035a78f54",
+      "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+      "summary": "The US dollar index rose 0.49% to 106.35 on Wednesday, its highest since March 2025, Mint reports, as hawkish Fed projections and firmer services inflation lifted January rate-hike odds to 82.7%, CME FedWatch shows. A stronger dollar makes dollar-priced bullion costlier for holders of other currencies.",
+      "url": "https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html",
       "source": "Mint",
       "source_domain": "livemint.com",
       "publisher_id": "mint",
-      "published_at": "2026-12-16T10:31:54Z",
-      "image_url": null,
-      "image_kind": "none",
+      "published_at": "2026-12-16T20:37:38Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+      "image_kind": "photo",
       "tags": [
         "gold",
-        "silver",
-        "mcx",
-        "india"
+        "fed",
+        "global"
       ],
-      "category": "mcx",
+      "category": "global",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
       "rank": 3
@@ -193,31 +192,6 @@
       "rank": 5
     },
     {
-      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-      "summary": "Spot gold fell about 1% to $3,667.99 an ounce by 1010 GMT on Wednesday, a two-week low, and spot silver lost 1.6% to $42.12, Reuters reports, as a firmer dollar and rising yields weighed on bullion. Traders put an 82% chance on a January Fed hike, CME FedWatch shows, after last week's rise to 4.00%-4.25%.",
-      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-16T02:10:54Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "4fbcc2a96bf737a0",
-      "rank": 6
-    },
-    {
       "id": "7cfec59166bfdb44",
       "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here's why",
       "summary": "Indian gold ETFs drew more than $1 billion in net inflows in November, the most since January's $2.5 billion, Economic Times reports, even as global bullion prices sat about 30% below their all-time peaks. Gold and silver ETFs together drew over Rs 18,000 crore, the report says.",
@@ -234,6 +208,32 @@
         "india"
       ],
       "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
+      "id": "d1b6cb142e04c57e",
+      "title": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank",
+      "summary": "Commerzbank forecasts gold at $4,100 an ounce and silver at $50 by the end of 2027, Kitco reports, a downward revision from its July view of $5,000 for gold. The bank expects the Fed tightening cycle to end in early 2027, with central-bank buying and recovering ETF demand supporting both metals.",
+      "url": "https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-16T20:00:32Z",
+      "image_url": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/ebe93c34-8698-4e3e-9767-3cbcec306615.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "central-banks",
+        "global"
+      ],
+      "category": "global",
       "metals": [
         "gold",
         "silver"
@@ -267,31 +267,6 @@
       "breaking": false
     },
     {
-      "id": "ee4d5e47e3a6d8ad",
-      "title": "Gold and Silver Fall as US Fed Risks 2027 'Policy Mistake' Raising Rates",
-      "summary": "Gold fell as low as $3,626 an ounce and silver dropped back through $42 on Wednesday, both two-week lows against the dollar, BullionVault reports, after hawkish remarks from New York Fed President John Williams. Futures markets put a four-in-five chance on a January Fed hike, with MKS Pamp's Nicky Shiels warning a 2027 policy mistake could tighten financial conditions further.",
-      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-fed-rates-inflation-121620261",
-      "source": "BullionVault",
-      "source_domain": "bullionvault.com",
-      "publisher_id": "bullionvault",
-      "published_at": "2026-12-16T15:17:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ee4d5e47e3a6d8ad.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 9
-    },
-    {
       "id": "c0282080459af7b9",
       "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
       "summary": "Goldman Sachs moved its call for the final Fed rate hike of the current cycle to January from March after New York Fed President John Williams warned inflation remained persistently too high, Reuters reports. Most peers still expect hikes through March, while traders put an 82% chance on a January rise, CME FedWatch shows.",
@@ -312,7 +287,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 10
+      "rank": 9
     },
     {
       "id": "a0ed60121b553b5f",
@@ -338,7 +313,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "04d280fe609d3885",
@@ -361,7 +336,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 11
     },
     {
       "id": "e793d5e36013a3e2",
@@ -383,7 +358,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Sovereign gold bond premature redemption today: RBI announces ₹12,624 per unit for SGB 2020-21 Series III; check investor gains",
@@ -409,7 +384,7 @@
         "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
       ],
       "id": "c4d881c3c45bfb09",
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Australia central bank sells almost half its gold",
@@ -435,7 +410,7 @@
         "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/"
       ],
       "id": "ffa7b13788fef113",
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "50b8ff17d322a5df",
@@ -459,29 +434,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 16
-    },
-    {
-      "title": "Fund managers flip on gold: record share now say it is undervalued, BofA survey shows",
-      "summary": "A record net 33% of fund managers called gold undervalued in Bank of America's December survey of 161 managers with $464 billion in assets, InvestingLive reports, less than a year after a majority named it the most crowded trade. A net 48% also called the dollar overvalued.",
-      "url": "https://investinglive.com/commodities/fund-managers-flip-on-gold-record-share-now-say-it-is-undervalued-bofa-survey-shows/",
-      "source": "InvestingLive",
-      "source_domain": "investinglive.com",
-      "publisher_id": "investinglive",
-      "published_at": "2026-12-16T02:33:44Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/718565291e6cf84b.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "718565291e6cf84b",
-      "rank": 17
+      "rank": 15
     },
     {
       "id": "b2e2cb16ed6b7529",
@@ -504,11 +457,11 @@
         "global"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 16
     },
     {
       "id": "db7517e89a6da2c7",
-      "rank": 19,
+      "rank": 17,
       "title": "Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027",
       "summary": "Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.",
       "url": "https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917",
@@ -550,7 +503,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 20,
+      "rank": 18,
       "related_urls": [
         "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece",
         "https://www.livemint.com/market/stock-market-news/indias-gold-imports-fall-40-to-25-billion-since-may-but-unofficial-imports-rising-kotak-explains-why-with-2-reasons-11797401318975.html"
