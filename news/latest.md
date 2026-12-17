@@ -1,41 +1,41 @@
-# Gold & Silver for Indian buyers · 2026-12-17T04:00Z
+# Gold & Silver for Indian buyers · 2026-12-17T05:00Z
 
-> Gold rebounds from two-week low as rupee weakens
+> MCX gold rebounds 1.61% despite 21-month dollar high
 
-Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, rebounding from a two-week low, Reuters reports, while COMEX silver futures gained 2.04% to $42.625 in early Asian trade. The rupee was expected to open weaker at 92.20-92.25 per dollar, and MCX gold was Rs 1,25,301 per 10 grams on Wednesday, Mint reports.
+MCX February gold futures jumped 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's 2.16% slump, Mint reports, while spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, Reuters reports. The dollar index touched 106.65, its highest since March 2025, and the rupee was expected to open weaker at 92.20-92.25 per dollar.
 
+- MCX February gold rose Rs 1,997, or 1.61%, to Rs 1,26,400 per 10 grams on Thursday, Mint reports.
 - Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT after Wednesday's two-week low, Reuters reports.
-- COMEX gold futures rose 1.06% to $3,676.90 an ounce and silver futures 2.04% to $42.625, CNBC-TV18 reports.
+- The dollar index touched 106.65 overnight, its highest since March 2025, Mint reports.
+- Markets priced an 80.4% chance of a January Fed rate hike, Mint reports, citing CME FedWatch.
 - Silver recovered to near $42.70 an ounce after a 20-day low of $41.37, FXStreet reports.
-- The rupee was expected to open at 92.20-92.25 per dollar after settling at 92.09, Reuters reports.
-- Australia's central bank sold about 36 tons of gold since September, its first sale since 1997, WSJ reports.
 
 ## Today's brief
 
-**Gold slides overnight as dollar hits yearly highs**
+**MCX gold rebounds as dollar stays at 21-month high**
 
-Spot gold ended US trade at $3,659 an ounce, down 1.18%, and MCX gold was Rs 1,25,301 per 10 g on Wednesday.
+MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday's sharp fall, Mint reports.
 
-- Kitco reports a stronger dollar and higher Treasury yields weighed on bullion after firmer underlying US retail sales.
-- Mint reports MCX silver fell 2.5% on Wednesday, while sovereign gold bond holders largely stayed put in December.
-- Watch today: the dollar and Treasury yields, with traders expecting the Fed to keep raising rates, FXEmpire reports.
+- Mint reports resilient core US retail sales lifted January Fed hike odds even as bargain-hunting steadied bullion.
+- Reuters reports a weaker rupee opening was expected, lifting the landed cost of imported gold and silver in India.
+- Watch Bank of England and European Central Bank decisions today; Mint says firmer tightening there could ease dollar pressure.
 
 ## Trending
-- **Bullion rebounds from two-week low**: Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, Reuters reports, while silver recovered to near $42.70 after a 20-day low, FXStreet reports. (stories 2, 5, 1)
-- **Dollar highs deepen the bullion slide**: Spot gold ended US trade at $3,659.00 an ounce, down 1.18%, Kitco reports, after MCX gold fell to Rs 1,25,301 per 10 grams on Wednesday. (stories 3, 4, 9)
-- **Weaker rupee lifts landed bullion cost**: The rupee was expected to open at 92.20-92.25 per dollar, Reuters reports, as the dollar hit a 21-month high and Brent crude rose to $86.74. (stories 6, 4)
+- **MCX gold rebounds from Wednesday slump**: MCX February gold jumped 1.61% to Rs 1,26,400 per 10 grams on Thursday, Mint reports, as spot gold rose 0.5% to $3,676.06 an ounce, Reuters reports. (stories 1, 2, 3)
+- **Dollar highs deepen the bullion slide**: Spot gold ended US trade at $3,659.00 an ounce, down 1.18%, Kitco reports, with the dollar index at 106.65, its highest since March 2025, Mint reports. (stories 4, 1, 9)
+- **Weaker rupee lifts landed bullion cost**: The rupee was expected to open at 92.20-92.25 per dollar, Reuters reports, as the dollar hit a 21-month high and Brent crude rose to $86.74. (stories 6, 1)
 - **Central bank gold moves diverge**: Australia sold about 36 tons of gold since September, WSJ reports, while Commerzbank forecasts gold at $4,100 an ounce by end-2027, Kitco reports. (stories 11, 8)
 - **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg, as the 15% duty diverts imports. (stories 14, 17)
 
 ## Stories
-1. [Gold, silver prices recover after 2% fall; how global cues may influence bullion rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-recover-after-2-pc-fall-global-cues-impact-bullion-rates-20056044.htm) — *CNBC-TV18*, 2026-12-17T02:13:18Z
-   Gold and silver recovered in early Asian trade on Thursday after a sharp fall, CNBC-TV18 reports, with COMEX gold futures up 1.06% to $3,676.90 an ounce and silver futures up 2.04% to $42.625. Weaker US data supported bullion, while a stronger dollar and expectations of another Fed hike capped gains.
+1. [Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels](https://www.livemint.com/market/stock-market-news/gold-price-forecast-us-dollar-at-21-month-high-fed-rate-hike-bets-rise-whats-next-for-yellow-metal-rates-key-levels-11797477136080.html) — *Mint*, 2026-12-17T04:34:53Z
+   MCX February gold futures jumped Rs 1,997, or 1.61%, to Rs 1,26,400 per 10 grams on Thursday, recovering after Wednesday's 2.16% slump, Mint reports. The dollar index touched 106.65, its highest since March 2025, and markets priced an 80.4% chance of a January Fed hike, even as Kotak Neo's Anindya Banerjee saw gold consolidating in a Rs 1,23,000-1,29,000 range.
 2. [Gold rebounds from two-week low as markets assess Fed rate outlook](https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/) — *Reuters*, 2026-12-17T03:40:35Z
    Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT on Thursday, rebounding from Wednesday's two-week low as the dip spurred bargain-hunting, Reuters reports. US gold futures climbed 1.6% to $3,695.40, while traders saw an 80% chance of a January Fed rate hike, according to CME FedWatch.
-3. [Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report](https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street) — *Kitco*, 2026-12-16T22:14:12Z
+3. [Gold, silver prices recover after 2% fall; how global cues may influence bullion rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-recover-after-2-pc-fall-global-cues-impact-bullion-rates-20056044.htm) — *CNBC-TV18*, 2026-12-17T02:13:18Z
+   Gold and silver recovered in early Asian trade on Thursday after a sharp fall, CNBC-TV18 reports, with COMEX gold futures up 1.06% to $3,676.90 an ounce and silver futures up 2.04% to $42.625. Weaker US data supported bullion, while a stronger dollar and expectations of another Fed hike capped gains.
+4. [Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report](https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street) — *Kitco*, 2026-12-16T22:14:12Z
    Spot gold ended late US trading Wednesday at $3,659.00 an ounce, down 1.18%, and silver at $42.260, down 0.91%, Kitco reports, after recovering from session lows. The dollar tested its highest levels of the year and Treasury yields climbed after firmer underlying US retail sales, while rebounding equities and higher crude oil also weighed on precious metals.
-4. [Gold, silver extend slide: Four developments investors need to watch](https://www.livemint.com/market/commodities/gold-silver-extend-slide-four-developments-investors-need-to-watch-11797445247464.html) — *Mint*, 2026-12-16T19:02:44Z
-   MCX gold traded at Rs 1,25,301 per 10 grams at 5:30 pm IST on Wednesday, down about 1.4% from the previous close, and March silver fell 2.5% to Rs 1,48,267 per kg, Mint reports. It flags India's revised import tariff values, Citi's projection of substantial commodity-futures buying in January 2027 and UBS price views among developments to watch.
 5. [Silver Price Forecast: XAG/USD recovers to near $42.70 due to weak US business data](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-recovers-to-near-4270-due-to-weak-us-business-data-202612170316) — *FXStreet*, 2026-12-17T03:16:08Z
    Silver extended Wednesday's recovery to near $42.70 an ounce in Asian trade on Thursday after sliding to a 20-day low of $41.37, FXStreet reports. The flash US composite PMI eased to 51.3 from 53.7, even as traders priced a January Fed hike and a 54.8% chance of another in March.
 6. [Rupee set to retreat on Fed-driven dollar rally, higher oil](https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/) — *Reuters*, 2026-12-17T03:05:00Z
