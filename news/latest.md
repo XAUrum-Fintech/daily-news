@@ -1,30 +1,30 @@
-# Gold & Silver for Indian buyers · 2026-12-17T07:00Z
+# Gold & Silver for Indian buyers · 2026-12-17T08:00Z
 
-> MCX silver surges Rs 4,000 as gold rebounds from slump
+> MCX silver surges Rs 4,000 as spot silver rises above $43
 
-MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, Reuters reports, while the rupee slipped 28 paise to 92.41 per dollar, Economic Times reports.
+MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot silver gained over 2% to around $43.20 an ounce in European trade despite a dollar near a 21-month high, FXStreet reports, while the rupee slipped 28 paise to 92.41 per dollar.
 
 - MCX February gold rose Rs 1,997, or 1.61%, to Rs 1,26,400 per 10 grams on Thursday, Mint reports.
 - MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg amid oversold conditions, Economic Times reports.
-- Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT after Wednesday's two-week low, Reuters reports.
+- Spot silver gained over 2% to around $43.20 an ounce in European trade on Thursday, FXStreet reports.
 - The rupee fell 28 paise to 92.41 per dollar in early trade as crude rose, Economic Times reports.
-- Markets priced an 80.4% chance of a January Fed rate hike, Mint reports, citing CME FedWatch.
+- Shanghai Gold Exchange withdrawals hit 144 tonnes in November, the strongest November since 2021, FXEmpire reports.
 
 ## Today's brief
 
-**MCX gold rebounds as dollar stays at 21-month high**
+**MCX silver leads rebound as spot silver tops $43**
 
-MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday's sharp fall, Mint reports.
+MCX silver rose Rs 3,961 to Rs 1,51,539 per kg and gold 1.61% to Rs 1,26,400 per 10 g on Thursday, reports say.
 
-- Mint reports resilient core US retail sales lifted January Fed hike odds even as bargain-hunting steadied bullion.
-- Reuters reports a weaker rupee opening was expected, lifting the landed cost of imported gold and silver in India.
-- Watch Bank of England and European Central Bank decisions today; Mint says firmer tightening there could ease dollar pressure.
+- FXStreet reports silver gained despite a dollar near a 21-month high, as bargain-hunting after Wednesday's fall steadied bullion.
+- Economic Times reports the rupee slipped in early trade, raising the landed cost of imported gold and silver for Indian buyers.
+- Watch Bank of England and European Central Bank decisions at 5:30 pm and 6:45 pm IST; FXEmpire calls them the day's dollar test.
 
 ## Trending
-- **MCX gold and silver rebound from Wednesday slump**: MCX February gold jumped 1.61% to Rs 1,26,400 per 10 grams and silver surged Rs 3,961 to Rs 1,51,539 per kg on Thursday, Mint and Economic Times report. (stories 1, 3, 2, 4)
-- **Dollar highs deepen the bullion slide**: Spot gold ended US trade at $3,659.00 an ounce, down 1.18%, Kitco reports, with the dollar index at 106.65, its highest since March 2025, Mint reports. (stories 5, 1, 11)
+- **MCX gold and silver rebound from Wednesday slump**: MCX February gold jumped 1.61% to Rs 1,26,400 per 10 grams and silver surged Rs 3,961 to Rs 1,51,539 per kg on Thursday, Mint and Economic Times report. (stories 1, 3, 2, 5)
+- **Silver tops $43 despite dollar at 21-month high**: Spot silver gained over 2% to around $43.20 an ounce in European trade, FXStreet reports, with markets pricing an 80.4% chance of a January Fed hike. (stories 4, 1)
 - **Weaker rupee lifts landed bullion cost**: The rupee fell 28 paise to 92.41 per dollar in early trade, Economic Times reports, after Reuters said a weaker opening was expected on the dollar rally and higher oil. (stories 7, 8, 1)
-- **Central bank gold moves diverge**: Australia sold about 36 tons of gold since September, WSJ reports, while Commerzbank forecasts gold at $4,100 an ounce by end-2027, Kitco reports. (stories 12, 10)
+- **China physical buying meets central bank sales**: Shanghai withdrawals hit 144 tonnes in November, FXEmpire reports, while Australia sold about 36 tons of gold since September, WSJ reports. (stories 11, 12)
 - **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg. (stories 15)
 
 ## Stories
@@ -34,12 +34,12 @@ MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday
    Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT on Thursday, rebounding from Wednesday's two-week low as the dip spurred bargain-hunting, Reuters reports. US gold futures climbed 1.6% to $3,695.40, while traders saw an 80% chance of a January Fed rate hike, according to CME FedWatch.
 3. [MCX gold gains Rs 1,500/10g, silver soars Rs 4,000/kg amid oversold conditions; US Fed rate hike bets linger. Key levels to track](https://economictimes.indiatimes.com/markets/stocks/news/mcx-gold-gains-rs-1500/10g-silver-soars-rs-4000/kg-amid-oversold-conditions-us-fed-rate-hike-bets-linger-key-levels-to-track/articleshow/136809882.cms) — *Economic Times*, 2026-12-17T05:04:46Z
    MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and gold futures gained about Rs 1,500 to Rs 1,26,494 per 10 grams on Thursday as oversold conditions spurred a rebound, Economic Times reports. Spot gold rose 0.5% to $3,676.06 an ounce while traders priced an 80% chance of a January Fed hike.
-4. [Gold, silver prices recover after 2% fall; how global cues may influence bullion rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-recover-after-2-pc-fall-global-cues-impact-bullion-rates-20056044.htm) — *CNBC-TV18*, 2026-12-17T02:13:18Z
+4. [Silver Price Forecast: XAG/USD rises above $43.20 despite global central bank hike odds](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-rises-above-4320-despite-global-central-bank-hike-odds-202612170717) — *FXStreet*, 2026-12-17T07:17:08Z
+   Silver gained over 2% to trade around $43.20 an ounce in European hours on Thursday, FXStreet reports, even as the dollar index hovered near its 21-month high of 106.65. Markets priced an 80.4% chance of a January Fed rate hike, and European Central Bank and Bank of England decisions were due later in the day.
+5. [Gold, silver prices recover after 2% fall; how global cues may influence bullion rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-recover-after-2-pc-fall-global-cues-impact-bullion-rates-20056044.htm) — *CNBC-TV18*, 2026-12-17T02:13:18Z
    Gold and silver recovered in early Asian trade on Thursday after a sharp fall, CNBC-TV18 reports, with COMEX gold futures up 1.06% to $3,676.90 an ounce and silver futures up 2.04% to $42.625. Weaker US data supported bullion, while a stronger dollar and expectations of another Fed hike capped gains.
-5. [Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report](https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street) — *Kitco*, 2026-12-16T22:14:12Z
+6. [Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report](https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street) — *Kitco*, 2026-12-16T22:14:12Z
    Spot gold ended late US trading Wednesday at $3,659.00 an ounce, down 1.18%, and silver at $42.260, down 0.91%, Kitco reports, after recovering from session lows. The dollar tested its highest levels of the year and Treasury yields climbed after firmer underlying US retail sales, while rebounding equities and higher crude oil also weighed on precious metals.
-6. [Silver Price Forecast: XAG/USD recovers to near $42.70 due to weak US business data](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-recovers-to-near-4270-due-to-weak-us-business-data-202612170316) — *FXStreet*, 2026-12-17T03:16:08Z
-   Silver extended Wednesday's recovery to near $42.70 an ounce in Asian trade on Thursday after sliding to a 20-day low of $41.37, FXStreet reports. The flash US composite PMI eased to 51.3 from 53.7, even as traders priced a January Fed hike and a 54.8% chance of another in March.
 7. [Rupee falls 28 paise to 92.41 against US dollar in early trade](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms) — *Economic Times*, 2026-12-17T05:45:17Z
    The rupee slipped 28 paise to 92.41 per dollar in early Thursday trade, Economic Times reports, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent crude gained 2.11% to $88 a barrel; a weaker rupee raises the landed cost of imported gold and silver.
 8. [Rupee set to retreat on Fed-driven dollar rally, higher oil](https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/) — *Reuters*, 2026-12-17T03:05:00Z
@@ -48,8 +48,8 @@ MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday
    India's sovereign gold bond holders largely stayed put in December even as gold prices fell 27% from their January peak, Mint reports. Bonds sold at Rs 4,791 per gram in May 2021 could be redeemed at Rs 12,613 per gram on December 8, yet investors redeemed just Rs 319 crore of Rs 46,783 crore in value, data cited by Mint show, with 2.5% annual interest and tax treatment keeping holders in place.
 10. [Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank](https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank) — *Kitco*, 2026-12-16T20:00:32Z
    Commerzbank forecasts gold rising to $4,100 an ounce by the end of 2027 and silver reaching $50, Kitco reports, as the bank expects the Fed to end its tightening cycle in the first quarter of 2027 and rate headwinds to ease. The bank sees silver rising slightly more strongly than gold, with the gold-silver ratio falling to 82 by end-2027.
-11. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-tests-new-highs-4-1653000) — *FXEmpire*, 2026-12-16T18:35:55Z
-   Gold headed toward the $3,600 level as the US dollar tested yearly highs after flat November retail sales, FXEmpire reports, with silver below $42.00 an ounce. It says traders expect the Fed to continue raising rates, while 2-year Treasury yields climbed above 4.70% and 10-year yields settled near 4.90%.
+11. [Gold (XAUUSD) & Silver Price Forecast: China Buys the Dip, Can Gold Clear $3,685.50?](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-buys-the-dip-can-gold-clear-3685-50-1653078) — *FXEmpire*, 2026-12-17T06:51:00Z
+   Gold traded near $3,679 an ounce on Thursday, testing a falling trendline near $3,685.50, FXEmpire reports, after spot gold rose 0.5% to $3,676.06 by 0300 GMT. Shanghai Gold Exchange withdrawals reached 144 tonnes in November, up 53% on the month and the strongest November since 2021, the World Gold Council said, as buyers stepped in on the dip.
 12. [Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves](https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a) — *Wall Street Journal*, 2026-12-17T03:16:47Z
    Australia's central bank sold about 36 metric tons of gold since September, its first sale since 1997, raising A$7.2 billion (US$4.65 billion) for foreign currency reserves, the Wall Street Journal reports. The sale cut its bullion holdings from 80 tons to roughly 44 tons, with gold now benchmarked at 10% of its unhedged portfolio.
 13. [CHARTS: What is left of the 2026 mining rally in 2027](https://www.mining.com/charts-what-is-left-of-the-2026-mining-rally-in-2027/) — *MINING.COM*, 2026-12-16T23:48:45Z
