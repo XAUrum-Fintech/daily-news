@@ -1,20 +1,20 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-17T09:00Z",
- "generated_at": "2026-12-17T09:06:42Z",
+ "edition_id": "2026-12-17T10:00Z",
+ "generated_at": "2026-12-17T10:02:42Z",
  "window": {
-  "from": "2026-12-17T08:00:00Z",
-  "to": "2026-12-17T09:00:00Z"
+  "from": "2026-12-17T09:00:00Z",
+  "to": "2026-12-17T10:00:00Z"
  },
  "insights": {
   "headline": "MCX silver surges Rs 4,000 as spot silver rises above $43",
-  "summary": "MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot silver gained over 2% to around $43.20 an ounce in European trade despite a dollar near a 21-month high, FXStreet reports, while the rupee slipped 28 paise to 92.41 per dollar.",
+  "summary": "MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot gold gained 0.6% to $3,679.89 an ounce as the dollar slipped from a 21-month high, Reuters reports, while spot silver rose over 2% to around $43.20.",
   "points": [
    "MCX February gold rose Rs 1,997, or 1.61%, to Rs 1,26,400 per 10 grams on Thursday, Mint reports.",
    "MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg amid oversold conditions, Economic Times reports.",
+   "Spot gold rose 0.6% to $3,679.89 an ounce as the dollar eased, Reuters reports; traders priced an 83% January Fed hike chance.",
    "Spot silver gained over 2% to around $43.20 an ounce in European trade on Thursday, FXStreet reports.",
-   "The rupee fell 28 paise to 92.41 per dollar in early trade as crude rose, Economic Times reports.",
-   "Indian gold ETFs took in about $1 billion in November, a sixth straight month of inflows, the World Gold Council reports."
+   "OCBC strategists say dollar strength and higher US yields may limit gold's recovery, FXStreet reports."
   ],
   "brief": {
    "schema": "orob-brief.v1",
@@ -56,7 +56,8 @@
     "8222eda07ec70b83",
     "7755d55f2e717423",
     "810856b148718667",
-    "2bd02e553ab341df"
+    "2bd02e553ab341df",
+    "355fb6430abd0811"
    ]
   },
   {
@@ -120,8 +121,8 @@
    "rank": 1
   },
   {
-   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-   "summary": "Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT on Thursday, rebounding from Wednesday's two-week low as the dip spurred bargain-hunting, Reuters reports. US gold futures climbed 1.6% to $3,695.40, while traders saw an 80% chance of a January Fed rate hike, according to CME FedWatch.",
+   "title": "Gold gains as dollar softens; Fed rate concerns linger",
+   "summary": "Spot gold rose 0.6% to $3,679.89 an ounce on Thursday, rebounding from a two-week low as the dollar slipped 0.1% from a 21-month high, Reuters reports. US gold futures gained 1.5% to $3,694.60, while traders priced an 83% chance of a January Fed rate hike.",
    "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
    "source": "Reuters",
    "source_domain": "reuters.com",
@@ -195,7 +196,10 @@
     "mcx",
     "india"
    ],
-   "breaking": false
+   "breaking": false,
+   "related_urls": [
+    "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-17-mcx-gold-soars-over-1-26-lakh-silver-surges-2-1-key-things-in-focus/article-205193/"
+   ]
   },
   {
    "id": "75bd18305e157478",
@@ -218,6 +222,30 @@
    "category": "global",
    "metals": [
     "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "355fb6430abd0811",
+   "rank": 6,
+   "title": "Gold: Rebounds remain fragile amid Fed tightening expectations - OCBC",
+   "summary": "OCBC strategists Sim Moh Siong and Christopher Wong say dollar strength, higher US Treasury yields and expectations of further Fed tightening continue to weigh on gold, FXStreet reports. They see Australia's sale of 36 tonnes of gold since September mainly as reserve rebalancing, while noting it may have added to cautious sentiment.",
+   "url": "https://www.fxstreet.com/news/gold-rebounds-remain-fragile-amid-fed-tightening-expectations-ocbc-202612170753",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-17T07:53:50Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Gold-2.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "fed",
+    "global",
+    "central-banks"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
    ],
    "breaking": false
   },
@@ -245,11 +273,11 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "4adb958b4b21815d",
-   "rank": 7,
+   "rank": 8,
    "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
    "summary": "The rupee slipped 28 paise to 92.41 per dollar in early Thursday trade, Economic Times reports, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent crude gained 2.11% to $88 a barrel; a weaker rupee raises the landed cost of imported gold and silver.",
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
@@ -274,7 +302,7 @@
   },
   {
    "id": "8373d0d553ca87fa",
-   "rank": 8,
+   "rank": 9,
    "title": "India gold market update: Price dip draws buyers",
    "summary": "Indian gold ETFs took in about $1 billion in November, a sixth straight month of inflows and the strongest since January, the World Gold Council reports, even as global gold ETFs saw outflows. Domestic gold moved to a $25 an ounce premium over import parity, imports jumped 76% to $9.68 billion, and digital gold purchases hit a ten-month high.",
    "url": "https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers",
@@ -318,11 +346,11 @@
    ],
    "breaking": false,
    "id": "80bb528c1fc470d0",
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "e75fcb8987a4d710",
-   "rank": 10,
+   "rank": 11,
    "title": "What, me worry? Sovereign gold bond buyers sit pretty as gold cools",
    "summary": "India's sovereign gold bond holders largely stayed put in December even as gold prices fell 27% from their January peak, Mint reports. Bonds sold at Rs 4,791 per gram in May 2021 could be redeemed at Rs 12,613 per gram on December 8, yet investors redeemed just Rs 319 crore of Rs 46,783 crore in value, data cited by Mint show, with 2.5% annual interest and tax treatment keeping holders in place.",
    "url": "https://www.livemint.com/market/commodities/sovereign-gold-bond-etf-gold-prices-today-11797415807054.html",
@@ -367,11 +395,11 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "58ea9e0ab75301e1",
-   "rank": 12,
+   "rank": 13,
    "title": "Gold (XAUUSD) & Silver Price Forecast: China Buys the Dip, Can Gold Clear $3,685.50?",
    "summary": "Gold traded near $3,679 an ounce on Thursday, testing a falling trendline near $3,685.50, FXEmpire reports, after spot gold rose 0.5% to $3,676.06 by 0300 GMT. Shanghai Gold Exchange withdrawals reached 144 tonnes in November, up 53% on the month and the strongest November since 2021, the World Gold Council said, as buyers stepped in on the dip.",
    "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-buys-the-dip-can-gold-clear-3685-50-1653078",
@@ -415,7 +443,7 @@
    ],
    "breaking": false,
    "id": "d07040753329e383",
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "56c4e77bd7a60336",
@@ -441,11 +469,11 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "23bbdf41d48cc74e",
-   "rank": 15,
+   "rank": 16,
    "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
    "summary": "SEBI's revised framework for electronic gold receipts and vaulting of bullion behind ETFs and derivatives takes effect January 7, 2027, bringing vault managers for SEBI-specified bullion instruments under its oversight, The Hindu BusinessLine reports. The circular follows October amendments to the Vault Managers Regulations.",
    "url": "https://www.thehindubusinessline.com/markets/sebi-expands-framework-for-electronic-gold-receipts-and-vaulting-services/article71823471.ece",
@@ -492,7 +520,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "e793d5e36013a3e2",
@@ -514,30 +542,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 17
-  },
-  {
-   "id": "db7517e89a6da2c7",
-   "rank": 18,
-   "title": "Silver Is 64% Below Its Record. Kotak Neo Sees Price Rebounding To Rs 1.84 Lakh By End-2027",
-   "summary": "Kotak Neo expects silver at $54 an ounce by December 2027, about 22% above its December 11 level, implying roughly Rs 1.84 lakh per kg in India, NDTV Profit reports. Silver remains about 64% below January's $121.64 record, with solar demand down but non-solar industrial use growing, the outlook says.",
-   "url": "https://www.ndtvprofit.com/markets/silver-is-64-below-its-record-kotak-neo-sees-a-22-rebound-by-end-2027-12466917",
-   "source": "NDTV Profit",
-   "source_domain": "ndtvprofit.com",
-   "publisher_id": "ndtv-profit",
-   "published_at": "2026-12-15T10:35:39Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "mcx",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false
+   "rank": 18
   }
  ]
 }
