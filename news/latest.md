@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-17T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-17T11:00Z
 
 > MCX silver surges Rs 4,000 as spot silver rises above $43
 
@@ -8,7 +8,7 @@ MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 
 - MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg amid oversold conditions, Economic Times reports.
 - Spot gold rose 0.6% to $3,679.89 an ounce as the dollar eased, Reuters reports; traders priced an 83% January Fed hike chance.
 - Spot silver gained over 2% to around $43.20 an ounce in European trade on Thursday, FXStreet reports.
-- OCBC strategists say dollar strength and higher US yields may limit gold's recovery, FXStreet reports.
+- Gold held below $3,700 in European trade as the dollar paused near a 21-month high, FXStreet reports.
 
 ## Today's brief
 
@@ -64,9 +64,9 @@ Indian gold ETF inflows hit about $1 billion in November and imports jumped 76% 
 
    Silver gained over 2% to trade around $43.20 an ounce in European hours on Thursday, FXStreet reports, even as the dollar index hovered near its 21-month high of 106.65. Markets priced an 80.4% chance of a January Fed rate hike, and European Central Bank and Bank of England decisions were due later in the day.
 
-6. [Gold: Rebounds remain fragile amid Fed tightening expectations - OCBC](https://www.fxstreet.com/news/gold-rebounds-remain-fragile-amid-fed-tightening-expectations-ocbc-202612170753) — FXStreet, 2026-12-17T07:53:50Z
+6. [Gold sticks to modest gains on softer USD; remains below $3,700 amid Fed hike bets](https://www.fxstreet.com/news/gold-recovers-further-from-two-week-low-fed-hike-bets-and-bullish-usd-to-cap-gains-202612170436) — FXStreet, 2026-12-17T09:06:56Z
 
-   OCBC strategists Sim Moh Siong and Christopher Wong say dollar strength, higher US Treasury yields and expectations of further Fed tightening continue to weigh on gold, FXStreet reports. They see Australia's sale of 36 tonnes of gold since September mainly as reserve rebalancing, while noting it may have added to cautious sentiment.
+   Gold held modest gains below $3,700 an ounce through the first half of Thursday's European session as the dollar paused after rallying to its highest since March 2025, FXStreet reports. Traders priced about an 80% chance of a January Fed rate hike, with US Philly Fed, housing and jobless-claims data due later in the day.
 
 7. [Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report](https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street) — Kitco, 2026-12-16T22:14:12Z
 
