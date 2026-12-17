@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-17T06:00Z
+# Gold & Silver for Indian buyers · 2026-12-17T07:00Z
 
 > MCX silver surges Rs 4,000 as gold rebounds from slump
 
-MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, Reuters reports, even as the dollar index touched 106.65, its highest since March 2025.
+MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg and February gold rose 1.61% to Rs 1,26,400 per 10 grams on Thursday, recovering from Wednesday's sharp fall, Economic Times and Mint report. Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT, Reuters reports, while the rupee slipped 28 paise to 92.41 per dollar, Economic Times reports.
 
 - MCX February gold rose Rs 1,997, or 1.61%, to Rs 1,26,400 per 10 grams on Thursday, Mint reports.
 - MCX silver futures jumped Rs 3,961 to Rs 1,51,539 per kg amid oversold conditions, Economic Times reports.
 - Spot gold rose 0.5% to $3,676.06 an ounce by 0300 GMT after Wednesday's two-week low, Reuters reports.
-- The dollar index touched 106.65 overnight, its highest since March 2025, Mint reports.
+- The rupee fell 28 paise to 92.41 per dollar in early trade as crude rose, Economic Times reports.
 - Markets priced an 80.4% chance of a January Fed rate hike, Mint reports, citing CME FedWatch.
 
 ## Today's brief
@@ -22,9 +22,9 @@ MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday
 
 ## Trending
 - **MCX gold and silver rebound from Wednesday slump**: MCX February gold jumped 1.61% to Rs 1,26,400 per 10 grams and silver surged Rs 3,961 to Rs 1,51,539 per kg on Thursday, Mint and Economic Times report. (stories 1, 3, 2, 4)
-- **Dollar highs deepen the bullion slide**: Spot gold ended US trade at $3,659.00 an ounce, down 1.18%, Kitco reports, with the dollar index at 106.65, its highest since March 2025, Mint reports. (stories 5, 1, 10)
-- **Weaker rupee lifts landed bullion cost**: The rupee was expected to open at 92.20-92.25 per dollar, Reuters reports, as the dollar hit a 21-month high and Brent crude rose to $86.74. (stories 7, 1)
-- **Central bank gold moves diverge**: Australia sold about 36 tons of gold since September, WSJ reports, while Commerzbank forecasts gold at $4,100 an ounce by end-2027, Kitco reports. (stories 12, 9)
+- **Dollar highs deepen the bullion slide**: Spot gold ended US trade at $3,659.00 an ounce, down 1.18%, Kitco reports, with the dollar index at 106.65, its highest since March 2025, Mint reports. (stories 5, 1, 11)
+- **Weaker rupee lifts landed bullion cost**: The rupee fell 28 paise to 92.41 per dollar in early trade, Economic Times reports, after Reuters said a weaker opening was expected on the dollar rally and higher oil. (stories 7, 8, 1)
+- **Central bank gold moves diverge**: Australia sold about 36 tons of gold since September, WSJ reports, while Commerzbank forecasts gold at $4,100 an ounce by end-2027, Kitco reports. (stories 12, 10)
 - **India raises gold tariff value, cuts silver**: CBIC lifted the gold tariff value to $1,185 per 10 grams from December 16 and cut silver to $1,398 per kg. (stories 15)
 
 ## Stories
@@ -40,16 +40,16 @@ MCX February gold rose 1.61% to Rs 1,26,400 per 10 g on Thursday after Wednesday
    Spot gold ended late US trading Wednesday at $3,659.00 an ounce, down 1.18%, and silver at $42.260, down 0.91%, Kitco reports, after recovering from session lows. The dollar tested its highest levels of the year and Treasury yields climbed after firmer underlying US retail sales, while rebounding equities and higher crude oil also weighed on precious metals.
 6. [Silver Price Forecast: XAG/USD recovers to near $42.70 due to weak US business data](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-recovers-to-near-4270-due-to-weak-us-business-data-202612170316) — *FXStreet*, 2026-12-17T03:16:08Z
    Silver extended Wednesday's recovery to near $42.70 an ounce in Asian trade on Thursday after sliding to a 20-day low of $41.37, FXStreet reports. The flash US composite PMI eased to 51.3 from 53.7, even as traders priced a January Fed hike and a 54.8% chance of another in March.
-7. [Rupee set to retreat on Fed-driven dollar rally, higher oil](https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/) — *Reuters*, 2026-12-17T03:05:00Z
+7. [Rupee falls 28 paise to 92.41 against US dollar in early trade](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms) — *Economic Times*, 2026-12-17T05:45:17Z
+   The rupee slipped 28 paise to 92.41 per dollar in early Thursday trade, Economic Times reports, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent crude gained 2.11% to $88 a barrel; a weaker rupee raises the landed cost of imported gold and silver.
+8. [Rupee set to retreat on Fed-driven dollar rally, higher oil](https://www.reuters.com/world/india/rupee-set-retreat-fed-driven-dollar-rally-higher-oil-2026-12-17/) — *Reuters*, 2026-12-17T03:05:00Z
    The rupee was expected to open at 92.20-92.25 per dollar on Thursday after settling at 92.09 on Wednesday, Reuters reports, as the dollar index hit a 21-month high and Brent crude rose to $86.74. A weaker rupee raises the landed cost of imported gold and silver for Indian buyers.
-8. [What, me worry? Sovereign gold bond buyers sit pretty as gold cools](https://www.livemint.com/market/commodities/sovereign-gold-bond-etf-gold-prices-today-11797415807054.html) — *Mint*, 2026-12-17T01:00:45Z
+9. [What, me worry? Sovereign gold bond buyers sit pretty as gold cools](https://www.livemint.com/market/commodities/sovereign-gold-bond-etf-gold-prices-today-11797415807054.html) — *Mint*, 2026-12-17T01:00:45Z
    India's sovereign gold bond holders largely stayed put in December even as gold prices fell 27% from their January peak, Mint reports. Bonds sold at Rs 4,791 per gram in May 2021 could be redeemed at Rs 12,613 per gram on December 8, yet investors redeemed just Rs 319 crore of Rs 46,783 crore in value, data cited by Mint show, with 2.5% annual interest and tax treatment keeping holders in place.
-9. [Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank](https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank) — *Kitco*, 2026-12-16T20:00:32Z
+10. [Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank](https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank) — *Kitco*, 2026-12-16T20:00:32Z
    Commerzbank forecasts gold rising to $4,100 an ounce by the end of 2027 and silver reaching $50, Kitco reports, as the bank expects the Fed to end its tightening cycle in the first quarter of 2027 and rate headwinds to ease. The bank sees silver rising slightly more strongly than gold, with the gold-silver ratio falling to 82 by end-2027.
-10. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-tests-new-highs-4-1653000) — *FXEmpire*, 2026-12-16T18:35:55Z
+11. [Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-tests-new-highs-4-1653000) — *FXEmpire*, 2026-12-16T18:35:55Z
    Gold headed toward the $3,600 level as the US dollar tested yearly highs after flat November retail sales, FXEmpire reports, with silver below $42.00 an ounce. It says traders expect the Fed to continue raising rates, while 2-year Treasury yields climbed above 4.70% and 10-year yields settled near 4.90%.
-11. [Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here's why](https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms) — *Economic Times*, 2026-12-16T12:40:41Z
-   Indian gold ETFs drew more than $1 billion in net inflows in November, the most since January's $2.5 billion, Economic Times reports, even as global bullion prices sat about 30% below their all-time peaks. Gold and silver ETFs together drew over Rs 18,000 crore, the report says.
 12. [Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves](https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a) — *Wall Street Journal*, 2026-12-17T03:16:47Z
    Australia's central bank sold about 36 metric tons of gold since September, its first sale since 1997, raising A$7.2 billion (US$4.65 billion) for foreign currency reserves, the Wall Street Journal reports. The sale cut its bullion holdings from 80 tons to roughly 44 tons, with gold now benchmarked at 10% of its unhedged portfolio.
 13. [CHARTS: What is left of the 2026 mining rally in 2027](https://www.mining.com/charts-what-is-left-of-the-2026-mining-rally-in-2027/) — *MINING.COM*, 2026-12-16T23:48:45Z
