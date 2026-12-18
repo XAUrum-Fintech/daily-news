@@ -1,34 +1,35 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-18T04:00Z",
- "generated_at": "2026-12-18T04:00:07Z",
+ "edition_id": "2026-12-18T05:00Z",
+ "generated_at": "2026-12-18T05:02:05Z",
  "window": {
-  "from": "2026-12-18T03:00:00Z",
-  "to": "2026-12-18T04:00:00Z"
+  "from": "2026-12-18T04:00:00Z",
+  "to": "2026-12-18T05:00:00Z"
  },
  "insights": {
-  "headline": "Gold capped below $3,700 as Fed hike bets build",
-  "summary": "Spot gold eased to $3,686.95 an ounce early Friday and failed to hold above $3,700 in Asian trade, reports say, as traders priced over an 80% chance of a January Fed hike. MCX February gold had traded at Rs 1,26,150 per 10 grams on Thursday, while the Bank of Japan decision later Friday is the next central-bank test.",
+  "headline": "Gold slips after Bank of Japan raises rates to 1.5%",
+  "summary": "Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% in Asian trade after the Bank of Japan lifted its policy rate to a 31-year high, reports say. Spot gold had eased to $3,686.95 early Friday and headed for a second weekly fall as traders priced an 84% chance of a January Fed hike, Reuters reports.",
   "points": [
+   "Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% after the Bank of Japan hike, InvestingLive reports.",
+   "The Bank of Japan raised its policy rate by 25 basis points to 1.5%, a 31-year high, in a 7-2 vote, Reuters reports.",
    "Spot gold eased 0.2% to $3,686.95 an ounce early Friday and headed for a second weekly fall, Reuters reports.",
-   "Gold failed to hold above $3,700 in Friday's Asian session, FXStreet reports, staying in a multi-day sideways range.",
-   "Traders priced over an 80% chance of a January Fed rate hike, FXStreet reports.",
-   "UBS expects two more Fed hikes in early 2027 but sees silver outperforming gold later in the year, Mint reports.",
+   "Traders priced an 84% chance of a January Fed rate hike, Reuters reports.",
    "MCX February gold traded 1.40% higher at Rs 1,26,150 per 10 grams on Thursday, Upstox reports."
   ],
   "brief": {
    "schema": "orob-brief.v1",
-   "brief_id": "2026-12-18-0732",
+   "brief_id": "2026-12-18-1032",
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T02:02:40Z",
+   "generated_at": "2026-12-18T05:02:05Z",
    "slot": "morning",
    "expires_at": "2026-12-18T08:00:00Z",
-   "headline": "Gold heads for second weekly fall on Fed concerns",
-   "summary": "Spot gold eased to $3,686.95 an ounce and silver to $43.18 early Friday, Reuters says, as Fed hike odds stayed high.",
+   "headline": "Gold slips after Bank of Japan lifts rates to 1.5%",
+   "summary": "Spot gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% after the Japan hike, reports say.",
    "bullets": [
     {
-     "text": "Reuters says persistent inflation fuels expectations of further Fed hikes, with traders pricing an 84% chance of a January increase.",
+     "text": "Reuters says the Bank of Japan raised rates to a 31-year high, while traders still price an 84% chance of a January Fed hike.",
      "item_ids": [
+      "cfe03d7f99ac87ae",
       "2298967d38407f11"
      ]
     },
@@ -40,9 +41,9 @@
      ]
     },
     {
-     "text": "Watch the Bank of Japan decision and Governor Ueda briefing at 12:00 IST for clues on 2027 rate hikes, Reuters says.",
+     "text": "Watch Governor Ueda's briefing at 12:00 IST for clues on further Bank of Japan hikes in 2027, Reuters says.",
      "item_ids": [
-      "d524123921848010"
+      "cfe03d7f99ac87ae"
      ]
     }
    ]
@@ -50,29 +51,30 @@
  },
  "trending": [
   {
-   "title": "Central banks tighten as BoJ decision looms",
-   "summary": "The ECB raised its deposit rate and the Bank of England held at 4% on Thursday, while the Bank of Japan is seen lifting rates to 1.5% on Friday, reports say.",
+   "title": "Bank of Japan hikes as central banks tighten",
+   "summary": "The Bank of Japan raised rates to 1.5% on Friday after the ECB hike and Bank of England hold on Thursday, reports say.",
    "item_ids": [
+    "cfe03d7f99ac87ae",
+    "6e716312b2bc817a",
     "d39f9be65078d27a",
-    "d524123921848010",
     "11a320e22490cf61"
    ]
   },
   {
-   "title": "Silver leads the recovery on MCX and spot markets",
-   "summary": "MCX silver neared Rs 1.52 lakh per kg and spot silver traded at $43.370 an ounce on Thursday, outpacing gold, reports say.",
-   "item_ids": [
-    "57916f849905e2be",
-    "e7034f8b69fd9b38",
-    "75305451414b1a2d"
-   ]
-  },
-  {
    "title": "Gold capped below $3,700 as Fed hike bets build",
-   "summary": "Gold failed to hold above $3,700 in Asian trade, reports say, with traders pricing over an 80% chance of a January Fed hike.",
+   "summary": "Gold failed to hold above $3,700 in Asian trade, reports say, with traders pricing an 84% chance of a January Fed hike.",
    "item_ids": [
     "1f930e5932aa1c46",
     "2298967d38407f11"
+   ]
+  },
+  {
+   "title": "Silver leads the recovery, then slips fastest",
+   "summary": "MCX silver neared Rs 1.52 lakh per kg on Thursday, reports say, before spot silver lost about 1.5% in Friday Asian trade.",
+   "item_ids": [
+    "57916f849905e2be",
+    "e7034f8b69fd9b38",
+    "6e716312b2bc817a"
    ]
   },
   {
@@ -85,6 +87,56 @@
   }
  ],
  "items": [
+  {
+   "id": "6e716312b2bc817a",
+   "rank": 1,
+   "title": "Asia-Pacific market wrap: Japan raises rates to a 31-year high",
+   "summary": "Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% in Asian trade after the Bank of Japan raised rates to 1.5% and signalled more increases, InvestingLive reports. The yen gained only slightly, with the dollar near 161.",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
+   "source": "InvestingLive",
+   "source_domain": "investinglive.com",
+   "publisher_id": "investinglive",
+   "published_at": "2026-12-18T04:18:22Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6e716312b2bc817a.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "central-banks",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "cfe03d7f99ac87ae",
+   "rank": 2,
+   "title": "BOJ raises interest rates to 31-year high",
+   "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.5%, a 31-year high, in a 7-2 vote on Friday, Reuters reports. Governor Kazuo Ueda is due to brief media at 12:00 IST on the decision.",
+   "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+   "source": "Reuters",
+   "source_domain": "reuters.com",
+   "publisher_id": "reuters",
+   "published_at": "2026-12-18T02:52:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "central-banks",
+    "global"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
   {
    "id": "2298967d38407f11",
    "title": "Gold poised for second weekly fall as Fed rate concerns loom",
@@ -108,7 +160,30 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 1
+   "rank": 3
+  },
+  {
+   "title": "Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD",
+   "summary": "Gold attracted fresh sellers in Friday's Asian session after failing to hold above $3,700 the previous day, FXStreet reports, staying in a multi-day sideways range. Traders price over an 80% chance of a 25-basis-point Fed hike in January, with a follow-up possible in March, after US jobless claims fell to 181,000, matching their lowest since 1969.",
+   "url": "https://www.fxstreet.com/news/gold-struggles-to-find-acceptance-above-3-700-as-fed-hike-bets-counter-softer-usd-202612180339",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-18T03:39:18Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "id": "1f930e5932aa1c46",
+   "rank": 4
   },
   {
    "title": "Gold, silver market tracker, Dec 17: COMEX gold trades above $3,690/oz, silver surges 3.7% higher; check how jewellery stocks performed today",
@@ -134,30 +209,7 @@
    ],
    "id": "f8f1df32167f8203",
    "breaking": false,
-   "rank": 2
-  },
-  {
-   "title": "Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD",
-   "summary": "Gold attracted fresh sellers in Friday's Asian session after failing to hold above $3,700 the previous day, FXStreet reports, staying in a multi-day sideways range. Traders price over an 80% chance of a 25-basis-point Fed hike in January, with a follow-up possible in March, after US jobless claims fell to 181,000, matching their lowest since 1969.",
-   "url": "https://www.fxstreet.com/news/gold-struggles-to-find-acceptance-above-3-700-as-fed-hike-bets-counter-softer-usd-202612180339",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-18T03:39:18Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "1f930e5932aa1c46",
-   "rank": 3
+   "rank": 5
   },
   {
    "title": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
@@ -182,7 +234,7 @@
    ],
    "breaking": false,
    "id": "e7034f8b69fd9b38",
-   "rank": 4
+   "rank": 6
   },
   {
    "title": "Silver price prediction: MCX silver close to ₹1.52 lakh; can rate reclaim ₹1.60 lakh or slide towards ₹1.40 lakh?",
@@ -206,30 +258,7 @@
    ],
    "id": "57916f849905e2be",
    "breaking": false,
-   "rank": 5
-  },
-  {
-   "id": "d524123921848010",
-   "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-   "summary": "The yen hovered near a four-month low on Friday as investors awaited the Bank of Japan policy decision, Reuters reports, with the central bank seen as all but certain to raise its policy rate to 1.5% from 1.25%, a 31-year high. Traders will examine Governor Kazuo Ueda's briefing at 12:00 IST for clues on the pace of 2027 hikes.",
-   "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-   "source": "Reuters",
-   "source_domain": "reuters.com",
-   "publisher_id": "reuters",
-   "published_at": "2026-12-18T01:00:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "central-banks",
-    "global"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 6
+   "rank": 7
   },
   {
    "title": "Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?",
@@ -254,7 +283,7 @@
    ],
    "breaking": false,
    "id": "4afced31bc4682d4",
-   "rank": 7
+   "rank": 8
   },
   {
    "title": "Bank of England holds rates, says February hike ‘possible’",
@@ -278,7 +307,7 @@
    ],
    "id": "11a320e22490cf61",
    "breaking": false,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "d39f9be65078d27a",
@@ -303,7 +332,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 9
+   "rank": 10
   },
   {
    "title": "Asian stocks edge higher after US tech rally; yen awaits BOJ rate call",
@@ -327,7 +356,7 @@
    ],
    "breaking": false,
    "id": "f261f2d8007ab3f7",
-   "rank": 10
+   "rank": 11
   },
   {
    "title": "Silver and Platinum Rally but Remain Range-Bound",
@@ -349,7 +378,7 @@
    ],
    "breaking": false,
    "id": "75305451414b1a2d",
-   "rank": 11
+   "rank": 12
   },
   {
    "title": "Copper price surges back above $12,000 as short sellers retreat",
@@ -371,7 +400,7 @@
    ],
    "breaking": false,
    "id": "f9ab160c1e7908f0",
-   "rank": 12
+   "rank": 13
   },
   {
    "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
@@ -396,29 +425,6 @@
    ],
    "breaking": false,
    "id": "00a3dd75de1d9c75",
-   "rank": 13
-  },
-  {
-   "title": "Gold’s 33% Drawdown Exposes the Cost of Rising Real Yields",
-   "summary": "Gold's roughly 33% drawdown from its record exposes the cost of rising real yields, Investing analysis says, as higher inflation-adjusted bond returns raise the opportunity cost of holding a metal that pays no interest. The piece frames the sell-off as a repricing against real yields rather than a change in gold itself.",
-   "url": "https://www.investing.com/analysis/golds-33-drawdown-exposes-the-cost-of-rising-real-yields-200693801",
-   "source": "Investing.com",
-   "source_domain": "investing.com",
-   "publisher_id": "investing",
-   "published_at": "2026-12-17T19:43:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "197b0adc4c1b4dec",
    "rank": 14
   },
   {
