@@ -1,8 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-18T09:00Z
+# Gold & Silver for Indian buyers · 2026-12-18T10:00Z
 
-> Silver slides near $42.60 as MCX metals extend falls on Fed hike fears
+> MCX gold down 1% by afternoon; rupee slides near 92.40 as Fed fears weigh
 
-MCX February gold fell 0.91% to ₹1,25,800 per 10 grams and March silver 1.78% to ₹1,50,013 per kg by early afternoon on Friday, Business Standard reports, as fears of a January Federal Reserve hike and higher US yields weighed on bullion. Silver later fell about 2% to near $42.60 an ounce in European trade, FXStreet reports, while gold headed for its weakest year since 2013, the Wall Street Journal reports.
+MCX February gold traded nearly 1% lower at ₹1,25,846 per 10 grams and March silver 1.6% lower at ₹1,50,276 per kg by 2:15 pm IST on Friday, Upstox reports, as January Fed hike fears and higher US yields weighed on bullion. Silver fell about 2% to near $42.60 an ounce in European trade, FXStreet reports, while the rupee slid near 92.40 against the dollar.
+
+- MCX gold traded nearly 1% lower at Rs 1,25,846 per 10 grams and silver 1.6% lower at Rs 1,50,276 per kg by 2:15 pm IST, Upstox reports.
+- Silver fell about 2% to near $42.60 an ounce in European trade as the 10-year US yield held near 4.97%, FXStreet reports.
+- Gold headed for a second weekly fall, with traders pricing an 84% chance of a January Fed hike, Reuters reports.
+- The rupee extended its slide near 92.40 against the dollar as AI optimism diverted capital from Indian equities, TalkMarkets reports.
+- Bank of Japan Governor Ueda said there is no preset pace for further hikes after Friday's rise to 1.5%, Reuters reports.
 
 ## Today's brief
 
@@ -14,16 +20,8 @@ MCX gold fell 0.91% to Rs 1,25,800 per 10 g and silver 1.78% to Rs 1,50,013 per 
 - MCX prices tracked the global slide even as the rupee firmed in early trade, and silver fell faster than gold, reports say.
 - Watch the US session for dollar and yield moves; the next macro print is US core PCE inflation on Dec 23.
 
-## Points
-
-- MCX gold fell 0.91% to Rs 1,25,800 per 10 grams and silver 1.78% to Rs 1,50,013 per kg by early afternoon, Business Standard reports.
-- Silver fell about 2% to near $42.60 an ounce in European trade as the 10-year US yield held near 4.97%, FXStreet reports.
-- Gold futures are down 15% in 2026, on track for the worst year since 2013, the Wall Street Journal reports.
-- Bank of Japan Governor Ueda said there is no preset pace for further hikes after Friday's rise to 1.5%, Reuters reports.
-- The rupee rose 12 paise to 92.15 against the US dollar in early trade on Friday, Economic Times reports.
-
 ## Trending
-- **MCX metals slide into the afternoon**: MCX gold and silver extended Friday's falls by early afternoon, reports say, with silver dropping faster than gold. (stories 1, 2, 11)
+- **MCX metals slide into the afternoon**: MCX gold traded nearly 1% lower and silver 1.6% lower by 2:15 pm IST on Friday, reports say, with silver dropping faster than gold. (stories 1, 2, 11)
 - **Fed hike fears dominate the week**: Gold headed for a second weekly fall as traders priced a high chance of a January Fed hike amid higher yields, reports say. (stories 3, 8, 13)
 - **Japan tightens, Ueda keeps pace open**: The Bank of Japan raised rates to 1.5% and Governor Ueda said further hikes have no preset pace, reports say. (stories 4, 14, 7)
 - **Silver after the 2026 correction**: Silver fell near $42.60 in European trade and is down about 39% for the year, reports say, as experts weigh industrial demand against higher US rates. (stories 10, 5, 13)
@@ -31,8 +29,8 @@ MCX gold fell 0.91% to Rs 1,25,800 per 10 g and silver 1.78% to Rs 1,50,013 per 
 ## Stories
 1. [Gold, silver prices fall again amid fears of further Fed rate hikes](https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html) — *Business Standard*, 2026-12-18T07:37:53Z
    MCX February gold fell 0.91% to ₹1,25,800 per 10 grams and March silver fell 1.78% to ₹1,50,013 per kg in early-afternoon trade on Friday, Business Standard reports. Spot gold traded near $3,675 an ounce and silver near $42.79 as fears of another Federal Reserve hike in January, higher yields and profit-booking weighed on bullion.
-2. [Gold, silver market tracker, Dec 18: MCX gold drops to ₹1.26 lakh, silver declines 1.5%; key details](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
-   MCX February gold traded 0.82% lower at ₹1,26,035 per 10 grams at 10:58 am IST on Friday, while March silver fell 1.50% to ₹1,50,437 per kg, Upstox reports. Gold had touched an intraday low of ₹1,25,663 and silver ₹1,49,849 as a strong US dollar and the Federal Reserve's hawkish outlook for 2027 weighed on both metals.
+2. [Gold, silver market tracker, Dec 18: MCX gold down 1%, silver drops 1.6%; check Kalyan Jewellers, PC Jeweller shares today](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
+   MCX February gold traded nearly 1% lower at ₹1,25,846 per 10 grams at 2:15 pm IST on Friday, while March silver fell 1.6% to ₹1,50,276 per kg, Upstox reports. Gold had touched an intraday low of ₹1,25,663 and silver ₹1,49,849 as the dollar stayed near a 21-month high and traders priced an 85% chance of a January Fed hike.
 3. [Gold poised for second weekly fall as Fed rate concerns loom](https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/) — *Reuters*, 2026-12-18T01:03:26Z
    Spot gold eased 0.2% to $3,686.95 an ounce in early Asian trade on Friday and headed for a second weekly decline, Reuters reports, as persistent inflation fuelled expectations of further Federal Reserve rate hikes. Spot silver dropped 0.5% to $43.18 an ounce, and traders priced an 84% chance of a January Fed hike.
 4. [Bank of Japan Governor Ueda's comments at news conference](https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/) — *Reuters*, 2026-12-18T07:00:00Z
@@ -63,9 +61,11 @@ MCX gold fell 0.91% to Rs 1,25,800 per 10 g and silver 1.78% to Rs 1,50,013 per 
    Spot gold traded at $3,693.20 an ounce, up 0.99%, and silver at $43.370, up 2.58%, in late-afternoon US trade on Thursday, Kitco reports, as the dollar retreated from a 21-month high and bargain hunters returned. The 10-year Treasury yield climbed to around 4.99% amid rising energy prices and inflation concerns.
 17. [Rupee rises 12 paise to 92.15 against US dollar in early trade](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms) — *Economic Times*, 2026-12-18T04:31:46Z
    The rupee appreciated 12 paise to 92.15 against the US dollar in early trade on Friday, supported by an improving external trade outlook and renewed foreign fund inflows, Economic Times reports. It opened at 92.23 after closing at 92.27 on Thursday, with a stronger greenback capping further gains.
-18. [Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus](https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain) — *Kitco*, 2026-12-17T19:32:14Z
+18. [Indian Rupee Corrects Further On Renewed AI Optimism](https://talkmarkets.com/article/indian-rupee-corrects-further-on-renewed-ai-optimism) — *TalkMarkets*, 2026-12-18T08:00:00Z
+   The rupee extended its slide for a third trading day on Friday, with USD/INR rising near 92.40, TalkMarkets reports, as renewed global AI optimism diverted capital from Indian equities. The dollar index eased marginally to near 106.00 after Thursday's retreat from a 21-month high, but hawkish Fed expectations remained intact.
+19. [Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus](https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain) — *Kitco*, 2026-12-17T19:32:14Z
    Heraeus forecasts gold trading between $3,250 and $5,000 an ounce in 2027 and silver between $35 and $75, Kitco reports, with prices under pressure early in the year while real yields stay elevated. A later recovery depends on a less restrictive Federal Reserve and renewed investment demand, alongside continued central-bank buying, the firm says.
-19. [India-EU FTA Opens New Growth Frontiers for Gem & Jewellery Industry; GJEPC Targets US$ 5 Billion Exports to Europe in Next Three Years](https://www.gjepc.org/news_detail.php?news=india-eu-fta-opens-new-growth-frontiers-for-gem-jewellery-industry-gjepc-targets-us-5-billion-exports-to-europe-in-next-three-years-1) — *GJEPC*, 2026-12-17T14:59:54Z
+20. [India-EU FTA Opens New Growth Frontiers for Gem & Jewellery Industry; GJEPC Targets US$ 5 Billion Exports to Europe in Next Three Years](https://www.gjepc.org/news_detail.php?news=india-eu-fta-opens-new-growth-frontiers-for-gem-jewellery-industry-gjepc-targets-us-5-billion-exports-to-europe-in-next-three-years-1) — *GJEPC*, 2026-12-17T14:59:54Z
    The India-EU free trade agreement gives Indian gem and jewellery exporters zero-duty access to the 27-member EU, removing existing 2-4% duties on precious jewellery, GJEPC says. It expects exports to Europe to grow from about $2.7 billion to $5 billion over three years, spanning gold and silver jewellery.
-20. [India gold market update: Price dip draws buyers](https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers) — *World Gold Council*, 2026-12-17T08:53:33Z
+21. [India gold market update: Price dip draws buyers](https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers) — *World Gold Council*, 2026-12-17T08:53:33Z
    Indian gold ETFs took in about $1 billion in November, a sixth straight month of inflows and the strongest since January, the World Gold Council reports, even as global gold ETFs saw outflows. Domestic gold moved to a $25 an ounce premium over import parity, imports jumped 76% to $9.68 billion, and digital gold purchases hit a ten-month high.
