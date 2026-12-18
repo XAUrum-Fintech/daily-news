@@ -1,36 +1,65 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-18T00:00Z",
-  "generated_at": "2026-12-18T00:01:39Z",
+  "edition_id": "2026-12-18T02:00Z",
+  "generated_at": "2026-12-18T02:02:40Z",
   "window": {
-    "from": "2026-12-17T22:00:00Z",
-    "to": "2026-12-18T00:00:00Z"
+    "from": "2026-12-18T00:00:00Z",
+    "to": "2026-12-18T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold near $3,695 into Asia; BoJ decision ahead",
-    "summary": "Gold rebounded to near $3,695 an ounce in early Asian trade and silver held above $43 after Thursday's US gains, reports say, while MCX February gold traded at Rs 1,26,150 per 10 grams and silver near Rs 1.52 lakh per kg on Thursday. A softer dollar helped, but hawkish Fed expectations and the Bank of Japan's expected hike to 1.5% on Friday cap the recovery.",
+    "headline": "Gold heads for second weekly fall as Fed concerns loom",
+    "summary": "Spot gold eased to $3,686.95 an ounce in early Asian trade on Friday and silver dropped to $43.18, Reuters reports, putting both on track for weekly falls as persistent inflation fuelled expectations of further Fed hikes. MCX February gold had traded at Rs 1,26,150 per 10 grams on Thursday, while the Bank of Japan decision later Friday is the next central-bank test.",
     "points": [
-      "Gold rebounded to near $3,695 an ounce in early Asian trade on Friday as the dollar eased, FXStreet reports.",
-      "Spot silver traded at $43.370 an ounce, up 2.58%, in late US trade on Thursday, Kitco reports.",
+      "Spot gold eased 0.2% to $3,686.95 an ounce early Friday and headed for a second weekly fall, Reuters reports.",
+      "Spot silver dropped 0.5% to $43.18 an ounce and was on track for a weekly fall, Reuters reports.",
+      "Traders priced an 84% chance of a January Fed rate hike, Reuters reports.",
       "MCX February gold traded 1.40% higher at Rs 1,26,150 per 10 grams on Thursday, Upstox reports.",
-      "The Bank of Japan is set to raise its policy rate to 1.5% on Friday, a 31-year high, Reuters reports.",
-      "Traders price a nearly 83.8% chance of a 25-basis-point Fed hike on January 27, FXStreet reports."
+      "The Bank of Japan is seen raising its policy rate to 1.5%, a 31-year high, Reuters reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-18-0732",
+      "date": "2026-12-18",
+      "generated_at": "2026-12-18T02:02:40Z",
+      "slot": "morning",
+      "expires_at": "2026-12-18T08:00:00Z",
+      "headline": "Gold heads for second weekly fall on Fed concerns",
+      "summary": "Spot gold eased to $3,686.95 an ounce and silver to $43.18 early Friday, Reuters says, as Fed hike odds stayed high.",
+      "bullets": [
+        {
+          "text": "Reuters says persistent inflation fuels expectations of further Fed hikes, with traders pricing an 84% chance of a January increase.",
+          "item_ids": [
+            "2298967d38407f11"
+          ]
+        },
+        {
+          "text": "Indian prices rebounded on Thursday as the dollar eased, while the rupee edged down, reports say.",
+          "item_ids": [
+            "f8f1df32167f8203",
+            "1fc2405ef20b4675"
+          ]
+        },
+        {
+          "text": "Watch the Bank of Japan decision and Governor Ueda briefing at 12:00 IST for clues on 2027 rate hikes, Reuters says.",
+          "item_ids": [
+            "d524123921848010"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
       "title": "Central banks tighten as BoJ decision looms",
-      "summary": "The ECB raised its deposit rate, the Bank of England held at 4.0% in a 5-4 vote, and the Bank of Japan is set to lift rates to 1.5% on Friday, reports say.",
+      "summary": "The ECB raised its deposit rate on Thursday and the Bank of Japan is seen lifting rates to 1.5% on Friday, reports say.",
       "item_ids": [
         "d39f9be65078d27a",
-        "d4780d902f98c78c",
-        "d4565279342feaa1"
+        "d524123921848010"
       ]
     },
     {
       "title": "Silver leads the recovery on MCX and spot markets",
-      "summary": "MCX silver neared Rs 1.52 lakh per kg and spot silver traded at $43.370 an ounce, outpacing gold, though the rally remains range-bound, reports say.",
+      "summary": "MCX silver neared Rs 1.52 lakh per kg and spot silver traded at $43.370 an ounce on Thursday, outpacing gold, reports say.",
       "item_ids": [
         "57916f849905e2be",
         "e7034f8b69fd9b38",
@@ -39,16 +68,15 @@
     },
     {
       "title": "Softer dollar helps, hawkish Fed caps gains",
-      "summary": "Gold rebounded near $3,695 as the dollar retreated from a 21-month high, but traders price a nearly 83.8% chance of a January Fed hike, reports say.",
+      "summary": "Gold rebounded near $3,695 on Thursday as the dollar eased, but traders price an 84% chance of a January Fed hike, reports say.",
       "item_ids": [
         "2cace6be5bdb70d8",
-        "e7034f8b69fd9b38",
-        "9c8b9065fe392378"
+        "2298967d38407f11"
       ]
     },
     {
       "title": "Industrial metals rebound with copper above $12,000",
-      "summary": "Copper surged back above $12,000 a tonne on short-covering, supporting the industrial side of silver's rally, reports say.",
+      "summary": "Copper surged back above $12,000 a tonne on short-covering, supporting the industrial side of silver, reports say.",
       "item_ids": [
         "f9ab160c1e7908f0",
         "75305451414b1a2d"
@@ -56,6 +84,31 @@
     }
   ],
   "items": [
+    {
+      "id": "2298967d38407f11",
+      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
+      "summary": "Spot gold eased 0.2% to $3,686.95 an ounce in early Asian trade on Friday and headed for a second weekly decline, Reuters reports, as persistent inflation fuelled expectations of further Federal Reserve rate hikes. Spot silver dropped 0.5% to $43.18 an ounce, and traders priced an 84% chance of a January Fed hike.",
+      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-18T01:03:26Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 1
+    },
     {
       "title": "Gold, silver market tracker, Dec 17: COMEX gold trades above $3,690/oz, silver surges 3.7% higher; check how jewellery stocks performed today",
       "summary": "MCX February gold traded 1.40% higher at ₹1,26,150 per 10 grams in late afternoon trade after touching ₹1,26,494, while March silver was up about 3% at ₹1,52,000 per kg, Upstox reports. COMEX gold stood at $3,693.10 an ounce, up 1.49%, as a mild dollar pullback and weaker US industrial production data supported the rebound.",
@@ -80,7 +133,7 @@
       ],
       "id": "f8f1df32167f8203",
       "breaking": false,
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
@@ -105,7 +158,7 @@
       ],
       "breaking": false,
       "id": "e7034f8b69fd9b38",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Gold rebounds to near $3,700 on weaker US Dollar, hawkish Fed expectations cap gains",
@@ -128,7 +181,7 @@
       ],
       "breaking": false,
       "id": "2cace6be5bdb70d8",
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Silver price prediction: MCX silver close to ₹1.52 lakh; can rate reclaim ₹1.60 lakh or slide towards ₹1.40 lakh?",
@@ -152,56 +205,29 @@
       ],
       "id": "57916f849905e2be",
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
-      "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-      "summary": "The Bank of Japan is set to raise its policy rate to 1.5% from 1.25% on Friday, a level unseen since 1995, and stress its resolve to keep pushing borrowing costs up, Reuters reports. With the hike largely priced in, markets are watching Governor Kazuo Ueda's briefing for clues on the pace of 2027 rises, as a weak yen keeps inflation pressure in focus.",
-      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
+      "id": "d524123921848010",
+      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "summary": "The yen hovered near a four-month low on Friday as investors awaited the Bank of Japan policy decision, Reuters reports, with the central bank seen as all but certain to raise its policy rate to 1.5% from 1.25%, a 31-year high. Traders will examine Governor Kazuo Ueda's briefing at 12:00 IST for clues on the pace of 2027 hikes.",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
       "source": "Reuters",
       "source_domain": "reuters.com",
       "publisher_id": "reuters",
-      "published_at": "2026-12-17T21:00:00Z",
+      "published_at": "2026-12-18T01:00:00Z",
       "image_url": null,
       "image_kind": "none",
       "tags": [
         "gold",
-        "silver",
         "central-banks",
         "global"
       ],
       "category": "policy",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
-      "id": "d4565279342feaa1",
-      "rank": 5
-    },
-    {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
-      "summary": "Gold moved above $3,700 an ounce as traders reacted to the European Central Bank and Bank of England decisions, FXEmpire reports. Silver climbed towards $43.50 as the gold-silver ratio pulled back below 85.50 amid rising demand for risk assets.",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-17T18:03:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "central-banks"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "7c3c24e8d493fd63",
       "rank": 6
     },
     {
@@ -230,30 +256,6 @@
       "rank": 7
     },
     {
-      "title": "Bank of England wrong-foots investors by holding rates but could move in February",
-      "summary": "The Bank of England unexpectedly kept interest rates unchanged at 4.0% on Thursday in a 5-4 vote, wrong-footing investors who had bet on a hike, Reuters reports. The Bank said an increase might come at its next meeting in February if inflation pressures build, and cut its expected inflation peak to 4% by mid-2027 from about 5% as energy prices retreated.",
-      "url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-17T12:17:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "global",
-        "central-banks"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "id": "d4780d902f98c78c",
-      "breaking": false,
-      "rank": 8
-    },
-    {
       "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
       "summary": "US Treasuries fell on Thursday as recovering risk appetite lifted stocks and climbing oil prices rekindled inflation concerns, pushing yields up 10 basis points on two- through five-year securities, Bloomberg reports via Mint. Markets are fully pricing two more quarter-point Federal Reserve rate hikes by the middle of next year, a headwind for non-yielding bullion.",
       "url": "https://www.livemint.com/market/us-treasuries-plunge-as-haven-demand-wanes-and-stocks-climb-11797543024697.html",
@@ -276,7 +278,7 @@
       ],
       "breaking": false,
       "id": "9c8b9065fe392378",
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "Silver and Platinum Rally but Remain Range-Bound",
@@ -298,7 +300,7 @@
       ],
       "breaking": false,
       "id": "75305451414b1a2d",
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "Copper price surges back above $12,000 as short sellers retreat",
@@ -320,7 +322,7 @@
       ],
       "breaking": false,
       "id": "f9ab160c1e7908f0",
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
@@ -345,7 +347,7 @@
       ],
       "breaking": false,
       "id": "00a3dd75de1d9c75",
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "Gold’s 33% Drawdown Exposes the Cost of Rising Real Yields",
@@ -368,7 +370,7 @@
       ],
       "breaking": false,
       "id": "197b0adc4c1b4dec",
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Why Silver fell while real yields eased",
@@ -391,11 +393,11 @@
       ],
       "breaking": false,
       "id": "f6eee8e71170accc",
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "2bd02e553ab341df",
-      "rank": 15,
+      "rank": 14,
       "title": "Gold, silver rebound on MCX after two-week low: Can the recovery sustain",
       "summary": "MCX March silver futures rose Rs 3,623, or 2.45%, to about Rs 1.51 lakh per kg and February gold gained Rs 1,783, or 1.43%, to about Rs 1.26 lakh per 10 grams on Thursday, CNBC-TV18 reports, rebounding from Wednesday's two-week low. International silver futures rose 1.32% to $42.98 an ounce and gold futures 0.77% to $3,679.20, while the dollar index held near 106.6.",
       "url": "https://www.cnbctv18.com/market/commodities/gold-silver-rebound-on-mcx-after-two-week-low-can-the-recovery-sustain-20056367.htm",
@@ -444,7 +446,7 @@
       ],
       "breaking": false,
       "id": "cf1841422a055ea1",
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Rupee edges down, volatility expectations dampen",
@@ -468,11 +470,11 @@
       ],
       "id": "1fc2405ef20b4675",
       "breaking": false,
-      "rank": 17
+      "rank": 16
     },
     {
       "id": "8373d0d553ca87fa",
-      "rank": 18,
+      "rank": 17,
       "title": "India gold market update: Price dip draws buyers",
       "summary": "Indian gold ETFs took in about $1 billion in November, a sixth straight month of inflows and the strongest since January, the World Gold Council reports, even as global gold ETFs saw outflows. Domestic gold moved to a $25 an ounce premium over import parity, imports jumped 76% to $9.68 billion, and digital gold purchases hit a ten-month high.",
       "url": "https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers",
@@ -495,7 +497,7 @@
     },
     {
       "id": "23bbdf41d48cc74e",
-      "rank": 19,
+      "rank": 18,
       "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
       "summary": "SEBI's revised framework for electronic gold receipts and vaulting of bullion behind ETFs and derivatives takes effect January 7, 2027, bringing vault managers for SEBI-specified bullion instruments under its oversight, The Hindu BusinessLine reports. The circular follows October amendments to the Vault Managers Regulations.",
       "url": "https://www.thehindubusinessline.com/markets/sebi-expands-framework-for-electronic-gold-receipts-and-vaulting-services/article71823471.ece",
