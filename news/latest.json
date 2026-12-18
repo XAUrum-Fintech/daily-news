@@ -1,44 +1,44 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-18T12:00Z",
- "generated_at": "2026-12-18T12:03:05Z",
+ "edition_id": "2026-12-18T13:00Z",
+ "generated_at": "2026-12-18T13:00:59Z",
  "window": {
   "from": "2026-12-18T11:00:00Z",
-  "to": "2026-12-18T12:00:00Z"
+  "to": "2026-12-18T13:00:00Z"
  },
  "insights": {
-  "headline": "MCX silver near Rs 1.51 lakh as COMEX gold slips below $3,700",
-  "summary": "MCX gold traded nearly 1% lower and silver about 1.6% lower on Friday as Fed and Bank of Japan tightening weighed on bullion, reports say. COMEX February gold fell to $3,668.70 an ounce, while MCX silver stood at Rs 1,50,538 per kg, down 64.16% from its January record.",
+  "headline": "MCX gold down 1.23% by late afternoon as Fed hike fears weigh on bullion",
+  "summary": "MCX gold traded 1.23% lower at Rs 1,25,504 per 10 grams and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST on Friday, Upstox reports, giving back part of Thursday's rebound. Gold headed for a second weekly fall as traders priced about an 85% chance of a January Fed hike, reports say, while the rupee closed 8 paise lower at 92.35 per dollar.",
   "points": [
+   "MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg at 4:41 pm IST, Upstox reports.",
    "MCX silver stood at Rs 1,50,538 per kg on Dec 18, down 64.16% from its Jan 29 record of Rs 4,20,048 per kg, Mint reports.",
    "COMEX February gold fell 1.8% to $3,668.70 an ounce by 09:54 GMT and March silver fell 2.4% to $42.675, Invezz reports.",
-   "MCX February gold fell 0.91% to Rs 1,25,800 per 10 grams in early-afternoon trade on Friday, Business Standard reports.",
-   "Gold headed for a second weekly fall, with traders pricing a high chance of a January Fed hike, Reuters reports.",
-   "European gold ETFs drew $661.1 million of inflows in the week to Dec 11 after November withdrawals, Crux Investor reports."
+   "The rupee fell 8 paise to close at 92.35 per dollar on Friday, a third straight decline, The Hindu BusinessLine reports.",
+   "Gold headed for a second weekly fall, with traders pricing about an 85% chance of a January Fed hike, Reuters reports."
   ],
   "brief": {
    "schema": "orob-brief.v1",
-   "brief_id": "2026-12-18-1336",
+   "brief_id": "2026-12-18-1830",
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T08:06:39Z",
-   "slot": "midday",
-   "expires_at": "2026-12-18T13:00:00Z",
-   "headline": "MCX gold and silver slide as Fed hike fears build",
-   "summary": "MCX gold fell 0.91% to Rs 1,25,800 per 10 g and silver 1.78% to Rs 1,50,013 per kg by early afternoon, reports say.",
+   "generated_at": "2026-12-18T13:00:59Z",
+   "slot": "evening",
+   "expires_at": "2026-12-18T18:29:00Z",
+   "headline": "MCX gold, silver end lower as Fed hike fears weigh",
+   "summary": "MCX gold fell 1.23% to Rs 1,25,504 per 10 g and silver 1.73% to Rs 1,50,090 per kg by 4:41 pm IST, reports say.",
    "bullets": [
     {
-     "text": "Reports cite fears of a January Fed hike, higher US yields and profit-booking, with the Bank of Japan also tightening.",
+     "text": "Reports cite an 85% chance of a January Fed hike, a firm dollar and profit-booking after Thursday's rebound.",
      "item_ids": [
-      "71045815e5dfd723",
+      "7ef554c564bb1622",
       "2298967d38407f11",
-      "9def438ea2685d2a"
+      "71045815e5dfd723"
      ]
     },
     {
-     "text": "MCX prices tracked the global slide even as the rupee firmed in early trade, and silver fell faster than gold, reports say.",
+     "text": "The rupee closed 8 paise lower at 92.35 per dollar for a third straight fall, even as MCX metals tracked global prices lower.",
      "item_ids": [
-      "71045815e5dfd723",
-      "50a1731889e57c24"
+      "1880138eb2ed5dad",
+      "7ef554c564bb1622"
      ]
     },
     {
@@ -50,12 +50,12 @@
  },
  "trending": [
   {
-   "title": "MCX metals slide into the afternoon",
-   "summary": "MCX gold traded nearly 1% lower and silver about 1.6% lower on Friday, reports say, with silver at Rs 1,50,538 per kg.",
+   "title": "MCX metals slide into the evening",
+   "summary": "MCX gold traded 1.23% lower and silver 1.73% lower by 4:41 pm IST on Friday, Upstox reports, after intraday lows near Rs 1,25,129 and Rs 1,49,600.",
    "item_ids": [
+    "7ef554c564bb1622",
     "71045815e5dfd723",
-    "05d14bc82ece5fae",
-    "7ef554c564bb1622"
+    "05d14bc82ece5fae"
    ]
   },
   {
@@ -68,6 +68,14 @@
    ]
   },
   {
+   "title": "Rupee slips for a third session",
+   "summary": "The rupee closed 8 paise lower at 92.35 per dollar on Friday as crude, a stronger dollar and US yields weighed, reports say.",
+   "item_ids": [
+    "1880138eb2ed5dad",
+    "50a1731889e57c24"
+   ]
+  },
+  {
    "title": "Japan tightens, Ueda keeps pace open",
    "summary": "The Bank of Japan raised rates to 1.5% and Governor Ueda said further hikes have no preset pace, reports say.",
    "item_ids": [
@@ -75,18 +83,34 @@
     "6651866ac05756c4",
     "6e716312b2bc817a"
    ]
-  },
-  {
-   "title": "Silver after the 2026 correction",
-   "summary": "Silver is down 64.16% from its January record on MCX, Mint reports, as margins, speculative selling and a stronger dollar pressure it.",
-   "item_ids": [
-    "05d14bc82ece5fae",
-    "214c3eef283f621d",
-    "86939caf2d6f2ebf"
-   ]
   }
  ],
  "items": [
+  {
+   "title": "Gold, silver market tracker, Dec 18: COMEX gold below $3,700/oz, silver drops over 2%; check Kalyan Jewellers, PC Jeweller shares today",
+   "summary": "MCX February gold traded 1.23% lower at ₹1,25,504 per 10 grams at 4:41 pm IST on Friday, after falling as much as ₹1,944 to an intraday low of ₹1,25,129, Upstox reports. March silver traded 1.73% lower at ₹1,50,090 per kg, having touched ₹1,49,600, as a strong dollar and Fed hike fears weighed.",
+   "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/",
+   "source": "Upstox",
+   "source_domain": "upstox.com",
+   "publisher_id": "upstox",
+   "published_at": "2026-12-18T05:40:17Z",
+   "image_url": "https://assets.upstox.com/content/assets/images/news/gold-silver-mcx-rates-dec-18.webp",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "7ef554c564bb1622",
+   "rank": 1
+  },
   {
    "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
    "summary": "MCX February gold fell 0.91% to ₹1,25,800 per 10 grams and March silver fell 1.78% to ₹1,50,013 per kg in early-afternoon trade on Friday, Business Standard reports. Spot gold traded near $3,675 an ounce and silver near $42.79 as fears of another Federal Reserve hike in January, higher yields and profit-booking weighed on bullion.",
@@ -115,11 +139,11 @@
     "https://www.deccanchronicle.com/business/economics/gold-silver-prices-today-mcx-gold-falls-silver-rates-2015107"
    ],
    "id": "71045815e5dfd723",
-   "rank": 1
+   "rank": 2
   },
   {
    "id": "05d14bc82ece5fae",
-   "rank": 2,
+   "rank": 3,
    "title": "Silver rate today, Dec 18: White metal tanks ₹2.7 lakh per kg from record high: Buy the dip or brace for more pain?",
    "summary": "MCX silver stood at ₹1,50,538 per kg on December 18, down 64.16% from its January 29 record of ₹4,20,048 per kg, Mint reports. Higher exchange margins, speculative selling, a stronger US dollar and expectations of tighter monetary policy have pressured the metal, the report says.",
    "url": "https://www.livemint.com/market/commodities/silver-rate-today-dec-18-white-metal-tanks-rs-2-7-lakh-per-kg-from-record-high-buy-the-dip-or-brace-for-more-pain-11797587944837.html",
@@ -139,31 +163,6 @@
     "silver"
    ],
    "breaking": false
-  },
-  {
-   "title": "Gold, silver market tracker, Dec 18: MCX gold down 1%, silver drops 1.6%; check Kalyan Jewellers, PC Jeweller shares today",
-   "summary": "MCX February gold traded nearly 1% lower at ₹1,25,846 per 10 grams at 2:15 pm IST on Friday, while March silver fell 1.6% to ₹1,50,276 per kg, Upstox reports. Gold had touched an intraday low of ₹1,25,663 and silver ₹1,49,849 as the dollar stayed near a 21-month high and traders priced an 85% chance of a January Fed hike.",
-   "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/",
-   "source": "Upstox",
-   "source_domain": "upstox.com",
-   "publisher_id": "upstox",
-   "published_at": "2026-12-18T05:40:17Z",
-   "image_url": "https://assets.upstox.com/content/assets/images/news/gold-silver-mcx-rates-dec-18.webp",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "id": "7ef554c564bb1622",
-   "rank": 3
   },
   {
    "id": "2298967d38407f11",
@@ -222,6 +221,29 @@
    "breaking": false
   },
   {
+   "id": "1880138eb2ed5dad",
+   "rank": 6,
+   "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
+   "summary": "The rupee fell 8 paise to close provisionally at 92.35 against the US dollar on Friday, its third straight decline, weighed by crude oil prices, a stronger dollar and elevated US Treasury yields, The Hindu BusinessLine reports. It traded between 92.15 and 92.49, while the dollar index stood at 106.09.",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2026-12-18T10:50:52Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "rupee",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
    "title": "Bank of Japan Governor Ueda's comments at news conference",
    "summary": "Bank of Japan Governor Kazuo Ueda said the bank has no preset pace for further rate hikes and will decide meeting by meeting, Reuters reports, after Friday's increase to a 31-year high. He said currency moves now affect inflation more than before and that inflation is tracking the bank's October outlook.",
    "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
@@ -243,7 +265,7 @@
    ],
    "breaking": false,
    "id": "9def438ea2685d2a",
-   "rank": 6
+   "rank": 7
   },
   {
    "title": "Should you still buy silver after the 2026 nightmare? Experts have had their say",
@@ -266,7 +288,7 @@
    ],
    "breaking": false,
    "id": "86939caf2d6f2ebf",
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "404b01ad993514f1",
@@ -290,11 +312,11 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "6e716312b2bc817a",
-   "rank": 9,
+   "rank": 10,
    "title": "Asia-Pacific market wrap: Japan raises rates to a 31-year high",
    "summary": "Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% in Asian trade after the Bank of Japan raised rates to 1.5% and signalled more increases, InvestingLive reports. The yen gained only slightly, with the dollar near 161.",
    "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
@@ -340,7 +362,7 @@
    ],
    "breaking": false,
    "id": "e106227cef2277d9",
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "7629afe73595cbf7",
@@ -364,7 +386,7 @@
     "global"
    ],
    "breaking": false,
-   "rank": 11
+   "rank": 12
   },
   {
    "title": "Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD",
@@ -387,7 +409,7 @@
    ],
    "breaking": false,
    "id": "1f930e5932aa1c46",
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "214c3eef283f621d",
@@ -410,11 +432,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "a8007c9fc123250f",
-   "rank": 14,
+   "rank": 15,
    "title": "Silver Price Today Falls Over Rs 2,100 on MCX: Why Is the Metal Sliding?",
    "summary": "MCX March silver futures fell Rs 2,187, or 1.43%, to Rs 1,50,538 per kg in Friday morning trade, Dalal Street Investment Journal reports, reversing part of Thursday's rebound of nearly 3.5%. The IBJA 999 silver benchmark stood at Rs 1,49,272 per kg at Thursday's close, excluding GST.",
    "url": "https://insights.dsij.in/dsijarticledetail/silver-price-today-falls-over-rs-2100-on-mcx-why-is-the-metal-sliding-61070",
@@ -458,7 +480,7 @@
    ],
    "breaking": false,
    "id": "4afced31bc4682d4",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "9a0cbed34b95552e",
@@ -481,7 +503,7 @@
     "central-banks"
    ],
    "breaking": false,
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "84f0d109f339578c",
@@ -507,11 +529,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "6651866ac05756c4",
-   "rank": 18,
+   "rank": 19,
    "title": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
    "summary": "The Bank of Japan raised its policy rate to 1.50% from 1.25% on Friday, its third hike of 2026, in a 7-2 vote, Dow Jones reports via Morningstar. The bank said financial conditions remain accommodative, economists put the terminal rate at 1.75% to 2.00%, and the 10-year Japanese government bond yield stood at 2.695%.",
    "url": "https://www.morningstar.com/news/dow-jones/2026121711069/bank-of-japan-raises-rates-to-highest-since-1995-update",
@@ -555,7 +577,7 @@
    ],
    "breaking": false,
    "id": "50a1731889e57c24",
-   "rank": 19
+   "rank": 20
   },
   {
    "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
@@ -580,11 +602,11 @@
    ],
    "breaking": false,
    "id": "00a3dd75de1d9c75",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "8373d0d553ca87fa",
-   "rank": 21,
+   "rank": 22,
    "title": "India gold market update: Price dip draws buyers",
    "summary": "Indian gold ETFs took in about $1 billion in November, a sixth straight month of inflows and the strongest since January, the World Gold Council reports, even as global gold ETFs saw outflows. Domestic gold moved to a $25 an ounce premium over import parity, imports jumped 76% to $9.68 billion, and digital gold purchases hit a ten-month high.",
    "url": "https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers",
