@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-18T06:00Z
+# Gold & Silver for Indian buyers · 2026-12-18T07:00Z
 
 > MCX gold and silver fall as Fed hike bets and Japan tightening weigh
 
@@ -17,13 +17,13 @@ MCX gold fell 0.82% to Rs 1,26,035 per 10 g and silver 1.50% to Rs 1,50,437 per 
 - MCX gold fell 0.82% to Rs 1,26,035 per 10 grams and silver 1.50% to Rs 1,50,437 per kg by 10:58 am IST, Upstox reports.
 - Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% in Asian trade after the Bank of Japan hike, InvestingLive reports.
 - The Bank of Japan raised its policy rate by 25 basis points to 1.5%, a 31-year high, in a 7-2 vote, Reuters reports.
-- Markets priced an 85% probability of a January Fed rate hike, FXEmpire reports.
+- Economists put the Bank of Japan terminal rate at 1.75% to 2.00%, Dow Jones reports, implying more hikes ahead in 2027.
 - The rupee rose 12 paise to 92.15 against the US dollar in early trade on Friday, Economic Times reports.
 
 ## Trending
-- **Bank of Japan hikes as central banks tighten**: The Bank of Japan raised rates to 1.5% on Friday after the ECB hike and Bank of England hold on Thursday, reports say. (stories 3, 2, 12, 11)
+- **Bank of Japan hikes as central banks tighten**: The Bank of Japan raised rates to 1.5% on Friday after the ECB hike and Bank of England hold on Thursday, reports say. (stories 3, 13, 12, 11)
 - **MCX metals fall as Fed hike bets build**: MCX gold and silver fell on Friday morning, reports say, with markets pricing a high chance of a January Fed hike. (stories 1, 5, 4)
-- **Silver slips fastest after Thursday rebound**: Spot silver slid below $43 an ounce in Asian trade on Friday, reports say, after MCX silver neared Rs 1.52 lakh per kg on Thursday. (stories 7, 9, 1)
+- **Silver slips fastest after Thursday rebound**: Spot silver slid below $43 an ounce in Asian trade on Friday, reports say, and MCX silver fell Rs 2,187 to Rs 1,50,538 per kg in morning trade. (stories 7, 9, 1)
 - **UBS sees silver outperforming gold in 2027**: UBS expects two more Fed hikes in early 2027 but a substantial metals recovery later in the year, with silver outperforming, Mint reports. (stories 10, 15)
 
 ## Stories
@@ -43,16 +43,16 @@ MCX gold fell 0.82% to Rs 1,26,035 per 10 g and silver 1.50% to Rs 1,50,437 per 
    Silver traded around $42.80 an ounce in Asian hours on Friday after gains of nearly 3% the previous day, FXStreet reports, pressured by a stronger US dollar and the Federal Reserve's hawkish outlook. Fed officials Hammack and Williams have both signalled further tightening ahead as inflation persists.
 8. [Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report](https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated) — *Kitco*, 2026-12-17T21:55:17Z
    Spot gold traded at $3,693.20 an ounce, up 0.99%, and silver at $43.370, up 2.58%, in late-afternoon US trade on Thursday, Kitco reports, as the dollar retreated from a 21-month high and bargain hunters returned. The 10-year Treasury yield climbed to around 4.99% amid rising energy prices and inflation concerns.
-9. [Silver price prediction: MCX silver close to ₹1.52 lakh; can rate reclaim ₹1.60 lakh or slide towards ₹1.40 lakh?](https://www.livemint.com/market/commodities/silver-price-prediction-mcx-silver-close-to-rs-1-52-lakh-can-rate-reclaim-rs-1-60-lakh-or-slide-towards-rs-1-40-lakh-11797504476559.html) — *Mint*, 2026-12-17T11:46:32Z
-   MCX silver climbed over ₹4,000 on Thursday to trade close to ₹1.52 lakh per kg, Mint reports, as a weaker rupee amplified the international rebound even while the US dollar stayed near a 21-month high. Analysts quoted by Mint frame the next move around whether silver can reclaim ₹1.60 lakh or slips back towards ₹1.40 lakh.
+9. [Silver Price Today Falls Over Rs 2,100 on MCX: Why Is the Metal Sliding?](https://insights.dsij.in/dsijarticledetail/silver-price-today-falls-over-rs-2100-on-mcx-why-is-the-metal-sliding-61070) — *Dalal Street Investment Journal*, 2026-12-18T05:10:00Z
+   MCX March silver futures fell Rs 2,187, or 1.43%, to Rs 1,50,538 per kg in Friday morning trade, Dalal Street Investment Journal reports, reversing part of Thursday's rebound of nearly 3.5%. The IBJA 999 silver benchmark stood at Rs 1,49,272 per kg at Thursday's close, excluding GST.
 10. [Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?](https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-metal-will-outperform-in-2027-as-ubs-expects-two-more-fed-rate-hikes-in-q1-11797562622261.html) — *Mint*, 2026-12-18T03:07:27Z
    UBS expects two more 25-basis-point Fed rate hikes in the first quarter of 2027, keeping precious metals under near-term pressure, Mint reports. The bank still sees a substantial recovery later in 2027 and says silver may outperform gold as the market recovers.
 11. [Bank of England holds rates, says February hike ‘possible’](https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms) — *Economic Times*, 2026-12-18T02:00:22Z
    The Bank of England kept Bank Rate at 4% in a 5-4 vote on Thursday, defying expectations of an increase and sending the pound lower, Economic Times reports. Policymakers said a further increase as soon as February is possible, while next year's inflation outlook eased to 4% from around 5%.
 12. [Monetary policy decisions](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) — *European Central Bank*, 2026-12-17T13:15:00Z
    The European Central Bank raised its three key interest rates by 25 basis points on Thursday, taking the deposit facility rate to 2.75% from December 23, citing persistent energy-driven inflation pressures. Staff now see headline inflation averaging 3.1% in 2026 and 2027.
-13. [Asian stocks edge higher after US tech rally; yen awaits BOJ rate call](https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html) — *Business Standard*, 2026-12-18T02:10:57Z
-   Asian equities edged higher on Friday after a US tech rally, Business Standard reports, while the yen loitered near a four-and-a-half-month low ahead of the Bank of Japan's policy decision. The BOJ is widely expected to raise rates later Friday, and traders will parse Governor Ueda's comments for the 2027 outlook.
+13. [Bank of Japan Raises Rates to Highest Since 1995 — Update](https://www.morningstar.com/news/dow-jones/2026121711069/bank-of-japan-raises-rates-to-highest-since-1995-update) — *Morningstar*, 2026-12-18T04:24:00Z
+   The Bank of Japan raised its policy rate to 1.50% from 1.25% on Friday, its third hike of 2026, in a 7-2 vote, Dow Jones reports via Morningstar. The bank said financial conditions remain accommodative, economists put the terminal rate at 1.75% to 2.00%, and the 10-year Japanese government bond yield stood at 2.695%.
 14. [Copper price surges back above $12,000 as short sellers retreat](https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/) — *MINING.COM*, 2026-12-17T18:27:00Z
    Copper surged back above $12,000 a tonne on Thursday, its biggest one-day gain this month, Mining.com reports, as a tech-stock rally and softer dollar squeezed short sellers. Comex copper rose as much as 3.8% to $12,108 a tonne, a move ING attributed largely to short-covering, a backdrop that also lifted silver's industrial side.
 15. [Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus](https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain) — *Kitco*, 2026-12-17T19:32:14Z
