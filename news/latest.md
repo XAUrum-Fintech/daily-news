@@ -1,31 +1,21 @@
-# Gold & Silver for Indian buyers · 2026-12-18T18:00Z
+# Gold & Silver for Indian buyers · 2026-12-18T20:00Z
 
-> Gold extends weekly loss toward $3,618; MCX metals end lower
+> Gold extends weekly loss toward $3,618; Asian demand stays muted
 
-Gold extended its weekly decline on Friday evening with $3,618 an ounce in focus as Fed rate hike fears weighed, Investing reports, after spot gold slid 1.71% to a session low of $3,630.65 following stronger US consumer sentiment, Kitco reports. MCX gold traded 1.23% lower at Rs 1,25,504 per 10 grams and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST, Upstox reports.
+Gold extended its weekly decline on Friday evening with $3,618 an ounce in focus as Fed rate hike fears weighed, Investing reports, after spot gold slid 1.71% to a session low of $3,630.65 following stronger US consumer sentiment, Kitco reports. MCX gold traded 1.23% lower at Rs 1,25,504 per 10 grams and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST, Upstox reports, while Asian physical demand stayed subdued, Reuters reports.
 
 - Gold extended its weekly decline with $3,618 an ounce in focus as Fed hike fears weighed, Investing reports.
 - Spot gold fell 1.71% to $3,630.65 an ounce after final US consumer sentiment rose to 56.4, Kitco reports.
 - MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg, Upstox reports.
-- Silver fell again this week, underperforming gold as real yields and a firm dollar weighed, FXEmpire reports.
+- Asian gold demand stayed muted this week; Indian premiums eased to up to $3 an ounce, Reuters reports.
 - The rupee fell 8 paise to close at 92.35 per dollar on Friday, a third straight decline, reports say.
-
-## Today's brief
-
-**MCX gold, silver end lower as Fed hike fears weigh**
-
-MCX gold fell 1.23% to Rs 1,25,504 per 10 g and silver 1.73% to Rs 1,50,090 per kg by 4:41 pm IST, reports say.
-
-- Reports cite an 85% chance of a January Fed hike, a firm dollar and profit-booking after Thursday's rebound.
-- The rupee closed 8 paise lower at 92.35 per dollar for a third straight fall, even as MCX metals tracked global prices lower.
-- Watch the US session for dollar and yield moves; the next macro print is US core PCE inflation on Dec 23.
 
 ## Trending
 - **Gold's weekly slide deepens into US evening**: Gold extended its weekly decline with $3,618 in focus on Friday evening, Investing reports, after spot gold hit a $3,630.65 session low on stronger US sentiment data. (stories 3, 4, 7)
 - **MCX metals end the week lower**: MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST on Friday, Upstox reports. (stories 1, 2, 5)
-- **Silver underperforms as real yields bite**: Silver fell again this week and lagged gold as elevated real yields and a firm dollar weighed, FXEmpire reports, with the gold-to-silver ratio up at 85.85. (stories 9, 8, 6)
-- **Rupee slips for a third session**: The rupee closed 8 paise lower at 92.35 per dollar on Friday as crude, a stronger dollar and US yields weighed, reports say. (stories 11)
-- **India's forex reserves rebound**: India's forex reserves rose $3.454 billion to $702.042 billion in the week ended Dec 11, ending a four-week decline, RBI data show. (stories 11)
+- **Silver underperforms as real yields bite**: Silver fell again this week and lagged gold as elevated real yields and a firm dollar weighed, FXEmpire reports, with the gold-to-silver ratio up at 85.85. (stories 10, 9, 6)
+- **Asian demand muted despite lower prices**: Asian gold demand stayed subdued this week as volatility and a seasonal lull weighed, Reuters reports, with Indian premiums easing to up to $3 an ounce. (stories 8)
+- **India's forex reserves rebound**: India's forex reserves rose $3.454 billion to $702.042 billion in the week ended Dec 11, ending a four-week decline, RBI data show. (stories 13)
 
 ## Stories
 1. [Gold, silver market tracker, Dec 18: COMEX gold below $3,700/oz, silver drops over 2%; check Kalyan Jewellers, PC Jeweller shares today](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
@@ -42,33 +32,35 @@ MCX gold fell 1.23% to Rs 1,25,504 per 10 g and silver 1.73% to Rs 1,50,090 per 
    MCX silver stood at ₹1,50,538 per kg on December 18, down 64.16% from its January 29 record of ₹4,20,048 per kg, Mint reports. Higher exchange margins, speculative selling, a stronger US dollar and expectations of tighter monetary policy have pressured the metal, the report says.
 7. [Gold poised for second weekly fall as Fed rate concerns loom](https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/) — *Reuters*, 2026-12-18T01:03:26Z
    Spot gold eased 0.2% to $3,686.95 an ounce in early Asian trade on Friday and headed for a second weekly decline, Reuters reports, as persistent inflation fuelled expectations of further Federal Reserve rate hikes. Spot silver dropped 0.5% to $43.18 an ounce, and traders priced an 84% chance of a January Fed hike.
-8. [Silver prices expected to consolidate in early 2027 as solar demand weakens](https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/) — *pv magazine*, 2026-12-18T15:02:31Z
+8. [Asia gold demand muted as price volatility, seasonal lull weigh on buying](https://www.mining.com/web/asia-gold-demand-muted-as-price-volatility-seasonal-lull-weigh-on-buying/) — *MINING.COM*, 2026-12-18T16:03:14Z
+   Gold demand stayed subdued across major Asian markets this week, Reuters reports via Mining.com, as lower prices drew some Indian buyers back while others waited for further declines. Domestic gold traded around Rs 1,25,800 per 10 grams, dealers quoted premiums of up to $3 an ounce, and India’s November gold imports more than doubled from a year ago to $9.68 billion.
+9. [Silver prices expected to consolidate in early 2027 as solar demand weakens](https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/) — *pv magazine*, 2026-12-18T15:02:31Z
    Metals Focus expects silver to consolidate in the first half of 2027, trading either side of $50 an ounce, as a firmer dollar, elevated Treasury yields and easing physical tightness weigh, pv magazine reports. Declining silver use in solar cells could move the market to a small surplus in 2027 after an estimated 38.8 million ounce deficit in 2026, the consultancy says.
-9. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — *FXEmpire*, 2026-12-18T16:50:24Z
+10. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — *FXEmpire*, 2026-12-18T16:50:24Z
    Silver fell again this week and underperformed gold as elevated real yields, equity liquidity pressures and a firm US dollar weighed, FXEmpire reports. March 2027 COMEX silver settled Thursday at $43.277 an ounce before giving back over 2% in Friday's early session, with the gold-to-silver ratio up at 85.85.
-10. [Gold price today: bullion falls below $3,700 on global rate hike fears](https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/) — *Invezz*, 2026-12-18T10:40:31Z
+11. [Gold price today: bullion falls below $3,700 on global rate hike fears](https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/) — *Invezz*, 2026-12-18T10:40:31Z
    COMEX February gold fell 1.8% to $3,668.70 an ounce by 09:54 GMT on Friday and March silver fell 2.4% to $42.675, Invezz reports, putting gold on course for a second weekly decline. Markets price about an 85% chance of another Fed hike in January after the Bank of Japan raised rates to 1.5%, the report says.
-11. [Rupee falls 8 paise to close at 92.35 against US dollar](https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece) — *The Hindu BusinessLine*, 2026-12-18T10:50:52Z
+12. [Rupee falls 8 paise to close at 92.35 against US dollar](https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece) — *The Hindu BusinessLine*, 2026-12-18T10:50:52Z
    The rupee fell 8 paise to close provisionally at 92.35 against the US dollar on Friday, its third straight decline, weighed by crude oil prices, a stronger dollar and elevated US Treasury yields, The Hindu BusinessLine reports. It traded between 92.15 and 92.49, while the dollar index stood at 106.09.
-12. [India’s forex reserves rise $3.45 billion to $702 billion](https://hiindia.com/indias-forex-reserves-rise-3-45-billion-to-702-billion/) — *hi INDiA*, 2026-12-18T12:21:54Z
+13. [India’s forex reserves rise $3.45 billion to $702 billion](https://hiindia.com/indias-forex-reserves-rise-3-45-billion-to-702-billion/) — *hi INDiA*, 2026-12-18T12:21:54Z
    India's forex reserves rose $3.454 billion to $702.042 billion in the week ended December 11, ending a four-week decline, RBI data released on Friday show. Foreign currency assets rose $4.119 billion to $583.709 billion, while gold reserves fell $555 million to $95.379 billion.
-13. [Bank of Japan Governor Ueda's comments at news conference](https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/) — *Reuters*, 2026-12-18T07:00:00Z
+14. [Bank of Japan Governor Ueda's comments at news conference](https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/) — *Reuters*, 2026-12-18T07:00:00Z
    Bank of Japan Governor Kazuo Ueda said the bank has no preset pace for further rate hikes and will decide meeting by meeting, Reuters reports, after Friday's increase to a 31-year high. He said currency moves now affect inflation more than before and that inflation is tracking the bank's October outlook.
-14. [Should you still buy silver after the 2026 nightmare? Experts have had their say](https://economictimes.indiatimes.com/markets/commodities/news/should-you-still-buy-silver-after-the-2026-nightmare-experts-have-had-their-say/articleshow/136843358.cms) — *Economic Times*, 2026-12-18T07:36:41Z
+15. [Should you still buy silver after the 2026 nightmare? Experts have had their say](https://economictimes.indiatimes.com/markets/commodities/news/should-you-still-buy-silver-after-the-2026-nightmare-experts-have-had-their-say/articleshow/136843358.cms) — *Economic Times*, 2026-12-18T07:36:41Z
    Silver's 2026 correction was driven by higher expected US rates, rising yields and a stronger dollar, Economic Times reports, even as non-solar industrial demand is estimated to grow in 2026. Kotak Neo's 2027 cases range from a bearish level near $37 an ounce to strong upside in its bull case, the report says.
-15. [Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around](https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d) — *Wall Street Journal*, 2026-12-18T08:28:00Z
+16. [Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around](https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d) — *Wall Street Journal*, 2026-12-18T08:28:00Z
    Gold futures have fallen 15% in 2026, on track for the metal's worst year since 2013 after pulling back nearly 35% from a January peak above $5,500 an ounce, the Wall Street Journal reports. ANZ expects two more Fed hikes in the first quarter of 2027 before a pause, the report says, while ING sees central-bank buying staying historically strong.
-16. [Asia-Pacific market wrap: Japan raises rates to a 31-year high](https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/) — *InvestingLive*, 2026-12-18T04:18:22Z
+17. [Asia-Pacific market wrap: Japan raises rates to a 31-year high](https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/) — *InvestingLive*, 2026-12-18T04:18:22Z
    Gold fell about 0.5% to around $3,675 an ounce and silver lost about 1.5% in Asian trade after the Bank of Japan raised rates to 1.5% and signalled more increases, InvestingLive reports. The yen gained only slightly, with the dollar near 161.
-17. [Gold Price Forecast: The Dollar’s Weekly RSI Topped 77. Here’s What Followed](https://www.fxempire.com/forecasts/article/gold-price-forecast-the-dollars-weekly-rsi-topped-77-heres-what-followed-1653475) — *FXEmpire*, 2026-12-18T11:28:25Z
+18. [Gold Price Forecast: The Dollar’s Weekly RSI Topped 77. Here’s What Followed](https://www.fxempire.com/forecasts/article/gold-price-forecast-the-dollars-weekly-rsi-topped-77-heres-what-followed-1653475) — *FXEmpire*, 2026-12-18T11:28:25Z
    Spot gold traded near $3,674 an ounce and silver near $42.70 as the US dollar index held near 106.1 after touching 106.65 on Wednesday, its highest since March 2025, FXEmpire reports. The analysis notes the dollar's weekly RSI rose above 77, a reading seen in only six earlier cases since late 1985, and that gold rose during the dollar's subsequent decline in five of them.
-18. [Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD](https://www.fxstreet.com/news/gold-struggles-to-find-acceptance-above-3-700-as-fed-hike-bets-counter-softer-usd-202612180339) — *FXStreet*, 2026-12-18T03:39:18Z
+19. [Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD](https://www.fxstreet.com/news/gold-struggles-to-find-acceptance-above-3-700-as-fed-hike-bets-counter-softer-usd-202612180339) — *FXStreet*, 2026-12-18T03:39:18Z
    Gold attracted fresh sellers in Friday's Asian session after failing to hold above $3,700 the previous day, FXStreet reports, staying in a multi-day sideways range. Traders price over an 80% chance of a 25-basis-point Fed hike in January, with a follow-up possible in March, after US jobless claims fell to 181,000, matching their lowest since 1969.
-19. [Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-tumbles-to-near-4260-as-us-bond-yields-remain-firm-202612180834) — *FXStreet*, 2026-12-18T08:34:55Z
+20. [Gold Could Stage a Powerful Comeback as the US Dollar Rally Overheats](https://www.investing.com/analysis/gold-could-stage-a-powerful-comeback-as-the-us-dollar-rally-overheats-200693886) — *Investing.com*, 2026-12-18T18:55:00Z
+   An Investing analysis argues gold could stage a strong comeback if the US dollar rally overheats, even as bullion extended its weekly decline on Friday under pressure from a firm dollar and Federal Reserve rate hike fears.
+21. [Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-tumbles-to-near-4260-as-us-bond-yields-remain-firm-202612180834) — *FXStreet*, 2026-12-18T08:34:55Z
    Silver fell about 2% to near $42.60 an ounce in European trade on Friday, giving back most of the previous day's gains, FXStreet reports. The 10-year US Treasury yield held near 4.97% as traders priced a likely January Fed hike and a near-60% chance of another in March, the report says.
-20. [Silver Price Today Falls Over Rs 2,100 on MCX: Why Is the Metal Sliding?](https://insights.dsij.in/dsijarticledetail/silver-price-today-falls-over-rs-2100-on-mcx-why-is-the-metal-sliding-61070) — *Dalal Street Investment Journal*, 2026-12-18T05:10:00Z
+22. [Silver Price Today Falls Over Rs 2,100 on MCX: Why Is the Metal Sliding?](https://insights.dsij.in/dsijarticledetail/silver-price-today-falls-over-rs-2100-on-mcx-why-is-the-metal-sliding-61070) — *Dalal Street Investment Journal*, 2026-12-18T05:10:00Z
    MCX March silver futures fell Rs 2,187, or 1.43%, to Rs 1,50,538 per kg in Friday morning trade, Dalal Street Investment Journal reports, reversing part of Thursday's rebound of nearly 3.5%. The IBJA 999 silver benchmark stood at Rs 1,49,272 per kg at Thursday's close, excluding GST.
-21. [2027 Debt Risks Extend Gold's Appeal Amid Renewed European Gold ETF Inflows](https://www.cruxinvestor.com/posts/2027-debt-risks-extend-golds-appeal-amid-renewed-european-gold-etf-inflows) — *Crux Investor*, 2026-12-18T11:18:42Z
+23. [2027 Debt Risks Extend Gold's Appeal Amid Renewed European Gold ETF Inflows](https://www.cruxinvestor.com/posts/2027-debt-risks-extend-golds-appeal-amid-renewed-european-gold-etf-inflows) — *Crux Investor*, 2026-12-18T11:18:42Z
    European gold ETFs drew preliminary net inflows of $661.1 million in the week to December 11, adding 3.6 tonnes after $709 million of November withdrawals, Crux Investor reports, citing World Gold Council data. Germany plans record federal issuance of about €596 billion in 2027 as refinancing costs rise.
-22. [NY gold hovers around the $3,700 mark, NY silver falls nearly 40% on the yearly chart, how do institutions view the market outlook? [SMM Commentary]](https://news.metal.com/newscontent/SXEO2XSDUNE5ZQYGS5UVLVA626BYMHXM3QPOOVY-ny-gold-hovers-around-the-3700-mark-ny-silver-falls-nearly-40-on-the-yearly-chart-how-do-institutions-view-the-market-outlook-smm-commentary) — *Shanghai Metals Market*, 2026-12-18T07:55:00Z
-   COMEX gold fell 1.18% to $3,690.50 an ounce and COMEX silver fell 1.99% by Friday afternoon in Asia, Shanghai Metals Market reports, leaving silver down about 39% for the year. The commentary cites hawkish Fed signals after December's hike, with CME FedWatch pricing an 87.3% chance of a January increase.
