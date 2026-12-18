@@ -1,18 +1,19 @@
-# Customs duty update — 107/2026-Customs (N.T.)
+# Customs duty update — ERAM 35/2026
 
-**Effective:** 16 Dec 2026 (published 15 Dec 2026)
-**Event:** Tariff-value notification 107/2026-Customs (N.T.)
+**Effective:** 18 Dec 2026 (published 17 Dec 2026)
+**Event:** Exchange-rate circular 35/2026
+**USD/INR import: 93.70 → 93.20**
 
-- Gold: tariff $1,169 → $1,185/10g · duty ₹16,65,517.50/kg (+₹22,488)
-- Silver: tariff $1,442 → $1,398/kg · duty ₹19,648.89/kg (-₹618.42)
+- Gold: tariff $1,185/10g (no change) · duty ₹16,56,630/kg (-₹8,887.50)
+- Silver: tariff $1,398/kg (no change) · duty ₹19,544.04/kg (-₹104.85)
 
 ## Why it moved
 
-CBIC revised tariff values: gold $1,169 → $1,185/10g, silver $1,442 → $1,398/kg. The exchange rate is unchanged, so the duty move comes from the tariff revision alone. Gold duty now works out to about ₹16,655 per 10g.
+The rupee strengthened — the import rate fell ₹0.50 to 93.20. Tariff values are unchanged since 15 Dec 2026 (107/2026-Customs (N.T.)), so the entire duty move comes from the exchange rate. Gold duty now works out to about ₹16,566 per 10g.
 
 ## Verify
 
-- [Official notice](https://taxinformation.cbic.gov.in/view-pdf/1010861/ENG/Notifications) — the notice itself.
+- [Official notifications portal](https://foservices.icegate.gov.in/#/services/notifyPublishScreen) — find 35/2026, Download PDF.
 
 ---
 *Generated from `latest.json` (schema customs-tracker.v4). Machine-owned — do not hand-edit.*
