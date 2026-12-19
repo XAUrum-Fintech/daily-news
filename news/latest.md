@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-19T20:00Z
+# Gold & Silver for Indian buyers · 2026-12-19T22:00Z
 
 > Gold ends the week near $3,657, second weekly fall in a row
 
@@ -6,7 +6,7 @@ Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reut
 
 - Spot gold fell 1% to $3,657.16 an ounce on Friday, down over 2% for the week, Reuters reports.
 - MCX February gold fell 0.91% to Rs 1,25,800 per 10 g and March silver 1.78% to Rs 1,50,013 per kg on Friday.
-- StoneX puts converging gold support near $3,590 an ounce ahead of Wednesday's US core PCE report.
+- Tokenized gold holdings rose about 52% in ounces in 2026 despite a 14% price fall, Birdeye data show.
 - Gold was 27% of global reserve value at end-2025, above US Treasury securities at 22%, ECB data show.
 - MCX and Indian stock exchanges will be closed on Friday, December 25, for Christmas, Mint reports.
 
@@ -14,8 +14,8 @@ Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reut
 - **Gold's second weekly loss deepens**: Spot gold ended Friday near $3,657 an ounce, down about 1% on the day and over 2% for the week, as the dollar headed for an eighth weekly advance, Reuters and Kitco report. (stories 1, 2)
 - **PCE is the Christmas-week test**: StoneX and FinanceFeeds point to Wednesday's US core PCE report as the main scheduled test for January Fed hike expectations, with thin holiday liquidity set to magnify gold's reaction. (stories 4, 6, 20)
 - **Price dip lifts jewellery hopes**: Gold about 27% below its January peak could bring back postponed wedding-season jewellery purchases in India, Mint reports, after demand fell 20% by volume in July-September. (stories 3, 19, 18)
-- **Silver lags as dollar stays firm**: Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce, Dow Jones data show, while FXEmpire reports a dollar near a 21-month high caps recovery attempts. (stories 16, 15, 10)
-- **Sanctions risk props up reserve gold**: A four-decade study finds geopolitical risk lifts central-bank gold holdings, most in countries less aligned with the US, with gold at 27% of global reserve value at end-2025. (stories 9, 11, 25)
+- **Silver lags as dollar stays firm**: Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce, Dow Jones data show, while FXEmpire reports a dollar near a 21-month high caps recovery attempts. (stories 16, 15, 11)
+- **Reserve and token demand hold up**: Gold was 27% of global reserve value at end-2025 as geopolitical risk lifted central-bank holdings, while tokenized gold ounces rose about 52% in 2026 despite a 14% price fall, Birdeye data show. (stories 9, 10, 12)
 
 ## Stories
 1. [Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report](https://www.kitco.com/news/article/2026-12-18/gold-and-silver-slide-us-dollar-rebounds-and-wall-street-extends-rally) — *Kitco*, 2026-12-18T22:36:19Z
@@ -36,16 +36,16 @@ Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reut
    MCX February gold traded over 1% lower at Rs 1,25,510 per 10 grams and March silver nearly 2% lower at Rs 1,50,274 per kg on Friday afternoon, Informist reports, as Fed hike expectations and rate increases by other central banks weighed. Jewellers offered no discount, and the World Gold Council said wedding-season demand is likely to support jewellery buying, the report says.
 9. [Central bank gold reserves: sanctions risk and the dollar](https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/) — *CEO Magazine Poland*, 2026-12-19T18:40:31Z
    A study of 37 reserve-management institutions over four decades finds rising geopolitical risk encourages central banks to increase gold holdings, particularly in countries less politically aligned with the United States, CEO Magazine Poland reports. Gold was 27% of global reserve value at end-2025, above US Treasury securities at 22%, ECB data show.
-10. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
+10. [Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows](https://cryptobriefing.com/tokenized-gold-holdings-rise-52-percent/) — *Crypto Briefing*, 2026-12-19T21:29:51Z
+   Gold ounces held through digital tokens rose about 52% from the end of 2025 to December 5 even as gold prices fell 14%, Birdeye data show, Crypto Briefing reports. Tokenized commodities grew 31% in value to about $4.63 billion, with Tether Gold accounting for nearly all the net growth, rising from about $1.8 billion to $2.8 billion.
+11. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
    Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.
-11. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — *Economic Times*, 2026-12-19T06:14:07Z
+12. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — *Economic Times*, 2026-12-19T06:14:07Z
    Gold and silver saw record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking, the Economic Times reports. It says near-term prospects remain cautious, while central-bank purchases, geopolitical risks and industrial demand support a constructive longer-term outlook.
-12. [Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule](https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html) — *Mint*, 2026-12-19T13:32:15Z
+13. [Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule](https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html) — *Mint*, 2026-12-19T13:32:15Z
    Indian stock exchanges and MCX will be closed on Friday, December 25, 2026, for Christmas, Mint reports. The holiday affects equity, derivatives, currency and other segments, while MCX will suspend both its morning and evening sessions, it says.
-13. [Gold, silver market tracker, Dec 18: COMEX gold below $3,700/oz, silver drops over 2%; check Kalyan Jewellers, PC Jeweller shares today](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
+14. [Gold, silver market tracker, Dec 18: COMEX gold below $3,700/oz, silver drops over 2%; check Kalyan Jewellers, PC Jeweller shares today](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
    MCX February gold traded 1.23% lower at ₹1,25,504 per 10 grams at 4:41 pm IST on Friday, after falling as much as ₹1,944 to an intraday low of ₹1,25,129, Upstox reports. March silver traded 1.73% lower at ₹1,50,090 per kg, having touched ₹1,49,600, as a strong dollar and Fed hike fears weighed.
-14. [Gold Extends Weekly Losses as Rate Hike Fears Put $3,618 in Focus](https://www.investing.com/analysis/gold-extends-weekly-losses-as-rate-hike-fears-put-3618-in-focus-200693887) — *Investing.com*, 2026-12-18T17:46:00Z
-   Gold extended its weekly decline on Friday evening as fears of further Federal Reserve rate hikes kept pressure on bullion, Investing reports, with $3,618 an ounce in focus after spot prices slid to a session low near $3,631 earlier in the US session.
 15. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — *FXEmpire*, 2026-12-18T16:50:24Z
    Silver fell again this week, underperforming gold as elevated real yields, equity-market liquidity pressures and a firm US dollar weighed, FXEmpire reports. Spot silver traded near $42.76 an ounce with the gold-to-silver ratio at 85.85, and the analysis says holding above $40 matters, with the 52-week low near $37.95 below that.
 16. [Comex Silver Ends the Week 1.26% Lower at $42.746 — Data Talk](https://www.morningstar.com/news/dow-jones/202612185972/comex-silver-ends-the-week-126-lower-at-42746-data-talk) — *Morningstar*, 2026-12-18T18:50:00Z
