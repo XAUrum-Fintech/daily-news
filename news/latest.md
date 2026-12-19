@@ -1,25 +1,25 @@
-# Gold & Silver for Indian buyers · 2026-12-19T11:00Z
+# Gold & Silver for Indian buyers · 2026-12-19T13:00Z
 
-> Gold ends Friday near $3,657, second weekly fall in a row
+> Gold ends the week near $3,657, second weekly fall in a row
 
-Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reuters reports, as a stronger dollar and higher Treasury yields weighed. MCX gold traded 1.23% lower at Rs 1,25,504 per 10 grams and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST, Upstox reports. Informist reports jewellers offered no discount on Friday, with wedding-season demand expected to support jewellery buying.
+Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reuters reports, as a stronger dollar and higher Treasury yields weighed. MCX March gold futures closed marginally higher at Rs 1,25,800 per 10 grams, Mint reports, while silver traded 1.73% lower at Rs 1,50,090 per kg, Upstox reports. Gold is heading to end 2026 nearly 6% lower after a roughly 30% fall from its January peak.
 
 ## Today's brief
 
-**Gold ends week lower; price dip lifts jewellery hopes**
+**Gold ends week lower as dollar and yields stay firm**
 
-Spot gold fell 1% to $3,657 an ounce Friday; MCX gold traded at Rs 1,25,504 per 10 g, silver Rs 1,50,090 per kg.
+Spot gold fell 1% to $3,657 an ounce Friday; MCX March gold closed at Rs 1,25,800 per 10 g, silver Rs 1,50,090 per kg.
 
-- Reuters and Kitco report a stronger dollar, higher Treasury yields and a hawkish Fed outlook weighed on bullion into the weekend.
-- Mint reports lower prices could revive wedding-season jewellery volumes in India after months of weak demand, though rural recovery may lag.
-- US core PCE inflation on Dec 23 at 7:00 pm IST is the next key test for Fed rate expectations and the dollar.
+- Reuters and Kitco report a stronger dollar, higher Treasury yields and a hawkish Fed outlook weighed on gold and silver into the weekend.
+- Mint reports gold is set to end 2026 lower after a steep fall from its January peak, a dip that may revive wedding-season jewellery volumes.
+- US core PCE inflation on Dec 23 at 7:00 pm IST is the next key test for Fed rate expectations, the dollar and bullion.
 
 ## Trending
 
 - **Gold's second weekly loss deepens** — Spot gold ended Friday near $3,657 an ounce, down about 1% on the day and over 2% for the week, as the dollar headed for an eighth weekly advance, Reuters and Kitco report.
-- **MCX metals end the week lower** — MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST on Friday, Upstox reports.
+- **2026 rally turns into a crash** — Gold is heading to end 2026 nearly 6% lower after a roughly 30% fall from its January peak, Mint reports, as higher rates, a firm dollar and crude spikes reversed the record rally.
 - **Price dip lifts jewellery hopes** — Gold about 27% below its January peak could bring back postponed wedding-season jewellery purchases in India, Mint reports, after demand fell 20% by volume in July-September.
-- **Silver lags as real yields bite** — Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce for a second straight weekly loss, Dow Jones data show, as real yields and a firm dollar weighed.
+- **Silver lags as dollar stays firm** — Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce, Dow Jones data show, while FXEmpire reports a dollar near a 21-month high caps recovery attempts.
 - **Analysts step to the sidelines** — Bullish sentiment evaporated in Kitco's weekly survey, with 36% of Wall Street analysts expecting sideways gold trading ahead of Wednesday's PCE data.
 
 ## Stories
@@ -33,11 +33,11 @@ Spot gold fell 1% to $3,657 an ounce Friday; MCX gold traded at Rs 1,25,504 per 
 3. [Gold set for second weekly fall as hawkish Fed keeps investors wary](https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms) — Economic Times, 2026-12-19T04:09:38Z
    Spot gold fell 1% to $3,657.16 an ounce on Friday, heading for a second straight weekly decline, Reuters reports via the Economic Times, as a stronger dollar and higher Treasury yields weighed. Traders see an 85% chance of another Fed rate hike in January, and spot silver also fell for a second weekly loss.
 
-4. [Gold, silver prices: MOSL's Navneet Damani sets key levels as gold trades near ₹1.23 lakh per 10 g](https://www.livemint.com/market/commodities/gold-silver-prices-buy-range-gold-near-rs-1-23-lk-10g-silver-at-rs-1-4-lk-kg-mosls-navneet-damani-sets-key-levels-11797659031127.html) — Mint, 2026-12-19T06:23:15Z
-   Motilal Oswal's Navneet Damani told CNBC-TV18 that gold's accumulation range sits at $3,600-$3,650 an ounce, about ₹1,23,500-₹1,25,215 per 10 grams, and silver's at $41-$42 an ounce, Mint reports. He attributed the recent pressure partly to the US dollar index holding above 106 and warned that volatility may persist.
-
-5. [How falling gold prices could revive India's jewellery sales after months of weak demand](https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html) — Mint, 2026-12-19T07:28:00Z
+4. [How falling gold prices could revive India's jewellery sales after months of weak demand](https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html) — Mint, 2026-12-19T07:28:00Z
    Gold near Rs 1.28 lakh per 10 grams this week is about 27% below its January peak, Mint reports, raising hopes that postponed wedding-season jewellery purchases return after demand fell 20% by volume in July-September. Jewellers are shifting to lighter and 18-carat designs, while a weak monsoon could slow rural recovery.
+
+5. [Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics](https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html) — Mint, 2026-12-19T12:18:03Z
+   Gold is heading to end 2026 nearly 6% lower after a roughly 30% fall from its January peak, Mint reports, with MCX March gold futures closing marginally higher at Rs 1,25,800 per 10 grams. The reversal followed a record rally in the first two months of the year and a steep crash as crude prices spiked during the West Asia crisis, the report says.
 
 6. [Gold Price Today $3,657: PCE Next After 2nd Weekly Loss](https://financefeeds.com/gold-price-today-3657-saturday-week-ahead-after-second-weekly-loss-pce-wednesday-bull-3854-bear-3600/) — FinanceFeeds, 2026-12-19T08:00:00Z
    Spot gold ended Friday at $3,657.35 an ounce in New York, down 0.97% on the day and 1.99% for a second weekly loss, FinanceFeeds reports. It says Wednesday's November PCE inflation report is the main scheduled test in a short Christmas week, with consensus core PCE up 3.3% year on year.
@@ -48,17 +48,17 @@ Spot gold fell 1% to $3,657 an ounce Friday; MCX gold traded at Rs 1,25,504 per 
 8. [India Bullion: Down on Fed rate hike fears, broader global monetary tightening](https://informistmedia.com/CommodityWire/67089/India-Bullion-Down-on-Fed-rate-hike-fears-broader-global-monetary-tightening) — Informist Media, 2026-12-18T12:17:22Z
    MCX February gold traded over 1% lower at Rs 1,25,510 per 10 grams and March silver nearly 2% lower at Rs 1,50,274 per kg on Friday afternoon, Informist reports, as Fed hike expectations and rate increases by other central banks weighed. Jewellers offered no discount, and the World Gold Council said wedding-season demand is likely to support jewellery buying, the report says.
 
-9. [Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge](https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bullish-reversal-signals-emerge-1653728) — FXEmpire, 2026-12-18T22:04:00Z
-   Gold held a key support zone near $3,640 on Friday despite a bearish wedge breakdown, FXEmpire reports, with a higher swing low at $3,628 forming a possible intraday reversal pattern. The analysis says a move above Thursday's high of $3,719 would confirm the pattern, while the range low of $3,613 is key short-term support.
-
-10. [Gold Extends Weekly Losses as Rate Hike Fears Put $3,618 in Focus](https://www.investing.com/analysis/gold-extends-weekly-losses-as-rate-hike-fears-put-3618-in-focus-200693887) — Investing.com, 2026-12-18T17:46:00Z
+9. [Gold Extends Weekly Losses as Rate Hike Fears Put $3,618 in Focus](https://www.investing.com/analysis/gold-extends-weekly-losses-as-rate-hike-fears-put-3618-in-focus-200693887) — Investing.com, 2026-12-18T17:46:00Z
    Gold extended its weekly decline on Friday evening as fears of further Federal Reserve rate hikes kept pressure on bullion, Investing reports, with $3,618 an ounce in focus after spot prices slid to a session low near $3,631 earlier in the US session.
 
-11. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — Economic Times, 2026-12-19T06:14:07Z
+10. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — Economic Times, 2026-12-19T06:14:07Z
    Gold and silver saw record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking, the Economic Times reports. It says near-term prospects remain cautious, while central-bank purchases, geopolitical risks and industrial demand support a constructive longer-term outlook.
 
-12. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — FXEmpire, 2026-12-18T16:50:24Z
+11. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — FXEmpire, 2026-12-18T16:50:24Z
    Silver fell again this week, underperforming gold as elevated real yields, equity-market liquidity pressures and a firm US dollar weighed, FXEmpire reports. Spot silver traded near $42.76 an ounce with the gold-to-silver ratio at 85.85, and the analysis says holding above $40 matters, with the 52-week low near $37.95 below that.
+
+12. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — FXEmpire, 2026-12-19T12:23:20Z
+   Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.
 
 13. [Comex Silver Ends the Week 1.26% Lower at $42.746 — Data Talk](https://www.morningstar.com/news/dow-jones/202612185972/comex-silver-ends-the-week-126-lower-at-42746-data-talk) — Morningstar, 2026-12-18T18:50:00Z
    Front-month COMEX silver settled at $42.746 an ounce on Friday, down 1.33% on the day and 1.26% for the week, Dow Jones Market Data show. It was silver's second straight weekly fall, down 6.43% over two weeks and 39.05% for the year so far.
