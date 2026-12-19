@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-19T03:00Z
+# Gold & Silver for Indian buyers · 2026-12-19T06:00Z
 
 ## Today's brief
 **Gold ends week lower as stronger dollar weighs**
@@ -16,15 +16,15 @@ Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reut
 - Spot gold fell 1% to $3,657.16 an ounce on Friday, down over 2% for the week, Reuters reports.
 - MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg, Upstox reports.
 - India's gold imports jumped 76% in November to $9.68 billion as lower prices revived demand, the World Gold Council reports.
-- Silver fell again this week under pressure from real yields and a firm dollar, trading near $42.76 an ounce, FXEmpire reports.
+- COMEX silver ended the week 1.26% lower at $42.746 an ounce, its second straight weekly fall, Dow Jones Market Data show.
 - The largest group of Wall Street analysts in Kitco's survey, 36%, expected sideways gold trading next week.
 
 ## Trending
 - **Gold's second weekly loss deepens**: Spot gold ended Friday near $3,657 an ounce, down about 1% on the day and over 2% for the week, as the dollar headed for an eighth weekly advance, Reuters and Kitco report. (stories 2, 3, 7)
 - **MCX metals end the week lower**: MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg by 4:41 pm IST on Friday, Upstox reports. (stories 1, 4, 6)
-- **Price dip drew Indian buyers back**: India's November gold imports jumped 76% to $9.68 billion and gold ETFs saw their strongest inflow since January, the World Gold Council reports, even as Asian demand stayed muted this week. (stories 5, 13, 12)
-- **Silver lags as real yields bite**: Silver fell again this week near $42.76 an ounce, underperforming gold as real yields and a firm dollar weighed, FXEmpire reports, with solar demand seen softening into early 2027. (stories 9, 15)
-- **Analysts step to the sidelines**: Bullish sentiment evaporated in Kitco's weekly survey, with 36% of Wall Street analysts expecting sideways gold trading ahead of Wednesday's PCE data. (stories 14)
+- **Price dip drew Indian buyers back**: India's November gold imports jumped 76% to $9.68 billion and gold ETFs saw their strongest inflow since January, the World Gold Council reports, even as Asian demand stayed muted this week. (stories 5, 14, 13)
+- **Silver lags as real yields bite**: Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce for a second straight weekly loss, Dow Jones data show, as real yields and a firm dollar weighed. (stories 10, 9, 16)
+- **Analysts step to the sidelines**: Bullish sentiment evaporated in Kitco's weekly survey, with 36% of Wall Street analysts expecting sideways gold trading ahead of Wednesday's PCE data. (stories 15)
 
 ## Stories
 1. [Gold, silver market tracker, Dec 18: COMEX gold below $3,700/oz, silver drops over 2%; check Kalyan Jewellers, PC Jeweller shares today](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/) — *Upstox*, 2026-12-18T05:40:17Z
@@ -45,20 +45,20 @@ Spot gold fell 1% to $3,657.16 an ounce on Friday and over 2% for the week, Reut
    Gold extended its weekly decline on Friday evening as fears of further Federal Reserve rate hikes kept pressure on bullion, Investing reports, with $3,618 an ounce in focus after spot prices slid to a session low near $3,631 earlier in the US session.
 9. [Silver Falls for the Week as Real Yields Keep Pressure On](https://www.fxempire.com/forecasts/article/silver-falls-for-the-week-as-real-yields-keep-pressure-on-1653655) — *FXEmpire*, 2026-12-18T16:50:24Z
    Silver fell again this week, underperforming gold as elevated real yields, equity-market liquidity pressures and a firm US dollar weighed, FXEmpire reports. Spot silver traded near $42.76 an ounce with the gold-to-silver ratio at 85.85, and the analysis says holding above $40 matters, with the 52-week low near $37.95 below that.
-10. [Gold poised for second weekly fall as Fed rate concerns loom](https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/) — *Reuters*, 2026-12-18T01:03:26Z
+10. [Comex Silver Ends the Week 1.26% Lower at $42.746 — Data Talk](https://www.morningstar.com/news/dow-jones/202612185972/comex-silver-ends-the-week-126-lower-at-42746-data-talk) — *Morningstar*, 2026-12-18T18:50:00Z
+   Front-month COMEX silver settled at $42.746 an ounce on Friday, down 1.33% on the day and 1.26% for the week, Dow Jones Market Data show. It was silver's second straight weekly fall, down 6.43% over two weeks and 39.05% for the year so far.
+11. [Gold poised for second weekly fall as Fed rate concerns loom](https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/) — *Reuters*, 2026-12-18T01:03:26Z
    Spot gold eased 0.2% to $3,686.95 an ounce in early Asian trade on Friday and headed for a second weekly decline, Reuters reports, as persistent inflation fuelled expectations of further Federal Reserve rate hikes. Spot silver dropped 0.5% to $43.18 an ounce, and traders priced an 84% chance of a January Fed hike.
-11. [3 key factors I am watching for a turnaround in gold and silver prices](https://www.financialexpress.com/market/gold-pulse/3-key-factors-i-am-watching-for-a-turnaround-in-gold-and-silver-prices/4414197/) — *Financial Express*, 2026-12-19T00:36:00Z
+12. [3 key factors I am watching for a turnaround in gold and silver prices](https://www.financialexpress.com/market/gold-pulse/3-key-factors-i-am-watching-for-a-turnaround-in-gold-and-silver-prices/4414197/) — *Financial Express*, 2026-12-19T00:36:00Z
    Indian gold near Rs 1.25 lakh per 10 grams is down 29% from its January peak and silver near Rs 1.47 lakh per kg is down 61%, Financial Express reports, with no clear bottom yet. The author is watching the Fed's rate outlook, sticky US inflation and a dollar index up nearly 8% to over 106.
-12. [721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold](https://www.businesstoday.in/latest/economy/story/721-tonnes-imported-less-than-2-tonnes-mined-why-india-struggles-to-produce-its-own-gold-574472-2026-12-18) — *Business Today*, 2026-12-19T00:25:04Z
+13. [721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold](https://www.businesstoday.in/latest/economy/story/721-tonnes-imported-less-than-2-tonnes-mined-why-india-struggles-to-produce-its-own-gold-574472-2026-12-18) — *Business Today*, 2026-12-19T00:25:04Z
    India imported about 721 tonnes of gold worth roughly $72 billion in FY26 while domestic mines produced under 2 tonnes, Business Today reports, and none of the 27 gold blocks auctioned since 2015 has started commercial production. Imports of 650 to 800 tonnes a year meet about 98.5% of India's requirements.
-13. [Asia gold demand muted as price volatility, seasonal lull weigh on buying](https://www.mining.com/web/asia-gold-demand-muted-as-price-volatility-seasonal-lull-weigh-on-buying/) — *MINING.COM*, 2026-12-18T16:03:14Z
+14. [Asia gold demand muted as price volatility, seasonal lull weigh on buying](https://www.mining.com/web/asia-gold-demand-muted-as-price-volatility-seasonal-lull-weigh-on-buying/) — *MINING.COM*, 2026-12-18T16:03:14Z
    Gold demand stayed subdued across major Asian markets this week, Reuters reports via Mining.com, as lower prices drew some Indian buyers back while others waited for further declines. Domestic gold traded around Rs 1,25,800 per 10 grams, dealers quoted premiums of up to $3 an ounce, and India’s November gold imports more than doubled from a year ago to $9.68 billion.
-14. [Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck](https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly) — *Kitco*, 2026-12-18T22:32:00Z
+15. [Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck](https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly) — *Kitco*, 2026-12-18T22:32:00Z
    Bullish sentiment evaporated in Kitco's weekly gold survey after another weak week, with the largest group of Wall Street analysts, 36%, expecting sideways trading next week. Spot gold last traded at $3,657.45 an ounce, down 0.98% on the day, ahead of Wednesday's US PCE inflation data, Kitco reports.
-15. [Silver prices expected to consolidate in early 2027 as solar demand weakens](https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/) — *pv magazine*, 2026-12-18T15:02:31Z
+16. [Silver prices expected to consolidate in early 2027 as solar demand weakens](https://www.pv-magazine.com/2026/12/18/silver-prices-expected-to-consolidate-in-early-2027-as-solar-demand-weakens/) — *pv magazine*, 2026-12-18T15:02:31Z
    Metals Focus expects silver to consolidate in the first half of 2027, trading either side of $50 an ounce, as a firmer dollar, elevated Treasury yields and easing physical tightness weigh, pv magazine reports. Declining silver use in solar cells could move the market to a small surplus in 2027 after an estimated 38.8 million ounce deficit in 2026, the consultancy says.
-16. [Gold price today: bullion falls below $3,700 on global rate hike fears](https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/) — *Invezz*, 2026-12-18T10:40:31Z
-   COMEX February gold fell 1.8% to $3,668.70 an ounce by 09:54 GMT on Friday and March silver fell 2.4% to $42.675, Invezz reports, putting gold on course for a second weekly decline. Markets price about an 85% chance of another Fed hike in January after the Bank of Japan raised rates to 1.5%, the report says.
 17. [Rupee falls 8 paise to close at 92.35 against US dollar](https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece) — *The Hindu BusinessLine*, 2026-12-18T10:50:52Z
    The rupee fell 8 paise to close provisionally at 92.35 against the US dollar on Friday, its third straight decline, weighed by crude oil prices, a stronger dollar and elevated US Treasury yields, The Hindu BusinessLine reports. It traded between 92.15 and 92.49, while the dollar index stood at 106.09.
 18. [India’s forex reserves rise $3.45 billion to $702 billion](https://hiindia.com/indias-forex-reserves-rise-3-45-billion-to-702-billion/) — *hi INDiA*, 2026-12-18T12:21:54Z

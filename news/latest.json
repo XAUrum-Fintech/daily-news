@@ -1,10 +1,10 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-19T03:00Z",
- "generated_at": "2026-12-19T03:02:49Z",
+ "edition_id": "2026-12-19T06:00Z",
+ "generated_at": "2026-12-19T06:00:15Z",
  "window": {
-  "from": "2026-12-19T02:00:00Z",
-  "to": "2026-12-19T03:00:00Z"
+  "from": "2026-12-19T05:00:00Z",
+  "to": "2026-12-19T06:00:00Z"
  },
  "insights": {
   "headline": "Gold ends Friday near $3,657, second weekly fall in a row",
@@ -13,7 +13,7 @@
    "Spot gold fell 1% to $3,657.16 an ounce on Friday, down over 2% for the week, Reuters reports.",
    "MCX gold traded 1.23% lower at Rs 1,25,504 per 10 g and silver 1.73% lower at Rs 1,50,090 per kg, Upstox reports.",
    "India's gold imports jumped 76% in November to $9.68 billion as lower prices revived demand, the World Gold Council reports.",
-   "Silver fell again this week under pressure from real yields and a firm dollar, trading near $42.76 an ounce, FXEmpire reports.",
+   "COMEX silver ended the week 1.26% lower at $42.746 an ounce, its second straight weekly fall, Dow Jones Market Data show.",
    "The largest group of Wall Street analysts in Kitco's survey, 36%, expected sideways gold trading next week."
   ],
   "brief": {
@@ -78,8 +78,9 @@
   },
   {
    "title": "Silver lags as real yields bite",
-   "summary": "Silver fell again this week near $42.76 an ounce, underperforming gold as real yields and a firm dollar weighed, FXEmpire reports, with solar demand seen softening into early 2027.",
+   "summary": "Silver fell again this week, with COMEX silver settling 1.26% lower at $42.746 an ounce for a second straight weekly loss, Dow Jones data show, as real yields and a firm dollar weighed.",
    "item_ids": [
+    "ffcac2f1d86656a5",
     "91af96329fe39008",
     "f95bbfa13ce18240"
    ]
@@ -318,6 +319,29 @@
    "rank": 9
   },
   {
+   "title": "Comex Silver Ends the Week 1.26% Lower at $42.746 — Data Talk",
+   "summary": "Front-month COMEX silver settled at $42.746 an ounce on Friday, down 1.33% on the day and 1.26% for the week, Dow Jones Market Data show. It was silver's second straight weekly fall, down 6.43% over two weeks and 39.05% for the year so far.",
+   "url": "https://www.morningstar.com/news/dow-jones/202612185972/comex-silver-ends-the-week-126-lower-at-42746-data-talk",
+   "source": "Morningstar",
+   "source_domain": "morningstar.com",
+   "publisher_id": "morningstar",
+   "published_at": "2026-12-18T18:50:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "silver",
+    "global",
+    "comex"
+   ],
+   "category": "global",
+   "metals": [
+    "silver"
+   ],
+   "breaking": false,
+   "id": "ffcac2f1d86656a5",
+   "rank": 10
+  },
+  {
    "id": "2298967d38407f11",
    "title": "Gold poised for second weekly fall as Fed rate concerns loom",
    "summary": "Spot gold eased 0.2% to $3,686.95 an ounce in early Asian trade on Friday and headed for a second weekly decline, Reuters reports, as persistent inflation fuelled expectations of further Federal Reserve rate hikes. Spot silver dropped 0.5% to $43.18 an ounce, and traders priced an 84% chance of a January Fed hike.",
@@ -340,7 +364,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 10,
+   "rank": 11,
    "related_urls": [
     "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9",
     "https://www.thehindubusinessline.com/markets/gold/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/article71829908.ece"
@@ -369,7 +393,7 @@
    ],
    "breaking": false,
    "id": "9ffa6bf21d6faa03",
-   "rank": 11
+   "rank": 12
   },
   {
    "title": "721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold",
@@ -391,11 +415,11 @@
    ],
    "breaking": false,
    "id": "2b934ed391180555",
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "144182e18d3b5acf",
-   "rank": 13,
+   "rank": 14,
    "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying",
    "summary": "Gold demand stayed subdued across major Asian markets this week, Reuters reports via Mining.com, as lower prices drew some Indian buyers back while others waited for further declines. Domestic gold traded around Rs 1,25,800 per 10 grams, dealers quoted premiums of up to $3 an ounce, and India’s November gold imports more than doubled from a year ago to $9.68 billion.",
    "url": "https://www.mining.com/web/asia-gold-demand-muted-as-price-volatility-seasonal-lull-weigh-on-buying/",
@@ -437,7 +461,7 @@
    ],
    "breaking": false,
    "id": "e1a89cde2527b240",
-   "rank": 14
+   "rank": 15
   },
   {
    "title": "Silver prices expected to consolidate in early 2027 as solar demand weakens",
@@ -459,34 +483,7 @@
    ],
    "breaking": false,
    "id": "f95bbfa13ce18240",
-   "rank": 15
-  },
-  {
-   "id": "06a47312d82beb3a",
-   "rank": 16,
-   "title": "Gold price today: bullion falls below $3,700 on global rate hike fears",
-   "summary": "COMEX February gold fell 1.8% to $3,668.70 an ounce by 09:54 GMT on Friday and March silver fell 2.4% to $42.675, Invezz reports, putting gold on course for a second weekly decline. Markets price about an 85% chance of another Fed hike in January after the Bank of Japan raised rates to 1.5%, the report says.",
-   "url": "https://invezz.com/news/2026/12/18/gold-price-today-second-weekly-fall-fed-boj-rate-hikes/",
-   "source": "Invezz",
-   "source_domain": "invezz.com",
-   "publisher_id": "invezz",
-   "published_at": "2026-12-18T10:40:31Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "comex",
-    "fed",
-    "global",
-    "central-banks"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false
+   "rank": 16
   },
   {
    "id": "1880138eb2ed5dad",
