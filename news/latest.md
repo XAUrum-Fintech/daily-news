@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-20T18:00Z
+# Gold & Silver for Indian buyers · 2026-12-20T20:00Z
 
 > Gold ends a second week lower as PCE test looms
 
@@ -7,25 +7,15 @@ Spot gold ended Friday at $3,657.16 an ounce, down 1% on the day and over 2% for
 - Spot gold fell 1% to $3,657.16 an ounce on Friday, down over 2% for the week, Reuters reports.
 - MCX February gold closed the week at Rs 1,25,800 per 10 g and March silver at Rs 1,51,400 per kg.
 - Analysts see bullion volatile next week, with Wednesday's US PCE data the key trigger, PTI reports.
-- Only three of 13 analysts in a Kitco survey expect gold to rise this week, FinanceFeeds reports.
+- FXEmpire says a dollar index testing 106-107 and 2.86% US real yields keep pressure on gold.
 - The dollar index is heading for an eighth weekly gain, its longest run since 2023, Economic Times reports.
-
-## Today's brief
-
-**Gold ends week lower; PCE test ahead**
-
-MCX gold closed at Rs 1,25,800 per 10 g and silver at Rs 1,51,400 per kg after a second weekly fall.
-
-- Reuters and Kitco link the weekly fall to a stronger dollar, higher Treasury yields and expectations of further Fed rate increases.
-- Mint says lower prices may revive postponed wedding-season jewellery demand, while Dhanam flags silver's industrial-demand risk.
-- Watch Wednesday's US core PCE inflation at 19:00 IST; analysts say a firm print could lift January Fed hike expectations.
 
 ## Trending
 - **Gold's second weekly loss deepens**: Spot gold ended Friday near $3,657 an ounce, down about 1% on the day and over 2% for the week, Reuters and Kitco report; MCX gold closed 1.58% lower for the week. (stories 1, 3, 4)
-- **Silver's industrial risk stands out**: Dhanam says weakening industrial demand leaves silver more exposed than gold into 2027, and experts cited by IndiaIPO expect consolidation in early 2027 after a near-64% fall from this year's peak. (stories 5, 7, 13, 21)
-- **PCE is the Christmas-week test**: Analysts cited by The Hindu BusinessLine and StoneX point to Wednesday's US PCE inflation as the key trigger for Fed hike expectations in a holiday-shortened week. (stories 2, 10, 11)
-- **Price dip lifts jewellery hopes**: Gold about 27% below its January peak could bring back postponed wedding-season jewellery purchases in India, Mint reports, after demand fell 20% by volume in July-September. (stories 8, 23, 9)
-- **Dollar run caps bullion**: The dollar index is heading for an eighth straight weekly gain after the Bank of Japan raised rates to 1.5%, Economic Times reports, keeping pressure on dollar-priced gold and silver. (stories 17, 1, 3)
+- **Silver's industrial risk stands out**: Dhanam says weakening industrial demand leaves silver more exposed than gold into 2027, and experts cited by IndiaIPO expect consolidation in early 2027 after a near-64% fall from this year's peak. (stories 5, 7, 14, 22)
+- **PCE is the Christmas-week test**: Analysts cited by The Hindu BusinessLine and StoneX point to Wednesday's US PCE inflation as the key trigger for Fed hike expectations in a holiday-shortened week. (stories 2, 11, 12)
+- **Price dip lifts jewellery hopes**: Gold about 27% below its January peak could bring back postponed wedding-season jewellery purchases in India, Mint reports, after demand fell 20% by volume in July-September. (stories 8, 24, 9)
+- **Dollar run caps bullion**: The dollar index is heading for an eighth straight weekly gain and testing 106-107, reports say, while 2.86% US real yields keep pressure on dollar-priced gold and silver. (stories 18, 1, 3, 10)
 
 ## Stories
 1. [Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report](https://www.kitco.com/news/article/2026-12-18/gold-and-silver-slide-us-dollar-rebounds-and-wall-street-extends-rally) — *Kitco*, 2026-12-18T22:36:19Z
@@ -46,31 +36,33 @@ MCX gold closed at Rs 1,25,800 per 10 g and silver at Rs 1,51,400 per kg after a
    Gold near Rs 1.28 lakh per 10 grams this week is about 27% below its January peak, Mint reports, raising hopes that postponed wedding-season jewellery purchases return after demand fell 20% by volume in July-September. Jewellers are shifting to lighter and 18-carat designs, while a weak monsoon could slow rural recovery.
 9. [Rising jewellery revenues and falling gold volumes: Decoding India's changing gold consumption](https://www.thehindubusinessline.com/markets/gold/rising-jewellery-revenues-and-falling-gold-volumes-decoding-indias-changing-gold-consumption/article71834282.ece) — *The Hindu BusinessLine*, 2026-12-20T01:00:00Z
    India's gold jewellery demand fell 18% by volume to 241 tonnes in January-September 2026 while consumer spending rose 29% to Rs 3.62 lakh crore, World Gold Council data cited by The Hindu BusinessLine show. The piece says buyers are shifting to lightweight, lower-carat and studded designs, and old gold exchange accounted for 40-60% of sales at many stores in November.
-10. [Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk](https://www.stonex.com/en-gb/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk/) — *StoneX*, 2026-12-19T17:23:16Z
+10. [Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff](https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833) — *FXEmpire*, 2026-12-20T18:23:31Z
+   FXEmpire's analyst says gold remains under pressure as the dollar index, up 1.93% in December after a 2.43% November gain, tests resistance near 106-107 and US 10-year real yields reach 2.86%. The analysis says Fed bill purchases ease funding pressure without signalling rate cuts, and sees the correction possibly continuing near term despite a positive long-term view.
+11. [Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk](https://www.stonex.com/en-gb/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk/) — *StoneX*, 2026-12-19T17:23:16Z
    Gold faces a crucial test in Christmas week after a two-week selloff left its rebound from November lows unconfirmed, StoneX reports, with converging support near $3,590 an ounce. It says Wednesday's US core PCE report could reshape January Fed hike expectations, and thin holiday liquidity may magnify the reaction.
-11. [Gold Price Today $3,657: Only 3 of 13 Analysts See Gains](https://financefeeds.com/gold-price-today-3657-sunday-futures-reopen-3-of-13-analysts-see-gains-bull-3747-bear-3570/) — *FinanceFeeds*, 2026-12-20T06:52:27Z
+12. [Gold Price Today $3,657: Only 3 of 13 Analysts See Gains](https://financefeeds.com/gold-price-today-3657-sunday-futures-reopen-3-of-13-analysts-see-gains-bull-3747-bear-3570/) — *FinanceFeeds*, 2026-12-20T06:52:27Z
    Spot gold last traded at $3,657 an ounce on Friday, down 1% on the day and about 2% for the week, FinanceFeeds reports. Only three of 13 Wall Street analysts in a Kitco survey expect a higher price this week, with four expecting a fall and six a sideways move ahead of Wednesday’s PCE report.
-12. [Gold in 2026: 10 investing lessons from the yellow metal’s historic drop in 2026](https://upstox.com/news/personal-finance/commodities/gold-in-2026-10-investing-lessons-from-the-yellow-metal-s-historic-drop-in-2026/article-205314/) — *Upstox*, 2026-12-20T16:04:00Z
+13. [Gold in 2026: 10 investing lessons from the yellow metal’s historic drop in 2026](https://upstox.com/news/personal-finance/commodities/gold-in-2026-10-investing-lessons-from-the-yellow-metal-s-historic-drop-in-2026/article-205314/) — *Upstox*, 2026-12-20T16:04:00Z
    Domestic 24-karat gold peaked at Rs 1,78,850 per 10 grams on January 29 before sliding to Rs 1,23,280 by November 25, Upstox reports, as Fed hikes, a stronger dollar and high yields weighed. It notes record Indian gold ETF inflows of Rs 24,039.96 crore in January and central banks adding 40 tonnes in October.
-13. [Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India](https://hdfcsky.com/news/silver-slides-5-7percent-to-rs165000-kg-as-hawkish-fed-lifts-dollar-to-106-copper-zinc-tin-rally-on-short-covering) — *HDFCSky*, 2026-12-19T11:50:10Z
+14. [Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India](https://hdfcsky.com/news/silver-slides-5-7percent-to-rs165000-kg-as-hawkish-fed-lifts-dollar-to-106-copper-zinc-tin-rally-on-short-covering) — *HDFCSky*, 2026-12-19T11:50:10Z
    Indian physical silver settled at Rs 1,65,000 per kg on Friday, down 5.71% for a second weekly fall, HDFCSky reports, as the dollar index held near 106 and hawkish Fed guidance weighed. It says the gold-silver ratio widened to about 86, silver's highest relative discount in over 15 months, as industrial-demand worries amplified the slide.
-14. [Experts are not optimistic about gold price in 2027. Here's why](https://beincrypto.com/gold-2027-outlook-robin-brooks/) — *BeInCrypto*, 2026-12-20T12:42:44Z
+15. [Experts are not optimistic about gold price in 2027. Here's why](https://beincrypto.com/gold-2027-outlook-robin-brooks/) — *BeInCrypto*, 2026-12-20T12:42:44Z
    Economist Robin Brooks argues gold will struggle to hold above $4,000 an ounce in 2027 even with sharply higher central-bank buying, BeInCrypto reports, as potential Fed rate hikes keep real yields firm. Major banks sit higher but have cooled: JPMorgan sees $4,500-$4,600, Goldman Sachs $4,650 and UBS $5,000, the report says.
-15. [AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas](https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html) — *Rural Voice*, 2026-12-19T09:11:11Z
+16. [AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas](https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html) — *Rural Voice*, 2026-12-19T09:11:11Z
    The All India Kisan Sabha on Saturday demanded a 12-month halt to auctions of farmers' pledged gold in drought-hit areas and inclusion of gold loans in waiver and restructuring measures, Rural Voice reports. It said advertised gold lots had risen to more than 19,000 and outstanding gold loans reached Rs 23.30 lakh crore by September, as falling prices raised repayment pressure.
-16. [Central bank gold reserves: sanctions risk and the dollar](https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/) — *CEO Magazine Poland*, 2026-12-19T18:40:31Z
+17. [Central bank gold reserves: sanctions risk and the dollar](https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/) — *CEO Magazine Poland*, 2026-12-19T18:40:31Z
    A study of 37 reserve-management institutions over four decades finds rising geopolitical risk encourages central banks to increase gold holdings, particularly in countries less politically aligned with the United States, CEO Magazine Poland reports. Gold was 27% of global reserve value at end-2025, above US Treasury securities at 22%, ECB data show.
-17. [Yen lower after BOJ delivers expected hike, dollar on best run since 2023](https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms) — *Economic Times*, 2026-12-19T04:19:31Z
+18. [Yen lower after BOJ delivers expected hike, dollar on best run since 2023](https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms) — *Economic Times*, 2026-12-19T04:19:31Z
    The yen stayed weaker against the dollar after the Bank of Japan lifted its policy rate to 1.5%, the Economic Times reports, as the dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023 - a headwind for bullion priced in dollars.
-18. [Gold Could Rise to $5,000 an Ounce in Second Half of Next Year](https://en.bloomingbit.io/feed/news/126969) — *BloomingBit*, 2026-12-20T06:27:04Z
+19. [Gold Could Rise to $5,000 an Ounce in Second Half of Next Year](https://en.bloomingbit.io/feed/news/126969) — *BloomingBit*, 2026-12-20T06:27:04Z
    State Street puts a 65% probability on gold rising to $4,500-$5,000 an ounce in the second half of 2027, BloomingBit reports, after trading at $3,500 to just above $4,000 early in the year. Aakash Doshi says the Fed’s hawkish stance may peak this winter and expects central banks to buy about 876 tonnes in 2027.
-19. [Gold price outlook: Goldman Sachs tips record highs](https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/) — *Mining.com.au*, 2026-12-20T00:19:17Z
+20. [Gold price outlook: Goldman Sachs tips record highs](https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/) — *Mining.com.au*, 2026-12-20T00:19:17Z
    Goldman Sachs forecasts gold recovering to $4,650 an ounce by the end of 2027 and $5,600 by the end of 2028, Mining.com.au reports, on sustained central-bank purchases averaging about 60 tonnes a month. UBS also maintains a $5,000 end-2027 forecast, the report says, even as further monetary tightening and elevated real yields weigh near term.
-20. [Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows](https://cryptobriefing.com/tokenized-gold-holdings-rise-52-percent/) — *Crypto Briefing*, 2026-12-19T21:29:51Z
+21. [Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows](https://cryptobriefing.com/tokenized-gold-holdings-rise-52-percent/) — *Crypto Briefing*, 2026-12-19T21:29:51Z
    Gold ounces held through digital tokens rose about 52% from the end of 2025 to December 5 even as gold prices fell 14%, Birdeye data show, Crypto Briefing reports. Tokenized commodities grew 31% in value to about $4.63 billion, with Tether Gold accounting for nearly all the net growth, rising from about $1.8 billion to $2.8 billion.
-21. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
+22. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
    Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.
-22. [3 key factors I am watching for a turnaround in gold and silver prices](https://www.financialexpress.com/market/gold-pulse/3-key-factors-i-am-watching-for-a-turnaround-in-gold-and-silver-prices/4414197/) — *Financial Express*, 2026-12-19T00:36:00Z
+23. [3 key factors I am watching for a turnaround in gold and silver prices](https://www.financialexpress.com/market/gold-pulse/3-key-factors-i-am-watching-for-a-turnaround-in-gold-and-silver-prices/4414197/) — *Financial Express*, 2026-12-19T00:36:00Z
    Indian gold near Rs 1.25 lakh per 10 grams is down 29% from its January peak and silver near Rs 1.47 lakh per kg is down 61%, Financial Express reports, with no clear bottom yet. The author is watching the Fed's rate outlook, sticky US inflation and a dollar index up nearly 8% to over 106.
-23. [721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold](https://www.businesstoday.in/latest/economy/story/721-tonnes-imported-less-than-2-tonnes-mined-why-india-struggles-to-produce-its-own-gold-574472-2026-12-18) — *Business Today*, 2026-12-19T00:25:04Z
+24. [721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold](https://www.businesstoday.in/latest/economy/story/721-tonnes-imported-less-than-2-tonnes-mined-why-india-struggles-to-produce-its-own-gold-574472-2026-12-18) — *Business Today*, 2026-12-19T00:25:04Z
    India imported about 721 tonnes of gold worth roughly $72 billion in FY26 while domestic mines produced under 2 tonnes, Business Today reports, and none of the 27 gold blocks auctioned since 2015 has started commercial production. Imports of 650 to 800 tonnes a year meet about 98.5% of India's requirements.

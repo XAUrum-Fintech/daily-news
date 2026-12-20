@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-20T18:00Z",
-  "generated_at": "2026-12-20T18:01:36Z",
+  "edition_id": "2026-12-20T20:00Z",
+  "generated_at": "2026-12-20T20:01:38Z",
   "window": {
-    "from": "2026-12-20T16:00:00Z",
-    "to": "2026-12-20T18:00:00Z"
+    "from": "2026-12-20T18:00:00Z",
+    "to": "2026-12-20T20:00:00Z"
   },
   "insights": {
     "headline": "Gold ends a second week lower as PCE test looms",
@@ -13,42 +13,10 @@
       "Spot gold fell 1% to $3,657.16 an ounce on Friday, down over 2% for the week, Reuters reports.",
       "MCX February gold closed the week at Rs 1,25,800 per 10 g and March silver at Rs 1,51,400 per kg.",
       "Analysts see bullion volatile next week, with Wednesday's US PCE data the key trigger, PTI reports.",
-      "Only three of 13 analysts in a Kitco survey expect gold to rise this week, FinanceFeeds reports.",
+      "FXEmpire says a dollar index testing 106-107 and 2.86% US real yields keep pressure on gold.",
       "The dollar index is heading for an eighth weekly gain, its longest run since 2023, Economic Times reports."
     ],
-    "brief": {
-      "schema": "orob-brief.v1",
-      "brief_id": "2026-12-20-1832",
-      "date": "2026-12-20",
-      "generated_at": "2026-12-20T13:02:27Z",
-      "slot": "evening",
-      "expires_at": "2026-12-20T18:29:00Z",
-      "headline": "Gold ends week lower; PCE test ahead",
-      "summary": "MCX gold closed at Rs 1,25,800 per 10 g and silver at Rs 1,51,400 per kg after a second weekly fall.",
-      "bullets": [
-        {
-          "text": "Reuters and Kitco link the weekly fall to a stronger dollar, higher Treasury yields and expectations of further Fed rate increases.",
-          "item_ids": [
-            "dd90795b3ab17b2c",
-            "eb9cecbbeb401eeb"
-          ]
-        },
-        {
-          "text": "Mint says lower prices may revive postponed wedding-season jewellery demand, while Dhanam flags silver's industrial-demand risk.",
-          "item_ids": [
-            "3bcb52ca7b1a5c4a",
-            "000c69ffc26fc53e"
-          ]
-        },
-        {
-          "text": "Watch Wednesday's US core PCE inflation at 19:00 IST; analysts say a firm print could lift January Fed hike expectations.",
-          "item_ids": [
-            "c4c5f4f4b8d7204a",
-            "0565f40ecf8c4d44"
-          ]
-        }
-      ]
-    }
+    "brief": null
   },
   "trending": [
     {
@@ -90,11 +58,12 @@
     },
     {
       "title": "Dollar run caps bullion",
-      "summary": "The dollar index is heading for an eighth straight weekly gain after the Bank of Japan raised rates to 1.5%, Economic Times reports, keeping pressure on dollar-priced gold and silver.",
+      "summary": "The dollar index is heading for an eighth straight weekly gain and testing 106-107, reports say, while 2.86% US real yields keep pressure on dollar-priced gold and silver.",
       "item_ids": [
         "df44c242deda071d",
         "dd90795b3ab17b2c",
-        "eb9cecbbeb401eeb"
+        "eb9cecbbeb401eeb",
+        "d8048a159cd66207"
       ]
     }
   ],
@@ -329,8 +298,31 @@
       "rank": 9
     },
     {
-      "id": "efb046f9a39f68cf",
+      "id": "d8048a159cd66207",
       "rank": 10,
+      "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff",
+      "summary": "FXEmpire's analyst says gold remains under pressure as the dollar index, up 1.93% in December after a 2.43% November gain, tests resistance near 106-107 and US 10-year real yields reach 2.86%. The analysis says Fed bill purchases ease funding pressure without signalling rate cuts, and sees the correction possibly continuing near term despite a positive long-term view.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-20T18:23:31Z",
+      "image_url": null,
+      "image_kind": "none",
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "efb046f9a39f68cf",
+      "rank": 11,
       "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk",
       "summary": "Gold faces a crucial test in Christmas week after a two-week selloff left its rebound from November lows unconfirmed, StoneX reports, with converging support near $3,590 an ounce. It says Wednesday's US core PCE report could reshape January Fed hike expectations, and thin holiday liquidity may magnify the reaction.",
       "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk/",
@@ -372,7 +364,7 @@
       ],
       "breaking": false,
       "id": "0565f40ecf8c4d44",
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Gold in 2026: 10 investing lessons from the yellow metal’s historic drop in 2026",
@@ -396,11 +388,11 @@
       ],
       "breaking": false,
       "id": "83b6560d48d30533",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "4c3fed9dbd24746c",
-      "rank": 13,
+      "rank": 14,
       "title": "Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India",
       "summary": "Indian physical silver settled at Rs 1,65,000 per kg on Friday, down 5.71% for a second weekly fall, HDFCSky reports, as the dollar index held near 106 and hawkish Fed guidance weighed. It says the gold-silver ratio widened to about 86, silver's highest relative discount in over 15 months, as industrial-demand worries amplified the slide.",
       "url": "https://hdfcsky.com/news/silver-slides-5-7percent-to-rs165000-kg-as-hawkish-fed-lifts-dollar-to-106-copper-zinc-tin-rally-on-short-covering",
@@ -444,11 +436,11 @@
       ],
       "breaking": false,
       "id": "795c41c7d27ba391",
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "566cf6e1248137dd",
-      "rank": 15,
+      "rank": 16,
       "title": "AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas",
       "summary": "The All India Kisan Sabha on Saturday demanded a 12-month halt to auctions of farmers' pledged gold in drought-hit areas and inclusion of gold loans in waiver and restructuring measures, Rural Voice reports. It said advertised gold lots had risen to more than 19,000 and outstanding gold loans reached Rs 23.30 lakh crore by September, as falling prices raised repayment pressure.",
       "url": "https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html",
@@ -471,7 +463,7 @@
     },
     {
       "id": "a0e45e0f125877dc",
-      "rank": 16,
+      "rank": 17,
       "title": "Central bank gold reserves: sanctions risk and the dollar",
       "summary": "A study of 37 reserve-management institutions over four decades finds rising geopolitical risk encourages central banks to increase gold holdings, particularly in countries less politically aligned with the United States, CEO Magazine Poland reports. Gold was 27% of global reserve value at end-2025, above US Treasury securities at 22%, ECB data show.",
       "url": "https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/",
@@ -494,7 +486,7 @@
     },
     {
       "id": "df44c242deda071d",
-      "rank": 17,
+      "rank": 18,
       "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
       "summary": "The yen stayed weaker against the dollar after the Bank of Japan lifted its policy rate to 1.5%, the Economic Times reports, as the dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023 - a headwind for bullion priced in dollars.",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
@@ -538,11 +530,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "11f495bc9370b40c",
-      "rank": 19,
+      "rank": 20,
       "title": "Gold price outlook: Goldman Sachs tips record highs",
       "summary": "Goldman Sachs forecasts gold recovering to $4,650 an ounce by the end of 2027 and $5,600 by the end of 2028, Mining.com.au reports, on sustained central-bank purchases averaging about 60 tonnes a month. UBS also maintains a $5,000 end-2027 forecast, the report says, even as further monetary tightening and elevated real yields weigh near term.",
       "url": "https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/",
@@ -565,7 +557,7 @@
     },
     {
       "id": "8f5a14a12beabb60",
-      "rank": 20,
+      "rank": 21,
       "title": "Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows",
       "summary": "Gold ounces held through digital tokens rose about 52% from the end of 2025 to December 5 even as gold prices fell 14%, Birdeye data show, Crypto Briefing reports. Tokenized commodities grew 31% in value to about $4.63 billion, with Tether Gold accounting for nearly all the net growth, rising from about $1.8 billion to $2.8 billion.",
       "url": "https://cryptobriefing.com/tokenized-gold-holdings-rise-52-percent/",
@@ -587,7 +579,7 @@
     },
     {
       "id": "c2b12ac8ff4191b8",
-      "rank": 21,
+      "rank": 22,
       "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?",
       "summary": "Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.",
       "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756",
@@ -631,7 +623,7 @@
       ],
       "breaking": false,
       "id": "9ffa6bf21d6faa03",
-      "rank": 22
+      "rank": 23
     },
     {
       "title": "721 tonnes imported, less than 2 tonnes mined: Why India struggles to produce its own gold",
@@ -653,7 +645,7 @@
       ],
       "breaking": false,
       "id": "2b934ed391180555",
-      "rank": 23
+      "rank": 24
     }
   ]
 }
