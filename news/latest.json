@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-20T08:00Z",
-  "generated_at": "2026-12-20T08:02:05Z",
+  "edition_id": "2026-12-20T09:00Z",
+  "generated_at": "2026-12-20T09:00:12Z",
   "window": {
-    "from": "2026-12-20T07:00:00Z",
-    "to": "2026-12-20T08:00:00Z"
+    "from": "2026-12-20T08:00:00Z",
+    "to": "2026-12-20T09:00:00Z"
   },
   "insights": {
     "headline": "Gold quiet on Sunday as analysts stay cautious",
@@ -14,7 +14,7 @@
       "MCX February gold closed the week at Rs 1,25,800 per 10 g, down 1.58%, and March silver at Rs 1,51,400 per kg.",
       "Only three of 13 analysts in a Kitco survey expect gold to rise this week, FinanceFeeds reports.",
       "State Street puts a 65% probability on gold at $4,500-$5,000 an ounce in late 2027, BloomingBit reports.",
-      "MCX and Indian stock exchanges will be closed on Friday, December 25, for Christmas, Mint reports."
+      "MCX silver fell 1.45% for the week to Rs 1,51,400 per kg, and analysts point to Wednesday's US PCE data, Mint reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -57,7 +57,8 @@
       "item_ids": [
         "dd90795b3ab17b2c",
         "eb9cecbbeb401eeb",
-        "7e5d6ea40e7db79f"
+        "7e5d6ea40e7db79f",
+        "46f91a280ca47f16"
       ]
     },
     {
@@ -74,7 +75,8 @@
       "summary": "StoneX and FinanceFeeds point to Wednesday's US core PCE report as the main scheduled test for January Fed hike expectations, with thin holiday liquidity set to magnify gold's reaction.",
       "item_ids": [
         "efb046f9a39f68cf",
-        "0565f40ecf8c4d44"
+        "0565f40ecf8c4d44",
+        "46f91a280ca47f16"
       ]
     },
     {
@@ -149,8 +151,34 @@
       "breaking": false
     },
     {
+      "id": "46f91a280ca47f16",
+      "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views",
+      "summary": "Gold fell for a second straight week as persistent inflation and hawkish Fed signals weighed, Mint reports, with COMEX gold down 1.76% to $3,677.9 an ounce and MCX gold down 1.48% to Rs 1,25,800 per 10 grams. MCX silver fell 1.45% to Rs 1,51,400 per kg, and analysts cited by Mint point to Wednesday's US PCE and GDP data, with thin holiday liquidity risking sharper swings.",
+      "url": "https://www.livemint.com/market/commodities/gold-price-forecast-yellow-metal-rates-log-2nd-weekly-fall-what-investors-can-expect-in-new-year-2027-experts-views-11797753415185.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-20T08:25:47Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/46f91a280ca47f16.jpg",
+      "image_kind": "photo",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "india",
+        "fed"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
       "id": "7e5d6ea40e7db79f",
-      "rank": 3,
+      "rank": 4,
       "title": "MCX Weekly: Gas Falls, Crude Jumps, Gold Slips",
       "summary": "MCX February gold ended the week at Rs 1,25,800 per 10 grams, down 1.58%, and March silver at Rs 1,51,400 per kg, down 1.50%, Marketcalls reports, as hawkish Fed remarks and a firmer dollar weighed and a flat rupee kept MCX tracking New York. It says MCX gold stood 0.27% above import parity on Friday and silver 2.84% above.",
       "url": "https://www.marketcalls.in/commodities/mcx-weekly-gas-falls-12-crude-jumps-gold-slips.html",
@@ -177,7 +205,7 @@
     },
     {
       "id": "000c69ffc26fc53e",
-      "rank": 4,
+      "rank": 5,
       "title": "Silver faces a bigger risk than gold in new year",
       "summary": "Silver enters 2027 more exposed than gold, Dhanam reports, as weaker industrial demand adds to pressure from higher interest rates and a stronger dollar. It puts MCX gold at Rs 1,25,800 per 10 grams and silver at Rs 1,51,400 per kg after weekly falls of nearly 2% and about 1.5% internationally, and says registered COMEX silver inventories fell 28.1% in a month to 73.2 million ounces.",
       "url": "https://english.dhanamonline.com/markets/silver-faces-a-bigger-risk-than-gold-in-new-year-9004287",
@@ -206,7 +234,7 @@
     },
     {
       "id": "3bcb52ca7b1a5c4a",
-      "rank": 5,
+      "rank": 6,
       "title": "How falling gold prices could revive India's jewellery sales after months of weak demand",
       "summary": "Gold near Rs 1.28 lakh per 10 grams this week is about 27% below its January peak, Mint reports, raising hopes that postponed wedding-season jewellery purchases return after demand fell 20% by volume in July-September. Jewellers are shifting to lighter and 18-carat designs, while a weak monsoon could slow rural recovery.",
       "url": "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html",
@@ -231,7 +259,7 @@
     },
     {
       "id": "efb046f9a39f68cf",
-      "rank": 6,
+      "rank": 7,
       "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk",
       "summary": "Gold faces a crucial test in Christmas week after a two-week selloff left its rebound from November lows unconfirmed, StoneX reports, with converging support near $3,590 an ounce. It says Wednesday's US core PCE report could reshape January Fed hike expectations, and thin holiday liquidity may magnify the reaction.",
       "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk/",
@@ -273,11 +301,11 @@
       ],
       "breaking": false,
       "id": "0565f40ecf8c4d44",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "4c3fed9dbd24746c",
-      "rank": 8,
+      "rank": 9,
       "title": "Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India",
       "summary": "Indian physical silver settled at Rs 1,65,000 per kg on Friday, down 5.71% for a second weekly fall, HDFCSky reports, as the dollar index held near 106 and hawkish Fed guidance weighed. It says the gold-silver ratio widened to about 86, silver's highest relative discount in over 15 months, as industrial-demand worries amplified the slide.",
       "url": "https://hdfcsky.com/news/silver-slides-5-7percent-to-rs165000-kg-as-hawkish-fed-lifts-dollar-to-106-copper-zinc-tin-rally-on-short-covering",
@@ -301,7 +329,7 @@
     },
     {
       "id": "566cf6e1248137dd",
-      "rank": 9,
+      "rank": 10,
       "title": "AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas",
       "summary": "The All India Kisan Sabha on Saturday demanded a 12-month halt to auctions of farmers' pledged gold in drought-hit areas and inclusion of gold loans in waiver and restructuring measures, Rural Voice reports. It said advertised gold lots had risen to more than 19,000 and outstanding gold loans reached Rs 23.30 lakh crore by September, as falling prices raised repayment pressure.",
       "url": "https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html",
@@ -324,7 +352,7 @@
     },
     {
       "id": "a0e45e0f125877dc",
-      "rank": 10,
+      "rank": 11,
       "title": "Central bank gold reserves: sanctions risk and the dollar",
       "summary": "A study of 37 reserve-management institutions over four decades finds rising geopolitical risk encourages central banks to increase gold holdings, particularly in countries less politically aligned with the United States, CEO Magazine Poland reports. Gold was 27% of global reserve value at end-2025, above US Treasury securities at 22%, ECB data show.",
       "url": "https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/",
@@ -366,11 +394,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "11f495bc9370b40c",
-      "rank": 12,
+      "rank": 13,
       "title": "Gold price outlook: Goldman Sachs tips record highs",
       "summary": "Goldman Sachs forecasts gold recovering to $4,650 an ounce by the end of 2027 and $5,600 by the end of 2028, Mining.com.au reports, on sustained central-bank purchases averaging about 60 tonnes a month. UBS also maintains a $5,000 end-2027 forecast, the report says, even as further monetary tightening and elevated real yields weigh near term.",
       "url": "https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/",
@@ -393,7 +421,7 @@
     },
     {
       "id": "8f5a14a12beabb60",
-      "rank": 13,
+      "rank": 14,
       "title": "Tokenized gold holdings rise 52% in 2026 despite 14% gold price drop, Birdeye data shows",
       "summary": "Gold ounces held through digital tokens rose about 52% from the end of 2025 to December 5 even as gold prices fell 14%, Birdeye data show, Crypto Briefing reports. Tokenized commodities grew 31% in value to about $4.63 billion, with Tether Gold accounting for nearly all the net growth, rising from about $1.8 billion to $2.8 billion.",
       "url": "https://cryptobriefing.com/tokenized-gold-holdings-rise-52-percent/",
@@ -415,7 +443,7 @@
     },
     {
       "id": "c2b12ac8ff4191b8",
-      "rank": 14,
+      "rank": 15,
       "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?",
       "summary": "Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.",
       "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756",
@@ -438,7 +466,7 @@
     },
     {
       "id": "ed4d5fe36fe7fcff",
-      "rank": 15,
+      "rank": 16,
       "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
       "summary": "Gold and silver saw record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking, the Economic Times reports. It says near-term prospects remain cautious, while central-bank purchases, geopolitical risks and industrial demand support a constructive longer-term outlook.",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
@@ -463,7 +491,7 @@
     },
     {
       "id": "e1067b79e5ce1b1e",
-      "rank": 16,
+      "rank": 17,
       "title": "Gold 2027 outlook: can XAU/USD regain its shine?",
       "summary": "FOREX is cautiously optimistic on gold for 2027, saying lower oil prices, a softer US dollar and continued central-bank buying could support a recovery after a fall of about 38% from January’s record. It flags further Fed and major central-bank tightening early in the year as the main risk, with $4,000 the level it says bulls need to reclaim.",
       "url": "https://www.forex.com/en-us/news-and-analysis/gold-2027-outlook-can-xau-usd-regain-its-shine/",
@@ -482,31 +510,6 @@
       "category": "global",
       "metals": [
         "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b91a7d784e433e36",
-      "rank": 17,
-      "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
-      "summary": "Indian stock exchanges and MCX will be closed on Friday, December 25, 2026, for Christmas, Mint reports. The holiday affects equity, derivatives, currency and other segments, while MCX will suspend both its morning and evening sessions, it says.",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-19T13:32:15Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b91a7d784e433e36.jpg",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
       ],
       "breaking": false
     },
