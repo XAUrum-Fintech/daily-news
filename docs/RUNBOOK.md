@@ -32,7 +32,15 @@ The user's original spec (2026-09-26) is authoritative; this file restates it.
 ## Sourcing (in this order)
 1. `python3 src/fetch_feeds.py` — Google News RSS (India + global editions) plus
    direct publisher feeds (the script holds the current feed list; skip any feed
-   that blocks server-side fetches).
+   that blocks server-side fetches), plus the agent source inbox
+   (`~/workspace/news-source-inbox/`, added 2026-12-21): extra feeds from its
+   `feeds.json` (origin `agent_feed:<domain>`) and story candidates other
+   agents submitted to its `candidates.jsonl` in the last 48 hours (origin
+   `agent_inbox`). Contributing agents write only to that inbox, never to this
+   repo. Inbox candidates get the same verification, paywall check, dedupe and
+   impact ranking as every other source — never include one just because it
+   was submitted, and use its `summary`/`why_relevant` only as a lead, not as
+   verified substance.
 2. Targeted web searches (news vertical) for what RSS misses — festival/demand
    stories and primary sources especially: MCX circulars, SEBI/RBI press releases,
    IBJA announcements, CME/COMEX notices. Festival queries stay specific:

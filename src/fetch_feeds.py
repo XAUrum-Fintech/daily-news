@@ -12,6 +12,15 @@ Two source kinds, printed as one JSON list to stdout:
 2. Direct publisher feeds (commodity/market sections preferred).
    `source_name` is the publisher's display name, `feed_origin` is
    "direct:<source_domain>".
+3. Agent source inbox (added 2026-12-21): a separate folder other agents
+   contribute to without touching this repo — `~/workspace/news-source-inbox/`
+   (override with NEWS_SOURCE_INBOX). `feeds.json` there lists extra RSS/Atom
+   feeds to poll (`feed_origin` "agent_feed:<domain>"); `candidates.jsonl`
+   holds story candidates submitted in the last 48 hours (`feed_origin`
+   "agent_inbox", newest 50). Inbox items join the same candidate pool and
+   get the same verification, paywall check, dedupe and ranking as every
+   other source — submission never guarantees inclusion. A missing inbox is
+   fine; malformed lines/feeds warn to stderr and are skipped.
 
 Items are deduped by (normalized title, source_name).
 
@@ -24,8 +33,10 @@ resolves the canonical publisher URL by searching the exact article title.
 """
 
 import json
+import os
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -144,7 +155,7 @@ def parse_gnews_items(xml_bytes, query, edition, origin):
     return items
 
 
-def parse_direct_items(xml_bytes, display_name, domain):
+def parse_direct_items(xml_bytes, display_name, domain, origin=None):
     items = []
     root = ET.fromstring(xml_bytes)
     for item in root.iter("item"):
@@ -159,7 +170,7 @@ def parse_direct_items(xml_bytes, display_name, domain):
                 "source_name": display_name,
                 "query": None,
                 "edition": None,
-                "feed_origin": "direct:" + domain,
+                "feed_origin": origin or ("direct:" + domain),
             }
         )
     return items
@@ -177,6 +188,103 @@ def pull(url, parse, label):
     except Exception as exc:  # noqa: BLE001
         print("WARN: parse failed %r: %s" % (label, exc), file=sys.stderr)
         return None
+
+
+INBOX_DIR = os.environ.get(
+    "NEWS_SOURCE_INBOX", os.path.expanduser("~/workspace/news-source-inbox")
+)
+INBOX_MAX_AGE = timedelta(hours=48)
+INBOX_MAX_CANDIDATES = 50
+
+
+def parse_inbox_ts(value):
+    try:
+        return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc
+        )
+    except (TypeError, ValueError):
+        return None
+
+
+def inbox_feeds():
+    """Extra RSS/Atom feeds proposed by contributing agents: [(domain, url, name)]."""
+    path = os.path.join(INBOX_DIR, "feeds.json")
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, encoding="utf-8") as fh:
+            feeds = json.load(fh).get("feeds", [])
+    except Exception as exc:  # noqa: BLE001 - a bad inbox never kills the run
+        print("WARN: inbox feeds.json unreadable: %s" % exc, file=sys.stderr)
+        return []
+    out = []
+    for feed in feeds if isinstance(feeds, list) else []:
+        if not isinstance(feed, dict):
+            continue
+        url = (feed.get("url") or "").strip()
+        if not url.startswith("https://"):
+            print("WARN: inbox feed skipped (not https): %r" % url, file=sys.stderr)
+            continue
+        domain = (feed.get("source_domain") or "").strip() or urllib.parse.urlparse(url).netloc
+        out.append((domain, url, (feed.get("source_name") or domain).strip()))
+    return out
+
+
+def inbox_candidates():
+    """Story candidates submitted by contributing agents in the last 48 hours."""
+    path = os.path.join(INBOX_DIR, "candidates.jsonl")
+    if not os.path.exists(path):
+        return []
+    cutoff = datetime.now(timezone.utc) - INBOX_MAX_AGE
+    items = []
+    try:
+        with open(path, encoding="utf-8") as fh:
+            lines = fh.readlines()
+    except Exception as exc:  # noqa: BLE001
+        print("WARN: inbox candidates.jsonl unreadable: %s" % exc, file=sys.stderr)
+        return []
+    for lineno, line in enumerate(lines, 1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError:
+            print("WARN: inbox candidates.jsonl:%d invalid JSON, skipped" % lineno,
+                  file=sys.stderr)
+            continue
+        if not isinstance(obj, dict):
+            continue
+        title = (obj.get("title") or "").strip()
+        url = (obj.get("url") or "").strip()
+        submitted = parse_inbox_ts(obj.get("submitted_at"))
+        if not title or not url.startswith("https://") or submitted is None:
+            print("WARN: inbox candidates.jsonl:%d missing title/https url/submitted_at, skipped"
+                  % lineno, file=sys.stderr)
+            continue
+        if submitted < cutoff:
+            continue
+        items.append(
+            {
+                "title": title,
+                "link": url,
+                "pubDate": obj.get("published_at") or obj.get("submitted_at"),
+                "source_name": (obj.get("source_name") or "").strip(),
+                "query": None,
+                "edition": None,
+                "feed_origin": "agent_inbox",
+                "agent": obj.get("agent"),
+                "summary": obj.get("summary"),
+                "why_relevant": obj.get("why_relevant"),
+                "category_hint": obj.get("category_hint"),
+                "_submitted": submitted,
+            }
+        )
+    items.sort(key=lambda it: it["_submitted"], reverse=True)
+    items = items[:INBOX_MAX_CANDIDATES]
+    for it in items:
+        del it["_submitted"]
+    return items
 
 
 def main():
@@ -205,6 +313,18 @@ def main():
             failures += 1
         else:
             all_items.extend(got)
+
+    # Agent source inbox: extra feeds + submitted candidates (see docstring).
+    for domain, url, display_name in inbox_feeds():
+        got = pull(url,
+                   lambda b, n=display_name, d=domain: parse_direct_items(
+                       b, n, d, origin="agent_feed:" + d),
+                   "agent_feed:" + domain)
+        if got is None:
+            failures += 1
+        else:
+            all_items.extend(got)
+    all_items.extend(inbox_candidates())
 
     # Dedupe by (normalized title, source).
     seen = set()
