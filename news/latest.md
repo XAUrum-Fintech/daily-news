@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-21T03:00Z
+# Gold & Silver for Indian buyers · 2026-12-21T04:00Z
 
 > Gold rebounds in Asia after second weekly fall, PCE test ahead
 
@@ -24,7 +24,7 @@ Spot gold rose 0.6% to $3,677 an ounce and silver 1% to $43.33 early Monday, wit
 - **Monday rebound after two weekly falls**: Spot gold rose 0.6% to $3,677.09 an ounce early Monday and silver gained 1%, Reuters reports, after a nearly 2% weekly fall left MCX gold at Rs 1,25,800 per 10 g. (stories 1, 2, 4)
 - **PCE is the Christmas-week test**: Analysts cited by The Hindu BusinessLine and StoneX point to Wednesday's US PCE inflation as the key trigger for Fed hike expectations in a holiday-shortened week. (stories 3, 12, 1)
 - **Silver's industrial risk stands out**: Dhanam says weakening industrial demand leaves silver more exposed than gold into 2027, and experts cited by IndiaIPO expect consolidation in early 2027 after a near-64% fall from this year's peak. (stories 7, 8, 15, 20)
-- **Price dip lifts jewellery hopes**: November's price dip lifted Indian jewellery, ETF and digital gold buying, WGC data show, and Mint reports postponed wedding-season purchases could return with gold well below its January peak. (stories 6, 9, 10)
+- **Dip lifts buying, strains gold lenders**: November's dip lifted Indian jewellery, ETF and digital gold buying, WGC data show, while Mint reports gold-loan NBFCs face rising Stage 2 loans and auction risk. (stories 6, 9, 10)
 - **Dollar run caps bullion**: The dollar index is heading for an eighth straight weekly gain and testing 106-107, reports say, while 2.86% US real yields keep pressure on dollar-priced gold and silver. (stories 4, 11)
 
 ## Stories
@@ -44,8 +44,8 @@ Spot gold rose 0.6% to $3,677 an ounce and silver 1% to $43.33 early Monday, wit
    Silver enters 2027 more exposed than gold, Dhanam reports, as weaker industrial demand adds to pressure from higher interest rates and a stronger dollar. It puts MCX gold at Rs 1,25,800 per 10 grams and silver at Rs 1,51,400 per kg after weekly falls of nearly 2% and about 1.5% internationally, and says registered COMEX silver inventories fell 28.1% in a month to 73.2 million ounces.
 8. [Silver price forecast, 2027: Crash or comeback? Experts see neither as prediction but hint at consolidation - here’s why](https://www.indiaipo.in/news/detail/silver-price-forecast-2027-crash-or-comeback-experts-see-neither-as-prediction-but-hint-at-consolidation-heres-why) — *IndiaIPO*, 2026-12-20T10:37:00Z
    Experts expect silver to consolidate in the first three to four months of 2027 rather than crash again or rebound sharply, IndiaIPO reports, after MCX March silver closed Friday at Rs 1,51,400 per kg, down nearly 64% from above Rs 4 lakh this year. PL Capital sees MCX silver at Rs 1,46,000-1,90,000 per kg; Metals Focus cites a firmer dollar and weaker solar demand.
-9. [How falling gold prices could revive India's jewellery sales after months of weak demand](https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html) — *Mint*, 2026-12-19T07:28:00Z
-   Gold near Rs 1.28 lakh per 10 grams this week is about 27% below its January peak, Mint reports, raising hopes that postponed wedding-season jewellery purchases return after demand fell 20% by volume in July-September. Jewellers are shifting to lighter and 18-carat designs, while a weak monsoon could slow rural recovery.
+9. [Gold rush has cooled, and lenders have a growth problem coming up](https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html) — *Mint*, 2026-12-21T01:00:56Z
+   Gold-price volatility over the next three months could pressure India's gold-loan NBFCs, Mint reports, after Stage 2 loans rose to 1.6% in the September quarter from 0.6%. Shares of Manappuram, Muthoot, Fedbank and IIFL Finance fell 6-21% in a month, and experts cited by Mint warn further corrections could lift auctions and erode earnings.
 10. [Rising jewellery revenues and falling gold volumes: Decoding India's changing gold consumption](https://www.thehindubusinessline.com/markets/gold/rising-jewellery-revenues-and-falling-gold-volumes-decoding-indias-changing-gold-consumption/article71834282.ece) — *The Hindu BusinessLine*, 2026-12-20T01:00:00Z
    India's gold jewellery demand fell 18% by volume to 241 tonnes in January-September 2026 while consumer spending rose 29% to Rs 3.62 lakh crore, World Gold Council data cited by The Hindu BusinessLine show. The piece says buyers are shifting to lightweight, lower-carat and studded designs, and old gold exchange accounted for 40-60% of sales at many stores in November.
 11. [Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff](https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833) — *FXEmpire*, 2026-12-20T18:23:31Z
