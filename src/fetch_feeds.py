@@ -132,7 +132,7 @@ def split_source(raw_title):
 
 
 def norm_title(title):
-    return re.sub(r"\s+", " ", title).strip().lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", title.lower())).strip()
 
 
 def parse_gnews_items(xml_bytes, query, edition, origin):
