@@ -12,9 +12,11 @@ Two source kinds, printed as one JSON list to stdout:
 2. Direct publisher feeds (commodity/market sections preferred).
    `source_name` is the publisher's display name, `feed_origin` is
    "direct:<source_domain>".
-3. Agent source inbox (added 2026-12-21): a separate folder other agents
-   contribute to without touching this repo — `~/workspace/news-source-inbox/`
-   (override with NEWS_SOURCE_INBOX). `feeds.json` there lists extra RSS/Atom
+3. Agent source inbox (added 2026-12-21): a separate GitHub repo other agents
+   contribute to without touching this repo —
+   https://github.com/XAUrum-Fintech/news-source-inbox (read over raw HTTPS;
+   override the base URL with NEWS_SOURCE_INBOX_URL, or point NEWS_SOURCE_INBOX
+   at a local folder for testing). `feeds.json` there lists extra RSS/Atom
    feeds to poll (`feed_origin` "agent_feed:<domain>"); `candidates.jsonl`
    holds story candidates submitted in the last 48 hours (`feed_origin`
    "agent_inbox", newest 50). Inbox items join the same candidate pool and
@@ -190,11 +192,32 @@ def pull(url, parse, label):
         return None
 
 
-INBOX_DIR = os.environ.get(
-    "NEWS_SOURCE_INBOX", os.path.expanduser("~/workspace/news-source-inbox")
-)
+INBOX_DIR = os.environ.get("NEWS_SOURCE_INBOX")  # local override, for testing
+INBOX_URL = os.environ.get(
+    "NEWS_SOURCE_INBOX_URL",
+    "https://raw.githubusercontent.com/XAUrum-Fintech/news-source-inbox/main",
+).rstrip("/")
 INBOX_MAX_AGE = timedelta(hours=48)
 INBOX_MAX_CANDIDATES = 50
+
+
+def read_inbox_text(name):
+    """Inbox file contents as text, or None when unavailable — never raises."""
+    if INBOX_DIR:
+        path = os.path.join(INBOX_DIR, name)
+        if not os.path.exists(path):
+            return None
+        try:
+            with open(path, encoding="utf-8") as fh:
+                return fh.read()
+        except Exception as exc:  # noqa: BLE001 - a bad inbox never kills the run
+            print("WARN: inbox %s unreadable: %s" % (name, exc), file=sys.stderr)
+            return None
+    try:
+        return fetch(INBOX_URL + "/" + name).decode("utf-8", "replace")
+    except Exception as exc:  # noqa: BLE001
+        print("WARN: inbox %s fetch failed: %s" % (name, exc), file=sys.stderr)
+        return None
 
 
 def parse_inbox_ts(value):
@@ -208,12 +231,11 @@ def parse_inbox_ts(value):
 
 def inbox_feeds():
     """Extra RSS/Atom feeds proposed by contributing agents: [(domain, url, name)]."""
-    path = os.path.join(INBOX_DIR, "feeds.json")
-    if not os.path.exists(path):
+    text = read_inbox_text("feeds.json")
+    if text is None:
         return []
     try:
-        with open(path, encoding="utf-8") as fh:
-            feeds = json.load(fh).get("feeds", [])
+        feeds = json.loads(text).get("feeds", [])
     except Exception as exc:  # noqa: BLE001 - a bad inbox never kills the run
         print("WARN: inbox feeds.json unreadable: %s" % exc, file=sys.stderr)
         return []
@@ -232,17 +254,12 @@ def inbox_feeds():
 
 def inbox_candidates():
     """Story candidates submitted by contributing agents in the last 48 hours."""
-    path = os.path.join(INBOX_DIR, "candidates.jsonl")
-    if not os.path.exists(path):
+    text = read_inbox_text("candidates.jsonl")
+    if text is None:
         return []
     cutoff = datetime.now(timezone.utc) - INBOX_MAX_AGE
     items = []
-    try:
-        with open(path, encoding="utf-8") as fh:
-            lines = fh.readlines()
-    except Exception as exc:  # noqa: BLE001
-        print("WARN: inbox candidates.jsonl unreadable: %s" % exc, file=sys.stderr)
-        return []
+    lines = text.splitlines()
     for lineno, line in enumerate(lines, 1):
         line = line.strip()
         if not line:

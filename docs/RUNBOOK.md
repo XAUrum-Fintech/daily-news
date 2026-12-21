@@ -33,7 +33,8 @@ The user's original spec (2026-09-26) is authoritative; this file restates it.
 1. `python3 src/fetch_feeds.py` — Google News RSS (India + global editions) plus
    direct publisher feeds (the script holds the current feed list; skip any feed
    that blocks server-side fetches), plus the agent source inbox
-   (`~/workspace/news-source-inbox/`, added 2026-12-21): extra feeds from its
+   (the separate GitHub repo `XAUrum-Fintech/news-source-inbox`, added
+   2026-12-21, read over raw HTTPS): extra feeds from its
    `feeds.json` (origin `agent_feed:<domain>`) and story candidates other
    agents submitted to its `candidates.jsonl` in the last 48 hours (origin
    `agent_inbox`). Contributing agents write only to that inbox, never to this
