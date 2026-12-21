@@ -1,41 +1,41 @@
-# Gold & Silver for Indian buyers · 2026-12-21T04:00Z
+# Gold & Silver for Indian buyers · 2026-12-21T05:00Z
 
-> Gold rebounds in Asia after second weekly fall, PCE test ahead
+> MCX opens lower as yields and dollar weigh, spot gold firms
 
-Spot gold rose 0.6% to $3,677.09 an ounce in early Asian trade on Monday and silver gained 1% to $43.33, Reuters reports, after bullion's nearly 2% weekly fall. MCX February gold closed the week at Rs 1,25,800 per 10 grams and March silver at Rs 1,51,400 per kg. Traders price an 84% chance of a January Fed rate increase, with Wednesday's US PCE inflation the key test in a Christmas-shortened week.
+MCX gold opened 0.31% lower at Rs 1,25,330 per 10 grams and silver fell 0.23% to Rs 1,51,060 per kg on Monday, Upstox reports, as US yields above 4.98% and a dollar index above 106.28 weighed. Earlier, spot gold rose 0.5% to $3,673.54 an ounce and silver 0.9% to $43.27 as the dollar eased, Reuters reports. Traders price an 84% chance of a January Fed rate increase ahead of Wednesday's US PCE inflation data.
 
-- Spot gold rose 0.6% to $3,677.09 an ounce early Monday and silver gained 1% to $43.33, Reuters reports.
-- MCX February gold closed the week at Rs 1,25,800 per 10 g and March silver at Rs 1,51,400 per kg.
+- MCX gold opened at Rs 1,25,330 per 10 g and silver at Rs 1,51,060 per kg on Monday, Upstox reports.
+- Spot gold rose 0.5% to $3,673.54 an ounce and silver 0.9% to $43.27 early Monday, Reuters reports.
 - Traders price an 84% chance of a January Fed rate increase, Reuters reports, ahead of Wednesday's US PCE data.
-- Asian physical demand stayed subdued last week, though lower prices drew some Indian buyers back, Reuters says.
+- MCX February gold fell 1.58% last week to Rs 1,25,800 per 10 g and silver settled at Rs 1,51,400 per kg.
 - Indian gold ETFs drew Rs 9,080 crore in November and digital gold purchases rose 70% this year, WGC data show.
 
 ## Today's brief
 
-**Gold rebounds in Asia as PCE test nears**
+**MCX opens lower despite firmer spot gold**
 
-Spot gold rose 0.6% to $3,677 an ounce and silver 1% to $43.33 early Monday, with US PCE data due Wednesday.
+MCX gold opened at Rs 1,25,330 per 10 g and silver at Rs 1,51,060 per kg, while spot gold rose 0.5% to $3,673.54.
 
-- Reuters says the rebound follows a near-2% weekly fall, with traders pricing a high chance of a January Fed rate increase.
-- MCX gold and silver closed the week lower, and Reuters says lower prices drew some Indian buyers back last week.
+- Upstox says yields above 4.98% and a dollar index above 106.28 weighed on MCX at the open, even as Reuters reported a softer dollar earlier.
+- MCX gold fell 1.58% last week, while November's dip lifted Indian jewellery, ETF and digital gold buying, WGC data show.
 - US core PCE inflation is due Wednesday at 7:00 pm IST; a firmer reading could lift Fed hike bets and pressure bullion.
 
 ## Trending
-- **Monday rebound after two weekly falls**: Spot gold rose 0.6% to $3,677.09 an ounce early Monday and silver gained 1%, Reuters reports, after a nearly 2% weekly fall left MCX gold at Rs 1,25,800 per 10 g. (stories 1, 2, 4)
-- **PCE is the Christmas-week test**: Analysts cited by The Hindu BusinessLine and StoneX point to Wednesday's US PCE inflation as the key trigger for Fed hike expectations in a holiday-shortened week. (stories 3, 12, 1)
-- **Silver's industrial risk stands out**: Dhanam says weakening industrial demand leaves silver more exposed than gold into 2027, and experts cited by IndiaIPO expect consolidation in early 2027 after a near-64% fall from this year's peak. (stories 7, 8, 15, 20)
+- **MCX open lags firmer spot**: MCX gold and silver opened lower on Monday as yields above 4.98% and a dollar index above 106.28 weighed, even after spot gold rose 0.5% to $3,673.54 an ounce earlier, reports say. (stories 1, 2, 3)
+- **PCE is the Christmas-week test**: Analysts cited by The Hindu BusinessLine and StoneX point to Wednesday's US PCE inflation as the key trigger for Fed hike expectations in a holiday-shortened week. (stories 4, 12, 2)
+- **Silver's industrial risk stands out**: Dhanam says weakening industrial demand leaves silver more exposed than gold into 2027, and experts cited by IndiaIPO expect consolidation in early 2027. (stories 7, 8, 18)
 - **Dip lifts buying, strains gold lenders**: November's dip lifted Indian jewellery, ETF and digital gold buying, WGC data show, while Mint reports gold-loan NBFCs face rising Stage 2 loans and auction risk. (stories 6, 9, 10)
-- **Dollar run caps bullion**: The dollar index is heading for an eighth straight weekly gain and testing 106-107, reports say, while 2.86% US real yields keep pressure on dollar-priced gold and silver. (stories 4, 11)
+- **Dollar run caps bullion**: Reports say the dollar index is testing 106-107 after an eighth straight weekly gain, keeping pressure on dollar-priced gold and silver despite Monday's spot rebound. (stories 11, 2, 1)
 
 ## Stories
-1. [Gold rises as markets await US inflation data for Fed rate clues](https://www.klsescreener.com/v2/news/view/1844357/Gold_rises_as_markets_await_US_inflation_data_for_Fed_rate_clues) — *KLSE Screener*, 2026-12-21T01:11:01Z
-   Spot gold rose 0.6% to $3,677.09 an ounce in early Asian trade on Monday and spot silver gained 1% to $43.33, Reuters reports, after a nearly 2% weekly decline. Traders price an 84% chance of a January Fed rate increase; Wednesday's US PCE inflation is the next test. Lower prices drew some Indian buyers back last week.
-2. [MCX gold rate at ₹1.26 lakh per 10 grams, silver price at ₹1.51 lakh per kg: How to trade precious metals this week?](https://www.livemint.com/market/stock-market-news/mcx-gold-rate-at-1-26-lakh-per-10-grams-silver-price-at-1-51-lakh-per-kg-how-to-trade-precious-metals-this-week-11797820207742.html) — *Mint*, 2026-12-21T02:46:13Z
+1. [Gold, silver market tracker, Dec 21: MCX gold and silver prices fall amid weak global cues](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-21-mcx-gold-and-silver-prices-fall-amid-weak-global-cues-what-s-next-for-precious-metals/article-205343/) — *Upstox*, 2026-12-21T03:52:49Z
+   MCX gold opened 0.31% lower at Rs 1,25,330 per 10 grams and silver fell 0.23% to Rs 1,51,060 per kg on Monday, Upstox reports, as US 10-year yields above 4.98% and a dollar index above 106.28 weighed on sentiment ahead of Wednesday's US PCE data.
+2. [Gold rises on softer dollar ahead of key US inflation data](https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/) — *Reuters*, 2026-12-21T02:48:00Z
+   Spot gold rose 0.5% to $3,673.54 an ounce by 0154 GMT on Monday as the dollar eased off recent highs, Reuters reports, after a near-2% weekly fall. Spot silver gained 0.9% to $43.27, while traders priced an 84% chance of a January Fed rate increase ahead of Wednesday's US PCE data.
+3. [MCX gold rate at ₹1.26 lakh per 10 grams, silver price at ₹1.51 lakh per kg: How to trade precious metals this week?](https://www.livemint.com/market/stock-market-news/mcx-gold-rate-at-1-26-lakh-per-10-grams-silver-price-at-1-51-lakh-per-kg-how-to-trade-precious-metals-this-week-11797820207742.html) — *Mint*, 2026-12-21T02:46:13Z
    MCX February gold fell 1.58% last week to Rs 1,25,800 per 10 grams and March silver settled at Rs 1,51,400 per kg, Mint reports. Choice Equity says gold holds weekly 200-EMA support near Rs 1,24,293 but trades below its daily moving averages, with open interest at 13,130 lots signalling short build-up and RSI below 40.
-3. [Bullion outlook hinges on US inflation data, Fed signals, crude next week](https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece) — *The Hindu BusinessLine*, 2026-12-20T12:51:10Z
+4. [Bullion outlook hinges on US inflation data, Fed signals, crude next week](https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece) — *The Hindu BusinessLine*, 2026-12-20T12:51:10Z
    Gold and silver face a volatile, cautious week as investors weigh US inflation data, Fed signals, the dollar and crude, analysts told PTI. MCX February gold fell 1.54% last week to about Rs 1.25 lakh per 10 grams and March silver 1.44% to about Rs 1.51 lakh per kg. Wednesday's US PCE inflation is the key trigger, Jainam's Ajay Parmar says; markets shut December 25 for Christmas.
-4. [Gold set for second weekly fall as hawkish Fed keeps investors wary](https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms) — *Economic Times*, 2026-12-19T04:09:38Z
-   Spot gold fell 1% to $3,657.16 an ounce on Friday, heading for a second straight weekly decline, Reuters reports via the Economic Times, as a stronger dollar and higher Treasury yields weighed. Traders see an 85% chance of another Fed rate hike in January, and spot silver also fell for a second weekly loss.
 5. [MCX Weekly: Gas Falls, Crude Jumps, Gold Slips](https://www.marketcalls.in/commodities/mcx-weekly-gas-falls-12-crude-jumps-gold-slips.html) — *Marketcalls*, 2026-12-19T13:00:00Z
    MCX February gold ended the week at Rs 1,25,800 per 10 grams, down 1.58%, and March silver at Rs 1,51,400 per kg, down 1.50%, Marketcalls reports, as hawkish Fed remarks and a firmer dollar weighed and a flat rupee kept MCX tracking New York. It says MCX gold stood 0.27% above import parity on Friday and silver 2.84% above.
 6. [Gold price dip sparks buying spree in India: 3 surprising takeaways from the WGC report](https://upstox.com/news/personal-finance/commodities/gold-price-dip-sparks-buying-spree-in-india-3-surprising-takeaways-from-the-wgc-report/article-205334/) — *Upstox*, 2026-12-21T02:33:20Z
@@ -52,19 +52,15 @@ Spot gold rose 0.6% to $3,677 an ounce and silver 1% to $43.33 early Monday, wit
    FXEmpire's analyst says gold remains under pressure as the dollar index, up 1.93% in December after a 2.43% November gain, tests resistance near 106-107 and US 10-year real yields reach 2.86%. The analysis says Fed bill purchases ease funding pressure without signalling rate cuts, and sees the correction possibly continuing near term despite a positive long-term view.
 12. [Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk](https://www.stonex.com/en-gb/news-and-analysis/gold-price-forecast-xau-usd-two-week-selloff-puts-recovery-at-risk/) — *StoneX*, 2026-12-19T17:23:16Z
    Gold faces a crucial test in Christmas week after a two-week selloff left its rebound from November lows unconfirmed, StoneX reports, with converging support near $3,590 an ounce. It says Wednesday's US core PCE report could reshape January Fed hike expectations, and thin holiday liquidity may magnify the reaction.
-13. [Gold in 2026: 10 investing lessons from the yellow metal’s historic drop in 2026](https://upstox.com/news/personal-finance/commodities/gold-in-2026-10-investing-lessons-from-the-yellow-metal-s-historic-drop-in-2026/article-205314/) — *Upstox*, 2026-12-20T16:04:00Z
-   Domestic 24-karat gold peaked at Rs 1,78,850 per 10 grams on January 29 before sliding to Rs 1,23,280 by November 25, Upstox reports, as Fed hikes, a stronger dollar and high yields weighed. It notes record Indian gold ETF inflows of Rs 24,039.96 crore in January and central banks adding 40 tonnes in October.
-14. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — *Economic Times*, 2026-12-19T06:14:07Z
+13. [Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms) — *Economic Times*, 2026-12-19T06:14:07Z
    Gold and silver hit record highs in early 2026 before sharp corrections, the Economic Times reports: spot gold peaked near $5,595 an ounce in late January and silver near $121.65, while MCX gold fell about 31% from Rs 1,82,130 per 10 grams and MCX silver nearly 64% from Rs 4,26,992 per kg. A stronger dollar, rising yields and profit-booking drove the reversal, Geojit's Hareesh V writes.
-15. [Silver Price Falls 5.7% to ₹1.65 Lakh/kg in India](https://hdfcsky.com/news/silver-slides-5-7percent-to-rs165000-kg-as-hawkish-fed-lifts-dollar-to-106-copper-zinc-tin-rally-on-short-covering) — *HDFCSky*, 2026-12-19T11:50:10Z
-   Indian physical silver settled at Rs 1,65,000 per kg on Friday, down 5.71% for a second weekly fall, HDFCSky reports, as the dollar index held near 106 and hawkish Fed guidance weighed. It says the gold-silver ratio widened to about 86, silver's highest relative discount in over 15 months, as industrial-demand worries amplified the slide.
-16. [Experts are not optimistic about gold price in 2027. Here's why](https://beincrypto.com/gold-2027-outlook-robin-brooks/) — *BeInCrypto*, 2026-12-20T12:42:44Z
+14. [Experts are not optimistic about gold price in 2027. Here's why](https://beincrypto.com/gold-2027-outlook-robin-brooks/) — *BeInCrypto*, 2026-12-20T12:42:44Z
    Economist Robin Brooks argues gold will struggle to hold above $4,000 an ounce in 2027 even with sharply higher central-bank buying, BeInCrypto reports, as potential Fed rate hikes keep real yields firm. Major banks sit higher but have cooled: JPMorgan sees $4,500-$4,600, Goldman Sachs $4,650 and UBS $5,000, the report says.
-17. [AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas](https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html) — *Rural Voice*, 2026-12-19T09:11:11Z
+15. [AIKS demands 12-month moratorium on gold loan auctions in drought-hit areas](https://eng.ruralvoice.in/national/aiks-demands-12-month-moratorium-on-gold-loan-auctions-in-drought-hit-areas-calls-for-tala-thoko-agitation.html) — *Rural Voice*, 2026-12-19T09:11:11Z
    The All India Kisan Sabha on Saturday demanded a 12-month halt to auctions of farmers' pledged gold in drought-hit areas and inclusion of gold loans in waiver and restructuring measures, Rural Voice reports. It said advertised gold lots had risen to more than 19,000 and outstanding gold loans reached Rs 23.30 lakh crore by September, as falling prices raised repayment pressure.
-18. [Gold Could Rise to $5,000 an Ounce in Second Half of Next Year](https://en.bloomingbit.io/feed/news/126969) — *BloomingBit*, 2026-12-20T06:27:04Z
+16. [Gold Could Rise to $5,000 an Ounce in Second Half of Next Year](https://en.bloomingbit.io/feed/news/126969) — *BloomingBit*, 2026-12-20T06:27:04Z
    State Street puts a 65% probability on gold rising to $4,500-$5,000 an ounce in the second half of 2027, BloomingBit reports, after trading at $3,500 to just above $4,000 early in the year. Aakash Doshi says the Fed’s hawkish stance may peak this winter and expects central banks to buy about 876 tonnes in 2027.
-19. [Gold price outlook: Goldman Sachs tips record highs](https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/) — *Mining.com.au*, 2026-12-20T00:19:17Z
+17. [Gold price outlook: Goldman Sachs tips record highs](https://mining.com.au/goldman-sachs-forecasts-record-gold-prices-2028/) — *Mining.com.au*, 2026-12-20T00:19:17Z
    Goldman Sachs forecasts gold recovering to $4,650 an ounce by the end of 2027 and $5,600 by the end of 2028, Mining.com.au reports, on sustained central-bank purchases averaging about 60 tonnes a month. UBS also maintains a $5,000 end-2027 forecast, the report says, even as further monetary tightening and elevated real yields weigh near term.
-20. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
+18. [Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?](https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756) — *FXEmpire*, 2026-12-19T12:23:20Z
    Silver faces a firm dollar near a 21-month high and elevated Treasury yields, FXEmpire reports, with spot silver holding a short-term support zone around $42.74 to $41.67 an ounce. Traders are weighing the risk of further Fed rate increases in January and March, the report says, as officials flag stubborn inflation.
