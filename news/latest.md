@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-22T02:00Z
+# Gold & Silver for Indian buyers · 2026-12-22T03:00Z
 
-> Gold steadies near $3,624 in Asia after Monday's yield-driven slide
+> Gold slips to near three-week low as Fed hike bets build
 
-Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday and silver gained 0.5% to $42.24, Reuters reports, after Monday's fall toward $3,600 as US Treasury yields breached 5%. MCX gold traded near Rs 1.25 lakh per 10 grams and silver near Rs 1.51 lakh per kg on Monday, MCX revived its bullion index futures, and Wednesday's US PCE data is the next test.
+Spot gold eased 0.1% to $3,614.83 an ounce in early Tuesday trade, its lowest since December 2, reports say, while silver rose 0.2% to $42.12. Monday's slide took gold toward $3,600 as US Treasury yields breached 5%, MCX gold traded near Rs 1.25 lakh per 10 grams on Monday, and Wednesday's US PCE data is the next test.
 
-- Spot gold steadied at $3,623.94 an ounce in Asia; silver gained 0.5% to $42.24, Reuters reports.
+- Spot gold eased 0.1% to $3,614.83 an ounce early Tuesday, near a three-week low; silver rose 0.2% to $42.12, reports say.
 - Spot gold ended Monday at $3,617.10 an ounce, down 1.09%, as Treasury yields breached 5%, Kitco reports.
-- MCX revived cash-settled bullion index futures; cross-margining can cut initial margin by up to 75%, reports say.
+- Traders priced an 85% chance of a January Fed rate hike ahead of Wednesday's US PCE data, reports say.
 - MCX gold traded near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, reports say.
-- US PCE inflation data is due Wednesday; reports call it the key trigger for bullion this week.
+- MCX revived cash-settled bullion index futures; cross-margining can cut initial margin by up to 75%, reports say.
 
 ## Today's brief
 
@@ -21,19 +21,19 @@ Spot gold steadied at $3,623.94 an ounce and silver rose 0.5% to $42.24 after Mo
 - US core PCE inflation on Wednesday at 7:00 pm IST is the next test for Fed hike expectations, reports say.
 
 ## Trending
-- **Gold steadies after yield shock**: Spot gold held near $3,623.94 an ounce in Asia after Monday's slide toward $3,600, Reuters and Kitco report, as yields above 5% kept Fed hike bets in focus. (stories 2, 1, 3)
+- **Gold near three-week low**: Spot gold eased to $3,614.83 an ounce early Tuesday, near a three-week low, reports say, as yields above 5% and January Fed hike bets kept pressure on bullion. (stories 1, 3, 2)
 - **MCX revives bullion index futures**: MCX revived its cash-settled bullion index futures, offering gold and silver exposure in one contract, with cross-margining that can lower initial margin by up to 75%. (stories 4)
 - **MCX stays subdued**: Reports put MCX gold near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, with dollar strength and Fed hike fears capping a spot rebound. (stories 7, 15, 16)
 - **Gold-loan stress reaches Parliament**: PSU banks sent 12,111 auction notices in six months, the Finance Minister urged reasonable time for borrowers, and she said no change to gold-loan norms is proposed. (stories 9, 10, 12)
 - **Silver tests support**: Comex silver settled 1.92% lower at $41.925 on Monday, and FXEmpire says spot silver is testing support near $41.67 after six days of pressure. (stories 6, 14, 13)
 
 ## Stories
-1. [Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%](https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall) — *Kitco*, 2026-12-21T22:12:38Z
+1. [Gold hits near three-week low; US inflation data in focus](https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms) — *Economic Times*, 2026-12-22T02:20:56Z
+   Spot gold eased 0.1% to $3,614.83 an ounce in early Tuesday trade, touching its lowest since December 2, the Economic Times reports, as traders priced an 85% chance of a January Fed rate hike. Spot silver rose 0.2% to $42.12, with Wednesday's US PCE inflation data the next test for rate expectations.
+2. [Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%](https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall) — *Kitco*, 2026-12-21T22:12:38Z
    Spot gold was last at $3,617.10 an ounce on Monday, down 1.09%, and silver fell 1.86% to $41.98, Kitco reports, extending Friday's losses as the US 10-year Treasury yield climbed above 5% and expectations of further Fed rate increases weighed on precious metals despite a modest retreat in the dollar.
-2. [Gold steadies as markets await US inflation data for rate clues](https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/) — *Reuters*, 2026-12-22T00:49:08Z
+3. [Gold steadies as markets await US inflation data for rate clues](https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/) — *Reuters*, 2026-12-22T00:49:08Z
    Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday after Monday's near three-week low, Reuters reports, while spot silver gained 0.5% to $42.24. Traders priced an 85% chance of a January Fed rate hike ahead of Wednesday's US PCE inflation data.
-3. [Gold price slips to near three-week low as rate-hike bets lift yields](https://www.mining.com/web/gold-price-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/) — *MINING.COM*, 2026-12-21T17:19:30Z
-   Spot gold fell 0.9% to $3,625.57 an ounce on Monday, near a three-week low, as US Treasury yields rose above 5% on bets the Federal Reserve will raise rates next year, Reuters reports. Traders priced an 85% chance of a January increase ahead of Wednesday's US inflation data; gold is down over 15% in 2026.
 4. [MCX revives bullion index futures, offering exposure to gold and silver](https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html) — *Business Standard*, 2026-12-21T18:24:35Z
    MCX has revived its cash-settled bullion index futures contract, Business Standard reports, giving participants exposure to gold and silver futures in a single contract. A cross-margin facility can lower initial margin requirements by up to 75 per cent.
 5. [Gold Futures Settle Lower As Yields Rise](https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930) — *Wall Street Journal*, 2026-12-21T19:23:00Z

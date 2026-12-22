@@ -1,20 +1,20 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-22T02:00Z",
- "generated_at": "2026-12-22T02:02:20Z",
+ "edition_id": "2026-12-22T03:00Z",
+ "generated_at": "2026-12-22T03:01:19Z",
  "window": {
-  "from": "2026-12-22T00:00:00Z",
-  "to": "2026-12-22T02:00:00Z"
+  "from": "2026-12-22T02:00:00Z",
+  "to": "2026-12-22T03:00:00Z"
  },
  "insights": {
-  "headline": "Gold steadies near $3,624 in Asia after Monday's yield-driven slide",
-  "summary": "Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday and silver gained 0.5% to $42.24, Reuters reports, after Monday's fall toward $3,600 as US Treasury yields breached 5%. MCX gold traded near Rs 1.25 lakh per 10 grams and silver near Rs 1.51 lakh per kg on Monday, MCX revived its bullion index futures, and Wednesday's US PCE data is the next test.",
+  "headline": "Gold slips to near three-week low as Fed hike bets build",
+  "summary": "Spot gold eased 0.1% to $3,614.83 an ounce in early Tuesday trade, its lowest since December 2, reports say, while silver rose 0.2% to $42.12. Monday's slide took gold toward $3,600 as US Treasury yields breached 5%, MCX gold traded near Rs 1.25 lakh per 10 grams on Monday, and Wednesday's US PCE data is the next test.",
   "points": [
-   "Spot gold steadied at $3,623.94 an ounce in Asia; silver gained 0.5% to $42.24, Reuters reports.",
+   "Spot gold eased 0.1% to $3,614.83 an ounce early Tuesday, near a three-week low; silver rose 0.2% to $42.12, reports say.",
    "Spot gold ended Monday at $3,617.10 an ounce, down 1.09%, as Treasury yields breached 5%, Kitco reports.",
-   "MCX revived cash-settled bullion index futures; cross-margining can cut initial margin by up to 75%, reports say.",
+   "Traders priced an 85% chance of a January Fed rate hike ahead of Wednesday's US PCE data, reports say.",
    "MCX gold traded near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, reports say.",
-   "US PCE inflation data is due Wednesday; reports call it the key trigger for bullion this week."
+   "MCX revived cash-settled bullion index futures; cross-margining can cut initial margin by up to 75%, reports say."
   ],
   "brief": {
    "schema": "orob-brief.v1",
@@ -52,12 +52,12 @@
  },
  "trending": [
   {
-   "title": "Gold steadies after yield shock",
-   "summary": "Spot gold held near $3,623.94 an ounce in Asia after Monday's slide toward $3,600, Reuters and Kitco report, as yields above 5% kept Fed hike bets in focus.",
+   "title": "Gold near three-week low",
+   "summary": "Spot gold eased to $3,614.83 an ounce early Tuesday, near a three-week low, reports say, as yields above 5% and January Fed hike bets kept pressure on bullion.",
    "item_ids": [
+    "bdf800bc52ffd496",
     "2ae2f0714f9cf776",
-    "88aa0890ff7ff843",
-    "3420329e461ea4e1"
+    "88aa0890ff7ff843"
    ]
   },
   {
@@ -97,8 +97,34 @@
  ],
  "items": [
   {
-   "id": "88aa0890ff7ff843",
+   "id": "bdf800bc52ffd496",
    "rank": 1,
+   "title": "Gold hits near three-week low; US inflation data in focus",
+   "summary": "Spot gold eased 0.1% to $3,614.83 an ounce in early Tuesday trade, touching its lowest since December 2, the Economic Times reports, as traders priced an 85% chance of a January Fed rate hike. Spot silver rose 0.2% to $42.12, with Wednesday's US PCE inflation data the next test for rate expectations.",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+   "source": "Economic Times",
+   "source_domain": "economictimes.indiatimes.com",
+   "publisher_id": "economic-times",
+   "published_at": "2026-12-22T02:20:56Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/bdf800bc52ffd496.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": []
+  },
+  {
+   "id": "88aa0890ff7ff843",
+   "rank": 2,
    "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%",
    "summary": "Spot gold was last at $3,617.10 an ounce on Monday, down 1.09%, and silver fell 1.86% to $41.98, Kitco reports, extending Friday's losses as the US 10-year Treasury yield climbed above 5% and expectations of further Fed rate increases weighed on precious metals despite a modest retreat in the dollar.",
    "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall",
@@ -124,7 +150,7 @@
   },
   {
    "id": "2ae2f0714f9cf776",
-   "rank": 2,
+   "rank": 3,
    "title": "Gold steadies as markets await US inflation data for rate clues",
    "summary": "Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday after Monday's near three-week low, Reuters reports, while spot silver gained 0.5% to $42.24. Traders priced an 85% chance of a January Fed rate hike ahead of Wednesday's US PCE inflation data.",
    "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
@@ -147,32 +173,6 @@
    ],
    "breaking": false,
    "related_urls": []
-  },
-  {
-   "id": "3420329e461ea4e1",
-   "rank": 3,
-   "title": "Gold price slips to near three-week low as rate-hike bets lift yields",
-   "summary": "Spot gold fell 0.9% to $3,625.57 an ounce on Monday, near a three-week low, as US Treasury yields rose above 5% on bets the Federal Reserve will raise rates next year, Reuters reports. Traders priced an 85% chance of a January increase ahead of Wednesday's US inflation data; gold is down over 15% in 2026.",
-   "url": "https://www.mining.com/web/gold-price-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/",
-   "source": "MINING.COM",
-   "source_domain": "mining.com",
-   "publisher_id": "mining-com",
-   "published_at": "2026-12-21T17:19:30Z",
-   "image_url": "https://www.mining.com/wp-content/uploads/2026/03/AdobeStock_1880871976-scaled-e1774289431193.jpeg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://mining.com.au/gold-price-falls-rising-oil-yields-weigh/"
-   ]
   },
   {
    "id": "970919765c4bc058",
