@@ -1,39 +1,49 @@
-# Gold & Silver for Indian buyers · 2026-12-22T00:00Z
+# Gold & Silver for Indian buyers · 2026-12-22T02:00Z
 
-> Gold ends Monday near $3,617 as yields top 5%; silver down 1.9%
+> Gold steadies near $3,624 in Asia after Monday's yield-driven slide
 
-Spot gold ended Monday at $3,617.10 an ounce, down 1.09%, and silver fell 1.86% to $41.98, Kitco reports, as US Treasury yields rose above 5% on Fed rate-hike bets. MCX gold traded near Rs 1,25,539 per 10 grams and silver near Rs 1,51,125 per kg, MCX revived its bullion index futures, and Wednesday's US PCE data is the next test.
+Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday and silver gained 0.5% to $42.24, Reuters reports, after Monday's fall toward $3,600 as US Treasury yields breached 5%. MCX gold traded near Rs 1.25 lakh per 10 grams and silver near Rs 1.51 lakh per kg on Monday, MCX revived its bullion index futures, and Wednesday's US PCE data is the next test.
 
-- Spot gold ended Monday at $3,617.10 an ounce, down 1.09%; silver fell 1.86% to $41.98, Kitco reports.
-- Comex silver settled 1.92% lower at $41.925 an ounce on Monday, Dow Jones Market Data reports.
+- Spot gold steadied at $3,623.94 an ounce in Asia; silver gained 0.5% to $42.24, Reuters reports.
+- Spot gold ended Monday at $3,617.10 an ounce, down 1.09%, as Treasury yields breached 5%, Kitco reports.
 - MCX revived cash-settled bullion index futures; cross-margining can cut initial margin by up to 75%, reports say.
-- MCX gold traded near Rs 1,25,539 per 10 g and silver near Rs 1,51,125 per kg on Monday, reports say.
+- MCX gold traded near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, reports say.
 - US PCE inflation data is due Wednesday; reports call it the key trigger for bullion this week.
 
+## Today's brief
+
+**Gold steadies near $3,624 after Monday slide**
+
+Spot gold steadied at $3,623.94 an ounce and silver rose 0.5% to $42.24 after Monday's fall, Reuters reports.
+
+- Reuters says yields above 5% and January rate-hike bets raised the cost of holding non-yielding bullion on Monday.
+- Indian prices tracked the global slide on MCX, while a weaker rupee added to local costs, reports say.
+- US core PCE inflation on Wednesday at 7:00 pm IST is the next test for Fed hike expectations, reports say.
+
 ## Trending
-- **Yields above 5% cap bullion**: Spot gold ended Monday down 1.09% at $3,617.10 an ounce and silver fell 1.86% to $41.98, Kitco reports, as US Treasury yields rose above 5% on Fed rate-hike bets. (stories 1, 2, 3)
+- **Gold steadies after yield shock**: Spot gold held near $3,623.94 an ounce in Asia after Monday's slide toward $3,600, Reuters and Kitco report, as yields above 5% kept Fed hike bets in focus. (stories 2, 1, 3)
 - **MCX revives bullion index futures**: MCX revived its cash-settled bullion index futures, offering gold and silver exposure in one contract, with cross-margining that can lower initial margin by up to 75%. (stories 4)
-- **MCX stays subdued**: Reports put MCX gold near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, with dollar strength and Fed hike fears capping a spot rebound. (stories 7, 14, 15)
+- **MCX stays subdued**: Reports put MCX gold near Rs 1.25 lakh per 10 g and silver near Rs 1.51 lakh per kg on Monday, with dollar strength and Fed hike fears capping a spot rebound. (stories 7, 15, 16)
 - **Gold-loan stress reaches Parliament**: PSU banks sent 12,111 auction notices in six months, the Finance Minister urged reasonable time for borrowers, and she said no change to gold-loan norms is proposed. (stories 9, 10, 12)
-- **Silver slides, still called oversold**: Comex silver settled 1.92% lower at $41.925 on Monday, and Peter Krauth calls the metal oversold after trading near $40-45 following January's roughly $121 high. (stories 6, 13)
+- **Silver tests support**: Comex silver settled 1.92% lower at $41.925 on Monday, and FXEmpire says spot silver is testing support near $41.67 after six days of pressure. (stories 6, 14, 13)
 
 ## Stories
 1. [Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%](https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall) — *Kitco*, 2026-12-21T22:12:38Z
    Spot gold was last at $3,617.10 an ounce on Monday, down 1.09%, and silver fell 1.86% to $41.98, Kitco reports, extending Friday's losses as the US 10-year Treasury yield climbed above 5% and expectations of further Fed rate increases weighed on precious metals despite a modest retreat in the dollar.
-2. [Gold price slips to near three-week low as rate-hike bets lift yields](https://www.mining.com/web/gold-price-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/) — *MINING.COM*, 2026-12-21T17:19:30Z
+2. [Gold steadies as markets await US inflation data for rate clues](https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/) — *Reuters*, 2026-12-22T00:49:08Z
+   Spot gold was little changed at $3,623.94 an ounce in early Asian trade on Tuesday after Monday's near three-week low, Reuters reports, while spot silver gained 0.5% to $42.24. Traders priced an 85% chance of a January Fed rate hike ahead of Wednesday's US PCE inflation data.
+3. [Gold price slips to near three-week low as rate-hike bets lift yields](https://www.mining.com/web/gold-price-slips-to-near-three-week-low-as-rate-hike-bets-lift-yields/) — *MINING.COM*, 2026-12-21T17:19:30Z
    Spot gold fell 0.9% to $3,625.57 an ounce on Monday, near a three-week low, as US Treasury yields rose above 5% on bets the Federal Reserve will raise rates next year, Reuters reports. Traders priced an 85% chance of a January increase ahead of Wednesday's US inflation data; gold is down over 15% in 2026.
-3. [Gold Futures Settle Lower As Yields Rise](https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930) — *Wall Street Journal*, 2026-12-21T19:23:00Z
-   Front-month Comex gold settled 1.1% lower in New York on Monday at $3,617.30 an ounce, its lowest settlement since December 1, the Wall Street Journal reports, as rising yields outweighed a slightly softer dollar. Silver fell 1.9% to $41.925 an ounce.
 4. [MCX revives bullion index futures, offering exposure to gold and silver](https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html) — *Business Standard*, 2026-12-21T18:24:35Z
    MCX has revived its cash-settled bullion index futures contract, Business Standard reports, giving participants exposure to gold and silver futures in a single contract. A cross-margin facility can lower initial margin requirements by up to 75 per cent.
-5. [Gold falls as yields climb on rate-hike bets; US inflation data awaited](https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/) — *Reuters*, 2026-12-21T14:46:56Z
-   Gold fell on Monday as US Treasury yields climbed back above 5% on bets the Federal Reserve will raise interest rates next year to counter energy-driven inflation, Reuters reports, while investors awaited Wednesday's US PCE inflation data. Traders priced about an 85% chance of a January rate increase, keeping pressure on the non-yielding metal after last week's near-2% fall.
+5. [Gold Futures Settle Lower As Yields Rise](https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930) — *Wall Street Journal*, 2026-12-21T19:23:00Z
+   Front-month Comex gold settled 1.1% lower in New York on Monday at $3,617.30 an ounce, its lowest settlement since December 1, the Wall Street Journal reports, as rising yields outweighed a slightly softer dollar. Silver fell 1.9% to $41.925 an ounce.
 6. [Comex Silver Settles 1.92% Lower at $41.925](https://www.morningstar.com/news/dow-jones/202612215246/comex-silver-settles-192-lower-at-41925-data-talk) — *Morningstar*, 2026-12-21T18:50:00Z
    Front-month Comex silver for December delivery lost 82.10 cents an ounce, or 1.92%, to settle at $41.925 on Monday, Dow Jones Market Data reports via Morningstar, as rising Treasury yields and Fed rate-hike expectations pressured precious metals.
 7. [Gold, silver prices in India open flat as dollar strength limits gains](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-today-remain-subdued-as-dollar-strength-and-fed-rate-hike-fears-weigh/4415861/) — *Financial Express*, 2026-12-21T08:36:49Z
    MCX February gold traded at Rs 1,25,262 per 10 grams, down 0.37% in early trade on Monday, and March silver fell 0.79% to Rs 1,50,222 per kg, the Financial Express reports. Spot gold stabilised around $3,650 an ounce and silver edged towards $43 after last week's losses, with dollar strength and Fed rate-hike fears limiting gains.
-8. [Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report](https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce) — *Kitco*, 2026-12-21T13:49:27Z
-   Spot gold eased 0.45% to $3,640.30 an ounce and silver fell 0.62% to $42.51 in early US trade on Monday, Kitco reports, as Treasury yields climbed above 5% and markets priced about an 84% chance of a January Fed hike ahead of Wednesday's PCE data. India's gold imports rose 76% month on month to $9.68 billion in November.
+8. [Gold Bears May Be Running Out of Road Ahead of US PCE](https://www.stonex.com/en-gb/news-and-analysis/gold-bears-may-be-running-out-of-road-ahead-of-us-pce-2026-12-21/) — *StoneX*, 2026-12-21T23:10:45Z
+   StoneX says gold has handed back its early-December gains as the US 10-year Treasury yield moved back above 5% and markets price a January Fed hike, but futures positioning, options demand and seasonal patterns from around December 24 suggest downside momentum may be fading ahead of Wednesday's PCE data.
 9. [Gold loan auctions: ‘Give borrowers reasonable time’, Finance Minister Sitharaman urges lenders amid falling asset price](https://www.livemint.com/money/gold-loan-auctions-give-borrowers-reasonable-time-finance-minister-nirmala-sitharaman-urge-lenders-bank-asset-price-fall-11797836471184.html) — *Mint*, 2026-12-21T08:11:45Z
    Finance Minister Nirmala Sitharaman told Parliament on Monday that banks should give gold-loan borrowers reasonable time to repay before auctioning pledged jewellery, Mint reports, as falling prices push loan-to-value ratios under pressure. She said borrowers who took additional loans when prices were rising now face repayment demands, and noted the RBI has called auction a last resort.
 10. [RBI monitors NBFC gold loans; no change in norms proposed, says Finance Minister Nirmala Sitharaman](https://www.thehindubusinessline.com/money-and-banking/rbi-monitoring-nbfc-gold-loans-no-proposal-to-change-existing-norms-says-sitharaman/article71840988.ece) — *The Hindu BusinessLine*, 2026-12-21T12:10:03Z
@@ -44,16 +54,16 @@ Spot gold ended Monday at $3,617.10 an ounce, down 1.09%, and silver fell 1.86% 
    Public sector banks issued 12,111 auction notices to gold-loan borrowers in the first six months of 2026-27 and margin-call notices on 53,406 accounts, the government told Parliament, The Indian Express reports. Margin calls were more than twice the previous three years combined after gold fell almost a third from its January peak.
 13. [Peter Krauth sees Silver as oversold after a volatile year [Video]](https://www.fxstreet.com/analysis/peter-krauth-sees-silver-as-oversold-after-a-volatile-year-video-202612212032) — *FXStreet*, 2026-12-21T20:32:41Z
    Silver has traded near $40-45 an ounce after reaching roughly $121 in January, and Silver Stock Investor publisher Peter Krauth calls the metal oversold, FXStreet reports. He cited a heavy-volume rebound from near $38 to above $41 as a possible capitulation low, while noting the Silver Institute puts the 2026 deficit near 35 million ounces.
-14. [MCX gold, silver trade lower: What is driving prices and where could they head next](https://www.cnbctv18.com/market/commodities/mcx-gold-silver-trade-lower-what-driving-prices-where-could-they-head-20058051.htm) — *CNBC-TV18*, 2026-12-21T06:41:54Z
+14. [Silver (XAG/USD) Price Forecast: Bearish Pressure Tests Critical Trendline Support](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-bearish-pressure-tests-critical-trendline-support-1654173) — *FXEmpire*, 2026-12-21T23:03:03Z
+   FXEmpire says spot silver is consolidating near support at $41.67, tested for six days with a low of $41.36, while resistance at $43.83 and the 20-day moving average near $43.52 caps recovery attempts. It says a decisive break below the long-term trendline would change silver's technical structure.
+15. [MCX gold, silver trade lower: What is driving prices and where could they head next](https://www.cnbctv18.com/market/commodities/mcx-gold-silver-trade-lower-what-driving-prices-where-could-they-head-20058051.htm) — *CNBC-TV18*, 2026-12-21T06:41:54Z
    MCX February gold futures traded 0.14% lower near Rs 1.25 lakh per 10 grams and March silver fell 0.20% to about Rs 1.51 lakh per kg on Monday, CNBC-TV18 reports, as investors awaited Wednesday's US PCE inflation data. Analysts cited a firm dollar, rising US yields and an 83% market-implied chance of a January Fed rate increase after both metals fell around 2% last week.
-15. [Gold, silver market tracker, Dec 21: MCX gold at ₹1.25 lakh, silver trades lower; what’s next for precious metals?](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-21-mcx-gold-and-silver-prices-fall-amid-weak-global-cues-what-s-next-for-precious-metals/article-205343/) — *Upstox*, 2026-12-21T03:52:49Z
+16. [Gold, silver market tracker, Dec 21: MCX gold at ₹1.25 lakh, silver trades lower; what’s next for precious metals?](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-21-mcx-gold-and-silver-prices-fall-amid-weak-global-cues-what-s-next-for-precious-metals/article-205343/) — *Upstox*, 2026-12-21T03:52:49Z
    MCX gold traded 0.14% lower at Rs 1,25,539 per 10 grams and silver fell 0.19% to Rs 1,51,125 per kg by 11:52 am IST on Monday, Upstox reports, after opening at Rs 1,25,330 and Rs 1,51,060. US 10-year yields above 4.98% and a dollar index above 106.28 weighed ahead of Wednesday's US PCE data.
-16. [Silver Price Today: Silver Jumps 1.51% to ₹1.53 Lakh per Kg on MCX; Key Factors Driving Prices](https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-jumps-151-to-153-lakh-per-kg-on-mcx-key-factors-driving-prices-61100) — *Dalal Street Investment Journal*, 2026-12-21T06:39:00Z
+17. [Silver Price Today: Silver Jumps 1.51% to ₹1.53 Lakh per Kg on MCX; Key Factors Driving Prices](https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-jumps-151-to-153-lakh-per-kg-on-mcx-key-factors-driving-prices-61100) — *Dalal Street Investment Journal*, 2026-12-21T06:39:00Z
    MCX March silver rose 1.51% to an early high of Rs 1,53,700 per kg on Monday before paring gains in mid-morning trade, Dalal Street Investment Journal reports, as spot silver advanced nearly 1% to about $43.30 an ounce on a softer dollar. The metal remains about 64% below its 2026 record near Rs 4.27 lakh per kg after last week's 1.44% MCX fall.
-17. [Gold's 35% Collapse Exposes the Cost of Rising Real Yields](https://www.investing.com/analysis/golds-35-collapse-exposes-the-cost-of-rising-real-yields-200694036) — *Investing.com*, 2026-12-21T21:30:00Z
+18. [Gold's 35% Collapse Exposes the Cost of Rising Real Yields](https://www.investing.com/analysis/golds-35-collapse-exposes-the-cost-of-rising-real-yields-200694036) — *Investing.com*, 2026-12-21T21:30:00Z
    An Investing.com analysis argues that gold's roughly 35% fall from its 2026 highs shows the cost of rising inflation-adjusted Treasury yields for a metal that pays no interest, with real yields near 2.8% keeping pressure on bullion.
-18. [Gold steadies as dollar weakens ahead of US inflation data](https://www.thehindubusinessline.com/markets/gold/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data/article71840069.ece) — *The Hindu BusinessLine*, 2026-12-21T05:21:13Z
-   Spot gold steadied near $3,660 an ounce after rising as much as 0.9% earlier, The Hindu BusinessLine reports, as a dollar gauge fell 0.2% after eight straight weekly gains. Spot gold was up 0.1% at $3,662.08 and silver climbed 0.6% to $43.13, with traders watching Wednesday's US PCE inflation data and the Fed's signalled 2027 rate increases.
 19. [Rupee falls 4 paise to close at 92.42 against US dollar](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms) — *Economic Times*, 2026-12-21T11:26:35Z
    The rupee gave up early gains and ended 4 paise lower at 92.42 against the US dollar on Monday, its fourth straight loss, the Economic Times reports, weighed down by weak equities and a firm dollar. It traded between 92.24 and 92.45, while the dollar index was near 106.25. A weaker rupee raises the landed cost of imported gold and silver.
 20. [Google Trends: ‘Silver rate today’ among top searches, but 2026 returns turn negative](https://www.financialexpress.com/market/gold-pulse/silver-rate-today-why-prices-crashed-in-2026-and-in-2027-what-can-investors-expect/4415761/) — *Financial Express*, 2026-12-21T06:58:07Z
