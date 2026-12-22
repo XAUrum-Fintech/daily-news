@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-22T20:00Z",
-  "generated_at": "2026-12-22T20:04:25Z",
+  "edition_id": "2026-12-22T22:00Z",
+  "generated_at": "2026-12-22T22:04:42Z",
   "window": {
-    "from": "2026-12-22T18:00:00Z",
-    "to": "2026-12-22T20:00:00Z"
+    "from": "2026-12-22T20:00:00Z",
+    "to": "2026-12-22T22:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold and silver fall as oil lifts US yields",
-    "summary": "MCX gold fell 0.71% to about Rs 1.23 lakh per 10 grams and silver fell 1.22% to about Rs 1.47 lakh per kg on Tuesday, Mint reports. Spot gold traded at $3,587.53 an ounce late Tuesday after a more-than-three-week low of $3,567.93, FXEmpire reports, as oil rose more than 3% and the US 10-year yield held near 5.01% ahead of Wednesday PCE data.",
+    "headline": "Oil near three-week highs keeps gold under pressure",
+    "summary": "MCX gold fell 0.71% to about Rs 1.23 lakh per 10 grams and silver fell 1.22% to about Rs 1.47 lakh per kg on Tuesday, Mint reports. Spot gold traded at $3,587.53 an ounce after a more-than-three-week low of $3,567.93, FXEmpire reports, as tanker attacks sent oil up more than 3% and the US 10-year yield held at 5.009% ahead of Wednesday PCE data.",
     "points": [
       "MCX gold fell Rs 889 to about Rs 1.23 lakh per 10 grams and silver fell Rs 1,810 to about Rs 1.47 lakh per kg, Mint reports.",
-      "Spot gold traded at $3,587.53 an ounce late Tuesday after falling to $3,567.93, FXEmpire reports.",
-      "WTI crude rose for a fifth session to just under $85 a barrel after claimed attacks on Saudi energy sites, FXStreet reports.",
-      "US consumer confidence fell to 92.2 in December from 102.4, missing the 101.6 forecast, FXEmpire reports.",
-      "TD Securities expects gold above $5,000 an ounce late in 2027 if oil and inflation ease, FXStreet reports."
+      "WTI and Brent futures rose more than 3% to nearly three-week highs after tanker attacks in the Strait of Hormuz, FXEmpire reports.",
+      "The US 10-year yield was unchanged at 5.009% and January Fed rate-hike odds stood at 82.7%, Mint reports.",
+      "Gold ETF inflows were $668.67 million in the week to December 18, with silver ETF inflows of $9.5 million, TradingView reports.",
+      "Spot gold traded at $3,587.53 an ounce late Tuesday after falling to $3,567.93, FXEmpire reports."
     ],
     "brief": null
   },
@@ -29,19 +29,26 @@
     },
     {
       "title": "Oil pressure keeps gold near lows",
-      "summary": "Spot gold fell to $3,567.93 an ounce, a more-than-three-week low, FXEmpire reports, as oil rose more than 3% on Hormuz ship attacks.",
+      "summary": "Oil rose more than 3% to nearly three-week highs on tanker attacks, FXEmpire reports, while spot gold fell to $3,567.93 an ounce, a more-than-three-week low.",
       "item_ids": [
-        "40011684e4d0f2e1",
-        "1bb51d3252f8c85d"
+        "fe194eb377bb0e96",
+        "40011684e4d0f2e1"
       ]
     },
     {
       "title": "PCE data is the next test",
-      "summary": "Wednesday US PCE inflation data is the next test for Fed rate expectations, FXEmpire reports, after consumer confidence fell to 92.2 in December.",
+      "summary": "Wednesday US PCE inflation data is the next test for Fed expectations, with the 10-year yield at 5.009% and January hike odds at 82.7%, Mint reports.",
       "item_ids": [
+        "20b0265c64d7264b",
         "40011684e4d0f2e1",
-        "6374573da369fe9a",
         "2ae2f0714f9cf776"
+      ]
+    },
+    {
+      "title": "Gold ETF inflows stand out",
+      "summary": "Gold ETF inflows of $668.67 million led weekly flows to December 18 even as most sector ETFs saw outflows, TradingView reports.",
+      "item_ids": [
+        "30ded076c03895c7"
       ]
     },
     {
@@ -50,14 +57,6 @@
       "item_ids": [
         "00638fd2a7176bcb",
         "f5ddec35a1949c89"
-      ]
-    },
-    {
-      "title": "Rupee at 92.79 adds to local costs",
-      "summary": "The rupee closed at 92.79 per dollar, a fifth straight fall, Economic Times reports, while Indian gold held a premium to London for 53 trading days.",
-      "item_ids": [
-        "e0e172395162f29c",
-        "00638fd2a7176bcb"
       ]
     }
   ],
@@ -112,8 +111,33 @@
       "rank": 2
     },
     {
+      "id": "fe194eb377bb0e96",
+      "title": "Oil News: Tanker Attacks Send WTI, Brent Futures to Nearly Three-Week Highs",
+      "summary": "WTI and Brent futures rose more than 3% late Tuesday to nearly three-week highs, FXEmpire reports, after Iran said four tankers were on fire in the Strait of Hormuz and Houthis claimed attacks on Saudi energy sites. Higher oil prices have stoked inflation concerns that keep US yields elevated and weigh on gold.",
+      "url": "https://www.fxempire.com/forecasts/article/oil-news-tanker-attacks-send-wti-brent-futures-to-nearly-three-week-highs-1654460",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-22T21:15:36Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
       "id": "00638fd2a7176bcb",
-      "rank": 3,
+      "rank": 4,
       "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off",
       "summary": "Gold dipped to $3,569 an ounce on Tuesday, its lowest since late November, before rising as high as $3,625 ahead of the London auction as US tech stocks fell, BullionVault reports. Silver dropped to $40.73 before rebounding $1, and Indian gold prices have traded at a premium to London for 53 straight trading days, the report says.",
       "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-price-ai-tech-122220261",
@@ -139,7 +163,7 @@
     },
     {
       "id": "2ae2f0714f9cf776",
-      "rank": 4,
+      "rank": 5,
       "title": "Gold extends losses as dollar firms ahead of US inflation data",
       "summary": "Spot gold fell nearly 1% to $3,583.49 an ounce by 1238 GMT on Tuesday, its lowest since December 2, Reuters reports, as the dollar held near a 21-month high ahead of US PCE inflation data due Wednesday. Traders priced an 85% chance of another Federal Reserve rate increase in January, and spot silver fell 2.5% to $40.97 an ounce.",
       "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
@@ -164,20 +188,20 @@
       "related_urls": []
     },
     {
-      "id": "1bb51d3252f8c85d",
-      "title": "Attacks on Saudi energy sites lift Crude Oil for a fifth day",
-      "summary": "WTI crude rose for a fifth straight session on Tuesday to just under $85 a barrel, its highest since December 3, after Houthis said they attacked a Saudi gas plant, Aramco facilities in Riyadh and Jazan port, FXStreet reports. Saudi Arabia has not confirmed damage, and Iran's Revolutionary Guards also said four tankers were on fire in the Strait of Hormuz.",
-      "url": "https://www.fxstreet.com/news/attacks-on-saudi-energy-sites-lift-crude-oil-for-a-fifth-day-202612221642",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-12-22T16:42:15Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Oil-2.jpg",
-      "image_kind": "photo",
+      "id": "20b0265c64d7264b",
+      "title": "US yields subdued as oil climb offsets drop in stocks",
+      "summary": "The US 10-year Treasury yield was unchanged at 5.009% on Tuesday, Mint reports citing Reuters, as oil climbing about 3% on Middle East attacks stoked inflation concerns while falling US stocks lifted demand for bonds. Consumer confidence fell to 92.2 in December and January Fed rate-hike odds stood at 82.7%, the report says.",
+      "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-22T19:42:39Z",
+      "image_url": null,
+      "image_kind": "none",
       "tags": [
         "gold",
-        "silver",
-        "global"
+        "global",
+        "fed"
       ],
       "category": "global",
       "metals": [
@@ -185,32 +209,7 @@
         "silver"
       ],
       "breaking": false,
-      "related_urls": [],
-      "rank": 5
-    },
-    {
-      "id": "6374573da369fe9a",
-      "rank": 6,
-      "title": "US Consumer Confidence Falls to 92.2 as Job Market Concerns Grow",
-      "summary": "US consumer confidence fell 10.2 points to 92.2 in December, well below the 101.6 forecast, as fewer consumers said jobs were plentiful, FXEmpire reports. Spot gold showed little immediate reaction near $3,609 an ounce, and traders trimmed January Fed rate-hike odds to 82.7%, the report says.",
-      "url": "https://www.fxempire.com/forecasts/article/us-consumer-confidence-falls-to-92-2-as-job-market-concerns-grow-1654424",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2026-12-22T15:15:22Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": []
+      "rank": 6
     },
     {
       "id": "61d9d1765de7c8d4",
@@ -288,6 +287,33 @@
       "rank": 9
     },
     {
+      "id": "30ded076c03895c7",
+      "title": "Weekly ETF flows: Eight of 11 sectors record outflows; gold leads inflows",
+      "summary": "The SPDR Gold Shares ETF recorded inflows of $668.67 million in the week ending December 18 and the iShares Silver Trust saw $9.5 million of inflows, TradingView reports, even as eight of 11 S&P 500 sector ETFs recorded outflows and the SPDR S&P 500 Trust saw $5.5 billion leave.",
+      "url": "https://www.tradingview.com/news/seekingalpha:341e1cc64094b:0-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows/",
+      "source": "TradingView",
+      "source_domain": "tradingview.com",
+      "publisher_id": "tradingview",
+      "published_at": "2026-12-22T20:41:04Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [
+        "https://seekingalpha.com/news/4685936-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows"
+      ],
+      "rank": 10
+    },
+    {
       "id": "a2554f4fbf22353d",
       "title": "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
       "summary": "Indian shares ended lower on Tuesday, with the Sensex down 446 points to 82,831.56 and the Nifty down 97 points to 25,465.20, The Hindu BusinessLine reports. Its market ticker showed gold at Rs 1,23,880 per 10 grams, down Rs 707, and silver at Rs 1,46,331 per kg, down Rs 2,487, as rate fears weighed on bullion.",
@@ -311,7 +337,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "f5ddec35a1949c89",
@@ -333,11 +359,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "6bd0afb25aeac0a1",
-      "rank": 12,
+      "rank": 13,
       "title": "Gold price correction drives 25% jump in Jos Alukkas jewellery sales in November",
       "summary": "Jos Alukkas gold jewellery sales rose 25% in November and silver jewellery sales rose 35-40%, CNBC-TV18 reports, as buyers who had postponed purchases returned after gold fell nearly 25% from its peak. November sales equalled nearly three months of typical business, and the old-gold exchange share of sales fell to around 35-40%.",
       "url": "https://www.cnbctv18.com/market/commodities/gold-price-fall-jewellery-demand-jos-alukkas-store-expansion-2027-alpha-article-20058120.htm",
@@ -359,29 +385,6 @@
         "silver"
       ],
       "breaking": false
-    },
-    {
-      "id": "5e585c2154da9b2b",
-      "title": "Nifty 50-gold ratio today is 2! What does it mean for the Indian stock market, gold rate prediction? Experts decode",
-      "summary": "The Nifty 50 closed at 25,448 on Tuesday while MCX gold traded around Rs 1,23,900 per 10 grams, putting the Nifty 50-gold ratio at 2.05, Mint reports. Amit Goel of PACE 360 told Mint 2.50 is the pivot level for the ratio, with inflation fears and soaring US bond yields pressuring gold, silver and equities.",
-      "url": "https://www.livemint.com/market/stock-market-news/nifty-50-gold-ratio-today-is-2-what-does-it-mean-for-the-indian-stock-market-gold-rate-prediction-experts-decode-11797932943319.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-22T11:03:56Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5e585c2154da9b2b.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "mcx",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 13
     },
     {
       "id": "c41d5b370ec63634",
@@ -456,55 +459,8 @@
       "related_urls": []
     },
     {
-      "id": "3f4e02a7a0a65c57",
-      "title": "Gold Is ‘Trapped,’ Says Robin Brooks – Why An S&P 500 ‘Melt-Up’ Could Cap Upside In 2027",
-      "summary": "Economist Robin Brooks says gold is trapped between bullish risk sentiment and a hawkish Federal Reserve, Stocktwits reports, reiterating a $4,000 year-end 2027 figure. A stock-market melt-up could strengthen the case for three Fed hikes next year and cap gold's upside, he wrote.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gold-is-trapped-says-robin-brooks-why-an-s-and-p-500-melt-up-could-cap-upside-in-2027/cNdhXSyRa4N",
-      "source": "Stocktwits",
-      "source_domain": "stocktwits.com",
-      "publisher_id": "stocktwits",
-      "published_at": "2026-12-22T11:25:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/3f4e02a7a0a65c57.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 17
-    },
-    {
-      "id": "a65c72c5fa8de89d",
-      "title": "Gold Price Forecast 2027 – Why UBS Sees 39% Upside Despite This Year’s Sell-Off",
-      "summary": "UBS expects gold to recover to $5,000 an ounce by the end of 2027, about 39% above current levels near $3,600, TipRanks reports, as slowing inflation could let policymakers lower rates later in 2027 after the hiking cycle peaks. Citigroup expects $4,500 and JPMorgan $4,600 by late 2027, the report says.",
-      "url": "https://www.tipranks.com/news/gold-price-forecast-2027-why-ubs-sees-39-upside-despite-this-years-sell-off",
-      "source": "TipRanks",
-      "source_domain": "tipranks.com",
-      "publisher_id": "tipranks",
-      "published_at": "2026-12-22T16:37:47Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "rank": 18
-    },
-    {
       "id": "970919765c4bc058",
-      "rank": 19,
+      "rank": 17,
       "title": "MCX revives bullion index futures, offering exposure to gold and silver",
       "summary": "MCX has revived its cash-settled bullion index futures contract, Business Standard reports, giving participants exposure to gold and silver futures in a single contract. A cross-margin facility can lower initial margin requirements by up to 75 per cent.",
       "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
@@ -548,7 +504,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 20
+      "rank": 18
     }
   ]
 }
