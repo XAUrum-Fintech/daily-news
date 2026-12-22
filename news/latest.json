@@ -1,20 +1,20 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-22T16:00Z",
- "generated_at": "2026-12-22T16:01:10Z",
+ "edition_id": "2026-12-22T18:00Z",
+ "generated_at": "2026-12-22T18:01:07Z",
  "window": {
-  "from": "2026-12-22T14:00:00Z",
-  "to": "2026-12-22T16:00:00Z"
+  "from": "2026-12-22T16:00:00Z",
+  "to": "2026-12-22T18:00:00Z"
  },
  "insights": {
-  "headline": "Gold rebounds to $3,625 after 4-week low as US tech slides",
-  "summary": "Gold dipped to $3,569 an ounce on Tuesday, its lowest since late November, before rising as high as $3,625 as US tech stocks fell, BullionVault reports, while silver rebounded $1 from $40.73. US consumer confidence fell to 92.2 in December, well below forecasts, and MCX gold had traded at Rs 1,23,861 per 10 grams earlier, with the rupee at 92.79 per dollar.",
+  "headline": "Oil climbs fifth day as gold rebounds off 4-week low",
+  "summary": "Gold dipped to $3,569 an ounce on Tuesday, its lowest since late November, before rising as high as $3,625 as US tech stocks fell, BullionVault reports, while silver rebounded $1 from $40.73. WTI crude rose for a fifth session to just under $85 after claimed attacks on Saudi energy sites, FXStreet reports, and US consumer confidence fell to 92.2 in December.",
   "points": [
    "Gold dipped to $3,569 an ounce Tuesday, its lowest since late November, then rose to $3,625, BullionVault reports.",
-   "Silver fell to $40.73 an ounce Tuesday before rebounding $1 amid the US tech sell-off, BullionVault reports.",
+   "WTI crude rose for a fifth session to just under $85 a barrel after claimed attacks on Saudi energy sites, FXStreet reports.",
    "US consumer confidence fell to 92.2 in December from 102.4, missing the 101.6 forecast, FXEmpire reports.",
-   "Indian gold prices have traded at a premium to London for 53 straight trading days, BullionVault reports.",
-   "MCX gold traded 0.58% lower at Rs 1,23,861 per 10 grams and silver fell 1.94% to Rs 1,45,929 per kg, Upstox reports."
+   "MCX gold traded 0.58% lower at Rs 1,23,861 per 10 grams and silver fell 1.94% to Rs 1,45,929 per kg, Upstox reports.",
+   "UBS expects gold at $5,000 an ounce by end-2027, about 39% above current levels, TipRanks reports."
   ],
   "brief": {
    "schema": "orob-brief.v1",
@@ -60,6 +60,14 @@
    ]
   },
   {
+   "title": "Oil up fifth day on Saudi attacks",
+   "summary": "WTI crude rose for a fifth session to just under $85 a barrel after Houthis claimed attacks on Saudi energy sites, FXStreet reports, adding to inflation worries weighing on bullion.",
+   "item_ids": [
+    "1bb51d3252f8c85d",
+    "8b8937244d58fc61"
+   ]
+  },
+  {
    "title": "Silver bounces from $40.73",
    "summary": "Silver hit a 4-week low of $40.73 an ounce Tuesday before rebounding $1, BullionVault reports, as traders watch the $40 level, FXEmpire reports.",
    "item_ids": [
@@ -82,13 +90,6 @@
    "item_ids": [
     "e0e172395162f29c",
     "00638fd2a7176bcb"
-   ]
-  },
-  {
-   "title": "Jewellery buyers return",
-   "summary": "Jos Alukkas gold jewellery sales rose 25% in November and silver jewellery sales rose 35-40% after gold fell nearly 25% from its peak, CNBC-TV18 reports.",
-   "item_ids": [
-    "6bd0afb25aeac0a1"
    ]
   }
  ],
@@ -146,8 +147,33 @@
    "related_urls": []
   },
   {
+   "id": "1bb51d3252f8c85d",
+   "title": "Attacks on Saudi energy sites lift Crude Oil for a fifth day",
+   "summary": "WTI crude rose for a fifth straight session on Tuesday to just under $85 a barrel, its highest since December 3, after Houthis said they attacked a Saudi gas plant, Aramco facilities in Riyadh and Jazan port, FXStreet reports. Saudi Arabia has not confirmed damage, and Iran's Revolutionary Guards also said four tankers were on fire in the Strait of Hormuz.",
+   "url": "https://www.fxstreet.com/news/attacks-on-saudi-energy-sites-lift-crude-oil-for-a-fifth-day-202612221642",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-22T16:42:15Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Oil-2.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 3
+  },
+  {
    "id": "6374573da369fe9a",
-   "rank": 3,
+   "rank": 4,
    "title": "US Consumer Confidence Falls to 92.2 as Job Market Concerns Grow",
    "summary": "US consumer confidence fell 10.2 points to 92.2 in December, well below the 101.6 forecast, as fewer consumers said jobs were plentiful, FXEmpire reports. Spot gold showed little immediate reaction near $3,609 an ounce, and traders trimmed January Fed rate-hike odds to 82.7%, the report says.",
    "url": "https://www.fxempire.com/forecasts/article/us-consumer-confidence-falls-to-92-2-as-job-market-concerns-grow-1654424",
@@ -193,7 +219,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "4106fb3015e7c53c",
@@ -219,7 +245,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 5
+   "rank": 6
   },
   {
    "id": "8b8937244d58fc61",
@@ -242,7 +268,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "e0e172395162f29c",
@@ -267,7 +293,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "a2554f4fbf22353d",
@@ -293,7 +319,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "f5ddec35a1949c89",
@@ -315,11 +341,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "5dc99bb461119c54",
-   "rank": 10,
+   "rank": 11,
    "title": "Silver Eyes $40 as Rising Real Rates Keep Outlook Bearish",
    "summary": "COMEX silver futures traded at $41.19 an ounce on Tuesday, below $45 resistance and nearing the $40 level, FXEmpire reports, as rising real rates and a stronger dollar weighed. The Silver Institute expects a sixth consecutive annual market deficit in 2026, with total demand forecast at 1,080 million ounces.",
    "url": "https://www.fxempire.com/forecasts/article/silver-eyes-40-as-rising-real-rates-keep-outlook-bearish-1654351",
@@ -343,7 +369,7 @@
   },
   {
    "id": "6bd0afb25aeac0a1",
-   "rank": 11,
+   "rank": 12,
    "title": "Gold price correction drives 25% jump in Jos Alukkas jewellery sales in November",
    "summary": "Jos Alukkas gold jewellery sales rose 25% in November and silver jewellery sales rose 35-40%, CNBC-TV18 reports, as buyers who had postponed purchases returned after gold fell nearly 25% from its peak. November sales equalled nearly three months of typical business, and the old-gold exchange share of sales fell to around 35-40%.",
    "url": "https://www.cnbctv18.com/market/commodities/gold-price-fall-jewellery-demand-jos-alukkas-store-expansion-2027-alpha-article-20058120.htm",
@@ -387,11 +413,11 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "88aa0890ff7ff843",
-   "rank": 13,
+   "rank": 14,
    "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%",
    "summary": "Spot gold was last at $3,617.10 an ounce on Monday, down 1.09%, and silver fell 1.86% to $41.98, Kitco reports, extending Friday's losses as the US 10-year Treasury yield climbed above 5% and expectations of further Fed rate increases weighed on precious metals despite a modest retreat in the dollar.",
    "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall",
@@ -417,7 +443,7 @@
   },
   {
    "id": "c41d5b370ec63634",
-   "rank": 14,
+   "rank": 15,
    "title": "Gold usually shines when markets are nervous, so why is it falling? How high interest rates work against gold owners, explained simply",
    "summary": "Gold kept falling on Tuesday even as Middle East tensions rose, the Economic Times reports, because US Treasury yields above 5% raise the opportunity cost of holding non-yielding gold alongside expectations of further Federal Reserve rate increases. The next catalyst cited is the November US PCE inflation report due on December 23.",
    "url": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
@@ -440,7 +466,7 @@
   },
   {
    "id": "bd4661eb824b15e8",
-   "rank": 15,
+   "rank": 16,
    "title": "Gold loan problem: PSU banks sent 12,000 auction notices to borrowers in 6 months",
    "summary": "Public sector banks issued 12,111 auction notices to gold-loan borrowers in the first six months of 2026-27 and margin-call notices on 53,406 accounts, the government told Parliament, The Indian Express reports. Margin calls were more than twice the previous three years combined after gold fell almost a third from its January peak.",
    "url": "https://indianexpress.com/article/business/gold-loan-problem-public-sector-banks-auction-notices-to-borrowers-in-6-months-reserve-bank-of-india-nirmala-sitharaman-11014951/",
@@ -461,30 +487,6 @@
     "rbi"
    ],
    "breaking": false
-  },
-  {
-   "id": "e00be5badfea0379",
-   "title": "Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank",
-   "summary": "Rabobank expects the Federal Reserve to leave rates unchanged in January before a final hike in March 2027 takes them to a peak of 4.50%, with cuts to follow in 2028, FXStreet reports. That is less tightening than markets price in, the bank says, ahead of Wednesday's US PCE inflation data.",
-   "url": "https://www.fxstreet.com/news/federal-reserve-rates-expected-to-peak-at-450-in-march-2027-rabobank-202612220823",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-22T08:23:39Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/Federal-Reserve-Building_1.png",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 16
   },
   {
    "id": "f8ba09eb6e951467",
@@ -559,8 +561,31 @@
    "rank": 19
   },
   {
+   "id": "a65c72c5fa8de89d",
+   "title": "Gold Price Forecast 2027 – Why UBS Sees 39% Upside Despite This Year’s Sell-Off",
+   "summary": "UBS expects gold to recover to $5,000 an ounce by the end of 2027, about 39% above current levels near $3,600, TipRanks reports, as slowing inflation could let policymakers lower rates later in 2027 after the hiking cycle peaks. Citigroup expects $4,500 and JPMorgan $4,600 by late 2027, the report says.",
+   "url": "https://www.tipranks.com/news/gold-price-forecast-2027-why-ubs-sees-39-upside-despite-this-years-sell-off",
+   "source": "TipRanks",
+   "source_domain": "tipranks.com",
+   "publisher_id": "tipranks",
+   "published_at": "2026-12-22T16:37:47Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "related_urls": [],
+   "rank": 20
+  },
+  {
    "id": "970919765c4bc058",
-   "rank": 20,
+   "rank": 21,
    "title": "MCX revives bullion index futures, offering exposure to gold and silver",
    "summary": "MCX has revived its cash-settled bullion index futures contract, Business Standard reports, giving participants exposure to gold and silver futures in a single contract. A cross-margin facility can lower initial margin requirements by up to 75 per cent.",
    "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
@@ -582,31 +607,6 @@
     "silver"
    ],
    "breaking": false
-  },
-  {
-   "id": "cdb379814fc78778",
-   "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING",
-   "summary": "ING expects gold to consolidate near current levels early in 2027, averaging about $4,000 an ounce in the first half, before rising to an average of $4,500 in the fourth quarter as markets price in Fed easing, Kitco reports. ING forecasts silver averaging $45.50 an ounce in the first half and $54 in the fourth quarter, with a January Fed hike and elevated real yields capping early gains.",
-   "url": "https://www.kitco.com/news/article/2026-12-21/gold-will-reach-4500oz-silver-54oz-q4-2027-markets-price-fed-easing-ing",
-   "source": "Kitco",
-   "source_domain": "kitco.com",
-   "publisher_id": "kitco",
-   "published_at": "2026-12-21T21:51:00Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/cdb379814fc78778.jpg",
-   "image_kind": "photo",
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "tags": [
-    "gold",
-    "silver",
-    "fed",
-    "global"
-   ],
-   "breaking": false,
-   "rank": 21
   },
   {
    "id": "db2c73f4c1348d4e",
