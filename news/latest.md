@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-23T06:00Z
+# Gold & Silver for Indian buyers · 2026-12-23T07:00Z
 
-> MCX gold below Rs 1.24 lakh as oil eases from three-week top
+> MCX gold flat near Rs 1.24 lakh as silver falls a fourth day
 
-MCX gold traded at Rs 1,23,873 per 10 grams on Wednesday morning, down 0.06%, Mint reports, with spot gold near $3,591 an ounce after Tuesday's three-week low. US crude eased from a near three-week top as President Trump ruled out fresh strikes on Iran, FXStreet reports, while yields above 5% keep January Fed hike odds near 83% ahead of US PCE data tonight IST.
+MCX gold February futures traded flat at Rs 1,23,934 per 10 grams on Wednesday, Mint reports, down over 16% in 2026 ahead of US PCE data at 7 pm IST. Silver fell 1.3% to near $41.00 an ounce, a fourth straight decline, FXStreet reports, as the dollar held near a 21-month high and January Fed hike odds stayed near 83%.
 
-- MCX gold February futures traded at Rs 1,23,873 per 10 grams on Wednesday, down 0.06% after opening higher, Mint reports.
-- Spot gold steadied near $3,602.99 an ounce and silver at $41.59 early Wednesday, Reuters reports, after Tuesday's three-week low.
-- The rupee fell 13 paise to 92.95 against the dollar in early trade Wednesday, The Hindu BusinessLine reports, after a fifth straight fall.
-- Silver consolidated near $41.50 after a near four-week low around $40.70, FXStreet reports, with support near $40.61.
+- MCX gold February futures traded flat at Rs 1,23,934 per 10 grams on Wednesday morning, Mint reports, down over 16% in 2026.
+- Silver fell 1.3% to near $41.00 an ounce on Wednesday, a fourth straight decline, FXStreet reports, before US PCE data.
+- Spot gold steadied near $3,602.99 an ounce and silver at $41.59 early Wednesday, Reuters reports, after Tuesday's lows.
+- The rupee fell 13 paise to 92.95 against the dollar in early trade Wednesday, The Hindu BusinessLine reports.
 - Gold-loan firms may delay auctions of pledged jewellery as prices sit near Rs 1.2 lakh per 10 grams, NewsBytes reports.
 
 ## Today's brief
@@ -21,25 +21,25 @@ MCX gold fell 0.71% to about Rs 1.23 lakh per 10 g Tuesday; spot gold near $3,60
 - US core PCE inflation is due today at 7:00 pm IST; Kitco says it tests bets on a January Fed rate increase.
 
 ## Trending
-- **MCX gold below Rs 1.24 lakh**: MCX gold traded at Rs 1,23,873 per 10 grams on Wednesday morning, Mint reports, after Tuesday's 0.71% fall to about Rs 1.23 lakh. (stories 1, 2, 8)
-- **Gold steadies before PCE test**: Spot gold held near $3,602.99 an ounce on Wednesday, Reuters reports, with traders pricing an 83% chance of a January Fed hike before US PCE data. (stories 3, 5)
-- **Oil eases from three-week top**: US crude eased after a five-day run as Trump ruled out fresh strikes on Iran, FXStreet reports, though Hormuz and Houthi risks remain. (stories 4, 11, 7)
-- **Silver near four-week low**: Silver consolidated near $41.50 after bouncing from around $40.70, FXStreet reports, while Delhi silver fell to Rs 1.49 lakh per kg, NDTV Profit reports. (stories 6, 9)
+- **MCX gold flat below Rs 1.24 lakh**: MCX gold traded flat at Rs 1,23,934 per 10 grams on Wednesday, Mint reports, down over 16% in 2026 before US PCE data. (stories 1, 2, 8)
+- **Silver falls a fourth day**: Silver fell 1.3% to near $41.00 an ounce on Wednesday, FXStreet reports, while Delhi silver fell to Rs 1.49 lakh per kg, NDTV Profit reports. (stories 4, 9)
+- **Gold steadies before PCE test**: Spot gold held near $3,602.99 an ounce on Wednesday, Reuters reports, with traders pricing an 83% chance of a January Fed hike. (stories 3, 6)
+- **Oil eases from three-week top**: US crude eased after a five-day run as Trump ruled out fresh strikes on Iran, FXStreet reports, though Hormuz risks remain. (stories 5, 11, 7)
 - **Gold-loan auctions may wait**: Lenders may delay auctions of pledged jewellery and give borrowers more time, NewsBytes reports, after gold's slide from January highs. (stories 10, 16)
 
 ## Stories
-1. [Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal](https://www.livemint.com/money/personal-finance/gold-rate-today-mcx-prices-remain-below-1-24-lakh-key-factors-investors-should-watch-for-next-move-in-yellow-metal-11797997775397.html) — *Mint*, 2026-12-23T04:38:36Z
-   MCX gold February futures traded at Rs 1,23,873 per 10 grams on Wednesday morning, down 0.06% after opening at Rs 1,24,356, Mint reports, with spot gold near $3,591 an ounce. Rising crude after Hormuz shipping attacks revived inflation concerns and Fed tightening expectations, with the US 10-year yield above 5% ahead of US PCE data, the report says.
+1. [Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?](https://www.livemint.com/market/stock-market-news/gold-rates-already-crashed-over-16-in-2026-can-upcoming-us-inflation-data-ease-fed-rate-hike-fears-buy-sell-or-hold-11798001186953.html) — *Mint*, 2026-12-23T06:23:41Z
+   MCX gold February futures traded flat at Rs 1,23,934 per 10 grams on Wednesday morning and COMEX gold edged up 0.08% to $3,610.10 an ounce, Mint reports, as investors awaited US PCE inflation data due at 7 pm IST. Gold is down over 16% in 2026, headed for its worst year since 2013, with traders pricing an 82.7% chance of a January Fed rate hike, the report says.
 2. [Commodity Prices Today: Gold Holds Steady as Oil and Metals Ease](https://www.plindia.com/news/gold-flat-at-%e2%82%b9123940-silver-down-0-03-ahead-of-us-inflation-data/) — *PL Capital*, 2026-12-23T05:47:50Z
    MCX gold February futures were flat at Rs 1,23,940 per 10 grams and silver March futures eased 0.03% to Rs 1,46,222 per kg on Wednesday, PL Capital reports, ahead of US inflation data. Rising US bond yields weighed on both metals on Tuesday as markets price another Fed rate rise, the snapshot says; MCX is closed on Friday for Christmas.
 3. [Gold holds ground as markets await US inflation data](https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/) — *Reuters*, 2026-12-23T02:20:14Z
    Spot gold was little changed at $3,602.99 an ounce in early Asian trade on Wednesday after falling to its lowest since November 27, Reuters reports, with February futures up 0.3% at $3,617.20 and spot silver steady at $41.59. Traders price an 83% chance of a January Fed hike ahead of US PCE data due Wednesday evening IST; bullion is down over 16% in 2026.
-4. [WTI Price Forecast: Eases from three-week top; trades above $83.50 as bullish bias holds](https://www.fxstreet.com/news/wti-price-forecast-eases-from-three-week-top-trades-above-8350-as-bullish-bias-holds-202612230435) — *FXStreet*, 2026-12-23T04:35:53Z
+4. [Silver Price Forecast: XAG/USD weakens for fourth trading day, US PCE Inflation in focus](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-weakens-for-fourth-trading-day-us-pce-inflation-in-focus-202612230631) — *FXStreet*, 2026-12-23T06:31:09Z
+   Silver fell 1.3% to near $41.00 an ounce on Wednesday, a fourth straight daily decline, FXStreet reports, as traders stayed confident the Fed will keep tightening beyond 2026. The dollar index traded 0.2% higher near 106.35 ahead of US PCE inflation data, with silver below its 20-day average near $43.63, the analysis says.
+5. [WTI Price Forecast: Eases from three-week top; trades above $83.50 as bullish bias holds](https://www.fxstreet.com/news/wti-price-forecast-eases-from-three-week-top-trades-above-8350-as-bullish-bias-holds-202612230435) — *FXStreet*, 2026-12-23T04:35:53Z
    US crude eased in Asian trade on Wednesday after a five-day run to a near three-week top around $84.85, FXStreet reports, as President Trump said Washington has no plans for fresh military action against Iran. Houthi attacks on Saudi energy infrastructure and the Hormuz standoff could limit losses, with support near $81.90, the analysis says.
-5. [Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key) — *Kitco*, 2026-12-22T21:49:29Z
+6. [Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key) — *Kitco*, 2026-12-22T21:49:29Z
    Spot gold fell 0.61% to $3,595.50 an ounce and silver fell 1.48% to $41.35 in late US trading Tuesday, a third straight decline, Kitco reports, as surging crude lifted inflation concerns ahead of Wednesday PCE data and markets priced about 85% odds of a January Fed rate hike.
-6. [Silver Price Forecast: XAG/USD traders seem uncommitted near $41.50 ahead of US PCE](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-traders-seem-uncommitted-near-4150-ahead-of-us-pce-202612230208) — *FXStreet*, 2026-12-23T02:08:37Z
-   Silver consolidated near $41.50 an ounce in Wednesday's Asian session after bouncing from a near four-week low around $40.70, FXStreet reports, as traders held back ahead of US PCE inflation data and the final US third-quarter GDP print. The metal remains in a downward channel below its 50-period average near $42.62, with channel support near $40.61, the analysis says.
 7. [Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE](https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393) — *FXEmpire*, 2026-12-23T01:16:37Z
    Spot gold traded at $3,587.53 an ounce late Tuesday, down 0.87%, FXEmpire reports, after oil rose more than 3% on continued attacks on ships in the Strait of Hormuz. Higher energy costs stoked inflation concerns and expectations of further Fed rate increases, with the 10-year Treasury yield near 5.01%. Gold is down nearly 17% this year, the report says, ahead of Wednesday's US PCE data.
 8. [Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch](https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html) — *Mint*, 2026-12-22T17:25:15Z
