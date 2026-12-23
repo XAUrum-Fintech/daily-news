@@ -1,18 +1,18 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-23T20:00Z",
-  "generated_at": "2026-12-23T20:00:40Z",
+  "edition_id": "2026-12-23T22:00Z",
+  "generated_at": "2026-12-23T22:01:01Z",
   "window": {
-    "from": "2026-12-23T18:00:00Z",
-    "to": "2026-12-23T20:00:00Z"
+    "from": "2026-12-23T20:00:00Z",
+    "to": "2026-12-23T22:00:00Z"
   },
   "insights": {
-    "headline": "Gold extends slide to $3,583 as hike bets hold firm",
-    "summary": "Spot gold fell 0.4% to $3,583 an ounce for a third straight session, Mining Australia reports, as firm US data kept January Fed hike odds at 85% and the 10-year Treasury yield above 5%. Silver has lost 37.6% in 2026 and traded around Rs 1,43,680 per kg late Wednesday, Mint reports.",
+    "headline": "Gold futures rebound to $3,602.60 at the US close",
+    "summary": "Front-month gold futures rose 0.4% to settle at $3,602.60 an ounce on Wednesday, the Wall Street Journal reports, snapping a three-session losing streak despite a firmer dollar and yields above 5%. Silver futures rose 1.2% to $41.461 an ounce, while MCX gold had ended at Rs 1,24,249 per 10 grams.",
     "points": [
-      "Spot gold fell 0.4% to $3,583 an ounce, a third straight loss, Mining Australia reports.",
+      "Gold futures settled 0.4% higher at $3,602.60 an ounce, snapping a three-session losing streak, the Wall Street Journal reports.",
+      "Silver futures rose 1.2% to settle at $41.461 an ounce on Wednesday, the Wall Street Journal reports.",
       "January Fed hike odds stand at 85% and the US 10-year yield rose to 5.024%, Mint reports.",
-      "Silver has lost 37.6% in 2026 and traded around Rs 1,43,680 per kg late Wednesday, Mint reports.",
       "MCX gold ended Wednesday at Rs 1,24,249 per 10 grams and MCX silver at Rs 1,46,766 per kg.",
       "The rupee ended Wednesday at 92.8450 per dollar, a sixth straight fall, the Economic Times reports."
     ],
@@ -20,12 +20,12 @@
   },
   "trending": [
     {
-      "title": "Firm US data keeps January hike priced in",
-      "summary": "Spot gold fell to $3,583 an ounce, Mining Australia reports, while the 10-year yield held above 5% and hike odds stood at 85%, Mint reports.",
+      "title": "Gold shakes off PCE dip at the close",
+      "summary": "Gold futures settled 0.4% higher at $3,602.60 an ounce, the Wall Street Journal reports, even as hike odds held at 85%, Mint reports.",
       "item_ids": [
-        "c89730a6c8de3650",
+        "a074c58d49232380",
         "56bb3a0e6436da50",
-        "b000f071071442f1"
+        "c89730a6c8de3650"
       ]
     },
     {
@@ -62,6 +62,31 @@
   ],
   "items": [
     {
+      "id": "a074c58d49232380",
+      "title": "Gold Futures Edge Up After PCE-Induced Dip",
+      "summary": "Front-month gold futures rose 0.4% to settle at $3,602.60 an ounce in New York on Wednesday, snapping a three-session losing streak, the Wall Street Journal reports, despite a firmer dollar and the 10-year Treasury yield moving back above 5%. Silver futures rose 1.2% to settle at $41.461 an ounce after the above-estimate US PCE inflation reading.",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae",
+      "source": "Wall Street Journal",
+      "source_domain": "wsj.com",
+      "publisher_id": "wsj",
+      "published_at": "2026-12-23T18:53:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 1
+    },
+    {
       "id": "c89730a6c8de3650",
       "title": "Gold price extends decline as US data bolsters rate hike bets",
       "summary": "Spot gold fell 0.4% to $3,583 an ounce by late Wednesday US morning, a third straight session of losses, Mining Australia reports, as resilient spending and jobless claims kept a January Fed hike solidly priced in at 85%. ANZ's Soni Kumari told Reuters gold could recover toward $4,800 an ounce by December 2027 as growth slows and the hiking cycle ends.",
@@ -82,11 +107,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "b000f071071442f1",
-      "rank": 2,
+      "rank": 3,
       "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
       "summary": "Spot gold fell 0.62% to $3,576.20 an ounce and silver dropped 1.74% to $40.740 in early US trading on Wednesday, Kitco reports, after core PCE inflation rose 3.4% on the year in November and final third-quarter GDP growth held at 4.3%. Elevated Treasury yields and expectations of further Fed rate hikes weighed on both metals.",
       "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
@@ -112,7 +137,7 @@
     },
     {
       "id": "9673d67c321ddbc9",
-      "rank": 3,
+      "rank": 4,
       "title": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
       "summary": "Silver has lost 37.6% of its value in 2026 after a strong 2025 rally and was trading around Rs 1,43,680 per kg late on Wednesday, Mint reports. Experts cited by Mint link the slide to easing tariff-related supply tightness, weaker solar and industrial demand, a hawkish Fed, higher yields and a stronger dollar.",
       "url": "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html",
@@ -136,7 +161,7 @@
     },
     {
       "id": "1915b7085f520dec",
-      "rank": 4,
+      "rank": 5,
       "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm",
       "summary": "Spot gold traded at $3,583.19 an ounce, down 0.46%, after dipping to $3,567.98 near Tuesday's low, FXEmpire reports, as headline PCE inflation rose 3.8% on the year. Traders kept the chance of a January Fed rate hike at 85%, CME FedWatch shows, while the dollar index rose 0.23% to 106.368.",
       "url": "https://www.fxempire.com/forecasts/article/gold-news-spot-gold-tests-tuesdays-low-as-hot-pce-keeps-rate-hike-bets-firm-1654817",
@@ -181,7 +206,7 @@
       ],
       "breaking": false,
       "id": "00a9b4a00effa4df",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "56bb3a0e6436da50",
@@ -206,7 +231,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "India Bullion: Up as buyers enter at lower prices; US inflation data in focus",
@@ -232,7 +257,7 @@
       ],
       "breaking": false,
       "id": "04c0ce67d18653a3",
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact",
@@ -255,7 +280,7 @@
       ],
       "breaking": false,
       "id": "d7353152be3cb2b2",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "d058ed5a0e359304",
@@ -277,11 +302,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "6adc92b48b3795e2",
-      "rank": 10,
+      "rank": 11,
       "title": "Commodity Prices Today: Gold Holds Steady as Oil and Metals Ease",
       "summary": "MCX gold February futures were flat at Rs 1,23,940 per 10 grams and silver March futures eased 0.03% to Rs 1,46,222 per kg on Wednesday, PL Capital reports, ahead of US inflation data. Rising US bond yields weighed on both metals on Tuesday as markets price another Fed rate rise, the snapshot says; MCX is closed on Friday for Christmas.",
       "url": "https://www.plindia.com/news/gold-flat-at-%e2%82%b9123940-silver-down-0-03-ahead-of-us-inflation-data/",
@@ -327,7 +352,7 @@
       ],
       "breaking": false,
       "id": "b73b248adaff49f8",
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Gold faces a difficult year-end as hawkish Fed limits upside near $3,700",
@@ -350,7 +375,7 @@
       ],
       "breaking": false,
       "id": "1367b33c30d042ce",
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -374,7 +399,7 @@
       ],
       "breaking": false,
       "id": "15894d65295b06ff",
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Silver At Rs 2.4 Lakh A Kg? The Best And Worst Case For The Precious Metal In 2027",
@@ -398,7 +423,7 @@
       ],
       "breaking": false,
       "id": "b4226a93ba7d7649",
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "India's gold loan firms may delay auctions amid price slide",
@@ -422,7 +447,7 @@
       ],
       "breaking": false,
       "id": "cc4b5353e981f6d9",
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "9bece3f4ff953676",
@@ -448,7 +473,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 16
+      "rank": 17
     }
   ]
 }
