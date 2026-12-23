@@ -1,12 +1,12 @@
-# Gold & Silver for Indian buyers · 2026-12-23T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-23T11:00Z
 
-> MCX gold near Rs 1.24 lakh as silver outlook brightens for 2027
+> Rupee ends near 92.85 as MCX gold holds near Rs 1.24 lakh
 
-MCX gold traded near Rs 1,24,000 per 10 grams on Wednesday, Mint reports, cushioned by a rupee near 92.97, while spot gold held near $3,598 an ounce after a three-day drop, Bloomberg reports. ETO Markets sees silver potentially doubling to $80 an ounce in 2027, CNBC-TV18 reports, as traders await US core PCE inflation at 7:00 pm IST.
+MCX gold traded near Rs 1,24,000 per 10 grams on Wednesday, Mint reports, while the rupee ended at 92.8450 per dollar, a sixth straight fall, the Economic Times reports. Spot gold held near $3,598 an ounce after a three-day drop, Bloomberg reports, as traders await US core PCE inflation at 7:00 pm IST.
 
 - MCX gold hit Rs 1,24,721 per 10 grams on Wednesday before easing near Rs 1,24,000, Mint reports, in a Rs 1.23-1.27 lakh range.
+- The rupee ended Wednesday at 92.8450 per dollar after a three-week low, the Economic Times reports, extending a six-session decline.
 - Spot gold held near $3,598 an ounce after a three-day drop, Bloomberg reports, with 10-year US yields above 5%.
-- ETO Markets sees silver potentially doubling to $80 an ounce in 2027, CNBC-TV18 reports, outperforming gold.
 - Silver fell 1.3% to near $41.00 an ounce on Wednesday, a fourth straight decline, FXStreet reports, before US PCE data.
 - Gold and silver ETFs attracted over Rs 18,000 crore in November despite double-digit price falls, Economic Times reports.
 
@@ -21,7 +21,7 @@ MCX gold traded near Rs 1,24,000 per 10 g at midday, Mint reports, while spot go
 - US core PCE inflation is due at 7:00 pm IST; stories say a firm print could lift hike bets and a soft one ease them.
 
 ## Trending
-- **Weak rupee cushions MCX gold**: MCX gold held near Rs 1,24,000 per 10 grams at midday, Mint reports, as the rupee near 92.97 offset a firm dollar.
+- **Weak rupee cushions MCX gold**: MCX gold held near Rs 1,24,000 per 10 grams, Mint reports, as the rupee ended at 92.8450 per dollar, the Economic Times reports.
 - **Silver falls now, brighter 2027 outlook**: Silver fell a fourth day to near $41.00 an ounce, FXStreet reports, while ETO Markets sees it potentially doubling to $80 in 2027, CNBC-TV18 reports.
 - **PCE data is the evening test**: Spot gold stayed below $3,600 before US core PCE data at 7:00 pm IST, FXStreet and Reuters report, with January hike odds over 80%.
 - **ETF money kept coming in November**: Gold and silver ETFs drew over Rs 18,000 crore in November despite double-digit falls, Economic Times reports.
@@ -58,8 +58,8 @@ MCX gold traded near Rs 1,24,000 per 10 g at midday, Mint reports, while spot go
    Indian gold-loan companies may delay auctions of pledged jewellery and give borrowers more time to repay or add collateral, NewsBytes reports, after gold slid from over Rs 1.8 lakh per 10 grams in January to around Rs 1.2 lakh. The RBI has reminded lenders auctions should be a last resort, the report says.
 15. [Muthoot, Manappuram, IIFL Finance: Gold loan shares rally post yesterday's dip post FM Sitharaman's gold auction remarks](https://www.livemint.com/market/stock-market-news/muthoot-manappuram-iifl-finance-gold-loan-shares-rally-post-yesterdays-dip-post-fm-sitharamans-gold-auction-remarks-11798012684404.html) — *Mint*, 2026-12-23T08:51:56Z
    Shares of Muthoot Finance, Manappuram Finance and IIFL Finance recovered on Wednesday after falling as much as 4.5% in the previous session, Mint reports, with Manappuram up 3.3%, Muthoot up 1.3% and IIFL up 4.6%. The rebound followed Finance Minister Nirmala Sitharaman urging lenders to give gold-loan borrowers reasonable time to restore loan-to-value ratios before auctioning pledged jewellery.
-16. [Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms) — *Economic Times*, 2026-12-22T10:52:05Z
-   The rupee slipped 39 paise to close provisionally at 92.79 against the US dollar on Tuesday, its fifth straight session of losses, the Economic Times reports, as Brent crude traded at $91.62 and the dollar index stood at 106.11. A weaker rupee adds to the local cost of imported gold and silver.
+16. [Rupee dips as year-end flows, oil worries pinch](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms) — *Economic Times*, 2026-12-23T10:30:58Z
+   The rupee ended Wednesday at 92.8450 per US dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions, the Economic Times reports. Year-end dollar buying and elevated oil prices weighed on the currency, while state-run banks sold dollars near 93; a weaker rupee adds to the local cost of imported gold and silver.
 17. [Rupee falls 13 paise to 92.95 against US dollar in early trade](https://www.thehindubusinessline.com/markets/forex/rupee-falls-13-paise-to-9295-against-us-dollar-in-early-trade/article71847692.ece) — *The Hindu BusinessLine*, 2026-12-23T04:15:58Z
    The rupee fell 13 paise to 92.95 against the US dollar in early trade on Wednesday, The Hindu BusinessLine reports, after opening at 92.97, as foreign investors withdrew from domestic equities and crude stayed volatile. Tuesday's close was 92.82, a fifth straight fall; a weaker rupee raises the local cost of imported gold and silver.
 18. [Gold price correction drives 25% jump in Jos Alukkas jewellery sales in November](https://www.cnbctv18.com/market/commodities/gold-price-fall-jewellery-demand-jos-alukkas-store-expansion-2027-alpha-article-20058120.htm) — *CNBC-TV18*, 2026-12-22T12:21:01Z
