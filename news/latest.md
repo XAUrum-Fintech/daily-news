@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-23T12:00Z
+# Gold & Silver for Indian buyers · 2026-12-23T13:00Z
 
 > Gold edges up on softer oil as rupee ends near 92.85
 
@@ -8,17 +8,17 @@ Spot gold edged 0.2% higher to $3,605.90 an ounce on Wednesday as softer oil eas
 - MCX gold hit Rs 1,24,721 per 10 grams on Wednesday before easing near Rs 1,24,000, Mint reports, in a Rs 1.23-1.27 lakh range.
 - The rupee ended Wednesday at 92.8450 per dollar after a three-week low, the Economic Times reports, extending a six-session decline.
 - Silver slipped 0.4% on Wednesday, Reuters reports, and stayed near $41 an ounce with US yields above 5%, FXEmpire reports.
-- Gold and silver ETFs attracted over Rs 18,000 crore in November despite double-digit price falls, Economic Times reports.
+- Gold consolidated near $3,600 an ounce before PCE data, FXStreet reports, with core inflation seen easing to 0.2% in November.
 
 ## Today's brief
 
-**MCX gold cushioned by weak rupee as silver slides**
+**Gold steadies as softer oil offsets firm dollar**
 
-MCX gold traded near Rs 1,24,000 per 10 g at midday, Mint reports, while spot gold stayed below $3,600 before PCE data.
+Spot gold rose 0.2% to $3,605.90 an ounce, Reuters reports, with MCX gold near Rs 1,24,000 per 10 g before PCE data.
 
-- FXStreet says a firm dollar, US yields above 5% and strong January Fed hike odds capped bullion before PCE data.
-- Mint says a weaker rupee cushioned MCX gold, while gold and silver ETF inflows stayed strong in November, Economic Times reports.
-- US core PCE inflation is due at 7:00 pm IST; stories say a firm print could lift hike bets and a soft one ease them.
+- Reuters says softer oil eased inflation concerns, while FXStreet says a firm dollar and elevated US yields capped gold.
+- Mint says a weaker rupee cushioned MCX gold, and the rupee ended lower for a sixth session, Economic Times reports.
+- US core PCE inflation at 7:00 pm IST is the evening test; stories say a firm print could lift January Fed hike bets.
 
 ## Trending
 - **Weak rupee cushions MCX gold**: MCX gold held near Rs 1,24,000 per 10 grams, Mint reports, as the rupee ended at 92.8450 per dollar, the Economic Times reports.
@@ -48,8 +48,8 @@ MCX gold traded near Rs 1,24,000 per 10 g at midday, Mint reports, while spot go
    Spot gold fell 0.61% to $3,595.50 an ounce and silver fell 1.48% to $41.35 in late US trading Tuesday, a third straight decline, Kitco reports, as surging crude lifted inflation concerns ahead of Wednesday PCE data and markets priced about 85% odds of a January Fed rate hike.
 10. [Gold, silver ETFs draw big money despite correction. What's in store for 2027?](https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms) — *Economic Times*, 2026-12-23T07:08:02Z
    Gold and silver ETFs in India attracted over Rs 18,000 crore in November 2026 even as both metals posted double-digit price declines, the Economic Times reports. Fund houses are divided on their preferred precious metal for 2027, the report says.
-11. [Gold retains negative bias below $3,600 amid Fed bets and bullish USD, ahead of US PCE](https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348) — *FXStreet*, 2026-12-23T03:48:13Z
-   Gold stayed depressed below $3,600 an ounce through the early European session on Wednesday, near the monthly trough touched the previous day, FXStreet reports. Traders price over an 80% chance of a January Fed rate increase, with the 10-year US yield above 5.0%, ahead of US PCE inflation data.
+11. [Gold consolidates near $3,600 ahead of US PCE inflation data](https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039) — *FXStreet*, 2026-12-23T10:39:45Z
+   Gold consolidated near $3,600 an ounce on Wednesday as a hawkish Fed outlook, elevated US Treasury yields and a firm dollar weighed on the metal, FXStreet reports. Economists expect core PCE inflation to ease to 0.2% in November from 0.3%, with traders pricing about an 83% chance of a January Fed rate hike, the report says.
 12. [Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000](https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-struggles-as-dow-jones-nears-50000-1654580) — *FXEmpire*, 2026-12-23T08:51:56Z
    Gold remains under pressure from high bond yields while the Dow Jones rebounds towards 50,000, FXEmpire reports, with Brent crude near $93 after rising about 13% in five days. FXEmpire says a soft US PCE inflation print could ease pressure on gold, while strong data may keep expectations for higher interest rates in place.
 13. [Silver At Rs 2.4 Lakh A Kg? The Best And Worst Case For The Precious Metal In 2027](https://www.ndtvprofit.com/markets/silver-at-rs-2-4-lakh-a-kg-the-best-and-worst-case-for-the-precious-metal-in-2027-12501464) — *NDTV Profit*, 2026-12-23T01:00:01Z
