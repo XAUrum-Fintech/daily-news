@@ -1,22 +1,53 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-23T00:00Z",
-  "generated_at": "2026-12-23T00:02:27Z",
+  "edition_id": "2026-12-23T02:00Z",
+  "generated_at": "2026-12-23T02:03:56Z",
   "window": {
-    "from": "2026-12-22T22:00:00Z",
-    "to": "2026-12-23T00:00:00Z"
+    "from": "2026-12-23T00:00:00Z",
+    "to": "2026-12-23T02:00:00Z"
   },
   "insights": {
     "headline": "Gold near three-week low as oil and yields weigh",
-    "summary": "MCX gold fell 0.71% to about Rs 1.23 lakh per 10 grams and silver fell 1.22% to about Rs 1.47 lakh per kg on Tuesday, Mint reports. Spot gold traded at $3,595.50 an ounce, down 0.61% for a third straight session, Kitco reports, and slipped near a three-week low around $3,600 in early Asian trading as oil-driven inflation fears lifted yields ahead of Wednesday PCE data.",
+    "summary": "MCX gold fell 0.71% to about Rs 1.23 lakh per 10 grams and silver fell 1.22% to about Rs 1.47 lakh per kg on Tuesday, Mint reports. Spot gold fell 0.61% to $3,595.50 an ounce for a third straight session, Kitco reports, and February futures settled at $3,607.30, the lowest since November 25, as oil-driven inflation fears kept yields above 5% ahead of Wednesday's US PCE data.",
     "points": [
       "MCX gold fell Rs 889 to about Rs 1.23 lakh per 10 grams and silver fell Rs 1,810 to about Rs 1.47 lakh per kg, Mint reports.",
       "Spot gold fell 0.61% to $3,595.50 an ounce and silver fell 1.48% to $41.35 on Tuesday, Kitco reports.",
-      "WTI and Brent futures rose more than 3% to nearly three-week highs after tanker attacks in the Strait of Hormuz, FXEmpire reports.",
-      "Gold slipped near a three-week low around $3,600 an ounce in early Asian trading Wednesday, FXStreet reports.",
-      "Gold ETF inflows were $668.67 million in the week to December 18, with silver ETF inflows of $9.5 million, TradingView reports."
+      "February gold futures settled at $3,607.30, the lowest since November 25, holding a Fibonacci level near $3,599, Kitco says.",
+      "Oil rose more than 3% after tanker attacks in the Strait of Hormuz, FXEmpire reports, stoking inflation fears.",
+      "US PCE inflation data is due Wednesday evening IST, with markets pricing about 85% odds of a January Fed hike, Kitco reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-23-0733",
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T02:03:56Z",
+      "slot": "morning",
+      "expires_at": "2026-12-23T08:00:00Z",
+      "headline": "Gold near three-week low as oil lifts rate fears",
+      "summary": "MCX gold fell 0.71% to about Rs 1.23 lakh per 10 g Tuesday; spot gold near $3,600 before US PCE data tonight.",
+      "bullets": [
+        {
+          "text": "FXEmpire says costlier oil after Hormuz tanker attacks stoked inflation fears, keeping Fed hike expectations and yields elevated.",
+          "item_ids": [
+            "40011684e4d0f2e1",
+            "fe194eb377bb0e96"
+          ]
+        },
+        {
+          "text": "Mint reports weak demand weighed on MCX bullion, while the rupee's fifth straight fall added to import costs.",
+          "item_ids": [
+            "c1bf014f6cd04dd9",
+            "e0e172395162f29c"
+          ]
+        },
+        {
+          "text": "US core PCE inflation is due today at 7:00 pm IST; Kitco says it tests bets on a January Fed rate increase.",
+          "item_ids": [
+            "8541c56ecc103b39"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -29,17 +60,18 @@
     },
     {
       "title": "Third straight fall for gold and silver",
-      "summary": "Spot gold fell 0.61% to $3,595.50 and silver fell 1.48% to $41.35 Tuesday, Kitco reports, with gold near a three-week low around $3,600 in Asia.",
+      "summary": "Spot gold fell 0.61% to $3,595.50 and silver fell 1.48% to $41.35 Tuesday, Kitco reports, with February futures settling at $3,607.30, the lowest since November 25.",
       "item_ids": [
         "8541c56ecc103b39",
-        "18cc5def70c9a293",
-        "a5a8eea8694a1cee"
+        "29667006f0704801",
+        "18cc5def70c9a293"
       ]
     },
     {
       "title": "Oil pressure keeps gold near lows",
-      "summary": "Oil rose more than 3% to nearly three-week highs on tanker attacks, FXEmpire reports, while energy-driven inflation fears reinforced Fed hike bets, Mint reports.",
+      "summary": "Oil rose more than 3% to nearly three-week highs on tanker attacks, FXEmpire reports, while energy-driven inflation fears reinforced Fed hike bets.",
       "item_ids": [
+        "40011684e4d0f2e1",
         "fe194eb377bb0e96",
         "a5a8eea8694a1cee"
       ]
@@ -49,7 +81,7 @@
       "summary": "Wednesday US PCE inflation data is the next test for Fed expectations, with markets pricing about 85% odds of a January hike, Kitco reports.",
       "item_ids": [
         "8541c56ecc103b39",
-        "18cc5def70c9a293"
+        "40011684e4d0f2e1"
       ]
     },
     {
@@ -114,8 +146,31 @@
       "breaking": false
     },
     {
+      "id": "40011684e4d0f2e1",
+      "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
+      "summary": "Spot gold traded at $3,587.53 an ounce late Tuesday, down 0.87%, FXEmpire reports, after oil rose more than 3% on continued attacks on ships in the Strait of Hormuz. Higher energy costs stoked inflation concerns and expectations of further Fed rate increases, with the 10-year Treasury yield near 5.01%. Gold is down nearly 17% this year, the report says, ahead of Wednesday's US PCE data.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-23T01:16:37Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
       "id": "18cc5def70c9a293",
-      "rank": 3,
+      "rank": 4,
       "title": "Gold falls to three-week low near $3,600 ahead US PCE inflation data",
       "summary": "Gold slipped to around a three-week low near $3,600 an ounce in early Asian trading Wednesday, FXStreet reports, as high energy prices stoked inflation concerns, lifted US Treasury yields above 5% and reinforced expectations of further Fed rate hikes ahead of the US November PCE report.",
       "url": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312",
@@ -124,6 +179,78 @@
       "publisher_id": "fxstreet",
       "published_at": "2026-12-22T23:12:31Z",
       "image_url": "https://editorial.fxsstatic.com/images/i/gold-01.jpg",
+      "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "29667006f0704801",
+      "title": "Gold price breaks $3,635 support but holds key Fibonacci level",
+      "summary": "February gold futures settled at $3,607.30 an ounce on Tuesday, down $28.60 or 0.79% and the lowest settlement since November 25, a Kitco commentary says. Gold broke support at $3,635 but held the 61.8% Fibonacci retracement near $3,599, with Wednesday's US PCE report set to test the level.",
+      "url": "https://www.kitco.com/opinion/2026-12-22/gold-price-breaks-3635-support-holds-key-fibonacci-level",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-22T23:30:55Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 5
+    },
+    {
+      "id": "00638fd2a7176bcb",
+      "rank": 6,
+      "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off",
+      "summary": "Gold dipped to $3,569 an ounce on Tuesday, its lowest since late November, before rising as high as $3,625 ahead of the London auction as US tech stocks fell, BullionVault reports. Silver dropped to $40.73 before rebounding $1, and Indian gold prices have traded at a premium to London for 53 straight trading days, the report says.",
+      "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-price-ai-tech-122220261",
+      "source": "BullionVault",
+      "source_domain": "bullionvault.co.uk",
+      "publisher_id": "bullionvault",
+      "published_at": "2026-12-22T15:33:31Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/00638fd2a7176bcb.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "india"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": []
+    },
+    {
+      "id": "a5a8eea8694a1cee",
+      "rank": 7,
+      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+      "summary": "Gold fell as much as 1.4% to below $3,600 an ounce, extending losses for a third session, Mint reports, as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest rates; Brent crude has advanced over five trading days on attacks on shipping.",
+      "url": "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-22T22:08:16Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
       "image_kind": "photo",
       "category": "global",
       "metals": [
@@ -159,33 +286,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
-    },
-    {
-      "id": "00638fd2a7176bcb",
-      "rank": 5,
-      "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off",
-      "summary": "Gold dipped to $3,569 an ounce on Tuesday, its lowest since late November, before rising as high as $3,625 ahead of the London auction as US tech stocks fell, BullionVault reports. Silver dropped to $40.73 before rebounding $1, and Indian gold prices have traded at a premium to London for 53 straight trading days, the report says.",
-      "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-price-ai-tech-122220261",
-      "source": "BullionVault",
-      "source_domain": "bullionvault.co.uk",
-      "publisher_id": "bullionvault",
-      "published_at": "2026-12-22T15:33:31Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/00638fd2a7176bcb.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "india"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": []
+      "rank": 8
     },
     {
       "id": "61d9d1765de7c8d4",
@@ -211,7 +312,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 6
+      "rank": 9
     },
     {
       "id": "e0e172395162f29c",
@@ -236,30 +337,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 7
-    },
-    {
-      "id": "a5a8eea8694a1cee",
-      "rank": 8,
-      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-      "summary": "Gold fell as much as 1.4% to below $3,600 an ounce, extending losses for a third session, Mint reports, as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest rates; Brent crude has advanced over five trading days on attacks on shipping.",
-      "url": "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-22T22:08:16Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "global",
-        "fed"
-      ],
-      "breaking": false
+      "rank": 10
     },
     {
       "id": "94595fac57cb3514",
@@ -283,34 +361,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 9
-    },
-    {
-      "id": "30ded076c03895c7",
-      "title": "Weekly ETF flows: Eight of 11 sectors record outflows; gold leads inflows",
-      "summary": "The SPDR Gold Shares ETF recorded inflows of $668.67 million in the week ending December 18 and the iShares Silver Trust saw $9.5 million of inflows, TradingView reports, even as eight of 11 S&P 500 sector ETFs recorded outflows and the SPDR S&P 500 Trust saw $5.5 billion leave.",
-      "url": "https://www.tradingview.com/news/seekingalpha:341e1cc64094b:0-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows/",
-      "source": "TradingView",
-      "source_domain": "tradingview.com",
-      "publisher_id": "tradingview",
-      "published_at": "2026-12-22T20:41:04Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://seekingalpha.com/news/4685936-weekly-etf-flows-eight-of-11-sectors-record-outflows-gold-leads-inflows"
-      ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "a2554f4fbf22353d",
@@ -336,7 +387,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "f5ddec35a1949c89",
@@ -358,11 +409,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "6bd0afb25aeac0a1",
-      "rank": 13,
+      "rank": 14,
       "title": "Gold price correction drives 25% jump in Jos Alukkas jewellery sales in November",
       "summary": "Jos Alukkas gold jewellery sales rose 25% in November and silver jewellery sales rose 35-40%, CNBC-TV18 reports, as buyers who had postponed purchases returned after gold fell nearly 25% from its peak. November sales equalled nearly three months of typical business, and the old-gold exchange share of sales fell to around 35-40%.",
       "url": "https://www.cnbctv18.com/market/commodities/gold-price-fall-jewellery-demand-jos-alukkas-store-expansion-2027-alpha-article-20058120.htm",
@@ -387,7 +438,7 @@
     },
     {
       "id": "bd4661eb824b15e8",
-      "rank": 14,
+      "rank": 15,
       "title": "Gold loan problem: PSU banks sent 12,000 auction notices to borrowers in 6 months",
       "summary": "Public sector banks issued 12,111 auction notices to gold-loan borrowers in the first six months of 2026-27 and margin-call notices on 53,406 accounts, the government told Parliament, The Indian Express reports. Margin calls were more than twice the previous three years combined after gold fell almost a third from its January peak.",
       "url": "https://indianexpress.com/article/business/gold-loan-problem-public-sector-banks-auction-notices-to-borrowers-in-6-months-reserve-bank-of-india-nirmala-sitharaman-11014951/",
@@ -411,7 +462,7 @@
     },
     {
       "id": "edacd7395157ba79",
-      "rank": 15,
+      "rank": 16,
       "title": "Falling gold prices trigger 53,400 margin calls, Sitharaman urges caution",
       "summary": "Public sector banks sent margin-call notices on more than 53,400 gold-loan accounts to end-September, the Financial Express reports, with Tamil Nadu, Telangana and Odisha accounting for 71%. Finance Minister Nirmala Sitharaman asked banks to give borrowers reasonable time, and the RBI is monitoring NBFC gold-loan portfolios.",
       "url": "https://www.financialexpress.com/business/banking-finance/falling-gold-prices-trigger-53400-margin-calls-nirmala-sitharaman-urges-caution/4416584/",
@@ -436,7 +487,7 @@
     },
     {
       "id": "970919765c4bc058",
-      "rank": 16,
+      "rank": 17,
       "title": "MCX revives bullion index futures, offering exposure to gold and silver",
       "summary": "MCX has revived its cash-settled bullion index futures contract, Business Standard reports, giving participants exposure to gold and silver futures in a single contract. A cross-margin facility can lower initial margin requirements by up to 75 per cent.",
       "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
@@ -480,30 +531,7 @@
       ],
       "breaking": false,
       "related_urls": [],
-      "rank": 17
-    },
-    {
-      "id": "0ac304de8c4fbebe",
-      "rank": 18,
-      "title": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea",
-      "summary": "Lloyds Metals has signed a landmark agreement to redevelop the Panguna copper-gold mine in Bougainville, The Hindu BusinessLine reports, amid rising global copper demand driven by electrification and infrastructure.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/lloyds-metals-signs-agreement-to-redevelop-copper-gold-mine-in-papua-new-guinea/article71846822.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-22T23:17:38Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/0ac304de8c4fbebe.jpg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "tags": [
-        "gold",
-        "global",
-        "india"
-      ],
-      "breaking": false
+      "rank": 18
     }
   ]
 }
