@@ -1,12 +1,111 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-24T06:00Z",
- "generated_at": "2026-12-24T06:13:31Z",
+ "edition_id": "2026-12-24T07:00Z",
+ "generated_at": "2026-12-24T07:01:51Z",
  "window": {
-  "from": "2026-12-24T05:00:00Z",
-  "to": "2026-12-24T06:00:00Z"
+  "from": "2026-12-24T06:00:00Z",
+  "to": "2026-12-24T07:00:00Z"
  },
+ "insights": {
+  "headline": "MCX gold extends Thursday rebound, silver near $42.50",
+  "summary": "MCX February gold futures surged 1.11% to Rs 1,25,653 per 10 grams late Thursday morning, Mint reports, while MCX silver gained Rs 2,000 to Rs 1,49,660 per kg, the Economic Times reports. Spot gold held at $3,638.03 an ounce but stayed down 0.5% for the week, Reuters reports, as January Fed hike odds stayed at 85-86% after the US PCE data.",
+  "points": [
+   "MCX February gold futures surged 1.11% to Rs 1,25,653 per 10 grams at 11:18 am IST on Thursday, Mint reports.",
+   "MCX silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg, the Economic Times reports.",
+   "Spot silver traded about 1% higher near $42.50 an ounce in European trade, FXStreet reports.",
+   "Spot gold rose 0.4% to $3,638.03 an ounce but was down 0.5% for the week, Reuters reports.",
+   "The rupee rose 8 paise to 92.71 per dollar in early trade on Thursday, Hindu BusinessLine reports."
+  ],
+  "brief": {
+   "schema": "orob-brief.v1",
+   "brief_id": "2026-12-24-1143",
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T06:13:31Z",
+   "slot": "morning",
+   "expires_at": "2026-12-24T08:00:00Z",
+   "headline": "MCX gold, silver rise as hike bets stay firm",
+   "summary": "MCX gold rose Rs 950 to Rs 1,25,217 per 10 g and silver Rs 2,000 to Rs 1,49,660 per kg on Thursday.",
+   "bullets": [
+    {
+     "text": "Reuters reports spot gold rose in Asian trade but stayed down for the week, as firm US inflation kept January hike bets high.",
+     "item_ids": [
+      "5bee09e2386f1cef"
+     ]
+    },
+    {
+     "text": "The rupee firmed to 92.71 per dollar in early trade, Hindu BusinessLine reports, easing the local cost of imported bullion.",
+     "item_ids": [
+      "e32d0ba84b1c061f"
+     ]
+    },
+    {
+     "text": "Most markets close Friday for Christmas, Reuters reports, leaving thin holiday trade to shape the week's final moves.",
+     "item_ids": [
+      "5bee09e2386f1cef"
+     ]
+    }
+   ]
+  }
+ },
+ "trending": [
+  {
+   "title": "MCX gold rebound extends late morning",
+   "summary": "MCX February gold reached Rs 1,25,653 per 10 grams by 11:18 am IST, Mint reports, above the Rs 1,25,217 level the Economic Times reported earlier.",
+   "item_ids": [
+    "deaa7b6297fa4fc2",
+    "1a45a17569ad2544"
+   ]
+  },
+  {
+   "title": "Weekly dip despite Thursday recovery",
+   "summary": "Spot gold rose to $3,638.03 an ounce on Thursday but stayed down 0.5% for the week, Reuters reports, with January hike odds at 85%.",
+   "item_ids": [
+    "5bee09e2386f1cef",
+    "ed47526145c0a092"
+   ]
+  },
+  {
+   "title": "Silver extends recovery near $42.50",
+   "summary": "Spot silver traded about 1% higher near $42.50 an ounce, FXStreet reports, after Wednesday's four-week low of $40.71.",
+   "item_ids": [
+    "5d759beff23ebc58",
+    "9673d67c321ddbc9"
+   ]
+  },
+  {
+   "title": "Rupee firms, bonds cautious",
+   "summary": "The rupee touched 92.71 per dollar in early trade, while Indian bonds stayed steady ahead of a Rs 33,000 crore auction, reports say.",
+   "item_ids": [
+    "e32d0ba84b1c061f",
+    "5ea42c4a22de4f20"
+   ]
+  }
+ ],
  "items": [
+  {
+   "id": "deaa7b6297fa4fc2",
+   "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
+   "summary": "MCX February gold futures surged 1.11% to Rs 1,25,653 per 10 grams at 11:18 am IST on Thursday, Mint reports, but spot gold at $3,638.03 an ounce stayed down 0.5% for the week. Master Capital's Ravi Singh puts immediate MCX support near Rs 1,22,000 and resistance at Rs 1,27,600, Mint reports.",
+   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2026-12-24T06:07:13Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/deaa7b6297fa4fc2.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "mcx",
+    "india",
+    "fed"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 1
+  },
   {
    "title": "MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,000/kg despite rate hike bets after US inflation data. Key levels to track",
    "summary": "MCX gold futures rose Rs 950 to Rs 1,25,217 per 10 grams and silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg on Thursday, the Economic Times reports. Spot gold was largely unchanged at $3,622.24 an ounce in early Asian trade, while January Fed hike odds rose to 86% after the US PCE data.",
@@ -31,11 +130,11 @@
    ],
    "breaking": false,
    "id": "1a45a17569ad2544",
-   "rank": 1
+   "rank": 2
   },
   {
    "id": "5bee09e2386f1cef",
-   "rank": 2,
+   "rank": 3,
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
    "summary": "Spot gold rose 0.4% to $3,638.03 an ounce by 0443 GMT on Thursday but was down 0.5% for the week, Reuters reports, as traders priced an 85% chance of a January Fed hike after the November PCE data. Spot silver rose 0.5% to $42.22 an ounce, and most markets close Friday for Christmas.",
    "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
@@ -62,6 +161,29 @@
    ]
   },
   {
+   "id": "5d759beff23ebc58",
+   "title": "Silver Price Forecast: XAG/USD extends recovery to near $42.50 ahead of Christmas eve",
+   "summary": "Spot silver traded about 1% higher near $42.50 an ounce in European trade on Thursday, FXStreet reports, extending a bounce from Wednesday's four-week low of $40.71. Societe Generale says sticky US core PCE inflation makes another 25 basis point Fed hike the default for January, FXStreet reports.",
+   "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-extends-recovery-to-near-4250-ahead-of-christmas-eve-202612240631",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2026-12-24T06:31:05Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "silver",
+    "global",
+    "fed"
+   ],
+   "category": "global",
+   "metals": [
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 4
+  },
+  {
    "title": "Check MCX Gold and Silver Prices Today Across New Delhi, Mumbai, and Chennai on December 24, 2026",
    "summary": "MCX gold futures for February 5, 2027 traded at Rs 1,25,200 per 10 grams at 9:27 am IST on Thursday, up Rs 928 or 0.75% from the previous close, Angel One reports. March silver futures rose Rs 1,506 or 1.02% to Rs 1,49,177 per kg.",
    "url": "https://www.angelone.in/news/commodities/check-mcx-gold-and-silver-prices-today-across-new-delhi-mumbai-and-chennai-on-december-24-2026",
@@ -84,7 +206,7 @@
    ],
    "breaking": false,
    "id": "372bf02807e8979f",
-   "rank": 3
+   "rank": 5
   },
   {
    "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
@@ -109,7 +231,7 @@
    ],
    "breaking": false,
    "id": "9d8b97581b14487c",
-   "rank": 4
+   "rank": 6
   },
   {
    "title": "Gold recovers above $3,600 despite soft US PCE inflation data",
@@ -132,11 +254,11 @@
    ],
    "breaking": false,
    "id": "ed47526145c0a092",
-   "rank": 5
+   "rank": 7
   },
   {
    "id": "9673d67c321ddbc9",
-   "rank": 6,
+   "rank": 8,
    "title": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
    "summary": "Silver has lost 37.6% of its value in 2026 after a strong 2025 rally and was trading around Rs 1,43,680 per kg late on Wednesday, Mint reports. Experts cited by Mint link the slide to easing tariff-related supply tightness, weaker solar and industrial demand, a hawkish Fed, higher yields and a stronger dollar.",
    "url": "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html",
@@ -157,29 +279,6 @@
     "silver"
    ],
    "breaking": false
-  },
-  {
-   "id": "5369742bfac55b34",
-   "title": "Silver Price Forecast: XAG/USD hovers around $42.00 despite facing Fed rate hike pressure",
-   "summary": "Silver traded around $42.00 an ounce in Asian hours on Thursday, stronger for a second day, FXStreet reports, though expectations of further Fed rate hikes weigh on demand for non-yielding assets after November core PCE rose to 3.4%.",
-   "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-hovers-around-4200-despite-facing-fed-rate-hike-pressure-202612240203",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-24T02:03:26Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Silver-2.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 7
   },
   {
    "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
@@ -203,7 +302,7 @@
    ],
    "breaking": false,
    "id": "9d49dc523d2d032e",
-   "rank": 8
+   "rank": 9
   },
   {
    "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
@@ -228,7 +327,7 @@
    ],
    "breaking": false,
    "id": "e32d0ba84b1c061f",
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "eefd0250828d2e84",
@@ -251,30 +350,6 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 10
-  },
-  {
-   "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
-   "summary": "Gold found demand near $3,600 an ounce in Asian trade on Christmas Eve, recovering from a monthly low of $3,568, Mint reports, helped by a weaker US dollar. FXStreet pegged international gold at $3,628.33, while Mint notes firm underlying US inflation and thin holiday trading as headwinds.",
-   "url": "https://www.livemint.com/money/gold-rate-prediction-on-christmas-eve-yellow-metal-recovers-will-prices-rise-further-as-year-end-holidays-approach-11798090043750.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-24T05:40:18Z",
-   "image_url": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Gold_Christmas_1798090704069_dYKq_1798090714900_3VuF_50169830-300c-4c66-b072-c9168f4e728d_9V0w.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global",
-    "india",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "dcaac179bdb1fb2c",
    "rank": 11
   },
   {
@@ -397,81 +472,6 @@
    "breaking": false,
    "id": "cc4b5353e981f6d9",
    "rank": 16
-  }
- ],
- "insights": {
-  "headline": "MCX gold and silver extend Thursday rebound",
-  "summary": "MCX gold rose Rs 950 to Rs 1,25,217 per 10 grams and silver gained Rs 2,000 to Rs 1,49,660 per kg on Thursday, the Economic Times reports. Spot gold recovered to $3,638.03 an ounce by 0443 GMT, Reuters reports, but remained down 0.5% for the week as January Fed hike odds stayed at 85-86% after the US PCE data.",
-  "points": [
-   "MCX gold futures rose Rs 950 to Rs 1,25,217 per 10 grams on Thursday, the Economic Times reports.",
-   "MCX silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg, the Economic Times reports.",
-   "Spot gold rose 0.4% to $3,638.03 an ounce by 0443 GMT but was down 0.5% for the week, Reuters reports.",
-   "Traders price an 85% chance of a January Fed hike, Reuters reports; the Economic Times cites 86%.",
-   "The rupee rose 8 paise to 92.71 per dollar in early trade on Thursday, Hindu BusinessLine reports."
-  ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-24-1143",
-   "date": "2026-12-24",
-   "generated_at": "2026-12-24T06:13:31Z",
-   "slot": "morning",
-   "expires_at": "2026-12-24T08:00:00Z",
-   "headline": "MCX gold, silver rise as hike bets stay firm",
-   "summary": "MCX gold rose Rs 950 to Rs 1,25,217 per 10 g and silver Rs 2,000 to Rs 1,49,660 per kg on Thursday.",
-   "bullets": [
-    {
-     "text": "Reuters reports spot gold rose in Asian trade but stayed down for the week, as firm US inflation kept January hike bets high.",
-     "item_ids": [
-      "5bee09e2386f1cef"
-     ]
-    },
-    {
-     "text": "The rupee firmed to 92.71 per dollar in early trade, Hindu BusinessLine reports, easing the local cost of imported bullion.",
-     "item_ids": [
-      "e32d0ba84b1c061f"
-     ]
-    },
-    {
-     "text": "Most markets close Friday for Christmas, Reuters reports, leaving thin holiday trade to shape the week's final moves.",
-     "item_ids": [
-      "5bee09e2386f1cef"
-     ]
-    }
-   ]
-  }
- },
- "trending": [
-  {
-   "title": "MCX metals rebound on Thursday",
-   "summary": "MCX gold reached Rs 1,25,217 per 10 grams and silver Rs 1,49,660 per kg, the Economic Times reports, extending the morning recovery Angel One reported.",
-   "item_ids": [
-    "1a45a17569ad2544",
-    "372bf02807e8979f"
-   ]
-  },
-  {
-   "title": "Weekly dip despite Thursday recovery",
-   "summary": "Spot gold rose to $3,638.03 an ounce on Thursday but stayed down 0.5% for the week, Reuters reports, with January hike odds at 85%.",
-   "item_ids": [
-    "5bee09e2386f1cef",
-    "ed47526145c0a092"
-   ]
-  },
-  {
-   "title": "Silver holds above $42",
-   "summary": "Spot silver rose 0.5% to $42.22 an ounce, Reuters reports, after a 37.6% fall in 2026 that Mint reports left it near Rs 1,43,680 per kg.",
-   "item_ids": [
-    "5bee09e2386f1cef",
-    "9673d67c321ddbc9"
-   ]
-  },
-  {
-   "title": "Rupee firms, bonds cautious",
-   "summary": "The rupee touched 92.71 per dollar in early trade, while Indian bonds stayed steady ahead of a Rs 33,000 crore auction, reports say.",
-   "item_ids": [
-    "e32d0ba84b1c061f",
-    "5ea42c4a22de4f20"
-   ]
   }
  ]
 }
