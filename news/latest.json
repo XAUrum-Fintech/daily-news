@@ -1,19 +1,19 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-24T13:00Z",
-  "generated_at": "2026-12-24T13:00:20Z",
+  "edition_id": "2026-12-24T14:00Z",
+  "generated_at": "2026-12-24T14:02:41Z",
   "window": {
     "from": "2026-12-24T12:00:00Z",
-    "to": "2026-12-24T13:00:00Z"
+    "to": "2026-12-24T14:00:00Z"
   },
   "insights": {
     "headline": "MCX gold, silver close higher into Christmas break",
-    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, though analysts cited by FXStreet call the bounce fragile.",
+    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. In London, gold fixed around $3,643 an ounce and silver around $42.40, BullionVault reports, while the rupee logged its sharpest weekly fall since mid-September.",
     "points": [
       "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.",
+      "London gold fixed around $3,643 an ounce, 20% below last Christmas Eve, and silver around $42.40, BullionVault reports.",
+      "The rupee closed at 92.93 per dollar, down 0.7% on the week, its sharpest weekly fall since mid-September.",
       "Spot gold rose 1% to $3,657.77 an ounce and spot silver 1.1% to $42.51, Reuters reports.",
-      "Analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile as Fed hike bets limit gains.",
-      "Gold financier shares have fallen up to 35% in 2026 as gold weakened, Mint reports.",
       "MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports."
     ],
     "brief": {
@@ -51,33 +51,34 @@
   },
   "trending": [
     {
-      "title": "MCX gains hold into the afternoon",
-      "summary": "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg by Thursday afternoon, the Financial Express reports.",
+      "title": "MCX gains hold into the Christmas break",
+      "summary": "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports.",
       "item_ids": [
         "7de6a693a459d26d",
         "bb40bc8649a32b38"
       ]
     },
     {
-      "title": "Dollar pause lifts spot gold",
-      "summary": "Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, despite 85% January hike odds.",
+      "title": "London fix far below last Christmas Eve",
+      "summary": "Gold fixed around $3,643 an ounce in London, 20% below last Christmas Eve, with silver around $42.40, down 41.3% on the year, BullionVault reports.",
       "item_ids": [
-        "5bee09e2386f1cef"
+        "f58603d6e9248dc4"
       ]
     },
     {
-      "title": "Analysts call the bounce fragile",
-      "summary": "Gold remains below its 21-day average and Fed hike bets limit gains, analysts cited by FXStreet say, with no clear reversal signal yet.",
+      "title": "Rupee posts sharpest weekly fall since September",
+      "summary": "The rupee closed at 92.93 per dollar, down 0.7% on the week, as oil prices, a stronger dollar and corporate demand weighed, the Economic Times reports.",
       "item_ids": [
+        "d5ba6a0b32b494aa",
+        "e32d0ba84b1c061f"
+      ]
+    },
+    {
+      "title": "Real yields test the gold bounce",
+      "summary": "FXEmpire says the 10-year real Treasury yield stood at 2.86% on December 22 and slower inflation alone may not end Fed tightening soon.",
+      "item_ids": [
+        "bb4022bd3df7f584",
         "21e58e955320804c"
-      ]
-    },
-    {
-      "title": "Silver recovery holds near $42.50",
-      "summary": "Spot silver traded about 1% higher near $42.50 an ounce, FXStreet reports, after Wednesday's four-week low of $40.71.",
-      "item_ids": [
-        "5d759beff23ebc58",
-        "bb40bc8649a32b38"
       ]
     },
     {
@@ -170,6 +171,30 @@
       ]
     },
     {
+      "id": "f58603d6e9248dc4",
+      "title": "Gold Down 20% from Last Christmas Eve, Silver Drops 40%",
+      "summary": "Gold and silver rallied 1.7% in holiday-thinned London trade on Thursday, BullionVault reports, with gold fixing around $3,643 an ounce at the morning auction, 20% below last Christmas Eve. Silver traded around $42.40 an ounce at the noon auction, 41.3% below a year earlier.",
+      "url": "https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261",
+      "source": "BullionVault",
+      "source_domain": "bullionvault.co.uk",
+      "publisher_id": "bullionvault",
+      "published_at": "2026-12-24T13:05:20Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/f58603d6e9248dc4.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 4
+    },
+    {
       "title": "MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,000/kg despite rate hike bets after US inflation data. Key levels to track",
       "summary": "MCX gold futures rose Rs 950 to Rs 1,25,217 per 10 grams and silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg on Thursday, the Economic Times reports. Spot gold was largely unchanged at $3,622.24 an ounce in early Asian trade, while January Fed hike odds rose to 86% after the US PCE data.",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-at-rs-1-25-lakh-silver-gains-rs-2000/kg-despite-rate-hike-bets-after-us-inflation-data-key-levels-to-track/articleshow/137003598.cms",
@@ -193,11 +218,11 @@
       ],
       "breaking": false,
       "id": "1a45a17569ad2544",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "8663096090915918",
-      "rank": 5,
+      "rank": 6,
       "title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
       "summary": "Indian exchanges including MCX will be shut on Friday, December 25 for Christmas, Mint reports, with MCX observing a full-day holiday across both its morning and evening sessions. BSE and NSE equity, derivatives and currency segments will also remain closed, so Thursday is the last domestic trading day before the Christmas break.",
       "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html",
@@ -222,8 +247,32 @@
       "related_urls": []
     },
     {
+      "id": "d5ba6a0b32b494aa",
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "summary": "The rupee closed at 92.93 per dollar, down 0.1% on the day and 0.7% over the week, its sharpest weekly fall since mid-September, the Economic Times reports. Traders cited firm oil prices, a stronger dollar and corporate dollar demand in holiday-thinned trade.",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-24T12:43:01Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d5ba6a0b32b494aa.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "rupee",
+        "india",
+        "global"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 7
+    },
+    {
       "id": "21e58e955320804c",
-      "rank": 6,
+      "rank": 8,
       "title": "Gold holds $3,600: Analyst says \"Gold's upside appears limited\"",
       "summary": "Three analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile, with the metal below its 21-day average and bets on further Fed rate hikes limiting gains. None of the analysts sees a clear reason yet for December's decline to reverse, FXStreet reports.",
       "url": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129",
@@ -265,11 +314,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "39d6369084e667ed",
-      "rank": 8,
+      "rank": 10,
       "title": "India's Gold Investment Growth Broadens the Demand Base for New Supply",
       "summary": "India's gold ETFs added 38 metric tons in the first 11 months of 2026 and took in $1 billion in November despite global outflows, Crux Investor reports, citing World Gold Council data. Digital gold purchases rose an estimated 70% year on year to 21 metric tons, and SEBI approved custody reforms on December 22 requiring registered vault managers for gold and silver ETF custodians.",
       "url": "https://www.cruxinvestor.com/posts/indias-gold-investment-growth-broadens-the-demand-base-for-new-supply",
@@ -292,7 +341,7 @@
     },
     {
       "id": "5a7591a30882aa5d",
-      "rank": 9,
+      "rank": 11,
       "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
       "summary": "Shares of gold financiers Muthoot Finance, Manappuram Finance and IIFL Finance have fallen by as much as 35% in 2026 as gold prices weakened, Mint reports, leaving the lenders exposed to the metal's slide from its January peak.",
       "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
@@ -314,8 +363,31 @@
       "breaking": false
     },
     {
+      "id": "bb4022bd3df7f584",
+      "title": "Gold Forecast: Fade Rallies as Real Yields Remain Positive",
+      "summary": "FXEmpire argues slower monthly US inflation alone may not end Federal Reserve tightening soon, with the 10-year real Treasury yield at 2.86% on December 22. It says stronger spending alongside persistent inflation leaves the policy path uncertain for gold.",
+      "url": "https://www.fxempire.com/forecasts/article/gold-forecast-fade-rallies-as-real-yields-remain-positive-1655032",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-24T13:58:49Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 12
+    },
+    {
       "id": "0231e8cdf56014df",
-      "rank": 10,
+      "rank": 13,
       "title": "TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold",
       "summary": "TD Cowen has made gold its preferred commodity for 2027 and forecasts a recovery towards $5,000 an ounce by late 2027, Investing reports, even as it expects two more 25-basis-point Fed hikes in January and March. The bank says the path depends on steadier oil, contained wage growth and US inflation falling below 3%.",
       "url": "https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194",
@@ -360,7 +432,7 @@
       ],
       "breaking": false,
       "id": "9d8b97581b14487c",
-      "rank": 11
+      "rank": 14
     },
     {
       "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
@@ -384,7 +456,7 @@
       ],
       "breaking": false,
       "id": "9d49dc523d2d032e",
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
@@ -409,76 +481,6 @@
       ],
       "breaking": false,
       "id": "e32d0ba84b1c061f",
-      "rank": 13
-    },
-    {
-      "id": "eefd0250828d2e84",
-      "title": "Gold financers' outlook clouded amid weak bullion; analysts advise caution",
-      "summary": "Domestic gold prices fell 15.6% between September and December, Business Standard reports, cutting the borrowing capacity of the same quantity of gold from Rs 1 lakh to about Rs 84,450 at an unchanged loan-to-value ratio and clouding gold financers' outlook.",
-      "url": "https://www.business-standard.com/markets/news/gold-financers-outlook-clouded-amid-weak-bullion-analysts-advise-caution-126122400080_1.html",
-      "source": "Business Standard",
-      "source_domain": "business-standard.com",
-      "publisher_id": "business-standard",
-      "published_at": "2026-12-24T02:08:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/eefd0250828d2e84.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 14
-    },
-    {
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "summary": "Indian government bonds were steady in early trade on Thursday ahead of a Rs 33,000 crore auction, the Economic Times reports, with a banking-system liquidity deficit and oil-led caution weighing on demand. The benchmark yield was close to Wednesday's close and heading for a weekly loss.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2026-12-24T05:18:37Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5ea42c4a22de4f20.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "india",
-        "rupee",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "5ea42c4a22de4f20",
-      "rank": 15
-    },
-    {
-      "title": "India's gold loan firms may delay auctions amid price slide",
-      "summary": "Indian gold-loan companies may delay auctions of pledged jewellery and give borrowers more time to repay or add collateral, NewsBytes reports, after gold slid from over Rs 1.8 lakh per 10 grams in January to around Rs 1.2 lakh. The RBI has reminded lenders auctions should be a last resort, the report says.",
-      "url": "https://www.newsbytesapp.com/news/business/indias-gold-loan-firms-may-delay-auctions-amid-price-slide/tldr",
-      "source": "NewsBytes",
-      "source_domain": "newsbytesapp.com",
-      "publisher_id": "newsbytes",
-      "published_at": "2026-12-23T00:45:28Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "rbi",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "id": "cc4b5353e981f6d9",
       "rank": 16
     }
   ]
