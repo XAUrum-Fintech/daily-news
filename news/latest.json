@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-24T16:00Z",
-  "generated_at": "2026-12-24T16:00:49Z",
+  "edition_id": "2026-12-24T18:00Z",
+  "generated_at": "2026-12-24T18:02:45Z",
   "window": {
-    "from": "2026-12-24T14:00:00Z",
-    "to": "2026-12-24T16:00:00Z"
+    "from": "2026-12-24T16:00:00Z",
+    "to": "2026-12-24T18:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold, silver close higher into Christmas break",
-    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Indian retail demand held up at lower prices with dealer premiums up to $8 an ounce, Reuters reports, while spot gold traded near $3,643 an ounce in early US trade, Kitco reports.",
+    "headline": "MCX gold, silver close higher; spot gold heads for weekly loss",
+    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold rose on the day to $3,633.64 an ounce but stayed down 0.6% for the week, Reuters reports, as Fed rate-hike expectations weighed. Indian retail demand held up at lower prices with dealer premiums up to $8 an ounce, Reuters reports.",
     "points": [
       "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.",
+      "Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but was down 0.6% for the week, Reuters reports.",
       "Indian dealers quoted gold premiums up to $8 an ounce this week, up from $3 last week, Reuters reports.",
-      "Spot gold traded at $3,642.60 an ounce and silver at $42.540 in early US trade, Kitco reports.",
       "The rupee closed at 92.93 per dollar, down 0.7% on the week, its sharpest weekly fall since mid-September.",
-      "MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports."
+      "BIS denied certifying the GoldSense device for gold purity checks, Mint reports; the maker issued a clarification."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -59,18 +59,18 @@
       ]
     },
     {
+      "title": "Spot gold heads for third weekly loss",
+      "summary": "Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week as Fed hike expectations weighed, Reuters reports.",
+      "item_ids": [
+        "5bee09e2386f1cef",
+        "4d534509a9286a80"
+      ]
+    },
+    {
       "title": "Indian demand firm at lower prices",
       "summary": "Retail demand held up with domestic gold near Rs 1,25,600 per 10 grams and dealer premiums up to $8 an ounce, Reuters reports.",
       "item_ids": [
         "026d4c740db6023d"
-      ]
-    },
-    {
-      "title": "Silver outpaces gold in early US trade",
-      "summary": "Spot silver rose 1.33% to $42.540 an ounce against gold up 0.49% to $3,642.60 as the dollar rally stalled, Kitco reports.",
-      "item_ids": [
-        "fbc800c1b0ad05ab",
-        "5bee09e2386f1cef"
       ]
     },
     {
@@ -82,10 +82,10 @@
       ]
     },
     {
-      "title": "BIS clarifies GoldSense approval status",
-      "summary": "BIS says the GoldSense Karatometer is not certified for gold purity testing or rhenium detection and is not a hallmarking method.",
+      "title": "BIS and GoldSense maker trade clarifications",
+      "summary": "BIS denied certifying GoldSense for gold purity checks, Mint reports, while the maker said it never claimed BIS approval for gold testing.",
       "item_ids": [
-        "4eab5e1ec29c928a"
+        "5622f7aba27ec444"
       ]
     }
   ],
@@ -168,13 +168,13 @@
     {
       "id": "5bee09e2386f1cef",
       "rank": 4,
-      "title": "Gold drifts higher as dollar rally pauses",
-      "summary": "Spot gold rose 1% to $3,657.77 an ounce by 0648 GMT on Thursday as the dollar rally stalled, Reuters reports, while US February futures gained 1.5% to $3,672.90. Traders priced an 85% chance of a January Fed hike, up from 83% before the November PCE data, and most markets close Friday for Christmas.",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "summary": "Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week, Reuters reports, heading for a third straight weekly loss as persistent US inflation strengthened expectations of further Fed rate hikes. Traders priced an 85% chance of a 25-basis-point hike next month.",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
       "source": "Reuters",
       "source_domain": "reuters.com",
       "publisher_id": "reuters",
-      "published_at": "2026-12-24T07:03:17Z",
+      "published_at": "2026-12-24T13:48:32Z",
       "image_url": null,
       "image_kind": "none",
       "tags": [
@@ -185,8 +185,7 @@
       ],
       "category": "global",
       "metals": [
-        "gold",
-        "silver"
+        "gold"
       ],
       "breaking": false,
       "related_urls": [
@@ -319,16 +318,16 @@
       "rank": 9
     },
     {
-      "id": "21e58e955320804c",
+      "id": "4d534509a9286a80",
       "rank": 10,
-      "title": "Gold holds $3,600: Analyst says \"Gold's upside appears limited\"",
-      "summary": "Three analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile, with the metal below its 21-day average and bets on further Fed rate hikes limiting gains. None of the analysts sees a clear reason yet for December's decline to reverse, FXStreet reports.",
-      "url": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129",
+      "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+      "summary": "Spot gold traded around $3,643 an ounce on Thursday, up 0.65% on the day in thin pre-holiday trade, FXStreet reports, building on the previous day's recovery from three-week lows. November US core PCE inflation rose to 3.4% year on year, and traders priced about an 85% chance of a January Fed hike, FXStreet says.",
+      "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106",
       "source": "FXStreet",
       "source_domain": "fxstreet.com",
       "publisher_id": "fxstreet",
-      "published_at": "2026-12-24T11:29:30Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/gold-melt-02.jpg",
+      "published_at": "2026-12-24T11:06:39Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Gold-1.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",
@@ -388,23 +387,23 @@
       "breaking": false
     },
     {
-      "id": "5a7591a30882aa5d",
+      "id": "5622f7aba27ec444",
       "rank": 13,
-      "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
-      "summary": "Shares of gold financiers Muthoot Finance, Manappuram Finance and IIFL Finance have fallen by as much as 35% in 2026 as gold prices weakened, Mint reports, leaving the lenders exposed to the metal's slide from its January peak.",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+      "summary": "The Bureau of Indian Standards denied certifying the GoldSense AI-powered karatometer for testing gold purity or detecting adulteration, Mint reports. Maker India Gold Metaverse said it never claimed BIS had approved the device for gold testing and that its launch material referred strictly to an electronics registration.",
+      "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
       "source": "Mint",
       "source_domain": "livemint.com",
       "publisher_id": "mint",
-      "published_at": "2026-12-24T11:21:01Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5a7591a30882aa5d.jpg",
+      "published_at": "2026-12-24T16:41:52Z",
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/pexels-photo-8442334_1798130185550_4Cqp_1798130274030_VPss_635d4460-ecff-4a97-b0fe-f3bf652ec6b2_6DfF.jpeg",
       "image_kind": "photo",
       "tags": [
         "gold",
         "india",
         "jewellery"
       ],
-      "category": "mcx",
+      "category": "policy",
       "metals": [
         "gold"
       ],
@@ -434,31 +433,8 @@
       "rank": 14
     },
     {
-      "id": "4eab5e1ec29c928a",
-      "title": "BIS says GoldSense Karatometer is not certified for gold purity testing",
-      "summary": "The Bureau of Indian Standards says it has not certified or approved the GoldSense Karatometer for gold purity testing, fineness determination or rhenium-adulteration detection, Hindu BusinessLine reports. Its registration covers only an automatic data processing machine category, BIS says, and the device is not a recognised hallmarking test method.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/bis-clarifies-it-has-not-approved-goldsense-karatometer-for-gold-purity-testingy/article71846823.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-22T23:21:23Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4eab5e1ec29c928a.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 15
-    },
-    {
       "id": "0231e8cdf56014df",
-      "rank": 16,
+      "rank": 15,
       "title": "TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold",
       "summary": "TD Cowen has made gold its preferred commodity for 2027 and forecasts a recovery towards $5,000 an ounce by late 2027, Investing reports, even as it expects two more 25-basis-point Fed hikes in January and March. The bank says the path depends on steadier oil, contained wage growth and US inflation falling below 3%.",
       "url": "https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194",
@@ -502,7 +478,7 @@
       ],
       "breaking": false,
       "id": "9d49dc523d2d032e",
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
@@ -527,7 +503,7 @@
       ],
       "breaking": false,
       "id": "e32d0ba84b1c061f",
-      "rank": 18
+      "rank": 17
     }
   ]
 }
