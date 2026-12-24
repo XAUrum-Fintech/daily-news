@@ -1,12 +1,12 @@
-# Gold & Silver for Indian buyers · 2026-12-24T02:00Z
+# Gold & Silver for Indian buyers · 2026-12-24T03:00Z
 
-> Gold recovers to $3,621 as silver rebounds 1.1%
+> Gold holds near $3,622 as hike bets firm
 
-Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in late US trading on Wednesday, Kitco reports, reversing morning losses despite core PCE inflation rising 3.4% on the year. Gold held near $3,620 in early Asian trade, FXStreet reports, while MCX gold had ended at Rs 1,24,249 per 10 grams.
+Spot gold was little changed at $3,622.24 an ounce in early Asian trade on Thursday and silver steadied at $42.04, Reuters reports, after November PCE inflation kept January Fed hike odds at 86%. MCX gold had ended Wednesday at Rs 1,24,249 per 10 grams and silver at Rs 1,46,766 per kg.
 
-- Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 late Wednesday, Kitco reports.
-- Gold held near $3,620 in early Asian trade as January Fed hike odds stood at 86.1%, FXStreet reports.
-- Core PCE inflation rose 3.4% on the year in November, its highest in three years, Kitco reports.
+- Spot gold was little changed at $3,622.24 an ounce by 0207 GMT Thursday; silver steadied at $42.04, Reuters reports.
+- Traders price an 86% chance of a January Fed hike, up from 83% before the PCE data, CME FedWatch shows.
+- Gold is down over 16% in 2026, on track for its biggest annual decline since 2013, Reuters reports.
 - MCX gold ended Wednesday at Rs 1,24,249 per 10 grams and MCX silver at Rs 1,46,766 per kg.
 - The rupee ended Wednesday at 92.8450 per dollar, a sixth straight fall, the Economic Times reports.
 
@@ -21,19 +21,19 @@ Spot gold rose 0.63% to $3,621.10 and silver 1.09% to $41.910; MCX gold ended at
 - Asian markets opened higher on Thursday after Wall Street gains and a US-China trade truce, the Economic Times reports.
 
 ## Trending
-- **Metals recover into the Christmas break**: Spot gold rose 0.63% to $3,621.10 and silver 1.09% to $41.910 late Wednesday, Kitco reports, holding near $3,620 in Asia, FXStreet reports. (stories 1, 2, 3)
-- **Hike bets stay firm after PCE**: Core PCE inflation rose 3.4% on the year and January hike odds stood at 86.1%, FXStreet reports, with the 10-year yield at 5.024%, Mint reports. (stories 2, 7)
+- **Gold steadies, hike bets do not ease**: Spot gold held at $3,622.24 and silver at $42.04 in Asian trade, Reuters reports, with January hike odds at 86% after the PCE data. (stories 1, 3)
+- **Metals recover into the Christmas break**: Spot gold rose 0.63% to $3,621.10 and silver 1.09% to $41.910 late Wednesday, Kitco reports, reversing morning losses. (stories 2, 3)
 - **Silver's 2026 crash reaches 37.6%**: Silver traded around Rs 1,43,680 per kg late Wednesday after losing 37.6% in 2026, Mint reports, even as Sprott sees it undervalued versus gold, Kitco reports. (stories 4, 5)
 - **MCX metals recovered before US data**: MCX gold ended at Rs 1,24,249 per 10 grams and silver at Rs 1,46,766 per kg, Capital Market reports, after buyers entered at lower prices, Informist reports. (stories 6, 8)
 - **Weak rupee cushions MCX gold**: The rupee ended at 92.8450 per dollar for a sixth straight fall, the Economic Times reports, cushioning domestic prices. (stories 14, 6)
 
 ## Stories
-1. [Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us) — *Kitco*, 2026-12-23T21:47:18Z
+1. [Gold lacklustre as sticky inflation reinforces Fed rate-hike bets](https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/) — *Reuters*, 2026-12-24T02:30:00Z
+   Spot gold was little changed at $3,622.24 an ounce by 0207 GMT on Thursday and silver steadied at $42.04, Reuters reports, as sticky US inflation reinforced Fed hike expectations. Traders price an 86% chance of a January hike, CME FedWatch shows; gold is down over 16% in 2026, its biggest annual fall since 2013.
+2. [Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us) — *Kitco*, 2026-12-23T21:47:18Z
    Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in late US trading on Wednesday, Kitco reports, reversing morning losses as crude fell and housing and durable-goods data came in weaker than expected. Core PCE inflation rose 3.4% on the year in November, its highest in three years, keeping Fed tightening pressure in place, the report says.
-2. [Gold recovers above $3,600 despite soft US PCE inflation data](https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319) — *FXStreet*, 2026-12-23T23:19:33Z
+3. [Gold recovers above $3,600 despite soft US PCE inflation data](https://www.fxstreet.com/news/gold-recovers-above-3-600-despite-soft-us-pce-inflation-data-202612232319) — *FXStreet*, 2026-12-23T23:19:33Z
    Gold recovered to around $3,620 an ounce in early Asian trade on Thursday, near a four-week low, FXStreet reports, as softer US PCE inflation failed to ease expectations of a January Fed rate hike. Traders put the chance of a 25-basis-point January hike at 86.1%, CME FedWatch shows, after core PCE inflation rose 3.4% on the year in November.
-3. [Gold Futures Edge Up After PCE-Induced Dip](https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae) — *Wall Street Journal*, 2026-12-23T18:53:00Z
-   Front-month gold futures rose 0.4% to settle at $3,602.60 an ounce in New York on Wednesday, snapping a three-session losing streak, the Wall Street Journal reports, despite a firmer dollar and the 10-year Treasury yield moving back above 5%. Silver futures rose 1.2% to settle at $41.461 an ounce after the above-estimate US PCE inflation reading.
 4. [Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?](https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html) — *Mint*, 2026-12-23T17:35:49Z
    Silver has lost 37.6% of its value in 2026 after a strong 2025 rally and was trading around Rs 1,43,680 per kg late on Wednesday, Mint reports. Experts cited by Mint link the slide to easing tariff-related supply tightness, weaker solar and industrial demand, a hawkish Fed, higher yields and a stronger dollar.
 5. [Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre](https://www.kitco.com/news/article/2026-12-23/gold-will-rally-currency-debasement-silver-set-outperform-pgm-prices-could) — *Kitco*, 2026-12-23T20:58:04Z
