@@ -1,14 +1,14 @@
-# Gold & Silver for Indian buyers · 2026-12-24T11:00Z
+# Gold & Silver for Indian buyers · 2026-12-24T12:00Z
 
-> MCX gold holds 1.2% gain ahead of Christmas holiday
+> MCX gold holds 1.2% gain as analysts flag fragile bounce
 
-MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, and MCX will be shut on Friday for Christmas, Mint reports.
+MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, though analysts cited by FXStreet call the bounce fragile.
 
 - MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.
 - Spot gold rose 1% to $3,657.77 an ounce and spot silver 1.1% to $42.51, Reuters reports.
+- Analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile as Fed hike bets limit gains.
+- Gold financier shares have fallen up to 35% in 2026 as gold weakened, Mint reports.
 - MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports.
-- The rupee weakened back towards 93.00 per dollar on Thursday, FXStreet reports, after firming to 92.71 in early trade.
-- Traders priced an 85% chance of a January Fed hike after the November PCE data, Reuters reports.
 
 ## Today's brief
 
@@ -23,9 +23,9 @@ MCX gold rose 1.16% to about Rs 1.25 lakh per 10 g and silver 1.61% to about Rs 
 ## Trending
 - **MCX gains hold into the afternoon**: MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg by Thursday afternoon, the Financial Express reports. (stories 1, 2)
 - **Dollar pause lifts spot gold**: Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, despite 85% January hike odds. (stories 3)
-- **Rupee slips back towards 93**: The rupee weakened towards 93.00 per dollar on Thursday, FXStreet reports, reversing early firmness to 92.71 as crude and the dollar weighed. (stories 7, 13)
-- **Silver recovery holds near $42.50**: Spot silver traded about 1% higher near $42.50 an ounce, FXStreet reports, after Wednesday's four-week low of $40.71. (stories 6, 11)
-- **Christmas closure pauses domestic trade**: MCX will observe a full-day holiday on Friday, December 25 for Christmas, Mint reports, with both morning and evening sessions closed alongside BSE and NSE. (stories 5)
+- **Analysts call the bounce fragile**: Gold remains below its 21-day average and Fed hike bets limit gains, analysts cited by FXStreet say, with no clear reversal signal yet. (stories 6)
+- **Silver recovery holds near $42.50**: Spot silver traded about 1% higher near $42.50 an ounce, FXStreet reports, after Wednesday's four-week low of $40.71. (stories 7, 2)
+- **Christmas closure pauses domestic trade**: MCX will observe a full-day holiday on Friday, December 25 for Christmas, Mint reports, with both sessions closed alongside BSE and NSE. (stories 5)
 
 ## Stories
 1. [Gold, Silver prices gain on softer crude—Will Fed rate hike fears stall the move?](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-today-jump-as-oil-coolscan-5-yield-amp-fed-rate-hike-fears-cap-gains/4418468/) — *Financial Express*, 2026-12-24T09:22:42Z
@@ -38,18 +38,18 @@ MCX gold rose 1.16% to about Rs 1.25 lakh per 10 g and silver 1.61% to about Rs 
    MCX gold futures rose Rs 950 to Rs 1,25,217 per 10 grams and silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg on Thursday, the Economic Times reports. Spot gold was largely unchanged at $3,622.24 an ounce in early Asian trade, while January Fed hike odds rose to 86% after the US PCE data.
 5. [Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar](https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html) — *Mint*, 2026-12-24T09:18:59Z
    Indian exchanges including MCX will be shut on Friday, December 25 for Christmas, Mint reports, with MCX observing a full-day holiday across both its morning and evening sessions. BSE and NSE equity, derivatives and currency segments will also remain closed, so Thursday is the last domestic trading day before the Christmas break.
-6. [Silver Price Forecast: XAG/USD extends recovery to near $42.50 ahead of Christmas eve](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-extends-recovery-to-near-4250-ahead-of-christmas-eve-202612240631) — *FXStreet*, 2026-12-24T06:31:05Z
+6. [Gold holds $3,600: Analyst says "Gold's upside appears limited"](https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129) — *FXStreet*, 2026-12-24T11:29:30Z
+   Three analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile, with the metal below its 21-day average and bets on further Fed rate hikes limiting gains. None of the analysts sees a clear reason yet for December's decline to reverse, FXStreet reports.
+7. [Silver Price Forecast: XAG/USD extends recovery to near $42.50 ahead of Christmas eve](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-extends-recovery-to-near-4250-ahead-of-christmas-eve-202612240631) — *FXStreet*, 2026-12-24T06:31:05Z
    Spot silver traded about 1% higher near $42.50 an ounce in European trade on Thursday, FXStreet reports, extending a bounce from Wednesday's four-week low of $40.71. Societe Generale says sticky US core PCE inflation makes another 25 basis point Fed hike the default for January, FXStreet reports.
-7. [Indian Rupee weakens as investors look past RBI's currency-support measures](https://www.fxstreet.com/analysis/indian-rupee-weakens-as-investors-look-past-rbis-currency-support-measures-202612240934) — *FXStreet*, 2026-12-24T09:34:23Z
-   The rupee weakened back towards the 93.00 per dollar neighbourhood on Thursday, FXStreet reports, as recovering crude prices, slower foreign fund inflows and a stronger US dollar weighed on the currency. FXStreet says debate is growing that the RBI's special support measures provide only a temporary buffer against persistent dollar demand.
 8. [India's Gold Investment Growth Broadens the Demand Base for New Supply](https://www.cruxinvestor.com/posts/indias-gold-investment-growth-broadens-the-demand-base-for-new-supply) — *Crux Investor*, 2026-12-24T08:51:33Z
    India's gold ETFs added 38 metric tons in the first 11 months of 2026 and took in $1 billion in November despite global outflows, Crux Investor reports, citing World Gold Council data. Digital gold purchases rose an estimated 70% year on year to 21 metric tons, and SEBI approved custody reforms on December 22 requiring registered vault managers for gold and silver ETF custodians.
-9. [TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold](https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194) — *Investing.com*, 2026-12-24T07:06:00Z
+9. [Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?](https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html) — *Mint*, 2026-12-24T11:21:01Z
+   Shares of gold financiers Muthoot Finance, Manappuram Finance and IIFL Finance have fallen by as much as 35% in 2026 as gold prices weakened, Mint reports, leaving the lenders exposed to the metal's slide from its January peak.
+10. [TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold](https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194) — *Investing.com*, 2026-12-24T07:06:00Z
    TD Cowen has made gold its preferred commodity for 2027 and forecasts a recovery towards $5,000 an ounce by late 2027, Investing reports, even as it expects two more 25-basis-point Fed hikes in January and March. The bank says the path depends on steadier oil, contained wage growth and US inflation falling below 3%.
-10. [Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us) — *Kitco*, 2026-12-23T21:47:18Z
+11. [Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us) — *Kitco*, 2026-12-23T21:47:18Z
    Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in late US trading on Wednesday, Kitco reports, reversing morning losses as crude fell and housing and durable-goods data came in weaker than expected. Core PCE inflation rose 3.4% on the year in November, its highest in three years, keeping Fed tightening pressure in place, the report says.
-11. [Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?](https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html) — *Mint*, 2026-12-23T17:35:49Z
-   Silver has lost 37.6% of its value in 2026 after a strong 2025 rally and was trading around Rs 1,43,680 per kg late on Wednesday, Mint reports. Experts cited by Mint link the slide to easing tariff-related supply tightness, weaker solar and industrial demand, a hawkish Fed, higher yields and a stronger dollar.
 12. [Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre](https://www.kitco.com/news/article/2026-12-23/gold-will-rally-currency-debasement-silver-set-outperform-pgm-prices-could) — *Kitco*, 2026-12-23T20:58:04Z
    Sprott's Ryan McIntyre expects monetary debasement and rising sovereign debt to drive gold in 2027, Kitco reports, and sees silver, down roughly 40% in 2026 against gold's roughly 15% fall, as undervalued relative to gold. He expects silver to exaggerate gold's moves in both directions and to outperform again if gold rises, the interview says.
 13. [Rupee rises 8 paise to 92.71 against US dollar in early trade](https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece) — *The Hindu BusinessLine*, 2026-12-24T04:43:23Z

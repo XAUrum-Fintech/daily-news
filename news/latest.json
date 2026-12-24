@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-24T11:00Z",
-  "generated_at": "2026-12-24T11:04:23Z",
+  "edition_id": "2026-12-24T12:00Z",
+  "generated_at": "2026-12-24T12:09:13Z",
   "window": {
-    "from": "2026-12-24T10:00:00Z",
-    "to": "2026-12-24T11:00:00Z"
+    "from": "2026-12-24T11:00:00Z",
+    "to": "2026-12-24T12:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold holds 1.2% gain ahead of Christmas holiday",
-    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, and MCX will be shut on Friday for Christmas, Mint reports.",
+    "headline": "MCX gold holds 1.2% gain as analysts flag fragile bounce",
+    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, though analysts cited by FXStreet call the bounce fragile.",
     "points": [
       "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.",
       "Spot gold rose 1% to $3,657.77 an ounce and spot silver 1.1% to $42.51, Reuters reports.",
-      "MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports.",
-      "The rupee weakened back towards 93.00 per dollar on Thursday, FXStreet reports, after firming to 92.71 in early trade.",
-      "Traders priced an 85% chance of a January Fed hike after the November PCE data, Reuters reports."
+      "Analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile as Fed hike bets limit gains.",
+      "Gold financier shares have fallen up to 35% in 2026 as gold weakened, Mint reports.",
+      "MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -65,11 +65,10 @@
       ]
     },
     {
-      "title": "Rupee slips back towards 93",
-      "summary": "The rupee weakened towards 93.00 per dollar on Thursday, FXStreet reports, reversing early firmness to 92.71 as crude and the dollar weighed.",
+      "title": "Analysts call the bounce fragile",
+      "summary": "Gold remains below its 21-day average and Fed hike bets limit gains, analysts cited by FXStreet say, with no clear reversal signal yet.",
       "item_ids": [
-        "8d2871cdeabd8ec9",
-        "e32d0ba84b1c061f"
+        "21e58e955320804c"
       ]
     },
     {
@@ -77,12 +76,12 @@
       "summary": "Spot silver traded about 1% higher near $42.50 an ounce, FXStreet reports, after Wednesday's four-week low of $40.71.",
       "item_ids": [
         "5d759beff23ebc58",
-        "9673d67c321ddbc9"
+        "bb40bc8649a32b38"
       ]
     },
     {
       "title": "Christmas closure pauses domestic trade",
-      "summary": "MCX will observe a full-day holiday on Friday, December 25 for Christmas, Mint reports, with both morning and evening sessions closed alongside BSE and NSE.",
+      "summary": "MCX will observe a full-day holiday on Friday, December 25 for Christmas, Mint reports, with both sessions closed alongside BSE and NSE.",
       "item_ids": [
         "8663096090915918"
       ]
@@ -222,6 +221,29 @@
       "related_urls": []
     },
     {
+      "id": "21e58e955320804c",
+      "rank": 6,
+      "title": "Gold holds $3,600: Analyst says \"Gold's upside appears limited\"",
+      "summary": "Three analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile, with the metal below its 21-day average and bets on further Fed rate hikes limiting gains. None of the analysts sees a clear reason yet for December's decline to reverse, FXStreet reports.",
+      "url": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-12-24T11:29:30Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/gold-melt-02.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
       "id": "5d759beff23ebc58",
       "title": "Silver Price Forecast: XAG/USD extends recovery to near $42.50 ahead of Christmas eve",
       "summary": "Spot silver traded about 1% higher near $42.50 an ounce in European trade on Thursday, FXStreet reports, extending a bounce from Wednesday's four-week low of $40.71. Societe Generale says sticky US core PCE inflation makes another 25 basis point Fed hike the default for January, FXStreet reports.",
@@ -239,31 +261,6 @@
       ],
       "category": "global",
       "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 6
-    },
-    {
-      "id": "8d2871cdeabd8ec9",
-      "title": "Indian Rupee weakens as investors look past RBI's currency-support measures",
-      "summary": "The rupee weakened back towards the 93.00 per dollar neighbourhood on Thursday, FXStreet reports, as recovering crude prices, slower foreign fund inflows and a stronger US dollar weighed on the currency. FXStreet says debate is growing that the RBI's special support measures provide only a temporary buffer against persistent dollar demand.",
-      "url": "https://www.fxstreet.com/analysis/indian-rupee-weakens-as-investors-look-past-rbis-currency-support-measures-202612240934",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-12-24T09:34:23Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "rupee",
-        "india",
-        "rbi",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
         "silver"
       ],
       "breaking": false,
@@ -293,8 +290,31 @@
       "breaking": false
     },
     {
-      "id": "0231e8cdf56014df",
+      "id": "5a7591a30882aa5d",
       "rank": 9,
+      "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+      "summary": "Shares of gold financiers Muthoot Finance, Manappuram Finance and IIFL Finance have fallen by as much as 35% in 2026 as gold prices weakened, Mint reports, leaving the lenders exposed to the metal's slide from its January peak.",
+      "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-24T11:21:01Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/5a7591a30882aa5d.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "0231e8cdf56014df",
+      "rank": 10,
       "title": "TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold",
       "summary": "TD Cowen has made gold its preferred commodity for 2027 and forecasts a recovery towards $5,000 an ounce by late 2027, Investing reports, even as it expects two more 25-basis-point Fed hikes in January and March. The bank says the path depends on steadier oil, contained wage growth and US inflation falling below 3%.",
       "url": "https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194",
@@ -339,31 +359,7 @@
       ],
       "breaking": false,
       "id": "9d8b97581b14487c",
-      "rank": 10
-    },
-    {
-      "id": "9673d67c321ddbc9",
-      "rank": 11,
-      "title": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
-      "summary": "Silver has lost 37.6% of its value in 2026 after a strong 2025 rally and was trading around Rs 1,43,680 per kg late on Wednesday, Mint reports. Experts cited by Mint link the slide to easing tariff-related supply tightness, weaker solar and industrial demand, a hawkish Fed, higher yields and a stronger dollar.",
-      "url": "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-23T17:35:49Z",
-      "image_url": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/silvers_1798047013041_diaK_1798047033930_R9fw_46bf8a51-00fc-4aee-8e4f-eaa5e6339268_A8iy.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "mcx",
-        "india",
-        "fed"
-      ],
-      "category": "mcx",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false
+      "rank": 11
     },
     {
       "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
