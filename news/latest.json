@@ -1,19 +1,19 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-24T14:00Z",
-  "generated_at": "2026-12-24T14:02:41Z",
+  "edition_id": "2026-12-24T16:00Z",
+  "generated_at": "2026-12-24T16:00:49Z",
   "window": {
-    "from": "2026-12-24T12:00:00Z",
-    "to": "2026-12-24T14:00:00Z"
+    "from": "2026-12-24T14:00:00Z",
+    "to": "2026-12-24T16:00:00Z"
   },
   "insights": {
     "headline": "MCX gold, silver close higher into Christmas break",
-    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. In London, gold fixed around $3,643 an ounce and silver around $42.40, BullionVault reports, while the rupee logged its sharpest weekly fall since mid-September.",
+    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Indian retail demand held up at lower prices with dealer premiums up to $8 an ounce, Reuters reports, while spot gold traded near $3,643 an ounce in early US trade, Kitco reports.",
     "points": [
       "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.",
-      "London gold fixed around $3,643 an ounce, 20% below last Christmas Eve, and silver around $42.40, BullionVault reports.",
+      "Indian dealers quoted gold premiums up to $8 an ounce this week, up from $3 last week, Reuters reports.",
+      "Spot gold traded at $3,642.60 an ounce and silver at $42.540 in early US trade, Kitco reports.",
       "The rupee closed at 92.93 per dollar, down 0.7% on the week, its sharpest weekly fall since mid-September.",
-      "Spot gold rose 1% to $3,657.77 an ounce and spot silver 1.1% to $42.51, Reuters reports.",
       "MCX, BSE and NSE will be closed on Friday, December 25 for Christmas, Mint reports."
     ],
     "brief": {
@@ -59,10 +59,18 @@
       ]
     },
     {
-      "title": "London fix far below last Christmas Eve",
-      "summary": "Gold fixed around $3,643 an ounce in London, 20% below last Christmas Eve, with silver around $42.40, down 41.3% on the year, BullionVault reports.",
+      "title": "Indian demand firm at lower prices",
+      "summary": "Retail demand held up with domestic gold near Rs 1,25,600 per 10 grams and dealer premiums up to $8 an ounce, Reuters reports.",
       "item_ids": [
-        "f58603d6e9248dc4"
+        "026d4c740db6023d"
+      ]
+    },
+    {
+      "title": "Silver outpaces gold in early US trade",
+      "summary": "Spot silver rose 1.33% to $42.540 an ounce against gold up 0.49% to $3,642.60 as the dollar rally stalled, Kitco reports.",
+      "item_ids": [
+        "fbc800c1b0ad05ab",
+        "5bee09e2386f1cef"
       ]
     },
     {
@@ -74,18 +82,10 @@
       ]
     },
     {
-      "title": "Real yields test the gold bounce",
-      "summary": "FXEmpire says the 10-year real Treasury yield stood at 2.86% on December 22 and slower inflation alone may not end Fed tightening soon.",
+      "title": "BIS clarifies GoldSense approval status",
+      "summary": "BIS says the GoldSense Karatometer is not certified for gold purity testing or rhenium detection and is not a hallmarking method.",
       "item_ids": [
-        "bb4022bd3df7f584",
-        "21e58e955320804c"
-      ]
-    },
-    {
-      "title": "Christmas closure pauses domestic trade",
-      "summary": "MCX will observe a full-day holiday on Friday, December 25 for Christmas, Mint reports, with both sessions closed alongside BSE and NSE.",
-      "item_ids": [
-        "8663096090915918"
+        "4eab5e1ec29c928a"
       ]
     }
   ],
@@ -143,8 +143,31 @@
       "breaking": false
     },
     {
+      "id": "026d4c740db6023d",
+      "title": "Gold demand holds firm in India; China trade subdued ahead of holidays",
+      "summary": "Gold demand in India held up this week as lower prices drew retail buyers, Reuters reports via MINING.COM, with domestic prices around Rs 1,25,600 per 10 grams on Thursday, more than 30% below January's record. Dealers quoted premiums of up to $8 an ounce over official domestic prices, up from $3 last week, and India's November gold imports more than doubled year on year to $9.68 billion.",
+      "url": "https://www.mining.com/web/gold-demand-holds-firm-in-india-china-trade-subdued-ahead-of-holidays/",
+      "source": "MINING.COM",
+      "source_domain": "mining.com",
+      "publisher_id": "mining-com",
+      "published_at": "2026-12-24T15:29:37Z",
+      "image_url": "https://www.mining.com/wp-content/uploads/2019/08/Asia-gold-adobe-stock.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 3
+    },
+    {
       "id": "5bee09e2386f1cef",
-      "rank": 3,
+      "rank": 4,
       "title": "Gold drifts higher as dollar rally pauses",
       "summary": "Spot gold rose 1% to $3,657.77 an ounce by 0648 GMT on Thursday as the dollar rally stalled, Reuters reports, while US February futures gained 1.5% to $3,672.90. Traders priced an 85% chance of a January Fed hike, up from 83% before the November PCE data, and most markets close Friday for Christmas.",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
@@ -192,7 +215,32 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "fbc800c1b0ad05ab",
+      "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
+      "summary": "Spot gold traded at $3,642.60 an ounce, up 0.49%, and silver at $42.540, up 1.33%, in early US trade on Thursday, Kitco reports, as the dollar rally stalled and a six-month US-China trade truce extension lifted sentiment. Markets priced an 85% chance of a January Fed rate hike after November core PCE inflation rose 3.4% on the year, the report says.",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-24T13:54:45Z",
+      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 6
     },
     {
       "title": "MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,000/kg despite rate hike bets after US inflation data. Key levels to track",
@@ -218,11 +266,11 @@
       ],
       "breaking": false,
       "id": "1a45a17569ad2544",
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "8663096090915918",
-      "rank": 6,
+      "rank": 8,
       "title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
       "summary": "Indian exchanges including MCX will be shut on Friday, December 25 for Christmas, Mint reports, with MCX observing a full-day holiday across both its morning and evening sessions. BSE and NSE equity, derivatives and currency segments will also remain closed, so Thursday is the last domestic trading day before the Christmas break.",
       "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-tomorrow-for-christmas-check-official-trade-holiday-calendar-11798101622039.html",
@@ -268,11 +316,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "21e58e955320804c",
-      "rank": 8,
+      "rank": 10,
       "title": "Gold holds $3,600: Analyst says \"Gold's upside appears limited\"",
       "summary": "Three analysts cited by FXStreet say gold's bounce towards $3,600 looks fragile, with the metal below its 21-day average and bets on further Fed rate hikes limiting gains. None of the analysts sees a clear reason yet for December's decline to reverse, FXStreet reports.",
       "url": "https://www.fxstreet.com/analysis/gold-holds-3-600-analyst-says-golds-upside-appears-limited-202612241129",
@@ -314,11 +362,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 9
+      "rank": 11
     },
     {
       "id": "39d6369084e667ed",
-      "rank": 10,
+      "rank": 12,
       "title": "India's Gold Investment Growth Broadens the Demand Base for New Supply",
       "summary": "India's gold ETFs added 38 metric tons in the first 11 months of 2026 and took in $1 billion in November despite global outflows, Crux Investor reports, citing World Gold Council data. Digital gold purchases rose an estimated 70% year on year to 21 metric tons, and SEBI approved custody reforms on December 22 requiring registered vault managers for gold and silver ETF custodians.",
       "url": "https://www.cruxinvestor.com/posts/indias-gold-investment-growth-broadens-the-demand-base-for-new-supply",
@@ -341,7 +389,7 @@
     },
     {
       "id": "5a7591a30882aa5d",
-      "rank": 11,
+      "rank": 13,
       "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
       "summary": "Shares of gold financiers Muthoot Finance, Manappuram Finance and IIFL Finance have fallen by as much as 35% in 2026 as gold prices weakened, Mint reports, leaving the lenders exposed to the metal's slide from its January peak.",
       "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
@@ -383,11 +431,34 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 14
+    },
+    {
+      "id": "4eab5e1ec29c928a",
+      "title": "BIS says GoldSense Karatometer is not certified for gold purity testing",
+      "summary": "The Bureau of Indian Standards says it has not certified or approved the GoldSense Karatometer for gold purity testing, fineness determination or rhenium-adulteration detection, Hindu BusinessLine reports. Its registration covers only an automatic data processing machine category, BIS says, and the device is not a recognised hallmarking test method.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/bis-clarifies-it-has-not-approved-goldsense-karatometer-for-gold-purity-testingy/article71846823.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-22T23:21:23Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/4eab5e1ec29c928a.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 15
     },
     {
       "id": "0231e8cdf56014df",
-      "rank": 13,
+      "rank": 16,
       "title": "TD Cowen Sees 2 More Fed Hikes on the Road to $5,000 Gold",
       "summary": "TD Cowen has made gold its preferred commodity for 2027 and forecasts a recovery towards $5,000 an ounce by late 2027, Investing reports, even as it expects two more 25-basis-point Fed hikes in January and March. The bank says the path depends on steadier oil, contained wage growth and US inflation falling below 3%.",
       "url": "https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194",
@@ -408,31 +479,6 @@
         "gold"
       ],
       "breaking": false
-    },
-    {
-      "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
-      "summary": "Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in late US trading on Wednesday, Kitco reports, reversing morning losses as crude fell and housing and durable-goods data came in weaker than expected. Core PCE inflation rose 3.4% on the year in November, its highest in three years, keeping Fed tightening pressure in place, the report says.",
-      "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-23T21:47:18Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "image_kind": "photo",
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "breaking": false,
-      "id": "9d8b97581b14487c",
-      "rank": 14
     },
     {
       "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
@@ -456,7 +502,7 @@
       ],
       "breaking": false,
       "id": "9d49dc523d2d032e",
-      "rank": 15
+      "rank": 17
     },
     {
       "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
@@ -481,7 +527,7 @@
       ],
       "breaking": false,
       "id": "e32d0ba84b1c061f",
-      "rank": 16
+      "rank": 18
     }
   ]
 }
