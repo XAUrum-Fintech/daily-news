@@ -1,8 +1,8 @@
-# Gold & Silver for Indian buyers · 2026-12-24T12:00Z
+# Gold & Silver for Indian buyers · 2026-12-24T13:00Z
 
-> MCX gold holds 1.2% gain as analysts flag fragile bounce
+> MCX gold, silver close higher into Christmas break
 
-MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, though analysts cited by FXStreet call the bounce fragile.
+MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold rose 1% to $3,657.77 an ounce as the dollar rally stalled, Reuters reports, though analysts cited by FXStreet call the bounce fragile.
 
 - MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.
 - Spot gold rose 1% to $3,657.77 an ounce and spot silver 1.1% to $42.51, Reuters reports.
@@ -12,13 +12,13 @@ MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver
 
 ## Today's brief
 
-**MCX gold, silver gain over 1% as dollar pauses**
+**MCX gold ends day higher as dollar pause lifts bullion**
 
-MCX gold rose 1.16% to about Rs 1.25 lakh per 10 g and silver 1.61% to about Rs 1.50 lakh per kg.
+MCX gold rose 1.2% to Rs 1,25,785 per 10 g and silver 1% to Rs 1,49,135 per kg on Thursday.
 
-- Reuters reports spot gold rose as the dollar rally stalled, though January Fed hike odds stayed at 85% after firm US inflation.
-- The rupee firmed to 92.71 per dollar in early trade, Hindu BusinessLine reports, easing the local cost of imported bullion.
-- Most markets close Friday for Christmas, Reuters reports, leaving thin holiday trade to shape the week's final moves.
+- Reuters reports spot gold rose as the dollar rally stalled, while softer crude eased inflation concerns, Financial Express reports.
+- The rupee firmed in early trade, Hindu BusinessLine reports, easing the local cost of imported bullion for Indian buyers.
+- MCX and most global markets close Friday for Christmas, Mint and Reuters report, leaving thin holiday trade ahead.
 
 ## Trending
 - **MCX gains hold into the afternoon**: MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg by Thursday afternoon, the Financial Express reports. (stories 1, 2)
