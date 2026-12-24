@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-24T00:00Z
+# Gold & Silver for Indian buyers · 2026-12-24T02:00Z
 
 > Gold recovers to $3,621 as silver rebounds 1.1%
 
@@ -10,12 +10,22 @@ Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in
 - MCX gold ended Wednesday at Rs 1,24,249 per 10 grams and MCX silver at Rs 1,46,766 per kg.
 - The rupee ended Wednesday at 92.8450 per dollar, a sixth straight fall, the Economic Times reports.
 
+## Today's brief
+
+**Gold recovers near $3,620 as hike bets stay firm**
+
+Spot gold rose 0.63% to $3,621.10 and silver 1.09% to $41.910; MCX gold ended at Rs 1,24,249 per 10 g.
+
+- Kitco reports weaker housing and durable-goods data and falling crude helped metals reverse morning losses despite firm inflation.
+- Informist reports jewellers offered no discount on Wednesday, while the rupee's sixth straight fall cushioned MCX prices.
+- Asian markets opened higher on Thursday after Wall Street gains and a US-China trade truce, the Economic Times reports.
+
 ## Trending
 - **Metals recover into the Christmas break**: Spot gold rose 0.63% to $3,621.10 and silver 1.09% to $41.910 late Wednesday, Kitco reports, holding near $3,620 in Asia, FXStreet reports. (stories 1, 2, 3)
 - **Hike bets stay firm after PCE**: Core PCE inflation rose 3.4% on the year and January hike odds stood at 86.1%, FXStreet reports, with the 10-year yield at 5.024%, Mint reports. (stories 2, 7)
 - **Silver's 2026 crash reaches 37.6%**: Silver traded around Rs 1,43,680 per kg late Wednesday after losing 37.6% in 2026, Mint reports, even as Sprott sees it undervalued versus gold, Kitco reports. (stories 4, 5)
 - **MCX metals recovered before US data**: MCX gold ended at Rs 1,24,249 per 10 grams and silver at Rs 1,46,766 per kg, Capital Market reports, after buyers entered at lower prices, Informist reports. (stories 6, 8)
-- **Weak rupee cushions MCX gold**: The rupee ended at 92.8450 per dollar for a sixth straight fall, the Economic Times reports, cushioning domestic prices. (stories 16, 6)
+- **Weak rupee cushions MCX gold**: The rupee ended at 92.8450 per dollar for a sixth straight fall, the Economic Times reports, cushioning domestic prices. (stories 14, 6)
 
 ## Stories
 1. [Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report](https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us) — *Kitco*, 2026-12-23T21:47:18Z
@@ -34,19 +44,15 @@ Spot gold rose 0.63% to $3,621.10 an ounce and silver gained 1.09% to $41.910 in
    US Treasury yields rose on Wednesday after November PCE inflation advanced 3.8% on the year, Mint reports via Reuters, preserving expectations of more Fed rate hikes. The 10-year yield rose to 5.024%, its sixth straight daily gain, and January hike odds stood at 85%, CME FedWatch shows.
 8. [India Bullion: Up as buyers enter at lower prices; US inflation data in focus](https://www.informistmedia.com/CommodityWire/67376/India-Bullion-Up-as-buyers-enter-at-lower-prices-US-inflation-data-in-focus) — *Informist Media*, 2026-12-23T12:24:50Z
    MCX gold and silver futures traded higher on Wednesday, tracking COMEX gains after a three-day drop, Informist reports. At 4:35 pm IST, February MCX gold was at Rs 1,24,278 per 10 grams and March MCX silver rose nearly 1% to Rs 1,47,157 per kg, while jewellers offered no discount versus Rs 600 per 10 grams on Tuesday.
-9. [Silver’s Failed Retest and Platinum’s Bullish Gap](https://www.fxempire.com/forecasts/article/silvers-failed-retest-and-platinums-bullish-gap-1654829) — *FXEmpire*, 2026-12-23T18:30:04Z
+9. [Global Market Today: Asian stocks gain on tech rebound, trade truce](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms) — *Economic Times*, 2026-12-24T00:49:50Z
+   Asian markets advanced on Thursday after Wall Street gains and a six-month trade truce between Washington and Beijing, the Economic Times reports, with Japan, South Korea and Australia opening higher. Firm US growth supported sentiment, though traders still expected Federal Reserve rate hikes and oil hovered near $81, the report says.
+10. [Silver’s Failed Retest and Platinum’s Bullish Gap](https://www.fxempire.com/forecasts/article/silvers-failed-retest-and-platinums-bullish-gap-1654829) — *FXEmpire*, 2026-12-23T18:30:04Z
    Silver's attempt to reclaim its broken consolidation failed on Wednesday, FXEmpire reports, with prices retreating to a fresh intraday low after Tuesday's confirmed breakdown. The analysis puts key support at the $40.06 to $41.15 area, while platinum gapped higher after its own breakout invalidation.
-10. [Commodity Prices Today: Gold Holds Steady as Oil and Metals Ease](https://www.plindia.com/news/gold-flat-at-%e2%82%b9123940-silver-down-0-03-ahead-of-us-inflation-data/) — *PL Capital*, 2026-12-23T05:47:50Z
+11. [Commodity Prices Today: Gold Holds Steady as Oil and Metals Ease](https://www.plindia.com/news/gold-flat-at-%e2%82%b9123940-silver-down-0-03-ahead-of-us-inflation-data/) — *PL Capital*, 2026-12-23T05:47:50Z
    MCX gold February futures were flat at Rs 1,23,940 per 10 grams and silver March futures eased 0.03% to Rs 1,46,222 per kg on Wednesday, PL Capital reports, ahead of US inflation data. Rising US bond yields weighed on both metals on Tuesday as markets price another Fed rate rise, the snapshot says; MCX is closed on Friday for Christmas.
-11. [Silver price outlook 2027: ETO Markets sees the metal rising more than gold, hitting $80](https://www.cnbctv18.com/market/silver-prices-climb-80-ounce-2027-commodities-recover-eto-markets-jonathan-barratt-gold-copper-crude-oil-prices-us-federal-reserve-alpha-article-20059513.htm) — *CNBC-TV18*, 2026-12-23T09:40:50Z
-   ETO Markets CIO Jonathan Barratt expects silver to outperform gold in 2027 and potentially double from around $39.20 to $80 an ounce once the Fed concludes its rate-hiking cycle, CNBC-TV18 reports. Barratt sees higher rates and a stronger dollar pressuring commodities in the first half of 2027 before stabilising policy and Chinese demand support a second-half recovery, the report says.
-12. [Gold faces a difficult year-end as hawkish Fed limits upside near $3,700](https://www.business-standard.com/markets/news/gold-faces-a-difficult-year-end-as-hawkish-fed-limits-upside-near-3-700-126122300451_1.html) — *Business Standard*, 2026-12-23T07:19:55Z
-   Gold is down nearly 17% in 2026, heading for its worst annual performance since 2013 and sitting about 35% below its January record near $5,595 an ounce, Business Standard reports. Kotak Neo's Kaynat Chainwala expects volatile, range-bound trade through year-end, citing support at Rs 1,21,430 and resistance at Rs 1,28,550 for February futures.
-13. [Gold, silver ETFs draw big money despite correction. What's in store for 2027?](https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms) — *Economic Times*, 2026-12-23T07:08:02Z
-   Gold and silver ETFs in India attracted over Rs 18,000 crore in November 2026 even as both metals posted double-digit price declines, the Economic Times reports. Fund houses are divided on their preferred precious metal for 2027, the report says.
-14. [Silver At Rs 2.4 Lakh A Kg? The Best And Worst Case For The Precious Metal In 2027](https://www.ndtvprofit.com/markets/silver-at-rs-2-4-lakh-a-kg-the-best-and-worst-case-for-the-precious-metal-in-2027-12501464) — *NDTV Profit*, 2026-12-23T01:00:01Z
+12. [Silver At Rs 2.4 Lakh A Kg? The Best And Worst Case For The Precious Metal In 2027](https://www.ndtvprofit.com/markets/silver-at-rs-2-4-lakh-a-kg-the-best-and-worst-case-for-the-precious-metal-in-2027-12501464) — *NDTV Profit*, 2026-12-23T01:00:01Z
    Silver fell Rs 5,000 to Rs 1.49 lakh per kg in Delhi on Tuesday, a more than 14-month low, NDTV Profit reports. Univest's Pranit Arora puts MCX silver at Rs 1,72,000-1,89,000 per kg by end-2027 in a base case, Rs 2,24,000-2,41,000 in a bull case and Rs 96,000-1,10,000 in a bear case, saying the first half of 2027 could stay challenging before any Fed shift to lower rates.
-15. [India's gold loan firms may delay auctions amid price slide](https://www.newsbytesapp.com/news/business/indias-gold-loan-firms-may-delay-auctions-amid-price-slide/tldr) — *NewsBytes*, 2026-12-23T00:45:28Z
+13. [India's gold loan firms may delay auctions amid price slide](https://www.newsbytesapp.com/news/business/indias-gold-loan-firms-may-delay-auctions-amid-price-slide/tldr) — *NewsBytes*, 2026-12-23T00:45:28Z
    Indian gold-loan companies may delay auctions of pledged jewellery and give borrowers more time to repay or add collateral, NewsBytes reports, after gold slid from over Rs 1.8 lakh per 10 grams in January to around Rs 1.2 lakh. The RBI has reminded lenders auctions should be a last resort, the report says.
-16. [Rupee dips as year-end flows, oil worries pinch](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms) — *Economic Times*, 2026-12-23T10:30:58Z
+14. [Rupee dips as year-end flows, oil worries pinch](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms) — *Economic Times*, 2026-12-23T10:30:58Z
    The rupee ended Wednesday at 92.8450 per US dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions, the Economic Times reports. Year-end dollar buying and elevated oil prices weighed on the currency, while state-run banks sold dollars near 93; a weaker rupee adds to the local cost of imported gold and silver.
