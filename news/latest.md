@@ -1,41 +1,51 @@
-# Gold & Silver for Indian buyers · 2026-12-24T22:00Z
+# Gold & Silver for Indian buyers · 2026-12-25T02:00Z
 
-> MCX gold, silver close higher; spot silver outpaces gold in US trade
+> MCX gold, silver close higher into Christmas holiday; spot silver outpaces gold
 
-MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade, Kitco reports. The dollar index is on track for a 7.9% gain in 2026, its strongest year since 2022, Reuters reports via Mint.
+MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade, Kitco reports. MCX is closed on Friday for Christmas, Mint reports.
 
 - MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.
 - Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, Kitco reports.
+- MCX is shut for both sessions on Friday for Christmas, Mint reports.
 - Spot gold remained down 0.6% for the week, heading for a third straight weekly loss, Reuters reports.
 - Indian dealers quoted gold premiums up to $8 an ounce this week, up from $3 last week, Reuters reports.
-- In a Kitco survey, 44% of retail traders expect gold to lead metals in 2027 and 39% expect silver to lead.
+
+## Today's brief
+
+**Gold, silver rise into Christmas break as MCX shuts**
+
+MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg; MCX is shut today.
+
+- Kitco and Reuters say a softer dollar and crude helped bullion recover, while Fed hike expectations capped the weekly move.
+- Reuters says Indian retail demand held up at lower prices, with dealer premiums firmer than the previous week.
+- MCX stays shut today for Christmas; next week brings Fed minutes on Wednesday and US jobless claims on Thursday, Kitco says.
 
 ## Trending
-- **MCX gains hold into the Christmas break**: MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. (stories 1, 3)
-- **Silver outpaces gold in Christmas Eve US trade**: Spot silver rose 1.23% to $42.50 an ounce while gold gained 0.30% to $3,635.80 as the dollar eased, Kitco reports. (stories 2, 7)
-- **Spot gold heads for third weekly loss**: Spot gold rose on Thursday but remained down 0.6% for the week as Fed hike expectations weighed, Reuters reports. (stories 5, 12)
-- **Retail traders favour gold for 2027**: 44% of retail traders in a Kitco survey expect gold to lead metals in 2027, with 39% expecting silver to lead. (stories 9)
-- **Indian demand firm at lower prices**: Retail demand held up with domestic gold near Rs 1,25,600 per 10 grams and dealer premiums up to $8 an ounce, Reuters reports. (stories 4)
+- **MCX gains hold into the Christmas break**: MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. (stories 1, 4)
+- **Silver outpaces gold in Christmas Eve US trade**: Spot silver rose 1.23% to $42.50 an ounce while gold gained 0.30% to $3,635.80 as the dollar eased, Kitco reports. (stories 2, 8)
+- **MCX shut for Christmas**: MCX remains closed for both sessions on Friday for Christmas, the last scheduled trading holiday of 2026, Mint reports. (stories 3)
+- **Spot gold heads for third weekly loss**: Spot gold rose on Thursday but remained down 0.6% for the week as Fed hike expectations weighed, Reuters reports. (stories 6, 12)
+- **Indian demand firm at lower prices**: Retail demand held up with domestic gold near Rs 1,25,600 per 10 grams and dealer premiums up to $8 an ounce, Reuters reports. (stories 5)
 
 ## Stories
 1. [Gold, Silver prices gain on softer crude—Will Fed rate hike fears stall the move?](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-today-jump-as-oil-coolscan-5-yield-amp-fed-rate-hike-fears-cap-gains/4418468/) — *Financial Express*, 2026-12-24T09:22:42Z
    MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver futures gained 1% to Rs 1,49,135 per kg on Thursday afternoon, the Financial Express reports, as softer crude eased inflation concerns after a US assessment that Hormuz oil shipments remained robust. Fed rate-hike bets and geopolitical tensions remain in focus, the report says.
 2. [Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report](https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading) — *Kitco*, 2026-12-24T20:37:01Z
    Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade on Thursday, Kitco reports, extending Wednesday's recovery as the dollar eased and crude fell for a second session. November core PCE inflation rose 3.4% year on year, its highest in three years, the report says.
-3. [MCX gold, silver rise over 1%: What is driving prices and key levels to watch](https://www.cnbctv18.com/market/commodities/mcx-gold-silver-rise-over-1-pc-what-is-driving-prices-20060239.htm) — *CNBC-TV18*, 2026-12-24T07:45:13Z
+3. [Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar](https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html) — *Mint*, 2026-12-25T01:05:02Z
+   Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.
+4. [MCX gold, silver rise over 1%: What is driving prices and key levels to watch](https://www.cnbctv18.com/market/commodities/mcx-gold-silver-rise-over-1-pc-what-is-driving-prices-20060239.htm) — *CNBC-TV18*, 2026-12-24T07:45:13Z
    MCX February gold futures rose 1.16% to about Rs 1.25 lakh per 10 grams and March silver futures gained 1.61% to about Rs 1.50 lakh per kg on Thursday, CNBC-TV18 reports, tracking spot gold up 1% to $3,657.77 an ounce and spot silver up 1.1% to $42.51 as the dollar rally paused. Analysts cited by CNBC-TV18 say firm US inflation and January hike expectations could still limit the rebound.
-4. [Gold demand holds firm in India; China trade subdued ahead of holidays](https://www.mining.com/web/gold-demand-holds-firm-in-india-china-trade-subdued-ahead-of-holidays/) — *MINING.COM*, 2026-12-24T15:29:37Z
+5. [Gold demand holds firm in India; China trade subdued ahead of holidays](https://www.mining.com/web/gold-demand-holds-firm-in-india-china-trade-subdued-ahead-of-holidays/) — *MINING.COM*, 2026-12-24T15:29:37Z
    Gold demand in India held up this week as lower prices drew retail buyers, Reuters reports via MINING.COM, with domestic prices around Rs 1,25,600 per 10 grams on Thursday, more than 30% below January's record. Dealers quoted premiums of up to $8 an ounce over official domestic prices, up from $3 last week, and India's November gold imports more than doubled year on year to $9.68 billion.
-5. [Gold heads for third straight weekly loss on Fed rate hike concerns](https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/) — *Reuters*, 2026-12-24T13:48:32Z
+6. [Gold heads for third straight weekly loss on Fed rate hike concerns](https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/) — *Reuters*, 2026-12-24T13:48:32Z
    Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week, Reuters reports, heading for a third straight weekly loss as persistent US inflation strengthened expectations of further Fed rate hikes. Traders priced an 85% chance of a 25-basis-point hike next month.
-6. [Dollar heads for best year since 2022 on Fed rate outlook, yuan gains](https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html) — *Mint*, 2026-12-24T18:56:49Z
-   The US dollar index is on track for a 7.9% gain in 2026, its strongest year since 2022, Reuters reports via Mint, buoyed by expectations of further Federal Reserve rate hikes. The dollar slipped against the euro in thin Christmas Eve trade, while the yuan gained after the US and China extended their trade truce.
-7. [Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook](https://www.fxempire.com/forecasts/article/silver-xag-forecast-silver-rises-for-second-day-despite-fed-hike-outlook-1655129) — *FXEmpire*, 2026-12-24T21:36:46Z
+7. [Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week](https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week) — *Kitco*, 2026-12-24T20:09:25Z
+   Gold and silver enter the final trading week of 2026 with investors focused on the Fed's rate outlook, Kitco reports, after gold recovered above $3,640 an ounce and silver above $42.50 on Thursday. Wednesday's FOMC minutes and Thursday's US jobless claims are the week's main catalysts, with thin holiday liquidity raising the risk of outsized moves, the report says.
+8. [Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook](https://www.fxempire.com/forecasts/article/silver-xag-forecast-silver-rises-for-second-day-despite-fed-hike-outlook-1655129) — *FXEmpire*, 2026-12-24T21:36:46Z
    Spot silver rose for a second day on Thursday as the dollar eased, FXEmpire reports, testing a retracement zone between $42.75 and $41.67 an ounce. Firm Fed rate-hike expectations and elevated Treasury yields remain hurdles, the analysis says, with the main trend still down.
-8. [Gold Down 20% from Last Christmas Eve, Silver Drops 40%](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261) — *BullionVault*, 2026-12-24T13:05:20Z
+9. [Gold Down 20% from Last Christmas Eve, Silver Drops 40%](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261) — *BullionVault*, 2026-12-24T13:05:20Z
    Gold and silver rallied 1.7% in holiday-thinned London trade on Thursday, BullionVault reports, with gold fixing around $3,643 an ounce at the morning auction, 20% below last Christmas Eve. Silver traded around $42.40 an ounce at the noon auction, 41.3% below a year earlier.
-9. [Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure](https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential) — *Kitco*, 2026-12-24T21:01:43Z
-   In Kitco News' Top Metals 2027 survey, 44% of 214 retail traders expect gold to outperform other metals in 2027 and 39% expect silver to lead, Kitco reports. Heraeus forecasts gold trading between $3,250 and $5,000 an ounce in 2027, while Wells Fargo sees $4,300 to $4,500 by year-end, the report says.
 10. [MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,000/kg despite rate hike bets after US inflation data. Key levels to track](https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-at-rs-1-25-lakh-silver-gains-rs-2000/kg-despite-rate-hike-bets-after-us-inflation-data-key-levels-to-track/articleshow/137003598.cms) — *Economic Times*, 2026-12-24T05:12:17Z
    MCX gold futures rose Rs 950 to Rs 1,25,217 per 10 grams and silver futures gained Rs 2,000, or 1%, to Rs 1,49,660 per kg on Thursday, the Economic Times reports. Spot gold was largely unchanged at $3,622.24 an ounce in early Asian trade, while January Fed hike odds rose to 86% after the US PCE data.
 11. [Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen](https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms) — *Economic Times*, 2026-12-24T12:43:01Z
@@ -48,5 +58,3 @@ MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver
    India's gold ETFs added 38 metric tons in the first 11 months of 2026 and took in $1 billion in November despite global outflows, Crux Investor reports, citing World Gold Council data. Digital gold purchases rose an estimated 70% year on year to 21 metric tons, and SEBI approved custody reforms on December 22 requiring registered vault managers for gold and silver ETF custodians.
 15. [BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification](https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html) — *Mint*, 2026-12-24T16:41:52Z
    The Bureau of Indian Standards denied certifying the GoldSense AI-powered karatometer for testing gold purity or detecting adulteration, Mint reports. Maker India Gold Metaverse said it never claimed BIS had approved the device for gold testing and that its launch material referred strictly to an electronics registration.
-16. [Rupee rises 8 paise to 92.71 against US dollar in early trade](https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece) — *The Hindu BusinessLine*, 2026-12-24T04:43:23Z
-   The rupee opened at 92.81 per US dollar and touched 92.71 in early trade on Thursday, Hindu BusinessLine reports, as Brent crude eased after settling about 3.5% lower at $90.65 a barrel on Wednesday. The dollar index was at 106.24, down 0.12%, the report says.

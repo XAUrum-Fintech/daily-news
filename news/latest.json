@@ -1,22 +1,53 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-24T22:00Z",
-  "generated_at": "2026-12-24T22:01:16Z",
+  "edition_id": "2026-12-25T02:00Z",
+  "generated_at": "2026-12-25T02:02:33Z",
   "window": {
-    "from": "2026-12-24T20:00:00Z",
-    "to": "2026-12-24T22:00:00Z"
+    "from": "2026-12-25T00:00:00Z",
+    "to": "2026-12-25T02:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold, silver close higher; spot silver outpaces gold in US trade",
-    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade, Kitco reports. The dollar index is on track for a 7.9% gain in 2026, its strongest year since 2022, Reuters reports via Mint.",
+    "headline": "MCX gold, silver close higher into Christmas holiday; spot silver outpaces gold",
+    "summary": "MCX February gold futures rose 1.2% to Rs 1,25,785 per 10 grams and March silver gained 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports. Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade, Kitco reports. MCX is closed on Friday for Christmas, Mint reports.",
     "points": [
       "MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg, the Financial Express reports.",
       "Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, Kitco reports.",
+      "MCX is shut for both sessions on Friday for Christmas, Mint reports.",
       "Spot gold remained down 0.6% for the week, heading for a third straight weekly loss, Reuters reports.",
-      "Indian dealers quoted gold premiums up to $8 an ounce this week, up from $3 last week, Reuters reports.",
-      "In a Kitco survey, 44% of retail traders expect gold to lead metals in 2027 and 39% expect silver to lead."
+      "Indian dealers quoted gold premiums up to $8 an ounce this week, up from $3 last week, Reuters reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-25-0732",
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T02:02:33Z",
+      "slot": "morning",
+      "expires_at": "2026-12-25T08:00:00Z",
+      "headline": "Gold, silver rise into Christmas break as MCX shuts",
+      "summary": "MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg; MCX is shut today.",
+      "bullets": [
+        {
+          "text": "Kitco and Reuters say a softer dollar and crude helped bullion recover, while Fed hike expectations capped the weekly move.",
+          "item_ids": [
+            "a2ae064a90776d83",
+            "5bee09e2386f1cef"
+          ]
+        },
+        {
+          "text": "Reuters says Indian retail demand held up at lower prices, with dealer premiums firmer than the previous week.",
+          "item_ids": [
+            "026d4c740db6023d"
+          ]
+        },
+        {
+          "text": "MCX stays shut today for Christmas; next week brings Fed minutes on Wednesday and US jobless claims on Thursday, Kitco says.",
+          "item_ids": [
+            "befe58f78bf4e963",
+            "450382779a45ce95"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
@@ -36,18 +67,18 @@
       ]
     },
     {
+      "title": "MCX shut for Christmas",
+      "summary": "MCX remains closed for both sessions on Friday for Christmas, the last scheduled trading holiday of 2026, Mint reports.",
+      "item_ids": [
+        "befe58f78bf4e963"
+      ]
+    },
+    {
       "title": "Spot gold heads for third weekly loss",
       "summary": "Spot gold rose on Thursday but remained down 0.6% for the week as Fed hike expectations weighed, Reuters reports.",
       "item_ids": [
         "5bee09e2386f1cef",
         "4d534509a9286a80"
-      ]
-    },
-    {
-      "title": "Retail traders favour gold for 2027",
-      "summary": "44% of retail traders in a Kitco survey expect gold to lead metals in 2027, with 39% expecting silver to lead.",
-      "item_ids": [
-        "b95df0e884e5ac84"
       ]
     },
     {
@@ -111,8 +142,33 @@
       "rank": 2
     },
     {
-      "id": "bb40bc8649a32b38",
+      "id": "befe58f78bf4e963",
       "rank": 3,
+      "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
+      "summary": "Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-25T01:05:02Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/befe58f78bf4e963.jpg",
+      "image_kind": "photo",
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "india"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "bb40bc8649a32b38",
+      "rank": 4,
       "title": "MCX gold, silver rise over 1%: What is driving prices and key levels to watch",
       "summary": "MCX February gold futures rose 1.16% to about Rs 1.25 lakh per 10 grams and March silver futures gained 1.61% to about Rs 1.50 lakh per kg on Thursday, CNBC-TV18 reports, tracking spot gold up 1% to $3,657.77 an ounce and spot silver up 1.1% to $42.51 as the dollar rally paused. Analysts cited by CNBC-TV18 say firm US inflation and January hike expectations could still limit the rebound.",
       "url": "https://www.cnbctv18.com/market/commodities/mcx-gold-silver-rise-over-1-pc-what-is-driving-prices-20060239.htm",
@@ -157,11 +213,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "5bee09e2386f1cef",
-      "rank": 5,
+      "rank": 6,
       "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
       "summary": "Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week, Reuters reports, heading for a third straight weekly loss as persistent US inflation strengthened expectations of further Fed rate hikes. Traders priced an 85% chance of a 25-basis-point hike next month.",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
@@ -187,29 +243,29 @@
       ]
     },
     {
-      "id": "8286e7e8af76bd95",
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "summary": "The US dollar index is on track for a 7.9% gain in 2026, its strongest year since 2022, Reuters reports via Mint, buoyed by expectations of further Federal Reserve rate hikes. The dollar slipped against the euro in thin Christmas Eve trade, while the yuan gained after the US and China extended their trade truce.",
-      "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-24T18:56:49Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/8286e7e8af76bd95.jpg",
+      "id": "450382779a45ce95",
+      "rank": 7,
+      "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+      "summary": "Gold and silver enter the final trading week of 2026 with investors focused on the Fed's rate outlook, Kitco reports, after gold recovered above $3,640 an ounce and silver above $42.50 on Thursday. Wednesday's FOMC minutes and Thursday's US jobless claims are the week's main catalysts, with thin holiday liquidity raising the risk of outsized moves, the report says.",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-24T20:09:25Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/450382779a45ce95.jpg",
       "image_kind": "photo",
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
       "tags": [
         "gold",
         "silver",
         "fed",
         "global"
       ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 6
+      "breaking": false
     },
     {
       "title": "Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook",
@@ -232,7 +288,7 @@
       ],
       "breaking": false,
       "id": "d0d0ab86790d2eb3",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "f58603d6e9248dc4",
@@ -256,30 +312,6 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
-    },
-    {
-      "title": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
-      "summary": "In Kitco News' Top Metals 2027 survey, 44% of 214 retail traders expect gold to outperform other metals in 2027 and 39% expect silver to lead, Kitco reports. Heraeus forecasts gold trading between $3,250 and $5,000 an ounce in 2027, while Wells Fargo sees $4,300 to $4,500 by year-end, the report says.",
-      "url": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-24T21:01:43Z",
-      "image_url": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/4e08bdd5-d902-4d9c-a491-06923b433c61.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "b95df0e884e5ac84",
       "rank": 9
     },
     {
@@ -422,31 +454,6 @@
         "gold"
       ],
       "breaking": false
-    },
-    {
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "summary": "The rupee opened at 92.81 per US dollar and touched 92.71 in early trade on Thursday, Hindu BusinessLine reports, as Brent crude eased after settling about 3.5% lower at $90.65 a barrel on Wednesday. The dollar index was at 106.24, down 0.12%, the report says.",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-24T04:43:23Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "rupee",
-        "india",
-        "gold",
-        "silver"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "e32d0ba84b1c061f",
-      "rank": 16
     }
   ]
 }
