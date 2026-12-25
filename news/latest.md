@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-25T08:00Z
+# Gold & Silver for Indian buyers · 2026-12-25T09:00Z
 
 > MCX gold, silver close higher into Christmas holiday; spot silver outpaces gold
 
@@ -24,7 +24,7 @@ MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg
 - **MCX gains hold into the Christmas break**: MCX gold rose 1.2% to Rs 1,25,785 per 10 grams and silver 1% to Rs 1,49,135 per kg on Thursday, the Financial Express reports.
 - **Silver outpaces gold in Christmas Eve US trade**: Spot silver rose 1.23% to $42.50 an ounce while gold gained 0.30% to $3,635.80 as the dollar eased, Kitco reports.
 - **MCX shut for Christmas**: MCX remains closed for both sessions on Friday for Christmas, the last scheduled trading holiday of 2026, Mint reports.
-- **Indian gold nearly 30% below January peak**: Gold near Rs 1.25 lakh per 10 grams is nearly 30% below January's peak near Rs 1.76 lakh, and PL Capital expects a choppy first half of 2027, Mint reports.
+- **AI rally clouds the 2027 bullion outlook**: Experts cited by Mint see possible short-term support for MCX gold and silver from AI profit-booking, but warn a firmer dollar and higher yields could weigh later in 2027.
 - **2027 outlook: gold first, silver close behind**: Kitco News' survey of 214 retail investors found 44% picking gold as 2027's top metal and 39% picking silver, with experts also favouring both.
 
 ## Stories
@@ -36,8 +36,8 @@ MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg
    Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.
 4. [MCX gold, silver rise over 1%: What is driving prices and key levels to watch](https://www.cnbctv18.com/market/commodities/mcx-gold-silver-rise-over-1-pc-what-is-driving-prices-20060239.htm) — *CNBC-TV18*, 2026-12-24T07:45:13Z
    MCX February gold futures rose 1.16% to about Rs 1.25 lakh per 10 grams and March silver futures gained 1.61% to about Rs 1.50 lakh per kg on Thursday, CNBC-TV18 reports, tracking spot gold up 1% to $3,657.77 an ounce and spot silver up 1.1% to $42.51 as the dollar rally paused. Analysts cited by CNBC-TV18 say firm US inflation and January hike expectations could still limit the rebound.
-5. [MCX gold rate today in India down nearly 30% from record high: Experts unveil this strategy for investors in 2027](https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html) — *Mint*, 2026-12-25T04:44:11Z
-   Gold in India is down nearly 30% from its January 2026 peak of about Rs 1.76 lakh per 10 grams, with 24K prices near Rs 1.25 lakh per 10 grams on MCX data, Mint reports. PL Capital's Ashish Rajodiya says prices are likely to stay choppy in the first half of 2027 as the Fed could raise rates again in January, with two more hikes signalled for 2027.
+5. [Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets](https://www.livemint.com/market/commodities/gold-silver-prices-ai-bubble-burst-where-are-mcx-gold-silver-rates-in-india-headed-in-2027-experts-views-targets-11798180393787.html) — *Mint*, 2026-12-25T08:26:16Z
+   Experts cited by Mint see a possible short-term lift for MCX gold and silver if profit-booking in AI stocks sends money toward bullion, but PACE 360's Amit Goel expects longer-term pain as a firmer dollar and higher US yields weigh. MCX gold is about Rs 55,000 per 10 grams below its January peak, the report says.
 6. [Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure](https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential) — *Kitco*, 2026-12-24T21:01:43Z
    In Kitco News' Top Metals 2027 survey of 214 retail investors, 44% picked gold to outperform other metals in 2027 and 39% picked silver. Heraeus Precious Metals forecasts gold trading between $3,250 and $5,000 an ounce and silver between $35 and $75 in 2027, while Sprott's Ryan McIntyre expects silver to amplify gold's moves in both directions.
 7. [Gold falls 16% globally in 2026: Why Indian investors may not be losing as much](https://www.businesstoday.in/latest/economy/story/gold-falls-16-globally-in-2026-why-indian-investors-may-not-be-losing-as-much-575593-2026-12-24) — *Business Today*, 2026-12-25T00:15:06Z
