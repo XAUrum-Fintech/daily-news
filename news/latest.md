@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-25T05:00Z
+# Gold & Silver for Indian buyers · 2026-12-25T06:00Z
 
 > MCX gold, silver close higher into Christmas holiday; spot silver outpaces gold
 
@@ -25,7 +25,7 @@ MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg
 - **Silver outpaces gold in Christmas Eve US trade**: Spot silver rose 1.23% to $42.50 an ounce while gold gained 0.30% to $3,635.80 as the dollar eased, Kitco reports. (stories 2, 11)
 - **MCX shut for Christmas**: MCX remains closed for both sessions on Friday for Christmas, the last scheduled trading holiday of 2026, Mint reports. (stories 3)
 - **Indian gold nearly 30% below January peak**: Gold near Rs 1.25 lakh per 10 grams is nearly 30% below January's peak near Rs 1.76 lakh, and PL Capital expects a choppy first half of 2027, Mint reports. (stories 5, 6)
-- **Rupee seen in Rs 92-94 range**: Union Bank of India expects the rupee between Rs 92 and Rs 94 per dollar over the next month as the dollar stays firm, the Economic Times reports. (stories 8)
+- **BIS cautions on gold purity gadgets**: BIS has not approved GoldSense for gold purity testing and rhenium-detection gadgets are not reliable, Consumer Affairs Secretary Nidhi Khare said, The Hindu BusinessLine reports. (stories 15)
 
 ## Stories
 1. [Gold, Silver prices gain on softer crude—Will Fed rate hike fears stall the move?](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-today-jump-as-oil-coolscan-5-yield-amp-fed-rate-hike-fears-cap-gains/4418468/) — *Financial Express*, 2026-12-24T09:22:42Z
@@ -56,9 +56,11 @@ MCX gold ended Thursday at Rs 1,25,785 per 10 g and silver at Rs 1,49,135 per kg
    Global stocks rose on Christmas Eve after the US and China extended their trade truce, Business Standard reports, while sticky US inflation and expectations of higher interest rates supported the dollar — a firmer dollar is a headwind for dollar-priced gold and silver.
 14. [Tax tangle: Jewellers’ body seeks GST clarity to unlock household gold reserves](https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/ibja-seeks-gst-refund-clarity-on-electronic-gold-receipts-to-unlock-indias-25000-tonnes-of-household-gold/articleshow/137026449.cms) — *Economic Times*, 2026-12-24T19:14:06Z
    The India Bullion and Jewellers Association has asked the finance minister to clarify GST rules for electronic gold receipts, the Economic Times reports, saying tax uncertainty is holding back efforts to tap an estimated 25,000 tonnes of idle household gold. It seeks refunds of GST paid on physical gold deposited in regulated vaults and converted into receipts, which are classed as securities.
-15. [Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind](https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106) — *FXStreet*, 2026-12-24T11:06:39Z
+15. [Gadgets to detect rhenium in gold not reliable; GoldSense not approved by BIS: Govt](https://www.thehindubusinessline.com/markets/gold/gadgets-to-detect-rhenium-in-gold-not-reliable-goldsense-not-approved-by-bis-govt/article71852393.ece) — *The Hindu BusinessLine*, 2026-12-24T12:36:35Z
+   Consumer Affairs Secretary Nidhi Khare said gadgets promoted to detect rhenium adulteration in gold are not reliable and BIS has not approved the GoldSense device for testing gold purity, The Hindu BusinessLine reports. BIS referral labs and hallmarking centres have upgraded testing machines to detect rhenium, and simpler credible purity-testing technology is planned within three months, she said.
+16. [Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind](https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106) — *FXStreet*, 2026-12-24T11:06:39Z
    Spot gold traded around $3,643 an ounce on Thursday, up 0.65% on the day in thin pre-holiday trade, FXStreet reports, building on the previous day's recovery from three-week lows. November US core PCE inflation rose to 3.4% year on year, and traders priced about an 85% chance of a January Fed hike, FXStreet says.
-16. [Gold (XAU/USD) Price Forecast: Bearish Trend Faces Key Resistance Test](https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bearish-trend-faces-key-resistance-test-1655160) — *FXEmpire*, 2026-12-24T21:48:28Z
+17. [Gold (XAU/USD) Price Forecast: Bearish Trend Faces Key Resistance Test](https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bearish-trend-faces-key-resistance-test-1655160) — *FXEmpire*, 2026-12-24T21:48:28Z
    Gold advanced toward key resistance late on Thursday as a higher swing low raised recovery potential, FXEmpire reports. The dominant downtrend still leaves the rally vulnerable to renewed selling pressure, the analysis says.
-17. [India's Gold Investment Growth Broadens the Demand Base for New Supply](https://www.cruxinvestor.com/posts/indias-gold-investment-growth-broadens-the-demand-base-for-new-supply) — *Crux Investor*, 2026-12-24T08:51:33Z
+18. [India's Gold Investment Growth Broadens the Demand Base for New Supply](https://www.cruxinvestor.com/posts/indias-gold-investment-growth-broadens-the-demand-base-for-new-supply) — *Crux Investor*, 2026-12-24T08:51:33Z
    India's gold ETFs added 38 metric tons in the first 11 months of 2026 and took in $1 billion in November despite global outflows, Crux Investor reports, citing World Gold Council data. Digital gold purchases rose an estimated 70% year on year to 21 metric tons, and SEBI approved custody reforms on December 22 requiring registered vault managers for gold and silver ETF custodians.
