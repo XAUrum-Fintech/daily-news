@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-26T18:00Z
+# Gold & Silver for Indian buyers · 2026-12-26T22:00Z
 
 > Gold ends a third week lower as Fed fears weigh; MCX shut for weekend
 
@@ -6,26 +6,16 @@ Gold fell for a third straight week and silver also ended lower as stronger US i
 
 - MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.
 - Silver is down 65% from its record $122 an ounce, heading for its worst year since 1981, the Economic Times reports.
-- Spot gold rose 0.3% to $3,635.80 an ounce and silver 1.23% to $42.50 on Thursday, Kitco reports.
+- Spot gold closed Thursday at $3,638.64 an ounce, about 35% below its January record, Clash Report reports.
 - BIS hallmarking centres must now scan several areas of each gold ornament, Indian Jeweller reports.
 - Wall Street sees gold recovering over 20% in 2027, Mint reports, with a survey median near $4,500 an ounce.
 
-## Today's brief
-
-**Gold ends week lower; MCX shut for weekend**
-
-MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports.
-
-- Firm US inflation lifted Fed tightening expectations and the dollar, IANS reports, weighing on bullion in thin holiday trade.
-- The rupee weakened during the week, IANS reports, while BIS moved to multi-point hallmarking scans for gold jewellery.
-- MCX reopens Monday after the Christmas weekend; Wall Street sees a 2027 gold rebound, Mint reports.
-
 ## Trending
 - **Third weekly fall into the Christmas weekend**: Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports, with MCX shut through the weekend. (stories 1, 6)
-- **Silver's slide dwarfs gold's fall**: Silver is down 65% from its record $122 an ounce despite six straight supply deficits, the Economic Times reports, as higher US rate expectations weigh. (stories 2, 16)
-- **Wall Street sees a 2027 gold rebound**: Analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, with the Fed path named the biggest driver. (stories 3, 7)
+- **Silver's slide dwarfs gold's fall**: Silver is down 65% from its record $122 an ounce despite six straight supply deficits, the Economic Times reports, as higher US rate expectations weigh. (stories 2, 15)
+- **Wall Street sees a 2027 gold rebound**: Analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, with the Fed path named the biggest driver. (stories 3, 4, 7)
 - **Hallmarking checks get stricter**: BIS has added rhenium and tungsten to prohibited elements under IS 1417 and centres must scan several areas of each ornament, Indian Jeweller reports. (stories 9)
-- **Gold-loan lenders under price-fall strain**: Moody's says pledged collateral has shrunk and loan-to-value ratios risen, Business Standard reports, while the RBI has asked large gold-loan NBFCs for relief suggestions. (stories 11, 8)
+- **Gold-loan lenders under price-fall strain**: Moody's says pledged collateral has shrunk and loan-to-value ratios risen, Business Standard reports, while the RBI has asked large gold-loan NBFCs for relief suggestions. (stories 8, 11)
 
 ## Stories
 1. [Gold, silver prices down on weekly basis amid Fed rate hike fears](https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/) — *hi INDiA*, 2026-12-26T11:46:10Z
@@ -34,8 +24,8 @@ MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per k
    Silver has fallen 65% from its record $122 an ounce to below $50, heading for its worst year since 1981, the Economic Times reports. Higher US rate expectations have weighed on the metal despite six straight years of supply deficits, while solar demand has softened, the report says.
 3. [Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000](https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html) — *Mint*, 2026-12-26T03:48:09Z
    Wall Street analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, citing a Financial Times survey whose median forecast is near $4,500 an ounce at end-2027. Bank of America, Deutsche Bank and UBS see a return to $5,000, the report says, as US monetary policy is expected to shift.
-4. [Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report](https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading) — *Kitco*, 2026-12-24T20:37:01Z
-   Spot gold traded at $3,635.80 an ounce, up 0.30%, and silver at $42.50, up 1.23%, in afternoon US trade on Thursday, Kitco reports, extending Wednesday's recovery as the dollar eased and crude fell for a second session. November core PCE inflation rose 3.4% year on year, its highest in three years, the report says.
+4. [Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite](https://clashreport.com/focus/articles/gold-heads-for-its-worst-year-since-2013-as-rate-hikes-and-the-dollar-bite-2t576tdi3mr) — *Clash Report*, 2026-12-26T19:02:00Z
+   Spot gold closed Thursday at $3,638.64 an ounce, about 35% below its January record, with February futures down 16% for 2026 and on track for the steepest annual loss since 2013, Clash Report reports. It attributes the reversal to higher US rates and a stronger dollar, with the dollar index at 106.06 and the 10-year Treasury yield at 5.04%.
 5. [Silver Price Weekly: MCX Silver Falls to ₹1.50 Lakh](https://hdfcsky.com/news/silver-drops-0-6percent-on-mcx-to-rs150210-as-hawkish-fed-keeps-metals-under-pressure-zinc-rallies-2-9percent-on-lme) — *HDFCSky*, 2026-12-26T08:30:55Z
    MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the holiday-shortened week and over 36% lower this year, HDFCSky reports, as a hawkish Federal Reserve outlook and elevated US Treasury yields weighed on precious metals. Spot silver ended the week near $42.60 an ounce, the report says, with MCX shut on Friday for Christmas.
 6. [Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar](https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html) — *Mint*, 2026-12-25T01:05:02Z
@@ -52,15 +42,13 @@ MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per k
    Gold prices have fallen about 25% from their January 2026 peak in rupee terms, including 12% in November, shrinking pledged collateral and pushing up loan-to-value ratios, Moody's Ratings says, Business Standard reports. Rated gold-focused NBFCs have enough buffers for now, Moody's says, but stress would amplify if prices stay depressed.
 12. [RBI turns net seller of dollars in October, sells $23.84 billion](https://www.thehindubusinessline.com/money-and-banking/rbi-turns-net-seller-of-dollars-in-october-sells-2384-billion/article71856151.ece) — *The Hindu BusinessLine*, 2026-12-25T11:03:18Z
    The RBI sold a net $23.84 billion in October, reversing September's net purchases of $6.94 billion, The Hindu BusinessLine reports, citing the central bank's December Bulletin. It bought $24.96 billion and sold $48.79 billion to curb rupee volatility, and the rupee then rebounded nearly 3% in November, the bulletin says.
-13. [Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure](https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential) — *Kitco*, 2026-12-24T21:01:43Z
-   In Kitco News' Top Metals 2027 survey of 214 retail investors, 44% picked gold to outperform other metals in 2027 and 39% picked silver. Heraeus Precious Metals forecasts gold trading between $3,250 and $5,000 an ounce and silver between $35 and $75 in 2027, while Sprott's Ryan McIntyre expects silver to amplify gold's moves in both directions.
-14. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
+13. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
    Gold heads into 2027 more than 35% below its January 2026 record near $5,600 an ounce, FXEmpire reports, with $3,400 support in focus: holding it could open a move toward $4,000, while a break could extend the fall toward $2,500-$3,000. Central banks bought a net 675 tonnes in January-September and India's November imports rose to 118-125 tonnes, it says.
-15. [Gold vs. Silver: Which Precious Metal Will Outperform in 2027?](https://www.fxempire.com/forecasts/article/gold-vs-silver-which-precious-metal-will-outperform-in-2027-1655346) — *FXEmpire*, 2026-12-25T17:48:35Z
+14. [Gold vs. Silver: Which Precious Metal Will Outperform in 2027?](https://www.fxempire.com/forecasts/article/gold-vs-silver-which-precious-metal-will-outperform-in-2027-1655346) — *FXEmpire*, 2026-12-25T17:48:35Z
    Gold looks better placed than silver to outperform in 2027 if US rates stay elevated and growth disappoints, FXEmpire argues, helped by central-bank buying of a net 675 tonnes in the first nine months of 2026. Silver faces a sixth straight supply deficit of 35 million ounces but also weaker solar-sector demand as manufacturers thrift and substitute, the report says, citing the Silver Institute.
-16. [Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit](https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit) — *Crux Investor*, 2026-12-25T09:55:58Z
+15. [Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit](https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit) — *Crux Investor*, 2026-12-25T09:55:58Z
    Spot silver closed at $41.97 an ounce on December 23, 63.4% below its January 28 record of $114.59, Crux Investor reports, as firm US inflation and Treasury yields above 5% kept further Fed hikes in play. The Silver Institute forecasts a sixth consecutive annual market deficit of 35 million ounces in 2026, with mine output down 0.5% to 834 million ounces, the report says.
-17. [Gold falls 16% globally in 2026: Why Indian investors may not be losing as much](https://www.businesstoday.in/latest/economy/story/gold-falls-16-globally-in-2026-why-indian-investors-may-not-be-losing-as-much-575593-2026-12-24) — *Business Today*, 2026-12-25T00:15:06Z
+16. [Gold falls 16% globally in 2026: Why Indian investors may not be losing as much](https://www.businesstoday.in/latest/economy/story/gold-falls-16-globally-in-2026-why-indian-investors-may-not-be-losing-as-much-575593-2026-12-24) — *Business Today*, 2026-12-25T00:15:06Z
    International gold has fallen over 16% in 2026, heading for its worst annual performance since 2013, Business Today reports, with spot gold at $3,622.24 an ounce on Thursday. A weaker rupee, at Rs 92.87 per dollar on December 23 against Rs 89.88 at the end of 2025, cushions Indian holders, making the indicative rupee decline about 13.3% before duties, taxes and premiums, the report says.
-18. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
+17. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
    The India Bullion and Jewellers Association has asked Finance Minister Nirmala Sitharaman to clarify GST rules for electronic gold receipts and create a refund mechanism for GST paid on physical gold deposited in regulated vaults and converted into EGRs, The Pioneer reports. IBJA argues EGRs are securities, and cites an estimate that 25,000 tonnes of gold lie idle in Indian households.
