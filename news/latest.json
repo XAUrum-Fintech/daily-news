@@ -1,50 +1,50 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-26T12:00Z",
- "generated_at": "2026-12-26T12:01:25Z",
+ "edition_id": "2026-12-26T13:00Z",
+ "generated_at": "2026-12-26T13:01:28Z",
  "window": {
   "from": "2026-12-26T11:00:00Z",
-  "to": "2026-12-26T12:00:00Z"
+  "to": "2026-12-26T13:00:00Z"
  },
  "insights": {
-  "headline": "MCX shut for Christmas weekend; silver's 65% slide in focus",
-  "summary": "Spot gold rose 0.3% to $3,635.80 an ounce and silver 1.23% to $42.50 on Thursday, Kitco reports, before MCX shut on Friday for Christmas and the weekend, Mint reports. Silver is down 65% from its record $122 an ounce and heading for its worst year since 1981, the Economic Times reports, while Wall Street analysts expect gold to recover more than 20% in 2027, Mint reports.",
+  "headline": "Gold ends a third week lower as Fed fears weigh; MCX shut for weekend",
+  "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. Silver is down 65% from its record $122 an ounce and heading for its worst year since 1981, the Economic Times reports, while BIS has moved hallmarking centres to multi-point scans, Indian Jeweller reports.",
   "points": [
-   "Spot gold rose 0.3% to $3,635.80 an ounce and silver 1.23% to $42.50 on Thursday, Kitco reports.",
+   "MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.",
    "Silver is down 65% from its record $122 an ounce, heading for its worst year since 1981, the Economic Times reports.",
-   "Wall Street sees gold recovering over 20% in 2027, Mint reports, with a survey median near $4,500 an ounce.",
-   "India's forex reserves fell $1.17 billion to $700.87 billion as gold holdings declined, the Economic Times reports.",
-   "MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the week, HDFCSky reports; MCX stays shut through the weekend."
+   "Spot gold rose 0.3% to $3,635.80 an ounce and silver 1.23% to $42.50 on Thursday, Kitco reports.",
+   "BIS hallmarking centres must now scan several areas of each gold ornament, Indian Jeweller reports.",
+   "Wall Street sees gold recovering over 20% in 2027, Mint reports, with a survey median near $4,500 an ounce."
   ],
   "brief": {
    "schema": "orob-brief.v1",
-   "brief_id": "2026-12-26-1434",
+   "brief_id": "2026-12-26-1831",
    "date": "2026-12-26",
-   "generated_at": "2026-12-26T09:04:54Z",
-   "slot": "midday",
-   "expires_at": "2026-12-26T13:00:00Z",
-   "headline": "MCX shut Saturday; silver slide in focus",
-   "summary": "Spot gold last rose 0.3% to $3,636 an ounce and silver 1.2% to $42.50 on Thursday.",
+   "generated_at": "2026-12-26T13:01:28Z",
+   "slot": "evening",
+   "expires_at": "2026-12-26T18:29:00Z",
+   "headline": "Gold ends week lower; MCX shut for weekend",
+   "summary": "MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports.",
    "bullets": [
     {
-     "text": "A softer dollar and crude lifted bullion Thursday, Kitco reports, while firm US inflation keeps Fed hike bets in play.",
+     "text": "Firm US inflation lifted Fed tightening expectations and the dollar, IANS reports, weighing on bullion in thin holiday trade.",
      "item_ids": [
-      "a2ae064a90776d83",
+      "b46dce87bf3b677e",
       "5bee09e2386f1cef"
      ]
     },
     {
-     "text": "Lower domestic prices drew retail buyers this week, Reuters reports via Mining, while MCX stays shut through the weekend.",
+     "text": "The rupee weakened during the week, IANS reports, while BIS moved to multi-point hallmarking scans for gold jewellery.",
      "item_ids": [
-      "026d4c740db6023d",
-      "befe58f78bf4e963"
+      "b46dce87bf3b677e",
+      "32bfa26864cb51ac"
      ]
     },
     {
-     "text": "Wall Street sees a 2027 gold rebound, Mint reports, with the Fed path named the biggest driver into Monday's reopen.",
+     "text": "MCX reopens Monday after the Christmas weekend; Wall Street sees a 2027 gold rebound, Mint reports.",
      "item_ids": [
-      "77ea9fe32567a187",
-      "80c8d584881cab0f"
+      "befe58f78bf4e963",
+      "77ea9fe32567a187"
      ]
     }
    ]
@@ -52,12 +52,12 @@
  },
  "trending": [
   {
-   "title": "Thursday gains carry into the Christmas weekend",
-   "summary": "Spot gold rose 0.3% to $3,635.80 an ounce and silver 1.23% to $42.50 on Thursday, Kitco reports, with MCX shut until Monday.",
+   "title": "Third weekly fall into the Christmas weekend",
+   "summary": "Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports, with MCX shut through the weekend.",
    "item_ids": [
-    "a2ae064a90776d83",
-    "befe58f78bf4e963",
-    "00d45f08773c1194"
+    "b46dce87bf3b677e",
+    "5bee09e2386f1cef",
+    "befe58f78bf4e963"
    ]
   },
   {
@@ -77,10 +77,10 @@
    ]
   },
   {
-   "title": "Gold drags India's forex reserves lower",
-   "summary": "Reserves fell $1.17 billion to $700.87 billion in the week ended December 18, the Economic Times reports, as gold holdings fell $2.09 billion.",
+   "title": "Hallmarking checks get stricter",
+   "summary": "BIS has added rhenium and tungsten to prohibited elements under IS 1417 and centres must scan several areas of each ornament, Indian Jeweller reports.",
    "item_ids": [
-    "7efe4a90aba85e4a"
+    "32bfa26864cb51ac"
    ]
   },
   {
@@ -93,6 +93,35 @@
   }
  ],
  "items": [
+  {
+   "id": "b46dce87bf3b677e",
+   "title": "Gold, silver prices down on weekly basis amid Fed rate hike fears",
+   "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports. MCX February gold futures stood at Rs 1,25,400 per 10 g and silver futures at Rs 1,50,210 per kg, while USD/INR rose 0.69% to 92.93 during the week, the report says.",
+   "url": "https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/",
+   "source": "hi INDiA",
+   "source_domain": "hiindia.com",
+   "publisher_id": "hi-india",
+   "published_at": "2026-12-26T11:46:10Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b46dce87bf3b677e.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india",
+    "fed"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.northernherald.in/featured/gold--silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/article-36060"
+   ],
+   "rank": 1
+  },
   {
    "id": "e7faa43ad7aa4b3e",
    "title": "Silver's massive 65% plunge from peak sets it up for worst year since 1981",
@@ -114,7 +143,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": "77ea9fe32567a187",
@@ -137,7 +166,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 2,
+   "rank": 3,
    "related_urls": [
     "https://www.newkerala.com/news/a/gold-prices-may-rebound-over-20-pc-2027-673.htm"
    ]
@@ -165,35 +194,7 @@
    ],
    "breaking": false,
    "id": "a2ae064a90776d83",
-   "rank": 3
-  },
-  {
-   "id": "befe58f78bf4e963",
-   "rank": 4,
-   "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
-   "summary": "Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-25T01:05:02Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/befe58f78bf4e963.jpg",
-   "image_kind": "photo",
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html"
-   ]
+   "rank": 4
   },
   {
    "id": "00d45f08773c1194",
@@ -221,6 +222,34 @@
    "related_urls": []
   },
   {
+   "id": "befe58f78bf4e963",
+   "rank": 6,
+   "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
+   "summary": "Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2026-12-25T01:05:02Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/befe58f78bf4e963.jpg",
+   "image_kind": "photo",
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html"
+   ]
+  },
+  {
    "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
    "summary": "Federal Reserve policy, through the dollar and US Treasury yields, will be gold's biggest driver in 2027, the Financial Express reports, after Indian prices fell to about Rs 1.25 lakh per 10 grams, nearly 30% below January's peak. With the dollar index up about 8% to 106 and 10-year yields near 5%, most brokerages cited see recovery only in late 2027.",
    "url": "https://www.financialexpress.com/market/gold-pulse/what-will-influence-gold-prices-the-most-in-2027-the-biggest-factor-to-watch/4419465/",
@@ -242,11 +271,11 @@
    ],
    "breaking": false,
    "id": "80c8d584881cab0f",
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "27f2e360949860c5",
-   "rank": 7,
+   "rank": 8,
    "title": "RBI sounds out gold loan NBFCs on regulatory relief amid price correction",
    "summary": "The RBI has asked large gold-loan NBFCs for suggestions on easing stress from the sharp gold-price correction, Business Standard reports, with lenders seeking temporary NPA-norm relaxation, longer tenures for partial repayments and Tier I capital cut to 10% from 12%. The RBI has made no commitment and lenders agreed to refrain from auctions, the report says.",
    "url": "https://www.business-standard.com/finance/news/rbi-sounds-out-gold-loan-nbfcs-on-regulatory-relief-amid-price-correction-126122500609_1.html",
@@ -269,27 +298,27 @@
    "breaking": false
   },
   {
-   "id": "0eb368934f63851a",
-   "title": "BIS Tightens Focus on Gold Adulteration, Proposes Amendment to IS 1417",
-   "summary": "The Bureau of Indian Standards has proposed barring rhenium and tungsten in gold jewellery alloys under IS 1417, Orozone Jewel News reports, and directed hallmarking centres to strengthen XRF testing. Multi-point scans and longer testing could help detect localised adulteration that single-point checks miss, the report says.",
-   "url": "https://www.orozonejewelnews.in/article/bis-tightens-focus-on-gold-adulteration-proposes-amendment-to-is-1417",
-   "source": "Orozone Jewel News",
-   "source_domain": "orozonejewelnews.in",
-   "publisher_id": "orozone-jewel-news",
-   "published_at": "2026-12-26T09:27:30Z",
+   "id": "32bfa26864cb51ac",
+   "title": "BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect",
+   "summary": "Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.",
+   "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html",
+   "source": "Indian Jeweller",
+   "source_domain": "indianjeweller.in",
+   "publisher_id": "indian-jeweller",
+   "published_at": "2026-12-26T11:39:00Z",
    "image_url": null,
    "image_kind": "none",
    "tags": [
     "gold",
-    "jewellery",
-    "india"
+    "india",
+    "jewellery"
    ],
    "category": "policy",
    "metals": [
     "gold"
    ],
    "breaking": false,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "7efe4a90aba85e4a",
@@ -313,7 +342,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 9
+   "rank": 10
   },
   {
    "title": "Gold price fall raises risks for NBFCs with exposure to gold loans",
@@ -337,7 +366,7 @@
    ],
    "breaking": false,
    "id": "964d6331015605e3",
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "6a8a9b7ba63d482f",
@@ -361,11 +390,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "b95df0e884e5ac84",
-   "rank": 12,
+   "rank": 13,
    "title": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
    "summary": "In Kitco News' Top Metals 2027 survey of 214 retail investors, 44% picked gold to outperform other metals in 2027 and 39% picked silver. Heraeus Precious Metals forecasts gold trading between $3,250 and $5,000 an ounce and silver between $35 and $75 in 2027, while Sprott's Ryan McIntyre expects silver to amplify gold's moves in both directions.",
    "url": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential",
@@ -408,7 +437,7 @@
    "image_kind": "none",
    "category": "global",
    "breaking": false,
-   "rank": 13
+   "rank": 14
   },
   {
    "title": "Gold vs. Silver: Which Precious Metal Will Outperform in 2027?",
@@ -432,11 +461,11 @@
    "image_kind": "none",
    "category": "global",
    "breaking": false,
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "ba1014cc0d74dd06",
-   "rank": 15,
+   "rank": 16,
    "title": "Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit",
    "summary": "Spot silver closed at $41.97 an ounce on December 23, 63.4% below its January 28 record of $114.59, Crux Investor reports, as firm US inflation and Treasury yields above 5% kept further Fed hikes in play. The Silver Institute forecasts a sixth consecutive annual market deficit of 35 million ounces in 2026, with mine output down 0.5% to 834 million ounces, the report says.",
    "url": "https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit",
@@ -479,7 +508,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "026d4c740db6023d",
@@ -502,11 +531,11 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "5bee09e2386f1cef",
-   "rank": 18,
+   "rank": 19,
    "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
    "summary": "Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week, Reuters reports, heading for a third straight weekly loss as persistent US inflation strengthened expectations of further Fed rate hikes. Traders priced an 85% chance of a 25-basis-point hike next month.",
    "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
@@ -533,7 +562,7 @@
   },
   {
    "id": "379e998730a74051",
-   "rank": 19,
+   "rank": 20,
    "title": "IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion",
    "summary": "The India Bullion and Jewellers Association has asked Finance Minister Nirmala Sitharaman to clarify GST rules for electronic gold receipts and create a refund mechanism for GST paid on physical gold deposited in regulated vaults and converted into EGRs, The Pioneer reports. IBJA argues EGRs are securities, and cites an estimate that 25,000 tonnes of gold lie idle in Indian households.",
    "url": "https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion",
@@ -553,29 +582,6 @@
     "jewellery"
    ],
    "breaking": false
-  },
-  {
-   "id": "327fefe0de39a6be",
-   "title": "IGM Says GoldSense Holds BIS Registration, Not Purity-Testing Approval",
-   "summary": "India Gold Metaverse says its GoldSense rhenium-screening device holds a BIS electronic-product registration and that it never claimed BIS approval for gold purity testing or presented the device as a substitute for hallmarking, Indian Jeweller reports. The registration, held by manufacturer Aivot AI, is valid until 15 November 2031, the report says.",
-   "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16626/index.html",
-   "source": "Indian Jeweller",
-   "source_domain": "indianjeweller.in",
-   "publisher_id": "indian-jeweller",
-   "published_at": "2026-12-25T11:52:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india",
-    "jewellery"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 20
   }
  ]
 }
