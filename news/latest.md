@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-26T13:00Z
+# Gold & Silver for Indian buyers · 2026-12-26T14:00Z
 
 > Gold ends a third week lower as Fed fears weigh; MCX shut for weekend
 
@@ -21,11 +21,11 @@ MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per k
 - MCX reopens Monday after the Christmas weekend; Wall Street sees a 2027 gold rebound, Mint reports.
 
 ## Trending
-- **Third weekly fall into the Christmas weekend**: Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports, with MCX shut through the weekend. (stories 1, 6, 19)
+- **Third weekly fall into the Christmas weekend**: Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports, with MCX shut through the weekend. (stories 1, 6)
 - **Silver's slide dwarfs gold's fall**: Silver is down 65% from its record $122 an ounce despite six straight supply deficits, the Economic Times reports, as higher US rate expectations weigh. (stories 2, 16)
 - **Wall Street sees a 2027 gold rebound**: Analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, with the Fed path named the biggest driver. (stories 3, 7)
 - **Hallmarking checks get stricter**: BIS has added rhenium and tungsten to prohibited elements under IS 1417 and centres must scan several areas of each ornament, Indian Jeweller reports. (stories 9)
-- **Gold-loan lenders under price-fall strain**: Moody's says pledged collateral has shrunk and loan-to-value ratios risen, Business Standard reports, while the RBI has asked large gold-loan NBFCs for relief suggestions. (stories 8, 11)
+- **Gold-loan lenders under price-fall strain**: Moody's says pledged collateral has shrunk and loan-to-value ratios risen, Business Standard reports, while the RBI has asked large gold-loan NBFCs for relief suggestions. (stories 11, 8)
 
 ## Stories
 1. [Gold, silver prices down on weekly basis amid Fed rate hike fears](https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/) — *hi INDiA*, 2026-12-26T11:46:10Z
@@ -64,7 +64,5 @@ MCX gold closed the week at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per k
    International gold has fallen over 16% in 2026, heading for its worst annual performance since 2013, Business Today reports, with spot gold at $3,622.24 an ounce on Thursday. A weaker rupee, at Rs 92.87 per dollar on December 23 against Rs 89.88 at the end of 2025, cushions Indian holders, making the indicative rupee decline about 13.3% before duties, taxes and premiums, the report says.
 18. [Gold demand holds firm in India; China trade subdued ahead of holidays](https://www.mining.com/web/gold-demand-holds-firm-in-india-china-trade-subdued-ahead-of-holidays/) — *MINING.COM*, 2026-12-24T15:29:37Z
    Gold demand in India held up this week as lower prices drew retail buyers, Reuters reports via MINING.COM, with domestic prices around Rs 1,25,600 per 10 grams on Thursday, more than 30% below January's record. Dealers quoted premiums of up to $8 an ounce over official domestic prices, up from $3 last week, and India's November gold imports more than doubled year on year to $9.68 billion.
-19. [Gold heads for third straight weekly loss on Fed rate hike concerns](https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/) — *Reuters*, 2026-12-24T13:48:32Z
-   Spot gold rose 0.3% to $3,633.64 an ounce on Thursday but remained down 0.6% for the week, Reuters reports, heading for a third straight weekly loss as persistent US inflation strengthened expectations of further Fed rate hikes. Traders priced an 85% chance of a 25-basis-point hike next month.
-20. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
+19. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
    The India Bullion and Jewellers Association has asked Finance Minister Nirmala Sitharaman to clarify GST rules for electronic gold receipts and create a refund mechanism for GST paid on physical gold deposited in regulated vaults and converted into EGRs, The Pioneer reports. IBJA argues EGRs are securities, and cites an estimate that 25,000 tonnes of gold lie idle in Indian households.
