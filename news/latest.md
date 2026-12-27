@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-27T02:00Z
+# Gold & Silver for Indian buyers · 2026-12-27T03:00Z
 
 ## Today's brief
 
@@ -12,20 +12,20 @@ MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg after a third 
 
 > Gold ends a third week lower; 2027 outlooks see recovery after the 2026 rout
 
-Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. The Indian Express reports gold down 15% in 2026 and silver down 40%, while Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027. Indian jewellery spending rose 29% in January-September even as households bought 53 tonnes less, Bhaskar English reports.
+Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. The Indian Express reports gold down 15% in 2026 and silver down 40%, while Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027. Indian jewellery spending rose 29% in January-September even as households bought 53 tonnes less, Bhaskar English reports. Global gold ETFs still took in $41.9 billion through December 18, Coinpaper reports.
 
 - MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.
 - Silver is down 65% from its record $122 an ounce, heading for its worst year since 1981, the Economic Times reports.
 - Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, after a 15% fall in 2026.
-- Indian jewellery spending rose 29% to Rs 3.62 lakh crore in January-September despite 53 tonnes less bought, Bhaskar English reports.
+- Global gold ETFs took in $41.9 billion in net inflows through December 18 despite gold's 2026 fall, Coinpaper reports.
 - Central banks bought 321.2 tonnes of gold in the third quarter as total demand eased, CEOWORLD magazine reports.
 
 ## Trending
 - **Third weekly fall into the Christmas weekend**: Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports. (stories 1, 6)
-- **Silver's slide dwarfs gold's fall**: Silver is down 65% from its record $122 an ounce despite six straight supply deficits, the Economic Times reports, as higher US rate expectations weigh. (stories 2, 18)
-- **2027 outlooks see a gold recovery**: Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, and Wall Street analysts see a recovery over 20%, Mint reports. (stories 3, 4, 9)
+- **Silver's slide dwarfs gold's fall**: Silver is down 65% from its record $122 an ounce despite six straight supply deficits, the Economic Times reports, as higher US rate expectations weigh. (stories 2, 19)
+- **2027 outlooks see a gold recovery**: Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, and Wall Street analysts see a recovery over 20%, Mint reports. (stories 3, 4, 9, 13)
 - **Less jewellery weight, more rupees spent**: Indians bought 53 tonnes less jewellery in January-September yet spending rose 29%, Bhaskar English reports, as prices stayed high through much of the year. (stories 8)
-- **Gold-loan lenders under price-fall strain**: Falling prices have eroded collateral cushions and made recovery costlier, Business Today reports, while the RBI has asked large NBFCs for relief suggestions. (stories 7, 10, 14)
+- **Gold-loan lenders under price-fall strain**: Falling prices have eroded collateral cushions and made recovery costlier, Business Today reports, while the RBI has asked large NBFCs for relief suggestions. (stories 7, 10, 15)
 
 ## Stories
 1. [Gold, silver prices down on weekly basis amid Fed rate hike fears](https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/) — *hi INDiA*, 2026-12-26T11:46:10Z
@@ -52,17 +52,19 @@ Gold fell for a third straight week and silver also ended lower as stronger US i
    Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.
 12. [Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage](https://ceoworld.biz/2026/12/26/gold-demand-shifted-toward-central-banks-despite-a-dip-in-total-tonnage/) — *CEOWORLD magazine*, 2026-12-26T08:36:08Z
    Total gold demand including over-the-counter trading eased in the third quarter while central banks and other institutions bought 321.2 tonnes, CEOWORLD magazine reports. Jewellery consumption fell about 17% even as dollar spending rose with higher prices, the report says.
-13. [India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline](https://economictimes.indiatimes.com/markets/stocks/news/indias-forex-reserves-fall-1-17-billion-to-700-87-billion-as-gold-holdings-decline/articleshow/137052601.cms) — *Economic Times*, 2026-12-25T12:08:00Z
+13. [Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff](https://coinpaper.com/41329/gold-price-prediction-investors-pour-3-5-b-into-gold-et-fs-despite-2026-selloff) — *Coinpaper*, 2026-12-26T16:51:26Z
+   Global gold ETFs took in $41.9 billion in net inflows through December 18 even as gold fell about 16.9% in 2026, Coinpaper reports, citing World Gold Council data. European and Asian funds accounted for nearly 89% of the inflows, and flows turned positive again in December after a November outflow, the report says.
+14. [India's forex reserves fall $1.17 billion to $700.87 billion as gold holdings decline](https://economictimes.indiatimes.com/markets/stocks/news/indias-forex-reserves-fall-1-17-billion-to-700-87-billion-as-gold-holdings-decline/articleshow/137052601.cms) — *Economic Times*, 2026-12-25T12:08:00Z
    India's foreign exchange reserves fell $1.17 billion to $700.87 billion in the week ended December 18, the Economic Times reports, citing RBI data, as gold reserves declined $2.09 billion to $93.29 billion. Foreign currency assets rose $920 million to $584.63 billion over the same week, the report says.
-14. [Gold price fall raises risks for NBFCs with exposure to gold loans](https://www.business-standard.com/finance/news/gold-price-fall-raises-risks-for-nbfcs-with-exposure-to-gold-loans-126122500555_1.html) — *Business Standard*, 2026-12-25T12:33:39Z
+15. [Gold price fall raises risks for NBFCs with exposure to gold loans](https://www.business-standard.com/finance/news/gold-price-fall-raises-risks-for-nbfcs-with-exposure-to-gold-loans-126122500555_1.html) — *Business Standard*, 2026-12-25T12:33:39Z
    Gold prices have fallen about 25% from their January 2026 peak in rupee terms, including 12% in November, shrinking pledged collateral and pushing up loan-to-value ratios, Moody's Ratings says, Business Standard reports. Rated gold-focused NBFCs have enough buffers for now, Moody's says, but stress would amplify if prices stay depressed.
-15. [RBI turns net seller of dollars in October, sells $23.84 billion](https://www.thehindubusinessline.com/money-and-banking/rbi-turns-net-seller-of-dollars-in-october-sells-2384-billion/article71856151.ece) — *The Hindu BusinessLine*, 2026-12-25T11:03:18Z
+16. [RBI turns net seller of dollars in October, sells $23.84 billion](https://www.thehindubusinessline.com/money-and-banking/rbi-turns-net-seller-of-dollars-in-october-sells-2384-billion/article71856151.ece) — *The Hindu BusinessLine*, 2026-12-25T11:03:18Z
    The RBI sold a net $23.84 billion in October, reversing September's net purchases of $6.94 billion, The Hindu BusinessLine reports, citing the central bank's December Bulletin. It bought $24.96 billion and sold $48.79 billion to curb rupee volatility, and the rupee then rebounded nearly 3% in November, the bulletin says.
-16. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
+17. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
    Gold heads into 2027 more than 35% below its January 2026 record near $5,600 an ounce, FXEmpire reports, with $3,400 support in focus: holding it could open a move toward $4,000, while a break could extend the fall toward $2,500-$3,000. Central banks bought a net 675 tonnes in January-September and India's November imports rose to 118-125 tonnes, it says.
-17. [Gold vs. Silver: Which Precious Metal Will Outperform in 2027?](https://www.fxempire.com/forecasts/article/gold-vs-silver-which-precious-metal-will-outperform-in-2027-1655346) — *FXEmpire*, 2026-12-25T17:48:35Z
+18. [Gold vs. Silver: Which Precious Metal Will Outperform in 2027?](https://www.fxempire.com/forecasts/article/gold-vs-silver-which-precious-metal-will-outperform-in-2027-1655346) — *FXEmpire*, 2026-12-25T17:48:35Z
    Gold looks better placed than silver to outperform in 2027 if US rates stay elevated and growth disappoints, FXEmpire argues, helped by central-bank buying of a net 675 tonnes in the first nine months of 2026. Silver faces a sixth straight supply deficit of 35 million ounces but also weaker solar-sector demand as manufacturers thrift and substitute, the report says, citing the Silver Institute.
-18. [Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit](https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit) — *Crux Investor*, 2026-12-25T09:55:58Z
+19. [Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit](https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit) — *Crux Investor*, 2026-12-25T09:55:58Z
    Spot silver closed at $41.97 an ounce on December 23, 63.4% below its January 28 record of $114.59, Crux Investor reports, as firm US inflation and Treasury yields above 5% kept further Fed hikes in play. The Silver Institute forecasts a sixth consecutive annual market deficit of 35 million ounces in 2026, with mine output down 0.5% to 834 million ounces, the report says.
-19. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
+20. [IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion](https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion) — *The Pioneer*, 2026-12-25T12:16:00Z
    The India Bullion and Jewellers Association has asked Finance Minister Nirmala Sitharaman to clarify GST rules for electronic gold receipts and create a refund mechanism for GST paid on physical gold deposited in regulated vaults and converted into EGRs, The Pioneer reports. IBJA argues EGRs are securities, and cites an estimate that 25,000 tonnes of gold lie idle in Indian households.
