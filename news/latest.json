@@ -1,30 +1,60 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-26T22:00Z",
-  "generated_at": "2026-12-26T22:04:38Z",
+  "edition_id": "2026-12-27T02:00Z",
+  "generated_at": "2026-12-27T02:07:45Z",
   "window": {
-    "from": "2026-12-26T20:00:00Z",
-    "to": "2026-12-26T22:00:00Z"
+    "from": "2026-12-27T00:00:00Z",
+    "to": "2026-12-27T02:00:00Z"
   },
   "insights": {
-    "headline": "Gold ends a third week lower as Fed fears weigh; MCX shut for weekend",
-    "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. Silver is down 65% from its record $122 an ounce and heading for its worst year since 1981, the Economic Times reports, while BIS has moved hallmarking centres to multi-point scans, Indian Jeweller reports.",
+    "headline": "Gold ends a third week lower; 2027 outlooks see recovery after the 2026 rout",
+    "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. The Indian Express reports gold down 15% in 2026 and silver down 40%, while Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027. Indian jewellery spending rose 29% in January-September even as households bought 53 tonnes less, Bhaskar English reports.",
     "points": [
       "MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.",
       "Silver is down 65% from its record $122 an ounce, heading for its worst year since 1981, the Economic Times reports.",
-      "Spot gold closed Thursday at $3,638.64 an ounce, about 35% below its January record, Clash Report reports.",
-      "BIS hallmarking centres must now scan several areas of each gold ornament, Indian Jeweller reports.",
-      "Wall Street sees gold recovering over 20% in 2027, Mint reports, with a survey median near $4,500 an ounce."
+      "Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, after a 15% fall in 2026.",
+      "Indian jewellery spending rose 29% to Rs 3.62 lakh crore in January-September despite 53 tonnes less bought, Bhaskar English reports.",
+      "Central banks bought 321.2 tonnes of gold in the third quarter as total demand eased, CEOWORLD magazine reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-27-0737",
+      "date": "2026-12-27",
+      "generated_at": "2026-12-27T02:07:45Z",
+      "slot": "morning",
+      "expires_at": "2026-12-27T08:00:00Z",
+      "headline": "Gold ends third week lower as Fed fears weigh",
+      "summary": "MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg after a third weekly fall on Fed tightening fears.",
+      "bullets": [
+        {
+          "text": "Stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, weighing on both metals.",
+          "item_ids": [
+            "b46dce87bf3b677e"
+          ]
+        },
+        {
+          "text": "Indian households took less jewellery weight home as spending rose, Bhaskar English reports, and gold-loan recovery is getting costlier.",
+          "item_ids": [
+            "d055b8e88e77aad0",
+            "26ddf7cb7f39afa0"
+          ]
+        },
+        {
+          "text": "No major macro release is due today; the next ISM manufacturing reading is on 5 January, keeping the Fed path in focus.",
+          "item_ids": [
+            "80c8d584881cab0f"
+          ]
+        }
+      ]
+    }
   },
   "trending": [
     {
       "title": "Third weekly fall into the Christmas weekend",
-      "summary": "Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports, with MCX shut through the weekend.",
+      "summary": "Gold fell for a third straight week and silver ended lower as US inflation data lifted Fed tightening expectations, IANS reports.",
       "item_ids": [
         "b46dce87bf3b677e",
-        "befe58f78bf4e963"
+        "00d45f08773c1194"
       ]
     },
     {
@@ -36,27 +66,28 @@
       ]
     },
     {
-      "title": "Wall Street sees a 2027 gold rebound",
-      "summary": "Analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, with the Fed path named the biggest driver.",
+      "title": "2027 outlooks see a gold recovery",
+      "summary": "Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, and Wall Street analysts see a recovery over 20%, Mint reports.",
       "item_ids": [
+        "a3936cd48cdb5e0e",
         "77ea9fe32567a187",
-        "80c8d584881cab0f",
-        "583e99f4f889cc80"
+        "80c8d584881cab0f"
       ]
     },
     {
-      "title": "Hallmarking checks get stricter",
-      "summary": "BIS has added rhenium and tungsten to prohibited elements under IS 1417 and centres must scan several areas of each ornament, Indian Jeweller reports.",
+      "title": "Less jewellery weight, more rupees spent",
+      "summary": "Indians bought 53 tonnes less jewellery in January-September yet spending rose 29%, Bhaskar English reports, as prices stayed high through much of the year.",
       "item_ids": [
-        "32bfa26864cb51ac"
+        "d055b8e88e77aad0"
       ]
     },
     {
       "title": "Gold-loan lenders under price-fall strain",
-      "summary": "Moody's says pledged collateral has shrunk and loan-to-value ratios risen, Business Standard reports, while the RBI has asked large gold-loan NBFCs for relief suggestions.",
+      "summary": "Falling prices have eroded collateral cushions and made recovery costlier, Business Today reports, while the RBI has asked large NBFCs for relief suggestions.",
       "item_ids": [
-        "964d6331015605e3",
-        "27f2e360949860c5"
+        "26ddf7cb7f39afa0",
+        "27f2e360949860c5",
+        "964d6331015605e3"
       ]
     }
   ],
@@ -114,6 +145,32 @@
       "rank": 2
     },
     {
+      "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
+      "summary": "Gold is down 15% in 2026 after a January record of $5,405 an ounce and silver is down 40%, The Indian Express reports, with Metals Focus expecting gold near $4,800-$5,000 by end-2027. Central banks are on track to buy over 1,000 tonnes in 2026 for a fourth straight year, the report says.",
+      "url": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
+      "source": "The Indian Express",
+      "source_domain": "indianexpress.com",
+      "publisher_id": "indian-express",
+      "published_at": "2026-12-27T00:35:58Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a3936cd48cdb5e0e.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed",
+        "central-banks"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "id": "a3936cd48cdb5e0e",
+      "rank": 3
+    },
+    {
       "id": "77ea9fe32567a187",
       "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
       "summary": "Wall Street analysts expect gold to recover more than 20% in 2027 after its worst annual sell-off since 2013, Mint reports, citing a Financial Times survey whose median forecast is near $4,500 an ounce at end-2027. Bank of America, Deutsche Bank and UBS see a return to $5,000, the report says, as US monetary policy is expected to shift.",
@@ -134,7 +191,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 3,
+      "rank": 4,
       "related_urls": [
         "https://www.newkerala.com/news/a/gold-prices-may-rebound-over-20-pc-2027-673.htm"
       ]
@@ -162,11 +219,11 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "00d45f08773c1194",
-      "rank": 5,
+      "rank": 6,
       "title": "Silver Price Weekly: MCX Silver Falls to ₹1.50 Lakh",
       "summary": "MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the holiday-shortened week and over 36% lower this year, HDFCSky reports, as a hawkish Federal Reserve outlook and elevated US Treasury yields weighed on precious metals. Spot silver ended the week near $42.60 an ounce, the report says, with MCX shut on Friday for Christmas.",
       "url": "https://hdfcsky.com/news/silver-drops-0-6percent-on-mcx-to-rs150210-as-hawkish-fed-keeps-metals-under-pressure-zinc-rallies-2-9percent-on-lme",
@@ -190,32 +247,51 @@
       "related_urls": []
     },
     {
-      "id": "befe58f78bf4e963",
-      "rank": 6,
-      "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
-      "summary": "Indian exchanges including MCX are closed on Friday for Christmas, Mint reports, with MCX shut for both its morning and evening sessions. The holiday is the last scheduled trading holiday of 2026 and is followed by the weekend closure, the report says.",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-25T01:05:02Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/befe58f78bf4e963.jpg",
+      "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
+      "summary": "Gold's roughly 28% fall from its January peak has eroded collateral cushions for gold-loan lenders, Business Today reports, and recovery costs weigh heaviest on small-ticket loans. Outstanding gold loans grew 61% year on year to about Rs 23 lakh crore in the September quarter, Jefferies estimates, the report says.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-face-a-double-whammy-why-falling-gold-prices-could-make-loan-recovery-costlier-575755-2026-12-26",
+      "source": "Business Today",
+      "source_domain": "businesstoday.in",
+      "publisher_id": "business-today",
+      "published_at": "2026-12-27T01:00:10Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "id": "26ddf7cb7f39afa0",
+      "rank": 7
+    },
+    {
+      "title": "Gold gets 6% cheaper in 2026, silver falls 36%: Jewellery spending rises by ₹81,000 Cr",
+      "summary": "Gold is 6% cheaper and silver 36% cheaper in 2026 after January records, Bhaskar English reports, citing IBJA. Indians bought 53 tonnes less jewellery in January-September than a year earlier, yet spending rose 29% to Rs 3.62 lakh crore, World Gold Council figures show, the report says.",
+      "url": "https://www.bhaskarenglish.in/business/news/india-gold-jewellery-spending-price-drop-market-update-140103943.html",
+      "source": "Bhaskar English",
+      "source_domain": "bhaskarenglish.in",
+      "publisher_id": "bhaskar-english",
+      "published_at": "2026-12-26T07:14:37Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d055b8e88e77aad0.jpg",
       "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "india",
+        "jewellery"
+      ],
       "category": "mcx",
       "metals": [
         "gold",
         "silver"
       ],
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
       "breaking": false,
-      "related_urls": [
-        "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html"
-      ]
+      "id": "d055b8e88e77aad0",
+      "rank": 8
     },
     {
       "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
@@ -239,11 +315,11 @@
       ],
       "breaking": false,
       "id": "80c8d584881cab0f",
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "27f2e360949860c5",
-      "rank": 8,
+      "rank": 10,
       "title": "RBI sounds out gold loan NBFCs on regulatory relief amid price correction",
       "summary": "The RBI has asked large gold-loan NBFCs for suggestions on easing stress from the sharp gold-price correction, Business Standard reports, with lenders seeking temporary NPA-norm relaxation, longer tenures for partial repayments and Tier I capital cut to 10% from 12%. The RBI has made no commitment and lenders agreed to refrain from auctions, the report says.",
       "url": "https://www.business-standard.com/finance/news/rbi-sounds-out-gold-loan-nbfcs-on-regulatory-relief-amid-price-correction-126122500609_1.html",
@@ -289,7 +365,31 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 9
+      "rank": 11
+    },
+    {
+      "title": "Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage",
+      "summary": "Total gold demand including over-the-counter trading eased in the third quarter while central banks and other institutions bought 321.2 tonnes, CEOWORLD magazine reports. Jewellery consumption fell about 17% even as dollar spending rose with higher prices, the report says.",
+      "url": "https://ceoworld.biz/2026/12/26/gold-demand-shifted-toward-central-banks-despite-a-dip-in-total-tonnage/",
+      "source": "CEOWORLD magazine",
+      "source_domain": "ceoworld.biz",
+      "publisher_id": "ceoworld",
+      "published_at": "2026-12-26T08:36:08Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global",
+        "central-banks",
+        "jewellery"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "id": "80ed7f790b911364",
+      "rank": 12
     },
     {
       "id": "7efe4a90aba85e4a",
@@ -313,7 +413,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 10,
+      "rank": 13,
       "related_urls": [
         "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
       ]
@@ -340,7 +440,7 @@
       ],
       "breaking": false,
       "id": "964d6331015605e3",
-      "rank": 11
+      "rank": 14
     },
     {
       "id": "6a8a9b7ba63d482f",
@@ -364,7 +464,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally",
@@ -386,7 +486,7 @@
       "image_kind": "none",
       "category": "global",
       "breaking": false,
-      "rank": 13
+      "rank": 16
     },
     {
       "title": "Gold vs. Silver: Which Precious Metal Will Outperform in 2027?",
@@ -410,14 +510,14 @@
       "image_kind": "none",
       "category": "global",
       "breaking": false,
-      "rank": 14,
+      "rank": 17,
       "related_urls": [
         "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html"
       ]
     },
     {
       "id": "ba1014cc0d74dd06",
-      "rank": 15,
+      "rank": 18,
       "title": "Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit",
       "summary": "Spot silver closed at $41.97 an ounce on December 23, 63.4% below its January 28 record of $114.59, Crux Investor reports, as firm US inflation and Treasury yields above 5% kept further Fed hikes in play. The Silver Institute forecasts a sixth consecutive annual market deficit of 35 million ounces in 2026, with mine output down 0.5% to 834 million ounces, the report says.",
       "url": "https://www.cruxinvestor.com/posts/silver-falls-63-percent-despite-sixth-supply-deficit",
@@ -439,32 +539,8 @@
       "breaking": false
     },
     {
-      "id": "cd75df94890ec377",
-      "title": "Gold falls 16% globally in 2026: Why Indian investors may not be losing as much",
-      "summary": "International gold has fallen over 16% in 2026, heading for its worst annual performance since 2013, Business Today reports, with spot gold at $3,622.24 an ounce on Thursday. A weaker rupee, at Rs 92.87 per dollar on December 23 against Rs 89.88 at the end of 2025, cushions Indian holders, making the indicative rupee decline about 13.3% before duties, taxes and premiums, the report says.",
-      "url": "https://www.businesstoday.in/latest/economy/story/gold-falls-16-globally-in-2026-why-indian-investors-may-not-be-losing-as-much-575593-2026-12-24",
-      "source": "Business Today",
-      "source_domain": "businesstoday.in",
-      "publisher_id": "business-today",
-      "published_at": "2026-12-25T00:15:06Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/cd75df94890ec377.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "rupee",
-        "india",
-        "global"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 16
-    },
-    {
       "id": "379e998730a74051",
-      "rank": 17,
+      "rank": 19,
       "title": "IBJA asks Finance Minister to clarify GST rules on electronic gold receipts, seeks refund on conversion",
       "summary": "The India Bullion and Jewellers Association has asked Finance Minister Nirmala Sitharaman to clarify GST rules for electronic gold receipts and create a refund mechanism for GST paid on physical gold deposited in regulated vaults and converted into EGRs, The Pioneer reports. IBJA argues EGRs are securities, and cites an estimate that 25,000 tonnes of gold lie idle in Indian households.",
       "url": "https://dailypioneer.com/business/ibja-asks-finance-minister-to-clarify-gst-rules-on-electronic-gold-receipts-seeks-refund-on-conversion",
