@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-27T13:00Z
+# Gold & Silver for Indian buyers · 2026-12-27T14:00Z
 
 ## Today's brief
 
@@ -22,10 +22,10 @@ Gold fell for a third straight week and silver also ended lower as stronger US i
 
 ## Trending
 - **Volatile holiday week after third weekly fall**: Gold fell for a third straight week and silver ended lower; analysts expect thin holiday trading to keep both volatile this week. (stories 2, 1, 3, 11, 6)
-- **Silver's slide dwarfs gold's fall**: Spot silver near $42.45 an ounce remains about 65% below its January record, FinanceFeeds reports, and MCX silver is over 36% lower this year, HDFCSky reports. (stories 18, 11)
-- **Record ETF money through the correction**: Indian gold ETFs drew Rs 58,476 crore in January-November, a record, NDTV Profit reports, even as gold corrected sharply from January. (stories 4, 21)
-- **2027 outlooks see a gold recovery**: Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, and the median of 13 forecasts is $4,800, InvestingLive reports. (stories 5, 8, 16, 21, 9)
-- **Gold-loan strain reaches family jewellery**: Falling prices have eroded collateral cushions, Business Today reports, and borrowers face auction risk for pledged family jewellery, India Today reports. (stories 12, 13, 17)
+- **Silver's slide dwarfs gold's fall**: Spot silver near $42.45 an ounce remains about 65% below its January record, FinanceFeeds reports, and MCX silver is over 36% lower this year, HDFCSky reports. (stories 17, 11)
+- **Record ETF money through the correction**: Indian gold ETFs drew Rs 58,476 crore in January-November, a record, NDTV Profit reports, even as gold corrected sharply from January. (stories 4, 20)
+- **2027 outlooks see a gold recovery**: Metals Focus expects gold near $4,800-$5,000 an ounce by end-2027, The Indian Express reports, and the median of 13 forecasts is $4,800, InvestingLive reports. (stories 5, 8, 16, 20, 9)
+- **Gold-loan strain reaches family jewellery**: Falling prices have eroded collateral cushions, Business Today reports, and borrowers face auction risk for pledged family jewellery, India Today reports. (stories 12, 13)
 
 ## Stories
 1. [Gold, silver prices down on weekly basis amid Fed rate hike fears](https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/) — *hi INDiA*, 2026-12-26T11:46:10Z
@@ -60,15 +60,13 @@ Gold fell for a third straight week and silver also ended lower as stronger US i
    The rupee closed at 92.83 per dollar on December 24 after weakening 2.7% in 2026, and analysts expect it to outperform Asian peers in 2027 on macro conditions and capital flows, The Hindu BusinessLine reports. Kotak Neo sees USD-INR broadly between 89 and 95 over the next 12 months, with crude prices, US rates and RBI intervention among the key drivers, the report says.
 16. [What will influence gold prices the most in 2027? The biggest factor to watch](https://www.financialexpress.com/market/gold-pulse/what-will-influence-gold-prices-the-most-in-2027-the-biggest-factor-to-watch/4419465/) — *Financial Express*, 2026-12-26T01:37:00Z
    Federal Reserve policy, through the dollar and US Treasury yields, will be gold's biggest driver in 2027, the Financial Express reports, after Indian prices fell to about Rs 1.25 lakh per 10 grams, nearly 30% below January's peak. With the dollar index up about 8% to 106 and 10-year yields near 5%, most brokerages cited see recovery only in late 2027.
-17. [RBI sounds out gold loan NBFCs on regulatory relief amid price correction](https://www.business-standard.com/finance/news/rbi-sounds-out-gold-loan-nbfcs-on-regulatory-relief-amid-price-correction-126122500609_1.html) — *Business Standard*, 2026-12-25T13:25:27Z
-   The RBI has asked large gold-loan NBFCs for suggestions on easing stress from the sharp gold-price correction, Business Standard reports, with lenders seeking temporary NPA-norm relaxation, longer tenures for partial repayments and Tier I capital cut to 10% from 12%. The RBI has made no commitment and lenders agreed to refrain from auctions, the report says.
-18. [Silver Price Today $42.45: Fed Minutes After Holiday Bounce](https://financefeeds.com/silver-price-today-42-45-saturday-week-ahead-fed-minutes-after-holiday-bounce-bull-43-84-bear-40-84/) — *FinanceFeeds*, 2026-12-26T13:21:44Z
+17. [Silver Price Today $42.45: Fed Minutes After Holiday Bounce](https://financefeeds.com/silver-price-today-42-45-saturday-week-ahead-fed-minutes-after-holiday-bounce-bull-43-84-bear-40-84/) — *FinanceFeeds*, 2026-12-26T13:21:44Z
    Spot silver stood at $42.45 an ounce on Christmas Day, flat after Thursday's shortened session, FinanceFeeds reports, with COMEX March futures up 2.26% on Thursday but lower on the week. The report puts Wednesday's Federal Reserve minutes from the December meeting as the week's main event for silver, still about 65% below its January record.
-19. [BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect](https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html) — *Indian Jeweller*, 2026-12-26T11:39:00Z
+18. [BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect](https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html) — *Indian Jeweller*, 2026-12-26T11:39:00Z
    Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.
-20. [Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage](https://ceoworld.biz/2026/12/26/gold-demand-shifted-toward-central-banks-despite-a-dip-in-total-tonnage/) — *CEOWORLD magazine*, 2026-12-26T08:36:08Z
+19. [Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage](https://ceoworld.biz/2026/12/26/gold-demand-shifted-toward-central-banks-despite-a-dip-in-total-tonnage/) — *CEOWORLD magazine*, 2026-12-26T08:36:08Z
    Total gold demand including over-the-counter trading eased in the third quarter while central banks and other institutions bought 321.2 tonnes, CEOWORLD magazine reports. Jewellery consumption fell about 17% even as dollar spending rose with higher prices, the report says.
-21. [Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff](https://coinpaper.com/41329/gold-price-prediction-investors-pour-3-5-b-into-gold-et-fs-despite-2026-selloff) — *Coinpaper*, 2026-12-26T16:51:26Z
+20. [Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff](https://coinpaper.com/41329/gold-price-prediction-investors-pour-3-5-b-into-gold-et-fs-despite-2026-selloff) — *Coinpaper*, 2026-12-26T16:51:26Z
    Global gold ETFs took in $41.9 billion in net inflows through December 18 even as gold fell about 16.9% in 2026, Coinpaper reports, citing World Gold Council data. European and Asian funds accounted for nearly 89% of the inflows, and flows turned positive again in December after a November outflow, the report says.
-22. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
+21. [Gold Price Forecast 2027: More Downside Risk Before the Next Rally](https://www.fxempire.com/forecasts/article/gold-price-forecast-2027-more-downside-risk-before-the-next-rally-1655279) — *FXEmpire*, 2026-12-25T16:16:08Z
    Gold heads into 2027 more than 35% below its January 2026 record near $5,600 an ounce, FXEmpire reports, with $3,400 support in focus: holding it could open a move toward $4,000, while a break could extend the fall toward $2,500-$3,000. Central banks bought a net 675 tonnes in January-September and India's November imports rose to 118-125 tonnes, it says.
