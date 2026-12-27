@@ -1,62 +1,31 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-27T18:00Z",
- "generated_at": "2026-12-27T18:04:59Z",
+ "edition_id": "2026-12-27T20:00Z",
+ "generated_at": "2026-12-27T20:02:39Z",
  "window": {
-  "from": "2026-12-27T16:00:00Z",
-  "to": "2026-12-27T18:00:00Z"
+  "from": "2026-12-27T18:00:00Z",
+  "to": "2026-12-27T20:00:00Z"
  },
  "insights": {
-  "headline": "Gold ends week lower; volatile holiday trade ahead",
-  "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. Indian gold ETFs still drew a record Rs 58,476 crore from January to November, NDTV Profit reports. Thin holiday trading could keep both metals volatile this week, analysts say, with the December 30 FOMC minutes in focus.",
+  "headline": "Gold ends week lower; four sessions left in a down year",
+  "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. Spot gold last traded at $3,638.64 an ounce on Thursday, FinanceFeeds reports, with four US sessions left in a year when futures have lost 16.0%. Thin holiday trading could keep both metals volatile this week, analysts say, with the December 30 FOMC minutes in focus.",
   "points": [
    "MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.",
+   "Spot gold last traded at $3,638.64 an ounce on Thursday, FinanceFeeds reports, with four US sessions left in 2026.",
    "Indian gold ETFs drew a record Rs 58,476 crore in January-November 2026, NDTV Profit reports, more than in all of 2025.",
    "Peter Spina of GoldSeek sees signs of silver heading back above $50 an ounce in Q1, Traders Union reports.",
-   "The RBI's gold holdings fell $2.09 billion to $93.289 billion in the week to December 18, Mint reports, dragging reserves lower.",
    "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports, on central-bank buying and rupee moves."
   ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-27-1837",
-   "date": "2026-12-27",
-   "generated_at": "2026-12-27T13:07:23Z",
-   "slot": "evening",
-   "expires_at": "2026-12-27T18:29:00Z",
-   "headline": "Gold lower on week; volatile holiday trade ahead",
-   "summary": "MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg after a third weekly fall on Fed tightening fears.",
-   "bullets": [
-    {
-     "text": "Stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, weighing on both metals.",
-     "item_ids": [
-      "b46dce87bf3b677e"
-     ]
-    },
-    {
-     "text": "Indian gold ETFs drew a record inflow to November, NDTV Profit reports, even as jewellery weight bought fell this year.",
-     "item_ids": [
-      "7a613abe9aff4b3b",
-      "d055b8e88e77aad0"
-     ]
-    },
-    {
-     "text": "Thin holiday trading could amplify moves this week, analysts say, with the Fed minutes and China data in focus.",
-     "item_ids": [
-      "3ce0350019339e1d",
-      "1598ada0f0030c91"
-     ]
-    }
-   ]
-  }
+  "brief": null
  },
  "trending": [
   {
    "title": "Volatile holiday week after third weekly fall",
-   "summary": "Gold fell for a third straight week and silver ended lower; analysts expect thin holiday trading to keep both volatile this week.",
+   "summary": "Gold fell for a third straight week and silver ended lower; analysts expect thin holiday trading to keep both volatile, with four US sessions left in 2026.",
    "item_ids": [
     "3ce0350019339e1d",
     "b46dce87bf3b677e",
-    "00d45f08773c1194",
+    "32e218b8dffa7b4f",
     "1598ada0f0030c91"
    ]
   },
@@ -353,8 +322,32 @@
    "rank": 10
   },
   {
-   "id": "00d45f08773c1194",
+   "id": "32e218b8dffa7b4f",
    "rank": 11,
+   "title": "Gold Price Today $3,639: Four Sessions Left in a Down Year",
+   "summary": "Spot gold last traded at $3,638.64 an ounce on Thursday, up 0.39% on the day, FinanceFeeds reports, with February futures settling at $3,646.70. Four US sessions remain in a year when gold futures have lost 16.0%, with the December 30 Fed minutes the week's main scheduled test, the report says.",
+   "url": "https://financefeeds.com/gold-price-today-3639-saturday-week-ahead-four-sessions-left-in-down-year-bull-3748-bear-3515/",
+   "source": "FinanceFeeds",
+   "source_domain": "financefeeds.com",
+   "publisher_id": "financefeeds",
+   "published_at": "2026-12-27T13:23:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "comex",
+    "fed",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "00d45f08773c1194",
+   "rank": 12,
    "title": "Silver Price Weekly: MCX Silver Falls to ₹1.50 Lakh",
    "summary": "MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the holiday-shortened week and over 36% lower this year, HDFCSky reports, as a hawkish Federal Reserve outlook and elevated US Treasury yields weighed on precious metals. Spot silver ended the week near $42.60 an ounce, the report says, with MCX shut on Friday for Christmas.",
    "url": "https://hdfcsky.com/news/silver-drops-0-6percent-on-mcx-to-rs150210-as-hawkish-fed-keeps-metals-under-pressure-zinc-rallies-2-9percent-on-lme",
@@ -398,7 +391,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 12
+   "rank": 13
   },
   {
    "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
@@ -420,11 +413,11 @@
    ],
    "breaking": false,
    "id": "26ddf7cb7f39afa0",
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "11f8cbce7a3eecbd",
-   "rank": 14,
+   "rank": 15,
    "title": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
    "summary": "Gold's fall from about Rs 1.8 lakh per 10 g in January to about Rs 1.28 lakh in December has left gold-loan borrowers facing demands for upfront repayments or extra collateral, India Today reports, with family jewellery at risk of auction. Public sector banks issued over 12,000 auction notices in the first six months of FY27, the report says.",
    "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27",
@@ -468,7 +461,7 @@
    ],
    "breaking": false,
    "id": "d055b8e88e77aad0",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "a97a9d727e8066fe",
@@ -493,7 +486,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "80b2877749c94d5b",
@@ -518,7 +511,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 17
+   "rank": 18
   },
   {
    "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
@@ -542,7 +535,7 @@
    ],
    "breaking": false,
    "id": "80c8d584881cab0f",
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "0e1648069b5449c9",
@@ -566,7 +559,7 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "32bfa26864cb51ac",
@@ -589,7 +582,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "936f7c82f43a974e",
@@ -612,30 +605,6 @@
    ],
    "breaking": false,
    "related_urls": [],
-   "rank": 21
-  },
-  {
-   "title": "Gold Demand Shifted Toward Central Banks Despite a Dip in Total Tonnage",
-   "summary": "Total gold demand including over-the-counter trading eased in the third quarter while central banks and other institutions bought 321.2 tonnes, CEOWORLD magazine reports. Jewellery consumption fell about 17% even as dollar spending rose with higher prices, the report says.",
-   "url": "https://ceoworld.biz/2026/12/26/gold-demand-shifted-toward-central-banks-despite-a-dip-in-total-tonnage/",
-   "source": "CEOWORLD magazine",
-   "source_domain": "ceoworld.biz",
-   "publisher_id": "ceoworld",
-   "published_at": "2026-12-26T08:36:08Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "global",
-    "central-banks",
-    "jewellery"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "80ed7f790b911364",
    "rank": 22
   },
   {
