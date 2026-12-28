@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-28T08:00Z",
-  "generated_at": "2026-12-28T08:18:40Z",
+  "edition_id": "2026-12-28T09:00Z",
+  "generated_at": "2026-12-28T09:07:30Z",
   "window": {
-    "from": "2026-12-28T07:00:00Z",
-    "to": "2026-12-28T08:00:00Z"
+    "from": "2026-12-28T08:00:00Z",
+    "to": "2026-12-28T09:00:00Z"
   },
   "insights": {
-    "headline": "MCX gold eases to Rs 1,24,630 and silver to Rs 1,48,187 as dollar stays firm",
-    "summary": "MCX gold was 0.65% lower at ₹1,24,630 per 10 grams and silver 1.3% lower at ₹1,48,187 per kg at 1:22 pm IST on Monday, Upstox reports, after steeper early falls. Gold fell as much as 1.5% to near $3,585 an ounce overseas, tracking equities lower on US chip-export curbs, Bloomberg reports via Mint, while the rupee extended its decline to 93.21 per dollar, FXStreet reports. Fed December meeting minutes are due Wednesday US time.",
+    "headline": "MCX gold and silver stay lower; spot silver slips below $42",
+    "summary": "MCX gold was 0.65% lower at ₹1,24,630 per 10 grams and silver 1.3% lower at ₹1,48,187 per kg at 1:22 pm IST on Monday, Upstox reports. Spot silver later traded around $41.70 an ounce, down over 2%, FXStreet reports, while gold fell as much as 1.5% to near $3,585 tracking equities lower on US chip-export curbs, Bloomberg reports via Mint. Fed December meeting minutes are due Wednesday US time.",
     "points": [
       "MCX gold was 0.65% lower at ₹1,24,630 per 10 g and silver 1.3% lower at ₹1,48,187 per kg at 1:22 pm IST, Upstox reports.",
+      "Spot silver traded around $41.70 an ounce Monday, down over 2% and below $42, as the dollar held near a 21-month peak, FXStreet reports.",
       "Gold fell as much as 1.5% to near $3,585 an ounce Monday, tracking equities lower on US chip-export curbs, Bloomberg reports via Mint.",
-      "Spot gold fell 1% to $3,602.04 an ounce by 0233 GMT and silver 1.2% to $41.92, Reuters reports.",
       "The rupee extended its decline to 93.21 per dollar as the US dollar stayed firm, FXStreet reports.",
-      "India's gold investment demand overtook jewellery demand in early 2026, at 82 tonnes against 66 tonnes, ANI reports."
+      "MCX gold near ₹1,25,000 per 10 g is about 8% below its end-2025 close, with 2027 views split, Mint reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -62,10 +62,10 @@
     },
     {
       "title": "Silver's slide dwarfs gold's fall",
-      "summary": "MCX silver slipped below Rs 1.50 lakh per kg Monday, Dalal Street Investment Journal reports, and the Silver Institute halved its 2026 deficit estimate, FXEmpire reports.",
+      "summary": "Spot silver traded around $41.70 an ounce, down over 2%, FXStreet reports, and MCX silver slipped below Rs 1.50 lakh per kg Monday, Dalal Street Investment Journal reports.",
       "item_ids": [
         "cd8010923f010ed5",
-        "513f166657185d77",
+        "d0cf3ba0d694ab28",
         "f5b66b61555ac16f"
       ]
     },
@@ -79,11 +79,11 @@
     },
     {
       "title": "2027 outlooks see a gold recovery",
-      "summary": "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports, and experts see a rebound toward $5,000 an ounce, The Hindu BusinessLine reports.",
+      "summary": "Mint reports 2027 MCX views split between about Rs 1 lakh and Rs 1.50 lakh per 10 g, and experts see a rebound toward $5,000 an ounce, The Hindu BusinessLine reports.",
       "item_ids": [
+        "7fba395a3b180bc6",
         "559d587adfa06cde",
-        "128ce7051ae5ebe4",
-        "a3936cd48cdb5e0e"
+        "128ce7051ae5ebe4"
       ]
     },
     {
@@ -306,6 +306,29 @@
       "breaking": false
     },
     {
+      "id": "d0cf3ba0d694ab28",
+      "title": "Silver Price Forecast: XAG/USD trades weak below $42.00 amid firmer US Dollar",
+      "summary": "Silver traded around $41.70 an ounce on Monday, down over 2% for the day and below $42, FXStreet reports, snapping a two-day recovery from last week's $40.70 monthly trough. A dollar near a 21-month peak, on expectations the Fed will keep raising rates in 2027, is pressuring the white metal, the report says.",
+      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-trades-weak-below-4200-amid-firmer-us-dollar-202612280819",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-12-28T08:19:56Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/discover-54.png",
+      "image_kind": "photo",
+      "tags": [
+        "silver",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 9
+    },
+    {
       "id": "cd8010923f010ed5",
       "title": "Silver Price Today: MCX Silver Falls Below Rs 1.50 Lakh Ahead of Fed Minutes",
       "summary": "MCX silver futures slipped below Rs 1.50 lakh per kg on Monday, trading at Rs 1,48,342 per kg at 10:08 am IST, down 1.20% from the previous close, Dalal Street Investment Journal reports, as a stronger dollar and elevated US Treasury yields weighed. The report notes silver is down nearly 65% from its January high despite a sixth straight annual supply deficit estimated by the Silver Institute.",
@@ -323,29 +346,6 @@
         "fed"
       ],
       "category": "mcx",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 9
-    },
-    {
-      "id": "513f166657185d77",
-      "title": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027",
-      "summary": "Silver fell over 2% to around $41.70 an ounce in Monday's Asian session, FXStreet reports, facing intense selling pressure as markets stayed confident the Federal Reserve will maintain a hawkish stance in early 2027.",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-tumbles-to-near-4170-amid-hawkish-fed-prospects-for-early-2027-202612280406",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-12-28T04:06:51Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/discover-54.png",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
       "metals": [
         "silver"
       ],
@@ -476,8 +476,31 @@
       "rank": 15
     },
     {
+      "id": "7fba395a3b180bc6",
+      "title": "Gold price prediction 2027: MCX rate 8% down in 2026! ₹1 lakh or ₹1.50 lakh? Where will it go next year? Explained",
+      "summary": "MCX gold near ₹1,25,000 per 10 grams is about 8% below its end-2025 close of ₹1,35,447, Mint reports, with four sessions left in 2026. Morgan Stanley's $5,000 an ounce 2027 forecast translates to about ₹1,49,500 per 10 grams, the report says, while some domestic analysts see a move toward ₹1 lakh if deflation fears deepen and elevated US yields persist.",
+      "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-28T07:25:05Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/7fba395a3b180bc6.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "mcx",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 16
+    },
+    {
       "id": "7a613abe9aff4b3b",
-      "rank": 16,
+      "rank": 17,
       "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
       "summary": "Indian gold ETFs drew a record Rs 58,476 crore from January to November 2026, more than in all of 2025, with Rs 9,077 crore in November alone, NDTV Profit reports. Gold had corrected 26.7% in dollar terms from its January peak by November 30, while Axis Mutual Fund stays constructive over the medium term on central-bank buying and geopolitical uncertainty, the report says.",
       "url": "https://www.ndtvprofit.com/markets/gold-etfs-draw-record-rs-58-476-crore-after-a-brutal-2026-reset-is-it-time-to-stagger-in-12517194",
@@ -519,7 +542,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "7a3ece62d4cee94c",
@@ -543,7 +566,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
@@ -569,7 +592,7 @@
       ],
       "breaking": false,
       "id": "a3936cd48cdb5e0e",
-      "rank": 19
+      "rank": 20
     },
     {
       "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
@@ -591,11 +614,11 @@
       ],
       "breaking": false,
       "id": "26ddf7cb7f39afa0",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "11f8cbce7a3eecbd",
-      "rank": 21,
+      "rank": 22,
       "title": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
       "summary": "Gold's fall from about Rs 1.8 lakh per 10 g in January to about Rs 1.28 lakh in December has left gold-loan borrowers facing demands for upfront repayments or extra collateral, India Today reports, with family jewellery at risk of auction. Public sector banks issued over 12,000 auction notices in the first six months of FY27, the report says.",
       "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27",
@@ -615,29 +638,6 @@
         "gold"
       ],
       "breaking": false
-    },
-    {
-      "id": "32bfa26864cb51ac",
-      "title": "BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect",
-      "summary": "Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.",
-      "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html",
-      "source": "Indian Jeweller",
-      "source_domain": "indianjeweller.in",
-      "publisher_id": "indian-jeweller",
-      "published_at": "2026-12-26T11:39:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 22
     }
   ]
 }
