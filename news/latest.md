@@ -1,51 +1,41 @@
-# Gold & Silver for Indian buyers · 2026-12-28T18:00Z
+# Gold & Silver for Indian buyers · 2026-12-28T20:00Z
 
-> MCX gold and silver end lower; gold loan stress surfaces
+> Gold settles lower in New York; MCX ends down
 
-MCX gold fell 1% to Rs 1,24,095 per 10 grams and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports. Spot gold fell 1.3% to $3,593.33 an ounce and silver 2.2% to $41.71, Bloomberg reports, as a firmer dollar and Fed hike bets outweighed safe-haven demand after the US strike on Cuba. India's gold loan market is also under strain after the slide from January's record.
+Front-month gold settled down 1.2% at $3,588.20 an ounce and silver fell 2.1% to $41.553 in New York on Monday, the Wall Street Journal reports. MCX gold fell 1% to Rs 1,24,095 per 10 grams and silver 1.25% to Rs 1,48,259 per kg, Mint reports, as a firmer dollar and Fed hike bets outweighed safe-haven demand after the US strike on Cuba. India's gold loan market is also under strain after the slide from January's record.
 
+- Gold settled down 1.2% at $3,588.20 an ounce and silver fell 2.1% to $41.553 in New York Monday, the Wall Street Journal reports.
 - MCX gold fell 1% to Rs 1,24,095 per 10 g and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports.
 - Spot gold fell 1.3% to $3,593.33 an ounce and silver 2.2% to $41.71 on Monday, Bloomberg reports via Mining.
 - Gold's fall from January's record has triggered margin calls in India's $100 billion gold loan market, reports say.
-- Silver traded around $41.88 an ounce Monday, down 1.75%, with $40 the next support analysts cite, FXStreet reports.
 - The rupee closed at 93.4950 per dollar Monday, down 0.6%, its sharpest one-day fall since July, The Hindu BusinessLine reports.
 
-## Today's brief
-
-**MCX gold and silver end lower as dollar stays firm**
-
-MCX gold fell 1% to Rs 1,24,095 per 10 g and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports.
-
-- Mint and Reuters link the slide to a firmer dollar and January Fed hike bets outweighing safe-haven demand.
-- The rupee closed at a one-month low, cushioning Indian prices, while investment demand has overtaken jewellery demand.
-- Fed December meeting minutes on Wednesday are the week's main cue for the dollar, yields and bullion, analysts say.
-
 ## Trending
-- **MCX ends lower as dollar and Fed bets dominate**: MCX gold fell 1% and silver 1.25% on Monday, Mint reports, as a firmer dollar and January Fed hike bets outweighed safe-haven demand, Reuters reports. (stories 1, 4)
-- **Gold's slide strains India's gold loan market**: Margin calls have hit millions of borrowers after gold fell over a third from January's record, reports say, with bank gold lending up 73% year on year in October. (stories 3)
-- **Silver slides toward $40 support**: Silver traded around $41.88 on Monday, FXStreet reports, dropped about another $1.50 toward $40 support, FX Leaders reports, and is down about 40% in 2026. (stories 7, 5, 15)
-- **Chip curbs and Cuba strikes rattle Wall Street**: US stocks fell Monday as chip shares slid on China export curbs and cruise stocks dropped after the reported Havana strikes, Reuters reports via Economic Times. (stories 8, 2)
+- **Gold settles lower as dollar and Fed bets dominate**: Gold settled down 1.2% in New York and MCX gold fell 1% on Monday, reports say, as a firmer dollar and January Fed hike bets outweighed safe-haven demand. (stories 2, 1, 5)
+- **Gold's slide strains India's gold loan market**: Margin calls have hit millions of borrowers after gold fell over a third from January's record, reports say, with bank gold lending up 73% year on year in October. (stories 4)
+- **Silver slides toward $40 support**: Silver traded around $41.88 on Monday, FXStreet reports, dropped about another $1.50 toward $40 support, FX Leaders reports, and is down about 40% in 2026. (stories 8, 6, 15)
+- **Chip curbs and Cuba strikes rattle Wall Street**: US stocks fell Monday as chip shares slid on China export curbs and cruise stocks dropped after the reported Havana strikes, Reuters reports via Economic Times. (stories 9, 3)
 - **Rupee's slide cushions India from gold's fall**: The rupee closed at 93.4950 per dollar Monday, The Hindu BusinessLine reports, and gold fell only about 4% in India in 2026 against about 15% in dollars, Open Magazine reports. (stories 12, 20)
 
 ## Stories
 1. [Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates](https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html) — *Mint*, 2026-12-28T12:29:24Z
    MCX February gold futures fell 1% to Rs 1,24,095 per 10 grams and March silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports, as a stronger dollar and Fed rate-hike expectations outweighed safe-haven demand. Spot gold fell 1.1% to $3,601.24 an ounce and silver 1.8% to $41.70, Reuters data cited by Mint shows.
-2. [Gold price declines in line with equities after US strike on Cuba](https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/) — *MINING.COM*, 2026-12-28T17:16:06Z
+2. [Gold Futures Settle Lower As U.S. Dollar, Yields Tick Up](https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c) — *Wall Street Journal*, 2026-12-28T19:17:00Z
+   Front-month gold settled down 1.2% in New York at $3,588.20 an ounce and silver fell 2.1% to $41.553 on Monday, the Wall Street Journal reports, as the dollar picked up safe-haven demand after the US strike on Cuba. Markets still see a January Fed hike as highly likely, and Wednesday's Fed minutes are the next cue, analysts say.
+3. [Gold price declines in line with equities after US strike on Cuba](https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/) — *MINING.COM*, 2026-12-28T17:16:06Z
    Spot gold fell 1.3% to $3,593.33 an ounce and silver slid 2.2% to $41.71 on Monday, Bloomberg reports via Mining, as a stronger dollar near a 20-month high and sliding stocks outweighed safe-haven demand after the US strike on Cuba. Gold has fallen nearly 17% in 2026, its worst year since 2013, it reports.
-3. [Gold price slump triggers margin calls in India's $100bn bullion loan market](https://tradersunion.com/news/companies/show/4877932-india-gold-price-slump-bullion-loans/) — *Traders Union*, 2026-12-28T02:55:27Z
+4. [Gold price slump triggers margin calls in India's $100bn bullion loan market](https://tradersunion.com/news/companies/show/4877932-india-gold-price-slump-bullion-loans/) — *Traders Union*, 2026-12-28T02:55:27Z
    Millions of Indian borrowers have had to add cash or repay part of their gold loans after gold fell more than a third from January's $5,595 record to about $3,500, Traders Union reports citing the Financial Times. Bank lending against bullion rose 73% year on year to Rs 5.85 trillion in October, RBI figures show, and overdue shares have risen, Nomura says.
-4. [Gold slides over 1% as strong dollar, Fed hike bets weigh](https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/) — *Reuters*, 2026-12-28T14:37:42Z
+5. [Gold slides over 1% as strong dollar, Fed hike bets weigh](https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/) — *Reuters*, 2026-12-28T14:37:42Z
    Spot gold fell 1.3% to $3,592.88 an ounce by 1402 GMT on Monday and spot silver 1.6% to $41.79, Reuters reports, as a 0.3% rise in the dollar index and expectations of further Fed rate hikes in 2027 outweighed safe-haven demand after the US strike on Cuba. Traders price an 85% chance of a January hike, CME FedWatch shows, and gold is down over 35% from January's record.
-5. [No Further Attacks on Cuba, Platinum Recovers, Silver Price Slips Toward $40](https://www.fxleaders.com/news/2026/12/28/no-further-attacks-on-cuba-platinum-recovers-silver-price-slips-toward-40/) — *FX Leaders*, 2026-12-28T15:12:32Z
+6. [No Further Attacks on Cuba, Platinum Recovers, Silver Price Slips Toward $40](https://www.fxleaders.com/news/2026/12/28/no-further-attacks-on-cuba-platinum-recovers-silver-price-slips-toward-40/) — *FX Leaders*, 2026-12-28T15:12:32Z
    Silver dropped about another $1.50 toward critical $40 support on Monday after the US military strike on Cuba, FX Leaders reports, with a sustained break below $40 potentially exposing November's low near $38 while platinum recovered. The article argues the market impact may stay limited as Cuba is a net oil importer, though holiday-thinned liquidity could amplify moves.
-6. [Gold Stumbles as Washington Shatters the Year-End Calm](https://www.investing.com/analysis/gold-stumbles-as-washington-shatters-the-yearend-calm-200694345) — *Investing.com*, 2026-12-28T15:26:00Z
+7. [Gold Stumbles as Washington Shatters the Year-End Calm](https://www.investing.com/analysis/gold-stumbles-as-washington-shatters-the-yearend-calm-200694345) — *Investing.com*, 2026-12-28T15:26:00Z
    Gold retreated to about $3,587 an ounce on Monday, repeatedly testing $3,580, Investing reports, as investors favoured the US dollar after the US strike on Cuba and expectations of further Fed rate increases in early 2027 weighed amid thin year-end liquidity. Wednesday's Fed minutes are a key risk, it says.
-7. [Silver Price Forecast: Bearish structure remains intact below key SMAs](https://www.fxstreet.com/news/silver-price-forecast-bearish-structure-remains-intact-below-key-smas-202612281540) — *FXStreet*, 2026-12-28T15:40:23Z
+8. [Silver Price Forecast: Bearish structure remains intact below key SMAs](https://www.fxstreet.com/news/silver-price-forecast-bearish-structure-remains-intact-below-key-smas-202612281540) — *FXStreet*, 2026-12-28T15:40:23Z
    Silver traded around $41.88 an ounce on Monday, down 1.75%, as a hawkish Fed outlook and a firm dollar kept buyers sidelined, FXStreet reports. Silver is down about 40% in 2026, its worst year since 1981, with $40 the next support level analysts cite, it reports.
-8. [US stocks drop on China bill jitters, Cuba strikes; chipmakers fall](https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms) — *Economic Times*, 2026-12-28T16:01:10Z
+9. [US stocks drop on China bill jitters, Cuba strikes; chipmakers fall](https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms) — *Economic Times*, 2026-12-28T16:01:10Z
    US stocks fell on Monday as chip shares slid after President Trump said he would let a bill restricting China's access to advanced AI chips become law without his signature, Reuters reports via Economic Times. The chips index fell 1.1%, Nvidia lost 2.3% and cruise stocks fell after the reported US strikes in Havana, it reports.
-9. [WTI Oil retreats below $80 as surplus fears cap Cuba strike rally](https://www.fxstreet.com/news/wti-oil-retreats-below-80-as-global-surplus-fears-overshadow-geopolitical-tensions-202612281652) — *FXStreet*, 2026-12-28T16:52:49Z
-   WTI crude traded around $79.40 a barrel on Monday, down 1.56%, erasing gains above $81 after the US strikes on Cuba, FXStreet reports. Expectations of a global oil surplus in 2027 and recovering Middle Eastern supply weighed on prices despite Hormuz shipping risks, it reports.
 10. [Gold, silver market tracker, Dec 28: MCX gold drops to ₹1.23 lakh, silver down 1.3%; how are jewellery stocks moving today?](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-28-mcx-gold-and-silver-prices-in-focus-after-comex-rates-fall-what-s-in-focus-this-week/article-205659/) — *Upstox*, 2026-12-28T03:28:06Z
    MCX gold was 0.65% lower at ₹1,24,630 per 10 grams and silver 1.3% lower at ₹1,48,187 per kg at 1:22 pm IST on Monday, Upstox reports, after gold tumbled 1.1% to an early low of ₹1,23,933 and silver fell 1.5% to ₹1,47,900. Comex gold was down about 1.1% near $3,605 an ounce and silver about 1.8% near $41.98, with Fed December meeting minutes due Wednesday US time.
 11. [Gold, silver rates start last week of 2026 on a weak note in India](https://www.financialexpress.com/market/gold-pulse/mcx-gold-silver-futures-open-lower-at-start-of-final-trading-week/4420688/) — *Financial Express*, 2026-12-28T08:26:51Z
