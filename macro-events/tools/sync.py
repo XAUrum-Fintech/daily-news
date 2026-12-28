@@ -174,7 +174,8 @@ VERIFIED_SCHEDULE = [
     # both released records still inside retention at prune time;
     # 2026-12-11: pruned india_cpi 2026-09-14 ahead of its ~Dec 13 age-out;
     # 2026-12-28: pruned us_core_pce 2026-09-30 ahead of its ~Dec 29 age-out;
-    # next: ism_mfg_pmi 2026-10-01 ~Dec 30)
+    # 2026-12-29: pruned ism_mfg_pmi 2026-10-01 ahead of its ~Dec 30 age-out;
+    # next: ism_services_pmi 2026-10-05 ~Jan 3)
     # until step 2 gains a past cutoff.
     ("us_core_pce", 2026, 10, 29, 8, 30, "-04:00",
      "https://www.bea.gov/news/schedule"),
@@ -215,8 +216,6 @@ VERIFIED_SCHEDULE = [
     # 2nd business day (Nov 2026 Mfg report: next release Tue Jan 5, 2027)
     # and Services the 4th business day (Oct 2026 Services report) — Jan 2027
     # Services is Thu Jan 7. Feb-Dec 2027 remain rule-derived provisional.
-    ("ism_mfg_pmi", 2026, 10, 1, 10, 0, "-04:00",
-     "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2026, 11, 2, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2026, 12, 1, 10, 0, "-05:00",
