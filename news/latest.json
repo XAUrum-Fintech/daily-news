@@ -1,61 +1,29 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-28T18:00Z",
- "generated_at": "2026-12-28T18:01:55Z",
+ "edition_id": "2026-12-28T20:00Z",
+ "generated_at": "2026-12-28T20:01:27Z",
  "window": {
-  "from": "2026-12-28T16:00:00Z",
-  "to": "2026-12-28T18:00:00Z"
+  "from": "2026-12-28T18:00:00Z",
+  "to": "2026-12-28T20:00:00Z"
  },
  "insights": {
-  "headline": "MCX gold and silver end lower; gold loan stress surfaces",
-  "summary": "MCX gold fell 1% to Rs 1,24,095 per 10 grams and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports. Spot gold fell 1.3% to $3,593.33 an ounce and silver 2.2% to $41.71, Bloomberg reports, as a firmer dollar and Fed hike bets outweighed safe-haven demand after the US strike on Cuba. India's gold loan market is also under strain after the slide from January's record.",
+  "headline": "Gold settles lower in New York; MCX ends down",
+  "summary": "Front-month gold settled down 1.2% at $3,588.20 an ounce and silver fell 2.1% to $41.553 in New York on Monday, the Wall Street Journal reports. MCX gold fell 1% to Rs 1,24,095 per 10 grams and silver 1.25% to Rs 1,48,259 per kg, Mint reports, as a firmer dollar and Fed hike bets outweighed safe-haven demand after the US strike on Cuba. India's gold loan market is also under strain after the slide from January's record.",
   "points": [
+   "Gold settled down 1.2% at $3,588.20 an ounce and silver fell 2.1% to $41.553 in New York Monday, the Wall Street Journal reports.",
    "MCX gold fell 1% to Rs 1,24,095 per 10 g and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports.",
    "Spot gold fell 1.3% to $3,593.33 an ounce and silver 2.2% to $41.71 on Monday, Bloomberg reports via Mining.",
    "Gold's fall from January's record has triggered margin calls in India's $100 billion gold loan market, reports say.",
-   "Silver traded around $41.88 an ounce Monday, down 1.75%, with $40 the next support analysts cite, FXStreet reports.",
    "The rupee closed at 93.4950 per dollar Monday, down 0.6%, its sharpest one-day fall since July, The Hindu BusinessLine reports."
   ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-28-1836",
-   "date": "2026-12-28",
-   "generated_at": "2026-12-28T13:06:15Z",
-   "slot": "evening",
-   "expires_at": "2026-12-28T18:29:00Z",
-   "headline": "MCX gold and silver end lower as dollar stays firm",
-   "summary": "MCX gold fell 1% to Rs 1,24,095 per 10 g and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports.",
-   "bullets": [
-    {
-     "text": "Mint and Reuters link the slide to a firmer dollar and January Fed hike bets outweighing safe-haven demand.",
-     "item_ids": [
-      "39859e0bde62a4e6",
-      "7f696300128c55c6"
-     ]
-    },
-    {
-     "text": "The rupee closed at a one-month low, cushioning Indian prices, while investment demand has overtaken jewellery demand.",
-     "item_ids": [
-      "0cf974e4aabee600",
-      "937edb46d39a2145",
-      "387e0662c12118d1"
-     ]
-    },
-    {
-     "text": "Fed December meeting minutes on Wednesday are the week's main cue for the dollar, yields and bullion, analysts say.",
-     "item_ids": [
-      "39859e0bde62a4e6",
-      "a4963f003879a59c"
-     ]
-    }
-   ]
-  }
+  "brief": null
  },
  "trending": [
   {
-   "title": "MCX ends lower as dollar and Fed bets dominate",
-   "summary": "MCX gold fell 1% and silver 1.25% on Monday, Mint reports, as a firmer dollar and January Fed hike bets outweighed safe-haven demand, Reuters reports.",
+   "title": "Gold settles lower as dollar and Fed bets dominate",
+   "summary": "Gold settled down 1.2% in New York and MCX gold fell 1% on Monday, reports say, as a firmer dollar and January Fed hike bets outweighed safe-haven demand.",
    "item_ids": [
+    "0bf3cad143314572",
     "39859e0bde62a4e6",
     "7f696300128c55c6"
    ]
@@ -121,6 +89,32 @@
    "rank": 1
   },
   {
+   "title": "Gold Futures Settle Lower As U.S. Dollar, Yields Tick Up",
+   "summary": "Front-month gold settled down 1.2% in New York at $3,588.20 an ounce and silver fell 2.1% to $41.553 on Monday, the Wall Street Journal reports, as the dollar picked up safe-haven demand after the US strike on Cuba. Markets still see a January Fed hike as highly likely, and Wednesday's Fed minutes are the next cue, analysts say.",
+   "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c",
+   "source": "Wall Street Journal",
+   "source_domain": "wsj.com",
+   "publisher_id": "wsj",
+   "published_at": "2026-12-28T19:17:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "silver",
+    "global",
+    "fed",
+    "comex"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "0bf3cad143314572",
+   "rank": 2
+  },
+  {
    "title": "Gold price declines in line with equities after US strike on Cuba",
    "summary": "Spot gold fell 1.3% to $3,593.33 an ounce and silver slid 2.2% to $41.71 on Monday, Bloomberg reports via Mining, as a stronger dollar near a 20-month high and sliding stocks outweighed safe-haven demand after the US strike on Cuba. Gold has fallen nearly 17% in 2026, its worst year since 2013, it reports.",
    "url": "https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/",
@@ -143,7 +137,7 @@
    ],
    "breaking": false,
    "id": "827b6e9d39235d9a",
-   "rank": 2
+   "rank": 3
   },
   {
    "title": "Gold price slump triggers margin calls in India's $100bn bullion loan market",
@@ -166,7 +160,7 @@
    ],
    "breaking": false,
    "id": "e19c902ce21ce6d5",
-   "rank": 3
+   "rank": 4
   },
   {
    "id": "7f696300128c55c6",
@@ -194,7 +188,7 @@
    "related_urls": [
     "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html"
    ],
-   "rank": 4
+   "rank": 5
   },
   {
    "title": "No Further Attacks on Cuba, Platinum Recovers, Silver Price Slips Toward $40",
@@ -217,7 +211,7 @@
    ],
    "breaking": false,
    "id": "c6da98b9e66024b1",
-   "rank": 5
+   "rank": 6
   },
   {
    "title": "Gold Stumbles as Washington Shatters the Year-End Calm",
@@ -240,7 +234,7 @@
    ],
    "breaking": false,
    "id": "8e66b3d6495a2c1b",
-   "rank": 6
+   "rank": 7
   },
   {
    "title": "Silver Price Forecast: Bearish structure remains intact below key SMAs",
@@ -263,7 +257,7 @@
    ],
    "breaking": false,
    "id": "95f9007d7f81896a",
-   "rank": 7
+   "rank": 8
   },
   {
    "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
@@ -287,29 +281,6 @@
    ],
    "breaking": false,
    "id": "82a526bde945f215",
-   "rank": 8
-  },
-  {
-   "title": "WTI Oil retreats below $80 as surplus fears cap Cuba strike rally",
-   "summary": "WTI crude traded around $79.40 a barrel on Monday, down 1.56%, erasing gains above $81 after the US strikes on Cuba, FXStreet reports. Expectations of a global oil surplus in 2027 and recovering Middle Eastern supply weighed on prices despite Hormuz shipping risks, it reports.",
-   "url": "https://www.fxstreet.com/news/wti-oil-retreats-below-80-as-global-surplus-fears-overshadow-geopolitical-tensions-202612281652",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-28T16:52:49Z",
-   "image_url": "https://editorial.fxsstatic.com/images/i/West-Texas-Intermediate_3.png",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "id": "e0a9d5035f8abf28",
    "rank": 9
   },
   {
