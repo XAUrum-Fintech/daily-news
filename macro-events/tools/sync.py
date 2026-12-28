@@ -173,10 +173,9 @@ VERIFIED_SCHEDULE = [
     # (2026-11-28: pruned ism_mfg 2026-09-01 and ism_services 2026-09-03,
     # both released records still inside retention at prune time;
     # 2026-12-11: pruned india_cpi 2026-09-14 ahead of its ~Dec 13 age-out;
-    # next: us_core_pce 2026-09-30 ~Dec 29)
+    # 2026-12-28: pruned us_core_pce 2026-09-30 ahead of its ~Dec 29 age-out;
+    # next: ism_mfg_pmi 2026-10-01 ~Dec 30)
     # until step 2 gains a past cutoff.
-    ("us_core_pce", 2026, 9, 30, 8, 30, "-04:00",
-     "https://www.bea.gov/news/schedule"),
     ("us_core_pce", 2026, 10, 29, 8, 30, "-04:00",
      "https://www.bea.gov/news/schedule"),
     ("us_core_pce", 2026, 11, 25, 8, 30, "-05:00",
