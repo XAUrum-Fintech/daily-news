@@ -1,636 +1,556 @@
 {
- "schema": "orob-news.v1",
- "edition_id": "2026-12-27T20:00Z",
- "generated_at": "2026-12-27T20:02:39Z",
- "window": {
-  "from": "2026-12-27T18:00:00Z",
-  "to": "2026-12-27T20:00:00Z"
- },
- "insights": {
-  "headline": "Gold ends week lower; four sessions left in a down year",
-  "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports, with MCX gold at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg. Spot gold last traded at $3,638.64 an ounce on Thursday, FinanceFeeds reports, with four US sessions left in a year when futures have lost 16.0%. Thin holiday trading could keep both metals volatile this week, analysts say, with the December 30 FOMC minutes in focus.",
-  "points": [
-   "MCX gold stood at Rs 1,25,400 per 10 g and silver at Rs 1,50,210 per kg, IANS reports, as gold fell for a third straight week.",
-   "Spot gold last traded at $3,638.64 an ounce on Thursday, FinanceFeeds reports, with four US sessions left in 2026.",
-   "Indian gold ETFs drew a record Rs 58,476 crore in January-November 2026, NDTV Profit reports, more than in all of 2025.",
-   "Peter Spina of GoldSeek sees signs of silver heading back above $50 an ounce in Q1, Traders Union reports.",
-   "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports, on central-bank buying and rupee moves."
+  "schema": "orob-news.v1",
+  "edition_id": "2026-12-28T02:00Z",
+  "generated_at": "2026-12-28T02:03:23Z",
+  "window": {
+    "from": "2026-12-28T00:00:00Z",
+    "to": "2026-12-28T02:00:00Z"
+  },
+  "insights": {
+    "headline": "Gold slips early Monday as Fed hike bets weigh",
+    "summary": "Spot gold fell 0.5% to $3,621.48 an ounce in early Asian trading on Monday as persistent US inflation reinforced expectations of further Federal Reserve hikes, Reuters reports, with traders seeing an 85% chance of a January increase. MCX gold closed the holiday-shortened week at Rs 1,25,344 per 10 grams and silver at Rs 1.50 lakh per kg, PTI reports, and thin New Year trading could keep both volatile with Fed minutes and Chinese PMI data in focus.",
+    "points": [
+      "Spot gold fell 0.5% to $3,621.48 an ounce early Monday and silver steadied at $42.47, Reuters reports.",
+      "Traders see an 85% chance of a January Fed hike, CME FedWatch shows, Reuters reports.",
+      "MCX gold closed the week at Rs 1,25,344 per 10 g and silver at Rs 1.50 lakh per kg, PTI reports.",
+      "Indian gold ETFs drew a record Rs 58,476 crore in January-November 2026, NDTV Profit reports.",
+      "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports."
+    ],
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2026-12-28-0733",
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T02:03:23Z",
+      "slot": "morning",
+      "expires_at": "2026-12-28T08:00:00Z",
+      "headline": "Gold slips as Fed hike bets weigh; thin trade ahead",
+      "summary": "Spot gold fell 0.5% to $3,621.48 an ounce early Monday; MCX gold closed the week at Rs 1,25,344 per 10 g.",
+      "bullets": [
+        {
+          "text": "Reuters says persistent US inflation lifted January Fed hike expectations, raising the appeal of interest-bearing assets over gold.",
+          "item_ids": [
+            "40fd0f3b1968bcd4"
+          ]
+        },
+        {
+          "text": "PTI says MCX silver also ended the holiday-shortened week lower, and thin New Year trade could keep domestic moves choppy.",
+          "item_ids": [
+            "446305b0fbd4c6c9"
+          ]
+        },
+        {
+          "text": "Fed December meeting minutes, due Wednesday US time, and Chinese PMI data are in focus this week, analysts say.",
+          "item_ids": [
+            "446305b0fbd4c6c9",
+            "40fd0f3b1968bcd4"
+          ]
+        }
+      ]
+    }
+  },
+  "trending": [
+    {
+      "title": "Gold slips into thin holiday week",
+      "summary": "Spot gold fell early Monday as Fed hike expectations firmed, Reuters reports, and analysts expect holiday-thinned trading to keep bullion volatile this week, PTI reports.",
+      "item_ids": [
+        "446305b0fbd4c6c9",
+        "40fd0f3b1968bcd4",
+        "32e218b8dffa7b4f"
+      ]
+    },
+    {
+      "title": "Silver's slide dwarfs gold's fall",
+      "summary": "Spot silver near $42.47 an ounce remains far below its January record, though Peter Spina sees signs of a move back above $50 in Q1, Traders Union reports.",
+      "item_ids": [
+        "40fd0f3b1968bcd4",
+        "0e1648069b5449c9",
+        "00d45f08773c1194",
+        "17120ab7026d6935"
+      ]
+    },
+    {
+      "title": "Record ETF money through the correction",
+      "summary": "Indian gold ETFs drew Rs 58,476 crore in January-November, a record, NDTV Profit reports, even as gold corrected sharply from January.",
+      "item_ids": [
+        "7a613abe9aff4b3b"
+      ]
+    },
+    {
+      "title": "2027 outlooks see a gold recovery",
+      "summary": "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports, and the median of 13 forecasts is $4,800 an ounce, InvestingLive reports.",
+      "item_ids": [
+        "559d587adfa06cde",
+        "128ce7051ae5ebe4",
+        "a3936cd48cdb5e0e"
+      ]
+    },
+    {
+      "title": "Gold-loan strain reaches family jewellery",
+      "summary": "Falling prices have eroded collateral cushions, Business Today reports, and borrowers face auction risk for pledged family jewellery, India Today reports.",
+      "item_ids": [
+        "26ddf7cb7f39afa0",
+        "11f8cbce7a3eecbd"
+      ]
+    }
   ],
-  "brief": null
- },
- "trending": [
-  {
-   "title": "Volatile holiday week after third weekly fall",
-   "summary": "Gold fell for a third straight week and silver ended lower; analysts expect thin holiday trading to keep both volatile, with four US sessions left in 2026.",
-   "item_ids": [
-    "3ce0350019339e1d",
-    "b46dce87bf3b677e",
-    "32e218b8dffa7b4f",
-    "1598ada0f0030c91"
-   ]
-  },
-  {
-   "title": "Silver's slide dwarfs gold's fall",
-   "summary": "Spot silver near $42.45 an ounce remains about 65% below its January record, FinanceFeeds reports, though Peter Spina sees signs of a move back above $50 in Q1, Traders Union reports.",
-   "item_ids": [
-    "0e1648069b5449c9",
-    "00d45f08773c1194",
-    "17120ab7026d6935"
-   ]
-  },
-  {
-   "title": "Record ETF money through the correction",
-   "summary": "Indian gold ETFs drew Rs 58,476 crore in January-November, a record, NDTV Profit reports, even as gold corrected sharply from January.",
-   "item_ids": [
-    "7a613abe9aff4b3b",
-    "6c35be88725076a5"
-   ]
-  },
-  {
-   "title": "2027 outlooks see a gold recovery",
-   "summary": "Smallcase managers see domestic gold at Rs 1.40-1.53 lakh per 10 g in 2027, IANS reports, and the median of 13 forecasts is $4,800 an ounce, InvestingLive reports.",
-   "item_ids": [
-    "559d587adfa06cde",
-    "128ce7051ae5ebe4",
-    "a3936cd48cdb5e0e",
-    "80c8d584881cab0f",
-    "6c35be88725076a5"
-   ]
-  },
-  {
-   "title": "Gold-loan strain reaches family jewellery",
-   "summary": "Falling prices have eroded collateral cushions, Business Today reports, and borrowers face auction risk for pledged family jewellery, India Today reports.",
-   "item_ids": [
-    "26ddf7cb7f39afa0",
-    "11f8cbce7a3eecbd"
-   ]
-  }
- ],
- "items": [
-  {
-   "id": "b46dce87bf3b677e",
-   "title": "Gold, silver prices down on weekly basis amid Fed rate hike fears",
-   "summary": "Gold fell for a third straight week and silver also ended lower as stronger US inflation data reinforced expectations of further Federal Reserve tightening, IANS reports. MCX February gold futures stood at Rs 1,25,400 per 10 g and silver futures at Rs 1,50,210 per kg, while USD/INR rose 0.69% to 92.93 during the week, the report says.",
-   "url": "https://hiindia.com/gold-silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/",
-   "source": "hi INDiA",
-   "source_domain": "hiindia.com",
-   "publisher_id": "hi-india",
-   "published_at": "2026-12-26T11:46:10Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b46dce87bf3b677e.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://www.northernherald.in/featured/gold--silver-prices-down-on-weekly-basis-amid-fed-rate-hike-fears/article-36060"
-   ],
-   "rank": 1
-  },
-  {
-   "id": "3ce0350019339e1d",
-   "rank": 2,
-   "title": "Gold, silver prices likely to remain volatile this week amid thin holiday trading",
-   "summary": "Gold and silver are likely to stay volatile in thin New Year holiday trading, analysts say, with the Federal Reserve's December FOMC minutes, West Asia developments and China's PMI data in focus. MCX February gold fell Rs 377 over the holiday-shortened week to Rs 1,25,344 per 10 g and March silver fell nearly 1% to Rs 1.50 lakh per kg, the report says.",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-prices-likely-to-remain-volatile-this-week-amid-thin-holiday-trading/articleshow/137082222.cms",
-   "source": "Times of India",
-   "source_domain": "timesofindia.indiatimes.com",
-   "publisher_id": "times-of-india",
-   "published_at": "2026-12-27T12:12:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://money.rediff.com/news/market/gold-silver-volatility-expected-amid-fed-minutes-holidays/60900320261227"
-   ]
-  },
-  {
-   "id": "559d587adfa06cde",
-   "title": "Gold prices may climb to Rs 1.53 lakh per 10 grams in 2027: Report",
-   "summary": "Domestic gold could rise to Rs 1.53 lakh per 10 g in 2027, with smallcase managers' estimates ranging from Rs 1.40 lakh to Rs 1.53 lakh, IANS reports. Central-bank purchases, geopolitical uncertainty and rupee movements could support demand, the survey says, while managers see the rupee at Rs 91-95 per dollar by December 2027.",
-   "url": "https://www.newkerala.com/news/a/gold-prices-may-climb-rs-153-lakh-per-825.htm",
-   "source": "New Kerala",
-   "source_domain": "newkerala.com",
-   "publisher_id": "new-kerala",
-   "published_at": "2026-12-27T14:57:08Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india",
-    "rupee",
-    "central-banks"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 3
-  },
-  {
-   "id": "7a613abe9aff4b3b",
-   "rank": 4,
-   "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
-   "summary": "Indian gold ETFs drew a record Rs 58,476 crore from January to November 2026, more than in all of 2025, with Rs 9,077 crore in November alone, NDTV Profit reports. Gold had corrected 26.7% in dollar terms from its January peak by November 30, while Axis Mutual Fund stays constructive over the medium term on central-bank buying and geopolitical uncertainty, the report says.",
-   "url": "https://www.ndtvprofit.com/markets/gold-etfs-draw-record-rs-58-476-crore-after-a-brutal-2026-reset-is-it-time-to-stagger-in-12517194",
-   "source": "NDTV Profit",
-   "source_domain": "ndtvprofit.com",
-   "publisher_id": "ndtv-profit",
-   "published_at": "2026-12-27T06:53:19Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "128ce7051ae5ebe4",
-   "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
-   "summary": "Gold could rebound nearly 40% to $5,000 an ounce, around Rs 1.70 lakh per 10 g, in 2027 on central-bank purchases and a possible pause in rate hikes, IBJA president Prithviraj Kothari says, The Hindu BusinessLine reports. Domestic gold ended Thursday at Rs 1,25,452 per 10 g, down nearly 8% in 2026, and softer prices are drawing wedding-season jewellery buyers back, the report says.",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-   "source": "The Hindu BusinessLine",
-   "source_domain": "thehindubusinessline.com",
-   "publisher_id": "hindu-businessline",
-   "published_at": "2026-12-27T06:10:02Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/128ce7051ae5ebe4.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "india",
-    "jewellery",
-    "central-banks"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 5
-  },
-  {
-   "id": "1598ada0f0030c91",
-   "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-   "summary": "Gold and silver ended Thursday higher as the US dollar retreated, Mint reports, with MCX February gold above Rs 1.25 lakh per 10 g and March silver up 1.72% at Rs 1.50 lakh per kg, though both slipped on the week. Kotak Neo sees gold range-bound at $3,550-$3,700 an ounce through year-end, with December 30 FOMC minutes the next cue, the report says.",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-27T05:01:47Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/1598ada0f0030c91.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 6
-  },
-  {
-   "id": "7a3ece62d4cee94c",
-   "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-   "summary": "Gold corrected 26.7% in dollar terms and 24.2% in rupee terms from its January peak to November 30 as crude prices, inflation concerns and Fed tightening expectations rose, NDTV Profit reports. Axis Mutual Fund expects another 50-75 basis points of Fed tightening in 2027 and India CPI inflation averaging about 5.5%, while copper held up on AI-led data centre and power spending, the report says.",
-   "url": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539",
-   "source": "NDTV Profit",
-   "source_domain": "ndtvprofit.com",
-   "publisher_id": "ndtv-profit",
-   "published_at": "2026-12-27T08:41:42Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "fed",
-    "india",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 7
-  },
-  {
-   "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
-   "summary": "Gold is down 15% in 2026 after a January record of $5,405 an ounce and silver is down 40%, The Indian Express reports, with Metals Focus expecting gold near $4,800-$5,000 by end-2027. Central banks are on track to buy over 1,000 tonnes in 2026 for a fourth straight year, the report says.",
-   "url": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
-   "source": "The Indian Express",
-   "source_domain": "indianexpress.com",
-   "publisher_id": "indian-express",
-   "published_at": "2026-12-27T00:35:58Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a3936cd48cdb5e0e.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "global",
-    "fed",
-    "central-banks"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "id": "a3936cd48cdb5e0e",
-   "rank": 8
-  },
-  {
-   "id": "cb6e29a3e90cc469",
-   "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
-   "summary": "The median of 13 year-end 2027 spot gold forecasts is $4,800 an ounce, 32.1% above the December 24 spot price of $3,632.41 yet still 14.2% below January's record, InvestingLive reports. Its author separately forecasts a 2027 futures high of $5,155 and a year-end close of $4,550, the report says.",
-   "url": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
-   "source": "InvestingLive",
-   "source_domain": "investinglive.com",
-   "publisher_id": "investinglive",
-   "published_at": "2026-12-27T10:31:06Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/cb6e29a3e90cc469.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 9
-  },
-  {
-   "id": "583e99f4f889cc80",
-   "title": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite",
-   "summary": "Spot gold closed Thursday at $3,638.64 an ounce, about 35% below its January record, with February futures down 16% for 2026 and on track for the steepest annual loss since 2013, Clash Report reports. It attributes the reversal to higher US rates and a stronger dollar, with the dollar index at 106.06 and the 10-year Treasury yield at 5.04%.",
-   "url": "https://clashreport.com/focus/articles/gold-heads-for-its-worst-year-since-2013-as-rate-hikes-and-the-dollar-bite-2t576tdi3mr",
-   "source": "Clash Report",
-   "source_domain": "clashreport.com",
-   "publisher_id": "clash-report",
-   "published_at": "2026-12-26T19:02:00Z",
-   "image_url": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/c9f8eed9-522a-44e5-9515-3357a3a9ad43/w=1200,h=630,fit=cover,gravity=auto,quality=85",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "global",
-    "fed"
-   ],
-   "category": "global",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 10
-  },
-  {
-   "id": "32e218b8dffa7b4f",
-   "rank": 11,
-   "title": "Gold Price Today $3,639: Four Sessions Left in a Down Year",
-   "summary": "Spot gold last traded at $3,638.64 an ounce on Thursday, up 0.39% on the day, FinanceFeeds reports, with February futures settling at $3,646.70. Four US sessions remain in a year when gold futures have lost 16.0%, with the December 30 Fed minutes the week's main scheduled test, the report says.",
-   "url": "https://financefeeds.com/gold-price-today-3639-saturday-week-ahead-four-sessions-left-in-down-year-bull-3748-bear-3515/",
-   "source": "FinanceFeeds",
-   "source_domain": "financefeeds.com",
-   "publisher_id": "financefeeds",
-   "published_at": "2026-12-27T13:23:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "comex",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
-   "id": "00d45f08773c1194",
-   "rank": 12,
-   "title": "Silver Price Weekly: MCX Silver Falls to ₹1.50 Lakh",
-   "summary": "MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the holiday-shortened week and over 36% lower this year, HDFCSky reports, as a hawkish Federal Reserve outlook and elevated US Treasury yields weighed on precious metals. Spot silver ended the week near $42.60 an ounce, the report says, with MCX shut on Friday for Christmas.",
-   "url": "https://hdfcsky.com/news/silver-drops-0-6percent-on-mcx-to-rs150210-as-hawkish-fed-keeps-metals-under-pressure-zinc-rallies-2-9percent-on-lme",
-   "source": "HDFCSky",
-   "source_domain": "hdfcsky.com",
-   "publisher_id": "hdfc-sky",
-   "published_at": "2026-12-26T08:30:55Z",
-   "image_url": "https://static.hdfcsky.com/wp-content/uploads/2026/12/Silver-Price-Weekly-Review-1.webp",
-   "image_kind": "photo",
-   "category": "mcx",
-   "metals": [
-    "silver"
-   ],
-   "tags": [
-    "silver",
-    "mcx",
-    "india",
-    "fed"
-   ],
-   "breaking": false,
-   "related_urls": []
-  },
-  {
-   "id": "17120ab7026d6935",
-   "title": "Silver price prediction: Prices show signs of heading back above $50 per ounce in Q1, Peter Spina says",
-   "summary": "Peter Spina of GoldSeek says tax-loss selling pressure is ending and signs point to silver heading back above $50 an ounce in the first quarter, Traders Union reports. Spot silver was near $42.45 an ounce over Christmas, FinanceFeeds reports, about 65% below its January record.",
-   "url": "https://tradersunion.com/news/market-voices/show/4876091-silver-price-outlook/",
-   "source": "Traders Union",
-   "source_domain": "tradersunion.com",
-   "publisher_id": "traders-union",
-   "published_at": "2026-12-27T16:05:56Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 13
-  },
-  {
-   "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
-   "summary": "Gold's roughly 28% fall from its January peak has eroded collateral cushions for gold-loan lenders, Business Today reports, and recovery costs weigh heaviest on small-ticket loans. Outstanding gold loans grew 61% year on year to about Rs 23 lakh crore in the September quarter, Jefferies estimates, the report says.",
-   "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-face-a-double-whammy-why-falling-gold-prices-could-make-loan-recovery-costlier-575755-2026-12-26",
-   "source": "Business Today",
-   "source_domain": "businesstoday.in",
-   "publisher_id": "business-today",
-   "published_at": "2026-12-27T01:00:10Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "26ddf7cb7f39afa0",
-   "rank": 14
-  },
-  {
-   "id": "11f8cbce7a3eecbd",
-   "rank": 15,
-   "title": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
-   "summary": "Gold's fall from about Rs 1.8 lakh per 10 g in January to about Rs 1.28 lakh in December has left gold-loan borrowers facing demands for upfront repayments or extra collateral, India Today reports, with family jewellery at risk of auction. Public sector banks issued over 12,000 auction notices in the first six months of FY27, the report says.",
-   "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27",
-   "source": "India Today",
-   "source_domain": "indiatoday.in",
-   "publisher_id": "india-today",
-   "published_at": "2026-12-27T01:00:00Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/11f8cbce7a3eecbd.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "india",
-    "jewellery"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
-   "title": "Gold gets 6% cheaper in 2026, silver falls 36%: Jewellery spending rises by ₹81,000 Cr",
-   "summary": "Gold is 6% cheaper and silver 36% cheaper in 2026 after January records, Bhaskar English reports, citing IBJA. Indians bought 53 tonnes less jewellery in January-September than a year earlier, yet spending rose 29% to Rs 3.62 lakh crore, World Gold Council figures show, the report says.",
-   "url": "https://www.bhaskarenglish.in/business/news/india-gold-jewellery-spending-price-drop-market-update-140103943.html",
-   "source": "Bhaskar English",
-   "source_domain": "bhaskarenglish.in",
-   "publisher_id": "bhaskar-english",
-   "published_at": "2026-12-26T07:14:37Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d055b8e88e77aad0.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "silver",
-    "india",
-    "jewellery"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "id": "d055b8e88e77aad0",
-   "rank": 16
-  },
-  {
-   "id": "a97a9d727e8066fe",
-   "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-   "summary": "India's foreign exchange reserves fell $1.17 billion to $700.87 billion in the week ended December 18, Mint reports, as the value of the RBI's gold holdings dropped $2.09 billion to $93.289 billion. Foreign currency assets rose $920 million, partly offsetting the gold decline, RBI data show.",
-   "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-26T16:21:29Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a97a9d727e8066fe.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "rbi",
-    "india",
-    "rupee"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 17
-  },
-  {
-   "id": "80b2877749c94d5b",
-   "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
-   "summary": "The rupee closed at 92.83 per dollar on December 24 after weakening 2.7% in 2026, and analysts expect it to outperform Asian peers in 2027 on macro conditions and capital flows, The Hindu BusinessLine reports. Kotak Neo sees USD-INR broadly between 89 and 95 over the next 12 months, with crude prices, US rates and RBI intervention among the key drivers, the report says.",
-   "url": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece",
-   "source": "The Hindu BusinessLine",
-   "source_domain": "thehindubusinessline.com",
-   "publisher_id": "hindu-businessline",
-   "published_at": "2026-12-27T09:20:40Z",
-   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/80b2877749c94d5b.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "rupee",
-    "rbi",
-    "india",
-    "fed"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "rank": 18
-  },
-  {
-   "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
-   "summary": "Federal Reserve policy, through the dollar and US Treasury yields, will be gold's biggest driver in 2027, the Financial Express reports, after Indian prices fell to about Rs 1.25 lakh per 10 grams, nearly 30% below January's peak. With the dollar index up about 8% to 106 and 10-year yields near 5%, most brokerages cited see recovery only in late 2027.",
-   "url": "https://www.financialexpress.com/market/gold-pulse/what-will-influence-gold-prices-the-most-in-2027-the-biggest-factor-to-watch/4419465/",
-   "source": "Financial Express",
-   "source_domain": "financialexpress.com",
-   "publisher_id": "financial-express",
-   "published_at": "2026-12-26T01:37:00Z",
-   "image_url": "https://images.financialexpressdigital.com/2026/12/gpani.jpg",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global",
-    "fed",
-    "india"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "id": "80c8d584881cab0f",
-   "rank": 19
-  },
-  {
-   "id": "0e1648069b5449c9",
-   "title": "Silver Price Today $42.45: Fed Minutes After Holiday Bounce",
-   "summary": "Spot silver stood at $42.45 an ounce on Christmas Day, flat after Thursday's shortened session, FinanceFeeds reports, with COMEX March futures up 2.26% on Thursday but lower on the week. The report puts Wednesday's Federal Reserve minutes from the December meeting as the week's main event for silver, still about 65% below its January record.",
-   "url": "https://financefeeds.com/silver-price-today-42-45-saturday-week-ahead-fed-minutes-after-holiday-bounce-bull-43-84-bear-40-84/",
-   "source": "FinanceFeeds",
-   "source_domain": "financefeeds.com",
-   "publisher_id": "financefeeds",
-   "published_at": "2026-12-26T13:21:44Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 20
-  },
-  {
-   "id": "32bfa26864cb51ac",
-   "title": "BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect",
-   "summary": "Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.",
-   "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html",
-   "source": "Indian Jeweller",
-   "source_domain": "indianjeweller.in",
-   "publisher_id": "indian-jeweller",
-   "published_at": "2026-12-26T11:39:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "india",
-    "jewellery"
-   ],
-   "category": "policy",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "rank": 21
-  },
-  {
-   "id": "936f7c82f43a974e",
-   "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
-   "summary": "Tether Gold closed above PAX Gold in all 702 comparable five-minute Binance intervals over Christmas, CryptoSlate reports, and the median gap widened to 9.2 USDT per token from 5.72 USDT a week earlier. Each token represents one fine troy ounce of gold, the report says, while London auctions were shut for the holiday.",
-   "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
-   "source": "CryptoSlate",
-   "source_domain": "cryptoslate.com",
-   "publisher_id": "cryptoslate",
-   "published_at": "2026-12-27T15:04:45Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [],
-   "rank": 22
-  },
-  {
-   "id": "6c35be88725076a5",
-   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff",
-   "summary": "Global gold ETFs took in $41.9 billion in net inflows through December 18 even as gold fell about 16.9% in 2026, Coinpaper reports, citing World Gold Council data. European and Asian funds accounted for nearly 89% of the inflows, and flows turned positive again in December after a November outflow, the report says.",
-   "url": "https://coinpaper.com/41329/gold-price-prediction-investors-pour-3-5-b-into-gold-et-fs-despite-2026-selloff",
-   "source": "Coinpaper",
-   "source_domain": "coinpaper.com",
-   "publisher_id": "coinpaper",
-   "published_at": "2026-12-26T16:51:26Z",
-   "image_url": "https://imagecodex.com/v1/coinpaper/media/5e4511bc-4957-453c-8a3c-602cbd00c7f5.png",
-   "image_kind": "photo",
-   "tags": [
-    "gold",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://cryptorank.io/news/feed/7151b-gold-price-prediction-investors-pour-3-5-b-into-gold-et-fs-despite-2026-selloff"
-   ],
-   "rank": 23
-  }
- ]
+  "items": [
+    {
+      "id": "446305b0fbd4c6c9",
+      "rank": 1,
+      "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook",
+      "summary": "Gold and silver could stay volatile this week as holiday-thinned trading leaves prices sensitive to news, PTI reports, with West Asia, crude oil, US data, Chinese PMIs and Federal Reserve minutes in focus. MCX gold futures closed the holiday-shortened week at Rs 1,25,344 per 10 grams and silver at Rs 1.50 lakh per kg; MCX will open for the morning session on January 1 but close in the evening.",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
+      "source": "Economic Times",
+      "source_domain": "economictimes.indiatimes.com",
+      "publisher_id": "economic-times",
+      "published_at": "2026-12-28T01:31:49Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/446305b0fbd4c6c9.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "mcx",
+        "fed",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "40fd0f3b1968bcd4",
+      "rank": 2,
+      "title": "Gold slips as Fed rate-hike bets dampen appeal",
+      "summary": "Spot gold fell 0.5% to $3,621.48 an ounce in early Asian trading on Monday and spot silver steadied at $42.47, Reuters reports, as persistent US inflation reinforced expectations of further Federal Reserve rate hikes next year. Traders see an 85% chance of a January hike, CME FedWatch shows, after the Fed raised its range to 4.00-4.25% this month; minutes of the December meeting are due Wednesday.",
+      "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-28T00:39:47Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global",
+        "comex"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "559d587adfa06cde",
+      "title": "Gold prices may climb to Rs 1.53 lakh per 10 grams in 2027: Report",
+      "summary": "Domestic gold could rise to Rs 1.53 lakh per 10 g in 2027, with smallcase managers' estimates ranging from Rs 1.40 lakh to Rs 1.53 lakh, IANS reports. Central-bank purchases, geopolitical uncertainty and rupee movements could support demand, the survey says, while managers see the rupee at Rs 91-95 per dollar by December 2027.",
+      "url": "https://www.newkerala.com/news/a/gold-prices-may-climb-rs-153-lakh-per-825.htm",
+      "source": "New Kerala",
+      "source_domain": "newkerala.com",
+      "publisher_id": "new-kerala",
+      "published_at": "2026-12-27T14:57:08Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "rupee",
+        "central-banks"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 3
+    },
+    {
+      "id": "7a613abe9aff4b3b",
+      "rank": 4,
+      "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
+      "summary": "Indian gold ETFs drew a record Rs 58,476 crore from January to November 2026, more than in all of 2025, with Rs 9,077 crore in November alone, NDTV Profit reports. Gold had corrected 26.7% in dollar terms from its January peak by November 30, while Axis Mutual Fund stays constructive over the medium term on central-bank buying and geopolitical uncertainty, the report says.",
+      "url": "https://www.ndtvprofit.com/markets/gold-etfs-draw-record-rs-58-476-crore-after-a-brutal-2026-reset-is-it-time-to-stagger-in-12517194",
+      "source": "NDTV Profit",
+      "source_domain": "ndtvprofit.com",
+      "publisher_id": "ndtv-profit",
+      "published_at": "2026-12-27T06:53:19Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "128ce7051ae5ebe4",
+      "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "summary": "Gold could rebound nearly 40% to $5,000 an ounce, around Rs 1.70 lakh per 10 g, in 2027 on central-bank purchases and a possible pause in rate hikes, IBJA president Prithviraj Kothari says, The Hindu BusinessLine reports. Domestic gold ended Thursday at Rs 1,25,452 per 10 g, down nearly 8% in 2026, and softer prices are drawing wedding-season jewellery buyers back, the report says.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-27T06:10:02Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/128ce7051ae5ebe4.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery",
+        "central-banks"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 5
+    },
+    {
+      "id": "7a3ece62d4cee94c",
+      "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
+      "summary": "Gold corrected 26.7% in dollar terms and 24.2% in rupee terms from its January peak to November 30 as crude prices, inflation concerns and Fed tightening expectations rose, NDTV Profit reports. Axis Mutual Fund expects another 50-75 basis points of Fed tightening in 2027 and India CPI inflation averaging about 5.5%, while copper held up on AI-led data centre and power spending, the report says.",
+      "url": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539",
+      "source": "NDTV Profit",
+      "source_domain": "ndtvprofit.com",
+      "publisher_id": "ndtv-profit",
+      "published_at": "2026-12-27T08:41:42Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "fed",
+        "india",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 6
+    },
+    {
+      "title": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
+      "summary": "Gold is down 15% in 2026 after a January record of $5,405 an ounce and silver is down 40%, The Indian Express reports, with Metals Focus expecting gold near $4,800-$5,000 by end-2027. Central banks are on track to buy over 1,000 tonnes in 2026 for a fourth straight year, the report says.",
+      "url": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
+      "source": "The Indian Express",
+      "source_domain": "indianexpress.com",
+      "publisher_id": "indian-express",
+      "published_at": "2026-12-27T00:35:58Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a3936cd48cdb5e0e.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "global",
+        "fed",
+        "central-banks"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "id": "a3936cd48cdb5e0e",
+      "rank": 7
+    },
+    {
+      "id": "cb6e29a3e90cc469",
+      "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
+      "summary": "The median of 13 year-end 2027 spot gold forecasts is $4,800 an ounce, 32.1% above the December 24 spot price of $3,632.41 yet still 14.2% below January's record, InvestingLive reports. Its author separately forecasts a 2027 futures high of $5,155 and a year-end close of $4,550, the report says.",
+      "url": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
+      "source": "InvestingLive",
+      "source_domain": "investinglive.com",
+      "publisher_id": "investinglive",
+      "published_at": "2026-12-27T10:31:06Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/cb6e29a3e90cc469.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "global",
+        "fed"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 8
+    },
+    {
+      "id": "32e218b8dffa7b4f",
+      "rank": 9,
+      "title": "Gold Price Today $3,639: Four Sessions Left in a Down Year",
+      "summary": "Spot gold last traded at $3,638.64 an ounce on Thursday, up 0.39% on the day, FinanceFeeds reports, with February futures settling at $3,646.70. Four US sessions remain in a year when gold futures have lost 16.0%, with the December 30 Fed minutes the week's main scheduled test, the report says.",
+      "url": "https://financefeeds.com/gold-price-today-3639-saturday-week-ahead-four-sessions-left-in-down-year-bull-3748-bear-3515/",
+      "source": "FinanceFeeds",
+      "source_domain": "financefeeds.com",
+      "publisher_id": "financefeeds",
+      "published_at": "2026-12-27T13:23:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "comex",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "00d45f08773c1194",
+      "rank": 10,
+      "title": "Silver Price Weekly: MCX Silver Falls to ₹1.50 Lakh",
+      "summary": "MCX March silver settled at ₹1,50,210 per kg on Thursday, down 0.6% for the holiday-shortened week and over 36% lower this year, HDFCSky reports, as a hawkish Federal Reserve outlook and elevated US Treasury yields weighed on precious metals. Spot silver ended the week near $42.60 an ounce, the report says, with MCX shut on Friday for Christmas.",
+      "url": "https://hdfcsky.com/news/silver-drops-0-6percent-on-mcx-to-rs150210-as-hawkish-fed-keeps-metals-under-pressure-zinc-rallies-2-9percent-on-lme",
+      "source": "HDFCSky",
+      "source_domain": "hdfcsky.com",
+      "publisher_id": "hdfc-sky",
+      "published_at": "2026-12-26T08:30:55Z",
+      "image_url": "https://static.hdfcsky.com/wp-content/uploads/2026/12/Silver-Price-Weekly-Review-1.webp",
+      "image_kind": "photo",
+      "category": "mcx",
+      "metals": [
+        "silver"
+      ],
+      "tags": [
+        "silver",
+        "mcx",
+        "india",
+        "fed"
+      ],
+      "breaking": false,
+      "related_urls": []
+    },
+    {
+      "id": "17120ab7026d6935",
+      "title": "Silver price prediction: Prices show signs of heading back above $50 per ounce in Q1, Peter Spina says",
+      "summary": "Peter Spina of GoldSeek says tax-loss selling pressure is ending and signs point to silver heading back above $50 an ounce in the first quarter, Traders Union reports. Spot silver was near $42.45 an ounce over Christmas, FinanceFeeds reports, about 65% below its January record.",
+      "url": "https://tradersunion.com/news/market-voices/show/4876091-silver-price-outlook/",
+      "source": "Traders Union",
+      "source_domain": "tradersunion.com",
+      "publisher_id": "traders-union",
+      "published_at": "2026-12-27T16:05:56Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 11
+    },
+    {
+      "title": "Gold loan lenders face a double whammy: Why falling gold prices could make loan recovery costlier",
+      "summary": "Gold's roughly 28% fall from its January peak has eroded collateral cushions for gold-loan lenders, Business Today reports, and recovery costs weigh heaviest on small-ticket loans. Outstanding gold loans grew 61% year on year to about Rs 23 lakh crore in the September quarter, Jefferies estimates, the report says.",
+      "url": "https://www.businesstoday.in/latest/corporate/story/gold-loan-lenders-face-a-double-whammy-why-falling-gold-prices-could-make-loan-recovery-costlier-575755-2026-12-26",
+      "source": "Business Today",
+      "source_domain": "businesstoday.in",
+      "publisher_id": "business-today",
+      "published_at": "2026-12-27T01:00:10Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "id": "26ddf7cb7f39afa0",
+      "rank": 12
+    },
+    {
+      "id": "11f8cbce7a3eecbd",
+      "rank": 13,
+      "title": "Grandma's jewellery might get auctioned. Gold-loan taker is helpless. So is the bank",
+      "summary": "Gold's fall from about Rs 1.8 lakh per 10 g in January to about Rs 1.28 lakh in December has left gold-loan borrowers facing demands for upfront repayments or extra collateral, India Today reports, with family jewellery at risk of auction. Public sector banks issued over 12,000 auction notices in the first six months of FY27, the report says.",
+      "url": "https://www.indiatoday.in/sunday-special/story/gold-price-plunge-borrowers-lenders-shrinking-collateral-jewellery-auctions-borrowers-banks-nbfc-helpless-itspc-3069055-2026-12-27",
+      "source": "India Today",
+      "source_domain": "indiatoday.in",
+      "publisher_id": "india-today",
+      "published_at": "2026-12-27T01:00:00Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/11f8cbce7a3eecbd.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "title": "Gold gets 6% cheaper in 2026, silver falls 36%: Jewellery spending rises by ₹81,000 Cr",
+      "summary": "Gold is 6% cheaper and silver 36% cheaper in 2026 after January records, Bhaskar English reports, citing IBJA. Indians bought 53 tonnes less jewellery in January-September than a year earlier, yet spending rose 29% to Rs 3.62 lakh crore, World Gold Council figures show, the report says.",
+      "url": "https://www.bhaskarenglish.in/business/news/india-gold-jewellery-spending-price-drop-market-update-140103943.html",
+      "source": "Bhaskar English",
+      "source_domain": "bhaskarenglish.in",
+      "publisher_id": "bhaskar-english",
+      "published_at": "2026-12-26T07:14:37Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d055b8e88e77aad0.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "india",
+        "jewellery"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "id": "d055b8e88e77aad0",
+      "rank": 14
+    },
+    {
+      "id": "a97a9d727e8066fe",
+      "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+      "summary": "India's foreign exchange reserves fell $1.17 billion to $700.87 billion in the week ended December 18, Mint reports, as the value of the RBI's gold holdings dropped $2.09 billion to $93.289 billion. Foreign currency assets rose $920 million, partly offsetting the gold decline, RBI data show.",
+      "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+      "source": "Mint",
+      "source_domain": "livemint.com",
+      "publisher_id": "mint",
+      "published_at": "2026-12-26T16:21:29Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a97a9d727e8066fe.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "rbi",
+        "india",
+        "rupee"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 15
+    },
+    {
+      "id": "80b2877749c94d5b",
+      "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
+      "summary": "The rupee closed at 92.83 per dollar on December 24 after weakening 2.7% in 2026, and analysts expect it to outperform Asian peers in 2027 on macro conditions and capital flows, The Hindu BusinessLine reports. Kotak Neo sees USD-INR broadly between 89 and 95 over the next 12 months, with crude prices, US rates and RBI intervention among the key drivers, the report says.",
+      "url": "https://www.thehindubusinessline.com/markets/forex/volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/article71861547.ece",
+      "source": "The Hindu BusinessLine",
+      "source_domain": "thehindubusinessline.com",
+      "publisher_id": "hindu-businessline",
+      "published_at": "2026-12-27T09:20:40Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/80b2877749c94d5b.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "rupee",
+        "rbi",
+        "india",
+        "fed"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 16
+    },
+    {
+      "id": "0e1648069b5449c9",
+      "title": "Silver Price Today $42.45: Fed Minutes After Holiday Bounce",
+      "summary": "Spot silver stood at $42.45 an ounce on Christmas Day, flat after Thursday's shortened session, FinanceFeeds reports, with COMEX March futures up 2.26% on Thursday but lower on the week. The report puts Wednesday's Federal Reserve minutes from the December meeting as the week's main event for silver, still about 65% below its January record.",
+      "url": "https://financefeeds.com/silver-price-today-42-45-saturday-week-ahead-fed-minutes-after-holiday-bounce-bull-43-84-bear-40-84/",
+      "source": "FinanceFeeds",
+      "source_domain": "financefeeds.com",
+      "publisher_id": "financefeeds",
+      "published_at": "2026-12-26T13:21:44Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 17
+    },
+    {
+      "id": "32bfa26864cb51ac",
+      "title": "BIS Mandates Multi-Point XRF Scans as Rhenium, Tungsten Ban Takes Effect",
+      "summary": "Hallmarking centres must now scan several areas of each gold ornament after BIS added rhenium and tungsten to the prohibited elements under IS 1417, Indian Jeweller reports. The two metals can collect in isolated pockets that a single-spot test can miss, so testing each ornament will take longer, the report says.",
+      "url": "https://www.indianjeweller.in/Indian-Jewellery-News/16627/index.html",
+      "source": "Indian Jeweller",
+      "source_domain": "indianjeweller.in",
+      "publisher_id": "indian-jeweller",
+      "published_at": "2026-12-26T11:39:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "jewellery"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 18
+    },
+    {
+      "id": "936f7c82f43a974e",
+      "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
+      "summary": "Tether Gold closed above PAX Gold in all 702 comparable five-minute Binance intervals over Christmas, CryptoSlate reports, and the median gap widened to 9.2 USDT per token from 5.72 USDT a week earlier. Each token represents one fine troy ounce of gold, the report says, while London auctions were shut for the holiday.",
+      "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+      "source": "CryptoSlate",
+      "source_domain": "cryptoslate.com",
+      "publisher_id": "cryptoslate",
+      "published_at": "2026-12-27T15:04:45Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "related_urls": [],
+      "rank": 19
+    }
+  ]
 }
