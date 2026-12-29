@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-29T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-29T11:00Z
 
 ## Today's brief
 **MCX silver rebounds nearly 2% as gold tops Rs 1.25 lakh**
@@ -15,12 +15,12 @@ MCX February gold rose 0.84% to Rs 1,25,632 per 10 grams and March silver 1.8% t
 
 - MCX gold rose 0.84% to Rs 1,25,632 per 10 g and silver 1.8% to Rs 1,51,330 per kg by 12:40 pm IST, Upstox reports.
 - Spot silver jumped 2.16% to $42.73 an ounce Tuesday, approaching $43.22 resistance, Traders Union reports.
-- The dollar index held around 106.50, near its 21-month top, ahead of Wednesday's FOMC minutes, FXStreet reports.
+- COMEX February gold rose 0.73% to $3,629.40 an ounce Tuesday as a softer dollar aided recovery, Invezz reports.
 - Emkay expects gold and silver to stay range-bound into 2027 amid a firm dollar and US rate concerns, ANI reports.
 - The rupee fell 5 paise to 93.63 per dollar in early trade as Brent crude rose to $91.33, Economic Times reports.
 
 ## Trending
-- **MCX rebounds, but Fed minutes hold the key**: MCX gold rose 0.84% and silver 1.8% by midday Tuesday on bargain-hunting, Upstox reports, while hike bets keep pressure on bullion ahead of Wednesday's minutes. (stories 1, 2, 7)
+- **MCX rebounds, but Fed minutes hold the key**: MCX gold rose 0.84% and silver 1.8% by midday Tuesday on bargain-hunting, Upstox reports, while hike bets keep pressure on bullion ahead of Wednesday's minutes. (stories 1, 2, 7, 3)
 - **Range-bound bullion, thinning silver stocks**: Emkay expects gold and silver to stay range-bound into 2027, ANI reports, even as registered COMEX silver stocks fell 26.6% in 30 days to 72.22 million ounces. (stories 6, 16)
 - **2027 outlooks see recovery after first-half pain**: MKS PAMP sees gold averaging $4,300 in 2027 after first-half pressure, Kitco reports, while Standard Chartered expects a $4,500 average in the first quarter. (stories 12, 13)
 - **Silver's physical market stays busy**: COMEX December silver delivery notices topped 51 million ounces, GoldSilver reports, and spot silver jumped 2.16% to $42.73 Tuesday, Traders Union reports. (stories 16, 4)
@@ -31,8 +31,8 @@ MCX February gold rose 0.84% to Rs 1,25,632 per 10 grams and March silver 1.8% t
    MCX February gold rose 0.84% to Rs 1,25,632 per 10 grams and March silver 1.8% to Rs 1,51,330 per kg by 12:40 pm IST on Tuesday, Upstox reports, as bargain-hunting followed Monday's fall. A dollar index above 106.4, US Treasury yields above 5% and rate-hike expectations capped the rebound ahead of Wednesday's Fed minutes, it reports.
 2. [Gold rises on bargain-hunting; Fed minutes in focus](https://www.thehindubusinessline.com/markets/gold/gold-rises-on-bargain-hunting-fed-minutes-in-focus/article71867619.ece) — *The Hindu BusinessLine*, 2026-12-29T05:50:00Z
    Spot gold rose 0.4% to $3,603.69 an ounce by 0449 GMT on Tuesday as bargain-hunting followed Monday's fall of more than 1%, while investors awaited Wednesday's Fed minutes, the report says. Traders priced an 83% chance of a January rate hike, and spot silver rose 1.4% to $42.43 an ounce.
-3. [Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-regains-ground-below-42-despite-hawkish-fed-narrative-202612290747) — *FXStreet*, 2026-12-29T07:47:45Z
-   Silver rose almost 2% to near $42.65 an ounce in European trade on Tuesday after sliding below $42 on Monday, FXStreet reports, even as traders price a strong chance of a January Fed rate hike and await Wednesday's FOMC minutes. The dollar index held near 106.45, close to its 21-month high.
+3. [Gold price today: Why is bullion rising ahead of Fed minutes?](https://invezz.com/news/2026/12/29/gold-price-today-rebounds-ahead-of-fed-minutes/) — *Invezz*, 2026-12-29T10:21:00Z
+   February 2027 COMEX gold futures rose 0.73% to $3,629.40 an ounce by 09:09 UK time on Tuesday as a slightly softer dollar helped the metal recover before Wednesday's Federal Reserve minutes, Invezz reports. Gold remained well below its level before the Fed's December rate increase, with further 2027 tightening expectations limiting gains, it reports.
 4. [Will silver price break above $43.22 resistance amid strong buyer momentum?](https://tradersunion.com/news/commodities/show/4893646-silver-jumps-2-16percent-to-usd42-73/) — *Traders Union*, 2026-12-29T09:13:32Z
    Silver jumped 2.16% to $42.73 an ounce on Tuesday, approaching the $43.22 resistance level amid strong buyer momentum, Traders Union reports. The rebound extended silver's recovery from below $42 on Monday as investors await Wednesday's Fed minutes.
 5. [Gold Regains Shine: Yellow Metal Prices Rise By Over Rs 500; Silver Surges By Nearly Rs 1,600](https://www.ndtvprofit.com/markets/gold-regains-shine-yellow-metal-prices-rise-by-over-rs-500-silver-surges-by-nearly-rs-1-600-12524323) — *NDTV Profit*, 2026-12-29T03:43:19Z
