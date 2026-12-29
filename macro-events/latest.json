@@ -1,7 +1,7 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-29T13:05:42Z",
-  "event_count": 48,
+  "generated_at": "2026-12-29T18:05:41Z",
+  "event_count": 49,
   "events": [
     {
       "id": "ism-mfg-2026-10-01",
@@ -801,6 +801,20 @@
       "title": "Fed rate decision",
       "status": "scheduled",
       "scheduled_at": "2027-03-17T14:00:00-04:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [],
+      "revisions": [],
+      "summary": "The US central bank announces its policy interest rate.",
+      "forecast_source": null,
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "published_at": null
+    },
+    {
+      "id": "fed-2027-04-28",
+      "kind": "fed_rate",
+      "title": "Fed rate decision",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-28T14:00:00-04:00",
       "scheduled_tz": "America/New_York",
       "metrics": [],
       "revisions": [],
