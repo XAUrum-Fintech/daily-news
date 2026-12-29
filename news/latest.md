@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-29T02:00Z
+# Gold & Silver for Indian buyers · 2026-12-29T03:00Z
 
 ## Today's brief
 
@@ -10,46 +10,46 @@ Spot gold rose 0.3% to $3,601 an ounce and silver 0.4% to $42.01 after MCX gold 
 - In India, a weaker rupee at a one-month low cushioned the global fall, even as MCX prices slipped in Monday trade, reports say.
 - What to watch: Wednesday's Fed minutes for clues on the rate path, which stories say could sway the dollar and bullion.
 
-> Gold edges back above $3,600 as Fed minutes loom
+> Gold steadies above $3,600 as dollar holds near highs
 
-Spot gold rose 0.3% to $3,601.08 an ounce early Tuesday and silver 0.4% to $42.01, Reuters reports, after MCX gold fell 1% to Rs 1,24,095 per 10 grams and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports. Investors await Wednesday's Federal Reserve minutes, with traders pricing an 83% chance of a January rate hike.
+Spot gold rose 0.3% to $3,601.08 an ounce early Tuesday and silver 0.4% to $42.01, Reuters reports, while the dollar index held at 106.38 near a 21-month high after US strikes on Cuba lifted safe-haven demand. Investors await Wednesday's Federal Reserve minutes, with traders pricing an 83% chance of a January rate hike.
 
 - Spot gold rose 0.3% to $3,601.08 an ounce and silver 0.4% to $42.01 early Tuesday, Reuters reports.
+- The dollar index held steady at 106.38 near a 21-month high, Reuters reports.
 - MCX gold fell 1% to Rs 1,24,095 per 10 g and silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports.
 - Traders see an 83% chance of a January Fed rate hike ahead of Wednesday's minutes, Reuters reports.
-- MKS PAMP expects gold to average $4,300 an ounce in 2027 and silver $53, Kitco reports.
 - China's net gold imports via Hong Kong fell 17.8% in November to 62.66 tonnes, Reuters reports.
 
 ## Trending
-- **Gold steadies, but Fed minutes hold the key**: Spot gold recovered above $3,600 early Tuesday, Reuters reports, while firm yields and January hike bets keep pressure on bullion ahead of Wednesday's minutes. (stories 1, 9, 2)
-- **2027 outlooks split on how deep the pain runs**: MKS PAMP sees gold averaging $4,300 in 2027 after first-half pressure, Kitco reports, while Barchart's Darin Newsom expects silver to lead as the dollar weakens. (stories 3, 7)
-- **Silver's physical market stays busy**: COMEX December silver delivery notices topped 51 million ounces, GoldSilver reports, even as silver tests support near $41.67, FXEmpire reports. (stories 6, 8)
-- **China imports dip, central bank keeps adding**: China's net gold imports via Hong Kong fell 17.8% in November, Reuters reports, while its central bank added gold for a 25th straight month. (stories 4)
-- **Rupee weakness cushions India, strains borrowers**: The rupee closed at 93.4950 per dollar Monday, The Hindu BusinessLine reports, and gold's slide has triggered margin calls on Indian gold loans, reports say. (stories 13, 5)
+- **Gold steadies, but Fed minutes hold the key**: Spot gold recovered above $3,600 early Tuesday, Reuters reports, while a dollar index at 106.38 near a 21-month high and January hike bets keep pressure on bullion ahead of Wednesday's minutes. (stories 1, 3, 2)
+- **2027 outlooks split on how deep the pain runs**: MKS PAMP sees gold averaging $4,300 in 2027 after first-half pressure, Kitco reports, while Barchart's Darin Newsom expects silver to lead as the dollar weakens. (stories 4, 8)
+- **Silver's physical market stays busy**: COMEX December silver delivery notices topped 51 million ounces, GoldSilver reports, even as silver tests support near $41.67, FXEmpire reports. (stories 7, 9)
+- **China imports dip, central bank keeps adding**: China's net gold imports via Hong Kong fell 17.8% in November, Reuters reports, while its central bank added gold for a 25th straight month. (stories 5)
+- **Rupee weakness cushions India, strains borrowers**: The rupee closed at 93.4950 per dollar Monday, The Hindu BusinessLine reports, and gold's slide has triggered margin calls on Indian gold loans, reports say. (stories 13, 6)
 
 ## Stories
 1. [Gold inches higher as investors await Fed minutes for rate clues](https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/) — *Reuters*, 2026-12-29T00:42:00Z
    Spot gold rose 0.3% to $3,601.08 an ounce by 0014 GMT on Tuesday after falling more than 1% in the previous session, Reuters reports, as investors awaited Wednesday's Federal Reserve minutes. Traders see an 83% chance of a January rate hike, CME FedWatch shows, and spot silver rose 0.4% to $42.01 an ounce. Gold is on track for its biggest annual decline since 2013.
 2. [Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates](https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html) — *Mint*, 2026-12-28T12:29:24Z
    MCX February gold futures fell 1% to Rs 1,24,095 per 10 grams and March silver 1.25% to Rs 1,48,259 per kg on Monday, Mint reports, as a stronger dollar and Fed rate-hike expectations outweighed safe-haven demand. Spot gold fell 1.1% to $3,601.24 an ounce and silver 1.8% to $41.70, Reuters data cited by Mint shows.
-3. [Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP](https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp) — *Kitco*, 2026-12-29T00:26:23Z
+3. [Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers](https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/) — *Reuters*, 2026-12-29T02:10:00Z
+   The dollar held near a 21-month high on Tuesday as US strikes on Cuba added to geopolitical tensions supporting safe-haven demand, Reuters reports, with the dollar index steady at 106.38 after a 0.25% gain in the prior session. Expectations of further Federal Reserve tightening also support the greenback, which is on course for its best year since 2022, Reuters reports.
+4. [Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP](https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp) — *Kitco*, 2026-12-29T00:26:23Z
    MKS PAMP expects gold to average $4,300 an ounce in 2027 within a $3,300 to $5,000 range and silver to average $53 within a $35 to $80 range, Kitco reports. The firm sees more pressure in the first half if the Federal Reserve keeps tightening, then a recovery later in the year, and forecasts global gold coin and bar demand rising 10% to about 1,550 tonnes.
-4. [China's November net gold imports via Hong Kong fall 17.8% m/m](https://www.mining.com/web/chinas-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/) — *MINING.COM*, 2026-12-28T13:43:00Z
+5. [China's November net gold imports via Hong Kong fall 17.8% m/m](https://www.mining.com/web/chinas-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/) — *MINING.COM*, 2026-12-28T13:43:00Z
    China's net gold imports via Hong Kong fell 17.8% in November to 62.66 metric tons from 76.194 tons in October, Reuters reports via MINING.COM, while total imports fell 22.7% to 73.97 tons. An analyst told Reuters the drop need not signal weaker demand after strong October inflows; Shanghai withdrawals rose 53% to 144 tonnes and China's central bank added gold for a 25th straight month.
-5. [Gold price slump triggers margin calls in India's $100bn bullion loan market](https://tradersunion.com/news/companies/show/4877932-india-gold-price-slump-bullion-loans/) — *Traders Union*, 2026-12-28T02:55:27Z
+6. [Gold price slump triggers margin calls in India's $100bn bullion loan market](https://tradersunion.com/news/companies/show/4877932-india-gold-price-slump-bullion-loans/) — *Traders Union*, 2026-12-28T02:55:27Z
    Millions of Indian borrowers have had to add cash or repay part of their gold loans after gold fell more than a third from January's $5,595 record to about $3,500, Traders Union reports citing the Financial Times. Bank lending against bullion rose 73% year on year to Rs 5.85 trillion in October, RBI figures show, and overdue shares have risen, Nomura says.
-6. [COMEX Silver Delivery Notices Top 51 Million Ounces in December](https://goldsilver.com/industry-news/goldsilver-news/comex-silver-delivery-notices/) — *GoldSilver*, 2026-12-28T17:26:00Z
+7. [COMEX Silver Delivery Notices Top 51 Million Ounces in December](https://goldsilver.com/industry-news/goldsilver-news/comex-silver-delivery-notices/) — *GoldSilver*, 2026-12-28T17:26:00Z
    COMEX delivery notices for December silver futures represented 51.03 million troy ounces through December 24, GoldSilver reports citing CME Clearing, with 49.13 million ounces from the standard contract and 1.90 million from Micro Silver. The tally measures the volume the notices represent, not how much silver left warehouses or the number of unique bars, the report notes.
-7. [Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom](https://www.kitco.com/news/article/2026-12-28/money-will-flow-metals-us-economy-and-dollar-weaken-silver-poised-biggest) — *Kitco*, 2026-12-28T19:00:18Z
+8. [Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom](https://www.kitco.com/news/article/2026-12-28/money-will-flow-metals-us-economy-and-dollar-weaken-silver-poised-biggest) — *Kitco*, 2026-12-28T19:00:18Z
    Silver is likely to be the standout metal in 2027 as the dollar weakens with the US economy in early 2027 and money returns to metals, Barchart analyst Darin Newsom told Kitco. He expects the dollar to start breaking in the first quarter, no later than the first half of 2027, with solar demand supporting silver.
-8. [Silver (XAG/USD) Price Forecast: Key Support Holds as Reversal Potential Builds](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-key-support-holds-as-reversal-potential-builds-1655854) — *FXEmpire*, 2026-12-28T22:12:54Z
+9. [Silver (XAG/USD) Price Forecast: Key Support Holds as Reversal Potential Builds](https://www.fxempire.com/forecasts/article/silver-xag-usd-price-forecast-key-support-holds-as-reversal-potential-builds-1655854) — *FXEmpire*, 2026-12-28T22:12:54Z
    Silver remains under short-term selling pressure but key Fibonacci support near $41.67 and long-term moving-average support near $40.46 continue to hold, FXEmpire reports. A rally above last week's high of $43.61 would trigger a bullish weekly reversal signal, it says, while last week's low of $40.71 defines near-term support.
-9. [US Treasury yields rise after weak auctions revive supply worries](https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html) — *Mint*, 2026-12-28T20:05:00Z
+10. [US Treasury yields rise after weak auctions revive supply worries](https://www.livemint.com/market/us-treasury-yields-rise-after-weak-auctions-revive-supply-worries-11798488358408.html) — *Mint*, 2026-12-28T20:05:00Z
    The benchmark US 10-year Treasury yield rose 0.8 basis points to 5.04% on Monday after weak demand at $69 billion of two-year and $70 billion of five-year note auctions revived worries about heavy debt supply, Reuters reports via Mint. Yields recovered from an initial drop after the US strike on Cuba, when investors bought Treasuries as a haven.
-10. [Gold price declines in line with equities after US strike on Cuba](https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/) — *MINING.COM*, 2026-12-28T17:16:06Z
+11. [Gold price declines in line with equities after US strike on Cuba](https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/) — *MINING.COM*, 2026-12-28T17:16:06Z
    Spot gold fell 1.3% to $3,593.33 an ounce and silver slid 2.2% to $41.71 on Monday, Bloomberg reports via Mining, as a stronger dollar near a 20-month high and sliding stocks outweighed safe-haven demand after the US strike on Cuba. Gold has fallen nearly 17% in 2026, its worst year since 2013, it reports.
-11. [Why Gold’s Liquidity Crunch Could Fuel the Next Rally](https://www.etftrends.com/gold-silver-investing-content-hub/gold-liquidity-crunch-fuel-next-rally/) — *ETF Trends*, 2026-12-28T19:59:36Z
-   Gold's sell-off looks driven by liquidity rather than fading demand, Sprott analysts Paul Wong and Kenny Zhu say via ETF Trends, noting known gold ETF holdings fell only 0.31% in November. They argue a peak in the dollar and real yields could turn the headwind into support.
 12. [Gold, silver market tracker, Dec 28: MCX gold drops to ₹1.23 lakh, silver down 1.3%; how are jewellery stocks moving today?](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-28-mcx-gold-and-silver-prices-in-focus-after-comex-rates-fall-what-s-in-focus-this-week/article-205659/) — *Upstox*, 2026-12-28T03:28:06Z
    MCX gold was 0.65% lower at ₹1,24,630 per 10 grams and silver 1.3% lower at ₹1,48,187 per kg at 1:22 pm IST on Monday, Upstox reports, after gold tumbled 1.1% to an early low of ₹1,23,933 and silver fell 1.5% to ₹1,47,900. Comex gold was down about 1.1% near $3,605 an ounce and silver about 1.8% near $41.98, with Fed December meeting minutes due Wednesday US time.
 13. [Upbeat dollar drags rupee to one-month low of 93.49](https://www.thehindubusinessline.com/markets/forex/upbeat-dollar-drags-rupee-to-one-month-low-of-9349/article71864715.ece) — *The Hindu BusinessLine*, 2026-12-28T10:23:00Z
