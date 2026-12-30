@@ -1,41 +1,41 @@
-# Gold & Silver for Indian buyers · 2026-12-30T14:00Z
+# Gold & Silver for Indian buyers · 2026-12-30T16:00Z
 
-> Gold near monthly low as dollar climbs; RBI flags gold-loan stress
+> Gold at five-week low, silver near $40 before Fed minutes
 
-Spot gold traded around $3,549 an ounce on Wednesday after an intraday high of $3,572, FXStreet reports, as the dollar index reached 106.90 ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams, silver slipped below $41 an ounce, and the RBI flagged stress in NBFC gold-loan portfolios after the price correction.
+Spot gold fell 0.39% to $3,528.40 an ounce, a five-week low, and silver slipped 1.28% to $40.55 in early US trade Wednesday, Kitco reports, ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the RBI flagged stress in NBFC gold-loan portfolios after the price correction.
 
+- Spot gold fell to $3,528.40 an ounce and silver to $40.55 in early US trade Wednesday, Kitco reports, ahead of the Fed minutes.
 - MCX gold neared Rs 1.23 lakh per 10 grams and silver Rs 1.47 lakh per kg on Wednesday, NewsBytes reports, before the Fed minutes.
-- Spot gold traded around $3,549 an ounce Wednesday after a $3,572 intraday high, FXStreet reports, as the dollar index reached 106.90.
-- Silver traded 0.7% lower below $41 an ounce in the European session Wednesday, FXStreet reports, as the dollar index neared 107.
-- The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near its weakest in over a month as oil firms stepped up bids.
-- The RBI flagged stress in NBFC gold-loan portfolios after the sharp gold price correction, Reuters reports, in its stability report.
+- The Fed minutes are due at 19:00 GMT Wednesday, FXStreet reports; the dollar index has gained about 2% since December 9.
+- The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near its weakest in over a month.
+- The RBI flagged stress in NBFC gold-loan portfolios after the sharp gold price correction, Reuters reports.
 
 ## Today's brief
 
-**Gold near monthly low as dollar climbs**
+**Gold at five-week low as dollar climbs**
 
-Spot gold traded around $3,549 an ounce and MCX gold neared Rs 1.23 lakh per 10 g on Wednesday, FXStreet reports.
+Spot gold fell to $3,528 an ounce and silver to $40.55 on Wednesday, Kitco reports, ahead of the Fed minutes.
 
-- FXStreet says a hawkish Fed outlook lifted the dollar and yields, leaving gold with little follow-through after its monthly low.
+- Kitco says hawkish Fed expectations and a firmer dollar weighed on both metals, with a January rate rise widely priced in.
 - The rupee closed near its weakest in over a month as oil firms stepped up dollar purchases, Economic Times reports.
-- Watch the Fed December meeting minutes due at 00:30 IST Thursday for clues on the 2027 rate path, Reuters says.
+- Watch the Fed December meeting minutes due at 00:30 IST Thursday for clues on the 2027 rate path, FXStreet says.
 
 ## Trending
-- **Gold near monthly low before Fed minutes**: Spot gold traded around $3,549 an ounce Wednesday after a $3,572 high as the dollar index reached 106.90, while MCX gold neared Rs 1.23 lakh per 10 grams. (stories 1, 2, 3)
+- **Gold at five-week low before Fed minutes**: Spot gold fell 0.39% to $3,528.40 an ounce, a five-week low, and silver slipped to $40.55 Wednesday, while MCX gold neared Rs 1.23 lakh per 10 grams. (stories 1, 2, 4)
 - **Dollar at 22-month peak, rupee near one-month low**: The rupee closed at 93.6750 per dollar Wednesday near its weakest in over a month as oil firms stepped up dollar purchases and the dollar index climbed. (stories 5, 9)
-- **Silver slips below $41 ahead of Fed minutes**: Silver traded 0.7% lower below $41 an ounce in the European session Wednesday as the dollar index neared 107, FXStreet reports. (stories 7)
-- **2027 scenarios span a fall and a rebound**: The World Gold Council sees gold falling 10-15% or gaining 10-20% in 2027, while global demand stayed near record levels through September 2026. (stories 8, 10, 14)
-- **Gold loans swell as prices correct**: The RBI flagged stress in NBFC gold-loan portfolios after the price correction, even as bank and NBFC gold loans reached Rs 21.75 lakh crore. (stories 6, 15, 16)
+- **Silver slips below $41 ahead of Fed minutes**: Silver slipped 1.28% to $40.55 an ounce in early US trade Wednesday, Kitco reports, after trading below $41 in Europe. (stories 1, 7)
+- **2027 scenarios span a fall and a rebound**: The World Gold Council sees gold falling 10-15% or gaining 10-20% in 2027, while bank forecasts quoted for 2027 span $5,000 gold and $75-80 silver. (stories 8, 10)
+- **Gold loans swell as prices correct**: The RBI flagged stress in NBFC gold-loan portfolios after the price correction, even as bank gold loans grew 73.2% year on year in October. (stories 6, 14)
 
 ## Stories
-1. [Gold struggles near monthly lows ahead of Fed meeting minutes](https://www.fxstreet.com/news/gold-struggles-near-monthly-lows-ahead-of-fed-meeting-minutes-202612301049) — *FXStreet*, 2026-12-30T10:49:30Z
-   Gold found little follow-through buying after bouncing from a fresh monthly low on Wednesday, trading around $3,549 an ounce after an intraday high of $3,572, FXStreet reports. A hawkish Fed outlook fuelled the dollar rally, with the dollar index around 106.90, and kept Treasury yields elevated ahead of the December Fed minutes due at 19:00 GMT, it reports.
+1. [Gold falls to five-week low, silver approaches $40 as investors await Fed minutes](https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes) — *Kitco*, 2026-12-30T13:59:55Z
+   Spot gold fell to a five-week low at $3,528.40 an ounce, down 0.39%, and silver slipped 1.28% to $40.55 in early US trade on Wednesday, Kitco reports, ahead of the December Fed minutes. Markets priced about an 85% chance of another quarter-point Fed rate increase in January, it reports, after the December rise to 4.00-4.25%.
 2. [Gold, silver prices edge higher on MCX before Fed minutes](https://www.newsbytesapp.com/news/business/gold-silver-prices-edge-higher-on-mcx-before-fed-minutes/tldr) — *NewsBytes*, 2026-12-30T07:53:03Z
    MCX gold and silver edged higher on Wednesday, with gold near Rs 1.23 lakh per 10 grams and silver near Rs 1.47 lakh per kg, NewsBytes reports, as investors awaited the US Federal Reserve's December meeting minutes for clues on the 2027 rate path.
 3. [MCX gold prices near Rs 1.23 lakh, silver falls Rs 900/kg as investors await US Fed minutes today. Key levels to track](https://economictimes.indiatimes.com/markets/commodities/mcx-gold-prices-near-rs-1-23-lakh-silver-falls-rs-900/kg-as-investors-await-us-fed-minutes-today-key-levels-to-track/articleshow/137158047.cms) — *Economic Times*, 2026-12-30T04:18:38Z
    MCX February gold futures dipped marginally to Rs 1,23,320 per 10 grams and March silver futures fell Rs 900, or 0.60%, to Rs 1,46,450 per kg on Wednesday, Economic Times reports, as investors awaited the US Fed minutes. Spot gold was steady at $3,553.71 an ounce and spot silver rose 0.4% to $41.30, it reports, with traders pricing an 84% chance of a January rate increase.
-4. [Gold holds steady as markets await Fed minutes for rate clues](https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/) — *Reuters*, 2026-12-30T00:20:00Z
-   Spot gold was little changed at $3,541.93 an ounce in early Asian trade on Wednesday after Tuesday's drop of more than 1%, Reuters reports, while spot silver steadied at $41.10. Gold is down over 17% in 2026 and over 36% from January's record high, with traders pricing an 84% chance of a January Fed rate increase ahead of Wednesday's minutes, it reports.
+4. [FOMC minutes set to reinforce hawkish Fed expectations](https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500) — *FXStreet*, 2026-12-30T15:00:00Z
+   The Fed releases its December meeting minutes at 19:00 GMT on Wednesday, FXStreet reports, with markets watching for clues on how far the 2027 tightening cycle may run after rates rose to 4.00-4.25% in December. The dollar index has gained about 2% since the December 9 decision, it reports.
 5. [Rupee lingers near one-month low as dollar climbs, oil firms step up bids](https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms) — *Economic Times*, 2026-12-30T10:26:48Z
    The rupee closed at 93.6750 per dollar on Wednesday, down 0.1% and near its weakest level in over a month, Economic Times reports, as a stronger dollar and state-run oil firms' dollar purchases added pressure. Traders priced about an 80% chance of a January Fed rate increase, it reports, while the dollar index climbed to a fresh 22-month peak.
 6. [India cenbank report sees banks' bad loans stable, flags stress in consumer, gold loans](https://www.reuters.com/world/india/india-cenbank-report-sees-banks-bad-loans-stable-flags-stress-consumer-gold-2026-12-30/) — *Reuters*, 2026-12-30T12:00:00Z
@@ -54,9 +54,5 @@ Spot gold traded around $3,549 an ounce and MCX gold neared Rs 1.23 lakh per 10 
    MCX gold near Rs 1,24,000 per 10 grams sits about 8.5% below its end-2025 close and silver near Rs 1,48,000 per kg about 37% below, Mint reports. Anuj Gupta expects gold to end 2027 at Rs 1,45,000-1,50,000 per 10 grams and silver at Rs 1,90,000-2,00,000 per kg, while Amit Goel of PACE 360 warns returns could stay negative if stagflation widens, it reports.
 13. [Gold (XAUUSD) & Silver Price Forecast: ETFs Drew $40bn, Can Gold Hold $3,503?](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275) — *FXEmpire*, 2026-12-30T06:46:51Z
    Gold-backed ETFs took in $40 billion in the first 11 months of 2026, a 225-tonne rise in holdings led by Asia and Europe, FXEmpire reports citing World Gold Council data, yet spot gold traded near $3,570 on Wednesday ahead of the Fed minutes. Silver held above $41 an ounce as London vault stocks fell 3.1% in November to 27,992 tonnes, it reports citing LBMA data.
-14. [Gold’s Diverse Demand Base Offers a Positive 2027 Outlook for New Mines](https://www.cruxinvestor.com/posts/golds-diverse-demand-base-offers-a-positive-2027-outlook-for-new-mines) — *Crux Investor*, 2026-12-30T11:43:17Z
-   Global gold demand reached 3,881 tonnes through September 2026, nearly matching the same period in 2025, while its value hit a record $566 billion, Crux Investor reports citing World Gold Council data. The Council projects central-bank purchases in 2027 above the 10-year average of about 700 tonnes, it reports, even as mine output rose 3% year on year in the third quarter.
-15. [Gold loans jumped 73% in 2026 before a near 29% price crash: Why borrowers are facing margin calls and auction notices?](https://upstox.com/news/personal-finance/loans-and-credit/gold-loans-jumped-73-in-2026-before-a-near-29-price-crash-why-borrowers-are-facing-margin-calls-and-auction-notices/article-205762/) — *Upstox*, 2026-12-29T09:51:56Z
+14. [Gold loans jumped 73% in 2026 before a near 29% price crash: Why borrowers are facing margin calls and auction notices?](https://upstox.com/news/personal-finance/loans-and-credit/gold-loans-jumped-73-in-2026-before-a-near-29-price-crash-why-borrowers-are-facing-margin-calls-and-auction-notices/article-205762/) — *Upstox*, 2026-12-29T09:51:56Z
    Bank loans against gold jewellery grew 73.2% year on year in October 2026, Upstox reports citing the NSE, even as domestic gold fell nearly 29% from its January peak to about Rs 1,25,350 per 10 grams by December 29. Public sector banks issued margin-call notices to 53,406 gold-loan accounts between April and September and 12,111 auction notices, the government told Parliament, it reports.
-16. [Gold loans of banks, NBFCs reach Rs 21.75 lakh crore, PSU banks account for largest share: Govt](https://news.webindia123.com/news/Articles/Business/20261229/4538163.html) — *Webindia123*, 2026-12-29T13:11:35Z
-   Gold loans of banks and NBFCs rose to Rs 21.75 lakh crore in September 2026, the government told Parliament Tuesday, ANI reports. Banks held Rs 17.30 lakh crore, public sector banks Rs 13.18 lakh crore and NBFCs Rs 4.44 lakh crore, while the RBI monitors portfolios for price risks, it reports.

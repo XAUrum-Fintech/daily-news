@@ -1,36 +1,36 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-30T14:00Z",
-  "generated_at": "2026-12-30T14:03:41Z",
+  "edition_id": "2026-12-30T16:00Z",
+  "generated_at": "2026-12-30T16:00:44Z",
   "window": {
-    "from": "2026-12-30T12:00:00Z",
-    "to": "2026-12-30T14:00:00Z"
+    "from": "2026-12-30T14:00:00Z",
+    "to": "2026-12-30T16:00:00Z"
   },
   "insights": {
-    "headline": "Gold near monthly low as dollar climbs; RBI flags gold-loan stress",
-    "summary": "Spot gold traded around $3,549 an ounce on Wednesday after an intraday high of $3,572, FXStreet reports, as the dollar index reached 106.90 ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams, silver slipped below $41 an ounce, and the RBI flagged stress in NBFC gold-loan portfolios after the price correction.",
+    "headline": "Gold at five-week low, silver near $40 before Fed minutes",
+    "summary": "Spot gold fell 0.39% to $3,528.40 an ounce, a five-week low, and silver slipped 1.28% to $40.55 in early US trade Wednesday, Kitco reports, ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the RBI flagged stress in NBFC gold-loan portfolios after the price correction.",
     "points": [
+      "Spot gold fell to $3,528.40 an ounce and silver to $40.55 in early US trade Wednesday, Kitco reports, ahead of the Fed minutes.",
       "MCX gold neared Rs 1.23 lakh per 10 grams and silver Rs 1.47 lakh per kg on Wednesday, NewsBytes reports, before the Fed minutes.",
-      "Spot gold traded around $3,549 an ounce Wednesday after a $3,572 intraday high, FXStreet reports, as the dollar index reached 106.90.",
-      "Silver traded 0.7% lower below $41 an ounce in the European session Wednesday, FXStreet reports, as the dollar index neared 107.",
-      "The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near its weakest in over a month as oil firms stepped up bids.",
-      "The RBI flagged stress in NBFC gold-loan portfolios after the sharp gold price correction, Reuters reports, in its stability report."
+      "The Fed minutes are due at 19:00 GMT Wednesday, FXStreet reports; the dollar index has gained about 2% since December 9.",
+      "The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near its weakest in over a month.",
+      "The RBI flagged stress in NBFC gold-loan portfolios after the sharp gold price correction, Reuters reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
-      "brief_id": "2026-12-30-1833",
+      "brief_id": "2026-12-30-2130",
       "date": "2026-12-30",
-      "generated_at": "2026-12-30T13:03:14Z",
+      "generated_at": "2026-12-30T16:00:44Z",
       "slot": "evening",
       "expires_at": "2026-12-30T18:29:00Z",
-      "headline": "Gold near monthly low as dollar climbs",
-      "summary": "Spot gold traded around $3,549 an ounce and MCX gold neared Rs 1.23 lakh per 10 g on Wednesday, FXStreet reports.",
+      "headline": "Gold at five-week low as dollar climbs",
+      "summary": "Spot gold fell to $3,528 an ounce and silver to $40.55 on Wednesday, Kitco reports, ahead of the Fed minutes.",
       "bullets": [
         {
-          "text": "FXStreet says a hawkish Fed outlook lifted the dollar and yields, leaving gold with little follow-through after its monthly low.",
+          "text": "Kitco says hawkish Fed expectations and a firmer dollar weighed on both metals, with a January rate rise widely priced in.",
           "item_ids": [
-            "257246e31da5f04f",
-            "6b6ce64a387d0aa6"
+            "b27aea2c673735a8",
+            "248004c195c842a0"
           ]
         },
         {
@@ -40,9 +40,9 @@
           ]
         },
         {
-          "text": "Watch the Fed December meeting minutes due at 00:30 IST Thursday for clues on the 2027 rate path, Reuters says.",
+          "text": "Watch the Fed December meeting minutes due at 00:30 IST Thursday for clues on the 2027 rate path, FXStreet says.",
           "item_ids": [
-            "6b6ce64a387d0aa6"
+            "248004c195c842a0"
           ]
         }
       ]
@@ -50,12 +50,12 @@
   },
   "trending": [
     {
-      "title": "Gold near monthly low before Fed minutes",
-      "summary": "Spot gold traded around $3,549 an ounce Wednesday after a $3,572 high as the dollar index reached 106.90, while MCX gold neared Rs 1.23 lakh per 10 grams.",
+      "title": "Gold at five-week low before Fed minutes",
+      "summary": "Spot gold fell 0.39% to $3,528.40 an ounce, a five-week low, and silver slipped to $40.55 Wednesday, while MCX gold neared Rs 1.23 lakh per 10 grams.",
       "item_ids": [
-        "257246e31da5f04f",
+        "b27aea2c673735a8",
         "5da3110772c9c9b2",
-        "4d11187939cf3438"
+        "248004c195c842a0"
       ]
     },
     {
@@ -68,52 +68,56 @@
     },
     {
       "title": "Silver slips below $41 ahead of Fed minutes",
-      "summary": "Silver traded 0.7% lower below $41 an ounce in the European session Wednesday as the dollar index neared 107, FXStreet reports.",
+      "summary": "Silver slipped 1.28% to $40.55 an ounce in early US trade Wednesday, Kitco reports, after trading below $41 in Europe.",
       "item_ids": [
+        "b27aea2c673735a8",
         "f5d40cdc67e185d5"
       ]
     },
     {
       "title": "2027 scenarios span a fall and a rebound",
-      "summary": "The World Gold Council sees gold falling 10-15% or gaining 10-20% in 2027, while global demand stayed near record levels through September 2026.",
+      "summary": "The World Gold Council sees gold falling 10-15% or gaining 10-20% in 2027, while bank forecasts quoted for 2027 span $5,000 gold and $75-80 silver.",
       "item_ids": [
         "a83870fdee7a8292",
-        "b626792127e5d7ad",
-        "8d6a13195fd5b54c"
+        "b626792127e5d7ad"
       ]
     },
     {
       "title": "Gold loans swell as prices correct",
-      "summary": "The RBI flagged stress in NBFC gold-loan portfolios after the price correction, even as bank and NBFC gold loans reached Rs 21.75 lakh crore.",
+      "summary": "The RBI flagged stress in NBFC gold-loan portfolios after the price correction, even as bank gold loans grew 73.2% year on year in October.",
       "item_ids": [
         "d42a8864b2f90507",
-        "4c5fe4dfe1d14405",
-        "119bfe34a698d65a"
+        "4c5fe4dfe1d14405"
       ]
     }
   ],
   "items": [
     {
-      "title": "Gold struggles near monthly lows ahead of Fed meeting minutes",
-      "summary": "Gold found little follow-through buying after bouncing from a fresh monthly low on Wednesday, trading around $3,549 an ounce after an intraday high of $3,572, FXStreet reports. A hawkish Fed outlook fuelled the dollar rally, with the dollar index around 106.90, and kept Treasury yields elevated ahead of the December Fed minutes due at 19:00 GMT, it reports.",
-      "url": "https://www.fxstreet.com/news/gold-struggles-near-monthly-lows-ahead-of-fed-meeting-minutes-202612301049",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2026-12-30T10:49:30Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/discover-51.png",
+      "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes",
+      "summary": "Spot gold fell to a five-week low at $3,528.40 an ounce, down 0.39%, and silver slipped 1.28% to $40.55 in early US trade on Wednesday, Kitco reports, ahead of the December Fed minutes. Markets priced about an 85% chance of another quarter-point Fed rate increase in January, it reports, after the December rise to 4.00-4.25%.",
+      "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-30T13:59:55Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b27aea2c673735a8.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",
+        "silver",
         "global",
         "fed"
       ],
       "category": "global",
       "metals": [
-        "gold"
+        "gold",
+        "silver"
       ],
       "breaking": false,
-      "id": "257246e31da5f04f",
+      "related_urls": [
+        "https://www.fxstreet.com/news/gold-struggles-near-monthly-lows-ahead-of-fed-meeting-minutes-202612301049"
+      ],
+      "id": "b27aea2c673735a8",
       "rank": 1
     },
     {
@@ -169,20 +173,17 @@
       "rank": 3
     },
     {
-      "id": "6b6ce64a387d0aa6",
-      "rank": 4,
-      "title": "Gold holds steady as markets await Fed minutes for rate clues",
-      "summary": "Spot gold was little changed at $3,541.93 an ounce in early Asian trade on Wednesday after Tuesday's drop of more than 1%, Reuters reports, while spot silver steadied at $41.10. Gold is down over 17% in 2026 and over 36% from January's record high, with traders pricing an 84% chance of a January Fed rate increase ahead of Wednesday's minutes, it reports.",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-30T00:20:00Z",
-      "image_url": null,
-      "image_kind": "none",
+      "title": "FOMC minutes set to reinforce hawkish Fed expectations",
+      "summary": "The Fed releases its December meeting minutes at 19:00 GMT on Wednesday, FXStreet reports, with markets watching for clues on how far the 2027 tightening cycle may run after rates rose to 4.00-4.25% in December. The dollar index has gained about 2% since the December 9 decision, it reports.",
+      "url": "https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500",
+      "source": "FXStreet",
+      "source_domain": "fxstreet.com",
+      "publisher_id": "fxstreet",
+      "published_at": "2026-12-30T15:00:00Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/Federal-Reserve-Building_5.png",
+      "image_kind": "photo",
       "tags": [
         "gold",
-        "silver",
         "global",
         "fed"
       ],
@@ -191,7 +192,9 @@
         "gold",
         "silver"
       ],
-      "breaking": false
+      "breaking": false,
+      "id": "248004c195c842a0",
+      "rank": 4
     },
     {
       "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
@@ -410,29 +413,6 @@
       "rank": 13
     },
     {
-      "id": "8d6a13195fd5b54c",
-      "rank": 14,
-      "title": "Gold’s Diverse Demand Base Offers a Positive 2027 Outlook for New Mines",
-      "summary": "Global gold demand reached 3,881 tonnes through September 2026, nearly matching the same period in 2025, while its value hit a record $566 billion, Crux Investor reports citing World Gold Council data. The Council projects central-bank purchases in 2027 above the 10-year average of about 700 tonnes, it reports, even as mine output rose 3% year on year in the third quarter.",
-      "url": "https://www.cruxinvestor.com/posts/golds-diverse-demand-base-offers-a-positive-2027-outlook-for-new-mines",
-      "source": "Crux Investor",
-      "source_domain": "cruxinvestor.com",
-      "publisher_id": "crux-investor",
-      "published_at": "2026-12-30T11:43:17Z",
-      "image_url": "https://cdn.prod.website-files.com/64523461a75e4b406281bdba/6b34ec490e649fb1a8898c14_Gold%20Nugget.png",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "central-banks"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
       "id": "4c5fe4dfe1d14405",
       "title": "Gold loans jumped 73% in 2026 before a near 29% price crash: Why borrowers are facing margin calls and auction notices?",
       "summary": "Bank loans against gold jewellery grew 73.2% year on year in October 2026, Upstox reports citing the NSE, even as domestic gold fell nearly 29% from its January peak to about Rs 1,25,350 per 10 grams by December 29. Public sector banks issued margin-call notices to 53,406 gold-loan accounts between April and September and 12,111 auction notices, the government told Parliament, it reports.",
@@ -454,30 +434,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 15
-    },
-    {
-      "id": "119bfe34a698d65a",
-      "title": "Gold loans of banks, NBFCs reach Rs 21.75 lakh crore, PSU banks account for largest share: Govt",
-      "summary": "Gold loans of banks and NBFCs rose to Rs 21.75 lakh crore in September 2026, the government told Parliament Tuesday, ANI reports. Banks held Rs 17.30 lakh crore, public sector banks Rs 13.18 lakh crore and NBFCs Rs 4.44 lakh crore, while the RBI monitors portfolios for price risks, it reports.",
-      "url": "https://news.webindia123.com/news/Articles/Business/20261229/4538163.html",
-      "source": "Webindia123",
-      "source_domain": "news.webindia123.com",
-      "publisher_id": "webindia123",
-      "published_at": "2026-12-29T13:11:35Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "rbi"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 16
+      "rank": 14
     }
   ]
 }
