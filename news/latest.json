@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-30T13:00Z",
-  "generated_at": "2026-12-30T13:03:14Z",
+  "edition_id": "2026-12-30T14:00Z",
+  "generated_at": "2026-12-30T14:03:41Z",
   "window": {
     "from": "2026-12-30T12:00:00Z",
-    "to": "2026-12-30T13:00:00Z"
+    "to": "2026-12-30T14:00:00Z"
   },
   "insights": {
-    "headline": "Gold near monthly low, silver imports return as dollar climbs",
-    "summary": "Spot gold traded around $3,549 an ounce on Wednesday after an intraday high of $3,572, FXStreet reports, as the dollar index reached 106.90 ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams and the rupee closed at 93.6750 per dollar, near its weakest in over a month. India's silver import bill rose about 42% in November, FXStreet analysis reports.",
+    "headline": "Gold near monthly low as dollar climbs; RBI flags gold-loan stress",
+    "summary": "Spot gold traded around $3,549 an ounce on Wednesday after an intraday high of $3,572, FXStreet reports, as the dollar index reached 106.90 ahead of the December Fed minutes. MCX gold neared Rs 1.23 lakh per 10 grams, silver slipped below $41 an ounce, and the RBI flagged stress in NBFC gold-loan portfolios after the price correction.",
     "points": [
       "MCX gold neared Rs 1.23 lakh per 10 grams and silver Rs 1.47 lakh per kg on Wednesday, NewsBytes reports, before the Fed minutes.",
       "Spot gold traded around $3,549 an ounce Wednesday after a $3,572 intraday high, FXStreet reports, as the dollar index reached 106.90.",
-      "India's silver import bill rose about 42% in November to $2.83 billion, FXStreet analysis reports, after October imports tripled by weight.",
+      "Silver traded 0.7% lower below $41 an ounce in the European session Wednesday, FXStreet reports, as the dollar index neared 107.",
       "The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near its weakest in over a month as oil firms stepped up bids.",
-      "The World Gold Council sees gold falling 10-15% or gaining 10-20% in 2027 depending on rates and the dollar, BusinessLine reports."
+      "The RBI flagged stress in NBFC gold-loan portfolios after the sharp gold price correction, Reuters reports, in its stability report."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -63,16 +63,14 @@
       "summary": "The rupee closed at 93.6750 per dollar Wednesday near its weakest in over a month as oil firms stepped up dollar purchases and the dollar index climbed.",
       "item_ids": [
         "9a83fa6f72b57383",
-        "df6476a1cd365cf6",
-        "e3899400f4598387"
+        "df6476a1cd365cf6"
       ]
     },
     {
-      "title": "India's silver imports return",
-      "summary": "India's silver import bill rose about 42% in November after October imports more than tripled by weight, even as spot silver traded around $41 an ounce.",
+      "title": "Silver slips below $41 ahead of Fed minutes",
+      "summary": "Silver traded 0.7% lower below $41 an ounce in the European session Wednesday as the dollar index neared 107, FXStreet reports.",
       "item_ids": [
-        "19ed53a395d6a9f0",
-        "41bebace2fbac9af"
+        "f5d40cdc67e185d5"
       ]
     },
     {
@@ -86,8 +84,9 @@
     },
     {
       "title": "Gold loans swell as prices correct",
-      "summary": "Gold loans jumped in 2026 before the price correction, leaving some borrowers facing margin calls even as bank and NBFC gold loans reached Rs 21.75 lakh crore.",
+      "summary": "The RBI flagged stress in NBFC gold-loan portfolios after the price correction, even as bank and NBFC gold loans reached Rs 21.75 lakh crore.",
       "item_ids": [
+        "d42a8864b2f90507",
         "4c5fe4dfe1d14405",
         "119bfe34a698d65a"
       ]
@@ -220,27 +219,50 @@
       "rank": 5
     },
     {
-      "id": "19ed53a395d6a9f0",
-      "title": "The Silver buyer that came back for more",
-      "summary": "India's silver import bill rose about 42% in November to $2.83 billion on provisional Commerce Ministry figures, FXStreet analysis reports, after October imports more than tripled by weight from September as restrictions eased. Silver funds in India also took in three times as much new money in November as in October, it reports, even as spot silver traded around $41 an ounce.",
-      "url": "https://www.fxstreet.com/analysis/the-silver-buyer-that-came-back-for-more-202612301140",
+      "id": "d42a8864b2f90507",
+      "rank": 6,
+      "title": "India cenbank report sees banks' bad loans stable, flags stress in consumer, gold loans",
+      "summary": "The RBI's financial stability report expects bank bad loans to stay low through March 2028 but flags stress in NBFC gold-loan portfolios after the sharp correction in gold prices, Reuters reports.",
+      "url": "https://www.reuters.com/world/india/india-cenbank-report-sees-banks-bad-loans-stable-flags-stress-consumer-gold-2026-12-30/",
+      "source": "Reuters",
+      "source_domain": "reuters.com",
+      "publisher_id": "reuters",
+      "published_at": "2026-12-30T12:00:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "india",
+        "rbi"
+      ],
+      "category": "policy",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "f5d40cdc67e185d5",
+      "rank": 7,
+      "title": "Silver Price Forecast: XAG/USD turns upside down ahead of FOMC minutes",
+      "summary": "Silver gave back early gains and traded 0.7% lower below $41 an ounce in the European session on Wednesday as the dollar index neared 107 ahead of the Fed minutes, FXStreet reports.",
+      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-turns-upside-down-ahead-of-fomc-minutes-202612301131",
       "source": "FXStreet",
       "source_domain": "fxstreet.com",
       "publisher_id": "fxstreet",
-      "published_at": "2026-12-30T11:40:20Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/Commodities_Silver-1.jpg",
+      "published_at": "2026-12-30T11:31:12Z",
+      "image_url": "https://editorial.fxsstatic.com/images/i/discover-54.png",
       "image_kind": "photo",
       "tags": [
         "silver",
-        "india",
-        "global"
+        "global",
+        "fed"
       ],
-      "category": "mcx",
+      "category": "global",
       "metals": [
         "silver"
       ],
-      "breaking": false,
-      "rank": 6
+      "breaking": false
     },
     {
       "title": "Gold price outlook 2027: WGC sees possibility of 15% fall or 20% rally",
@@ -263,7 +285,7 @@
       ],
       "breaking": false,
       "id": "a83870fdee7a8292",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "df6476a1cd365cf6",
@@ -287,7 +309,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Gold price may hit $5,000, silver $80 in 2027: Targets from leading global banks",
@@ -312,7 +334,7 @@
       ],
       "breaking": false,
       "id": "b626792127e5d7ad",
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Silver faces volatile 2027 as Fed rate outlook, industrial demand and supply pressures shape prices",
@@ -335,29 +357,6 @@
       ],
       "breaking": false,
       "id": "41bebace2fbac9af",
-      "rank": 10
-    },
-    {
-      "id": "d40bfab99edb062d",
-      "title": "Gold chart of the day: The $3,500 mark is starting to look a little too close for comfort",
-      "summary": "Gold was hovering around $3,550 an ounce in holiday-thin trading on Wednesday, investingLive reports, with a pattern of lower highs and lower lows since late August leaving the November low just above $3,500 in view. Rebounds have repeatedly stalled below the 100-hour and 200-hour moving averages, it reports.",
-      "url": "https://investinglive.com/commodities/gold-chart-of-the-day-the-3-500-mark-is-starting-to-look-a-little-too-close-for-comfort/",
-      "source": "InvestingLive",
-      "source_domain": "investinglive.com",
-      "publisher_id": "investinglive",
-      "published_at": "2026-12-30T05:20:43Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/d40bfab99edb062d.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "comex"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
       "rank": 11
     },
     {
@@ -434,56 +433,6 @@
       "breaking": false
     },
     {
-      "id": "e3899400f4598387",
-      "title": "Indian rupee poised for muted start; traders eye equity-linked, corporate flows",
-      "summary": "The rupee was expected to open little changed on Wednesday in a 93.55 to 93.60 range after settling at 93.5675 per dollar on Tuesday, Reuters reports, as traders weighed foreign equity inflows against corporate dollar demand in thin year-end trade. The dollar index held near a 22-month high ahead of the Fed minutes, with traders pricing an 83.8% chance of a January rate increase, it reports.",
-      "url": "https://www.reuters.com/world/india/indian-rupee-poised-muted-start-traders-eye-equity-linked-corporate-flows-2026-12-30/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2026-12-30T02:45:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "rupee",
-        "india",
-        "global",
-        "fed"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 15
-    },
-    {
-      "id": "f208215cd1e5a47f",
-      "rank": 16,
-      "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
-      "summary": "Spot gold fell 1.41% to $3,542.20 an ounce and silver fell 1.70% to $41.07 in late US trade on Tuesday, Kitco reports, reversing morning gains as the dollar reached its highest level of the year and the 10-year Treasury yield stayed above 5%. Markets priced about an 85% chance of a January Fed rate increase ahead of Wednesday's minutes, it reports.",
-      "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-29T22:37:55Z",
-      "image_url": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
       "id": "4c5fe4dfe1d14405",
       "title": "Gold loans jumped 73% in 2026 before a near 29% price crash: Why borrowers are facing margin calls and auction notices?",
       "summary": "Bank loans against gold jewellery grew 73.2% year on year in October 2026, Upstox reports citing the NSE, even as domestic gold fell nearly 29% from its January peak to about Rs 1,25,350 per 10 grams by December 29. Public sector banks issued margin-call notices to 53,406 gold-loan accounts between April and September and 12,111 auction notices, the government told Parliament, it reports.",
@@ -505,7 +454,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 17
+      "rank": 15
     },
     {
       "id": "119bfe34a698d65a",
@@ -528,7 +477,7 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 16
     }
   ]
 }
