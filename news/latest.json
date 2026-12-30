@@ -1,20 +1,20 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-30T03:00Z",
-  "generated_at": "2026-12-30T03:01:07Z",
+  "edition_id": "2026-12-30T04:00Z",
+  "generated_at": "2026-12-30T04:01:19Z",
   "window": {
-    "from": "2026-12-30T02:00:00Z",
-    "to": "2026-12-30T03:00:00Z"
+    "from": "2026-12-30T03:00:00Z",
+    "to": "2026-12-30T04:00:00Z"
   },
   "insights": {
     "headline": "Gold steadies near $3,542, silver near $41.20 before Fed minutes",
-    "summary": "Spot gold was little changed at $3,541.93 an ounce in early Asian trade Wednesday and silver moved sideways near $41.20, Reuters and FXStreet report, as the dollar index held near 106.78, close to a 22-month high. MCX gold had risen to Rs 1,25,689 per 10 g on Tuesday, Mint reports, while traders await Wednesday's Fed minutes with an 83.8% chance priced for a January rate increase.",
+    "summary": "Spot gold was little changed at $3,541.93 an ounce in early Asian trade Wednesday and silver moved sideways near $41.20, Reuters and FXStreet report, as traders awaited the Fed minutes with an 83.8% chance priced for a January rate increase. MCX gold had risen to Rs 1,25,689 per 10 g on Tuesday, Mint reports, while the rupee was expected to open in a 93.55 to 93.60 range, Reuters reports.",
     "points": [
       "Spot gold was little changed at $3,541.93 an ounce by 0003 GMT Wednesday, Reuters reports, after a Tuesday low of $3,537.19.",
       "Silver moved sideways near $41.20 an ounce in Asian trade Wednesday after two days of losses, FXStreet reports.",
-      "The dollar index held near 106.78, close to a 22-month high, Reuters reports, on course for an annual gain of nearly 9%.",
-      "Traders priced an 83.8% chance of a January Fed rate increase ahead of the December meeting minutes due at 1900 GMT Wednesday, Reuters reports.",
-      "January 8-14 commodity index rebalancing could bring up to $5 billion of gold futures purchases, BeInCrypto reports, citing Citi."
+      "The rupee was expected to open at 93.55 to 93.60 per dollar Wednesday after settling at 93.5675 on Tuesday, Reuters reports.",
+      "MCX February gold rose to Rs 1,25,689 per 10 g and March silver to Rs 1,51,990 per kg on Tuesday, Mint reports.",
+      "India gold jewellery demand fell 18% to 241 tonnes in January-September 2026 while spending rose 29%, Exchange4Media reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
@@ -64,23 +64,17 @@
       "summary": "Silver moved sideways near $41.20 after two days of losses, with hawkish Fed expectations weighing even as COMEX delivery notices stayed heavy in December.",
       "item_ids": [
         "e1d45a470a4b0a3d",
+        "edc5f9c47df4c5d4",
         "35ad9bb39ab3c362"
       ]
     },
     {
-      "title": "Dollar near a 22-month high",
-      "summary": "The dollar index held near 106.78 with January rate-increase odds at 83.8%, keeping pressure on bullion and on the rupee, which settled at 93.60.",
+      "title": "Rupee steady, dollar near 22-month high",
+      "summary": "The rupee was expected to open at 93.55 to 93.60 per dollar as the dollar index held near a 22-month high and January rate-increase odds stood at 83.8%.",
       "item_ids": [
-        "1909574fc740e835",
+        "e3899400f4598387",
         "222ceca278dfd885",
         "7c1866f9b4e2d0a4"
-      ]
-    },
-    {
-      "title": "January index rebalancing ahead",
-      "summary": "Commodity index funds resetting holdings on January 8-14 could bring up to $5 billion of gold futures purchases, BeInCrypto reports, citing Citi.",
-      "item_ids": [
-        "6103bc09bb4cc5ef"
       ]
     },
     {
@@ -89,6 +83,13 @@
       "item_ids": [
         "4c5fe4dfe1d14405",
         "119bfe34a698d65a"
+      ]
+    },
+    {
+      "title": "Jewellery volumes fall, spending rises",
+      "summary": "India gold jewellery demand fell 18% to 241 tonnes in the first nine months of 2026 while spending rose 29% to Rs 3,618 billion, a price-led rise.",
+      "item_ids": [
+        "d6baadd4f084ecb2"
       ]
     }
   ],
@@ -216,28 +217,29 @@
       "rank": 5
     },
     {
-      "id": "1909574fc740e835",
-      "rank": 6,
-      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-      "summary": "The dollar index held near 106.78 on Wednesday, close to a 22-month high and on course for an annual gain of nearly 9%, Reuters reports, as traders priced an 83.8% chance of a quarter-point Fed rate increase in January ahead of the December meeting minutes.",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "id": "e3899400f4598387",
+      "title": "Indian rupee poised for muted start; traders eye equity-linked, corporate flows",
+      "summary": "The rupee was expected to open little changed on Wednesday in a 93.55 to 93.60 range after settling at 93.5675 per dollar on Tuesday, Reuters reports, as traders weighed foreign equity inflows against corporate dollar demand in thin year-end trade. The dollar index held near a 22-month high ahead of the Fed minutes, with traders pricing an 83.8% chance of a January rate increase, it reports.",
+      "url": "https://www.reuters.com/world/india/indian-rupee-poised-muted-start-traders-eye-equity-linked-corporate-flows-2026-12-30/",
       "source": "Reuters",
       "source_domain": "reuters.com",
       "publisher_id": "reuters",
-      "published_at": "2026-12-30T02:09:55Z",
+      "published_at": "2026-12-30T02:45:00Z",
       "image_url": null,
       "image_kind": "none",
       "tags": [
-        "fed",
+        "rupee",
+        "india",
         "global",
-        "rupee"
+        "fed"
       ],
-      "category": "global",
+      "category": "mcx",
       "metals": [
         "gold",
         "silver"
       ],
-      "breaking": false
+      "breaking": false,
+      "rank": 6
     },
     {
       "id": "75b841a60d626a68",
@@ -289,8 +291,31 @@
       "breaking": false
     },
     {
+      "id": "edc5f9c47df4c5d4",
+      "title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
+      "summary": "Spot silver gave back its gains as the dollar strengthened and the 10-year US Treasury yield climbed above 5.10% ahead of the Fed minutes, FXEmpire reports. It says the main and minor trends are down, with silver trading below the $42.75 to $41.67 retracement zone and a minor bottom at $40.71.",
+      "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-bearish-outlook-holds-as-treasury-yields-rise-1656154",
+      "source": "FXEmpire",
+      "source_domain": "fxempire.com",
+      "publisher_id": "fxempire",
+      "published_at": "2026-12-29T20:22:56Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "silver",
+        "fed",
+        "global"
+      ],
+      "category": "global",
+      "metals": [
+        "silver"
+      ],
+      "breaking": false,
+      "rank": 9
+    },
+    {
       "id": "222ceca278dfd885",
-      "rank": 9,
+      "rank": 10,
       "title": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
       "summary": "The US 10-year Treasury yield rose 3.6 basis points to 5.07% on Tuesday, its highest since December 4, Reuters reports via Mint, as investors weighed the 2027 rate and deficit outlook. A $44 billion seven-year note auction drew lukewarm demand, with seven-year yields last at 4.974%, it reports.",
       "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
@@ -315,7 +340,7 @@
     },
     {
       "id": "7c1866f9b4e2d0a4",
-      "rank": 10,
+      "rank": 11,
       "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
       "summary": "The rupee fell 2 paise to settle at 93.60 per dollar on Tuesday as a stronger dollar and higher crude prices weighed, Economic Times reports. It traded between 93.42 and 93.78, with Brent crude at $90.95 a barrel and the dollar index at 106.45, the report says.",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
@@ -359,32 +384,6 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 11
-    },
-    {
-      "title": "Gold Regains Shine: Yellow Metal Prices Rise By Over Rs 500; Silver Surges By Nearly Rs 1,600",
-      "summary": "MCX February gold futures rose Rs 513, or 0.41%, to Rs 1,25,104 per 10 grams on Tuesday and March silver gained Rs 1,566, or 1.05%, to Rs 1,50,180 per kg, NDTV Profit reports, rebounding after Monday's losses as overseas gold rose above $3,600 an ounce and the US dollar gave up some gains. Investors await the Federal Reserve meeting minutes, it reports.",
-      "url": "https://www.ndtvprofit.com/markets/gold-regains-shine-yellow-metal-prices-rise-by-over-rs-500-silver-surges-by-nearly-rs-1-600-12524323",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2026-12-29T03:43:19Z",
-      "image_url": null,
-      "image_kind": "none",
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "breaking": false,
-      "related_urls": [],
-      "id": "0cef6b2135d5e3da",
       "rank": 12
     },
     {
@@ -437,6 +436,29 @@
       "rank": 14
     },
     {
+      "id": "d6baadd4f084ecb2",
+      "title": "#2026InReview: How jewellers navigated record gold prices and shifting consumer priorities",
+      "summary": "India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to Rs 3,618 billion, Exchange4Media reports, citing World Gold Council data. The Council says the rise in value was entirely price-led, and jewellers described buyers choosing more thoughtfully rather than stepping away, it reports.",
+      "url": "https://www.exchange4media.com/marketing-news/2026inreview-how-jewellers-navigated-record-gold-prices-and-shifting-consumer-priorities-161775.html",
+      "source": "Exchange4Media",
+      "source_domain": "exchange4media.com",
+      "publisher_id": "exchange4media",
+      "published_at": "2026-12-30T03:27:23Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "gold",
+        "jewellery",
+        "india"
+      ],
+      "category": "mcx",
+      "metals": [
+        "gold"
+      ],
+      "breaking": false,
+      "rank": 15
+    },
+    {
       "title": "COMEX Silver Delivery Notices Top 51 Million Ounces in December",
       "summary": "COMEX delivery notices for December silver futures represented 51.03 million troy ounces through December 24, GoldSilver reports citing CME Clearing, with 49.13 million ounces from the standard contract and 1.90 million from Micro Silver. The tally measures the volume the notices represent, not how much silver left warehouses or the number of unique bars, the report notes.",
       "url": "https://goldsilver.com/industry-news/goldsilver-news/comex-silver-delivery-notices/",
@@ -457,31 +479,6 @@
       ],
       "breaking": false,
       "id": "35ad9bb39ab3c362",
-      "rank": 15
-    },
-    {
-      "id": "0cf974e4aabee600",
-      "title": "Upbeat dollar drags rupee to one-month low of 93.49",
-      "summary": "The rupee closed at 93.4950 per dollar on Monday, down 0.6% from the previous session, its sharpest single-day fall since July and weakest level in over a month, The Hindu BusinessLine reports. Risk-off sentiment after US strikes on Cuba and month-end corporate dollar demand pressured the currency, it says, with the dollar index up 0.3% to 106.4.",
-      "url": "https://www.thehindubusinessline.com/markets/forex/upbeat-dollar-drags-rupee-to-one-month-low-of-9349/article71864715.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2026-12-28T10:23:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/0cf974e4aabee600.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "rupee",
-        "india",
-        "global"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
       "rank": 16
     }
   ]
