@@ -1,7 +1,7 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-30T00:27:57Z",
-  "event_count": 49,
+  "generated_at": "2026-12-30T13:05:50Z",
+  "event_count": 50,
   "events": [
     {
       "id": "ism-mfg-2026-10-01",
@@ -871,6 +871,20 @@
       "title": "US core PCE inflation",
       "status": "scheduled",
       "scheduled_at": "2027-03-31T08:30:00-04:00",
+      "scheduled_tz": "America/New_York",
+      "metrics": [],
+      "revisions": [],
+      "summary": "How much US prices rose over the past year, excluding food and energy.",
+      "forecast_source": null,
+      "source_url": "https://www.bea.gov/news/schedule",
+      "published_at": null
+    },
+    {
+      "id": "us-core-pce-2027-04-29",
+      "kind": "us_core_pce",
+      "title": "US core PCE inflation",
+      "status": "scheduled",
+      "scheduled_at": "2027-04-29T08:30:00-04:00",
       "scheduled_tz": "America/New_York",
       "metrics": [],
       "revisions": [],
