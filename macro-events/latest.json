@@ -1,32 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-30T13:05:50Z",
-  "event_count": 50,
+  "generated_at": "2026-12-30T14:05:52Z",
+  "event_count": 49,
   "events": [
-    {
-      "id": "ism-mfg-2026-10-01",
-      "kind": "ism_mfg_pmi",
-      "title": "ISM manufacturing PMI",
-      "status": "released",
-      "scheduled_at": "2026-10-01T10:00:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "pmi",
-          "label": "Manufacturing PMI",
-          "unit": "index",
-          "actual": 54.5,
-          "forecast": null,
-          "previous": 54.6,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [],
-      "summary": "The ISM manufacturing PMI was 54.5 in September, down from 54.6 in August.",
-      "forecast_source": null,
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "published_at": "2026-10-01T14:00:00Z"
-    },
     {
       "id": "us-jobs-2026-10-02",
       "kind": "us_jobs",
