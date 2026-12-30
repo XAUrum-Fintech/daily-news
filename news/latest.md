@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2026-12-30T06:00Z
+# Gold & Silver for Indian buyers · 2026-12-30T07:00Z
 
 > MCX gold near Rs 1,23,320 as rupee slips to 93.65
 
@@ -7,8 +7,8 @@ MCX February gold dipped to Rs 1,23,320 per 10 grams and March silver fell Rs 90
 - MCX February gold dipped to Rs 1,23,320 per 10 grams and March silver fell Rs 900 to Rs 1,46,450 per kg Wednesday, Economic Times reports.
 - The rupee slipped to 93.65 per dollar in early trade Wednesday as the dollar index held at 106.8, The Hindu BusinessLine reports.
 - Gold hovered around $3,550 an ounce in thin holiday trade, with the November low just above $3,500 in view, investingLive reports.
-- MKS PAMP expects gold to average $4,300 an ounce and silver $53 in 2027, Kitco reports, with wide trading ranges for both metals.
-- The gold-silver ratio ranged from 45.87 to 87.39 in 2026 as silver fell 43% from its January peak, Mint reports.
+- Gold ETFs took in $40 billion in the first 11 months of 2026, a 225-tonne rise in holdings, FXEmpire reports citing World Gold Council data.
+- Anuj Gupta expects MCX gold to end 2027 at Rs 1,45,000-1,50,000 per 10 grams and silver at Rs 1,90,000-2,00,000 per kg, Mint reports.
 
 ## Today's brief
 
@@ -22,9 +22,9 @@ Spot gold held near $3,541.93 an ounce and silver at $41.10 in early Asia after 
 
 ## Trending
 - **MCX slips as Fed minutes loom**: MCX gold eased to Rs 1,23,320 per 10 grams and silver fell Rs 900 per kg Wednesday as spot gold steadied near $3,554 after a monthly low near $3,530. (stories 2, 1, 3)
-- **Rupee slips to 93.65**: The rupee traded at 93.65 per dollar in early trade Wednesday, down 2 paise, as the dollar index held at 106.8 amid global market volatility. (stories 4, 8)
-- **Dollar and yields cap the metals**: A firmer dollar and Treasury yields above 5% kept gold near $3,550, with traders pricing an 84% chance of a January Fed rate increase. (stories 5, 6, 9)
-- **2027 outlooks see wide ranges**: MKS PAMP expects gold to average $4,300 and silver $53 in 2027 within wide ranges, after both metals fell sharply from January records. (stories 11, 12, 10)
+- **Rupee slips to 93.65**: The rupee traded at 93.65 per dollar in early trade Wednesday, down 2 paise, as the dollar index held at 106.8 amid global market volatility. (stories 4, 9)
+- **Dollar and yields cap the metals**: A firmer dollar and Treasury yields above 5% kept gold near $3,550, with traders pricing an 84% chance of a January Fed rate increase. (stories 5, 6, 11)
+- **2027 outlooks see wide ranges**: Experts see wide 2027 ranges after a steep 2026 fall, even as gold ETFs took in $40 billion in the first 11 months of the year. (stories 8, 10, 12)
 - **Gold loans swell as prices correct**: Gold loans jumped in 2026 before the price correction, leaving some borrowers facing margin calls even as bank and NBFC gold loans reached Rs 21.75 lakh crore. (stories 16, 17)
 
 ## Stories
@@ -42,18 +42,18 @@ Spot gold held near $3,541.93 an ounce and silver at $41.10 in early Asia after 
    Gold tumbled to near $3,540 an ounce in early Asian trade on Wednesday, FXStreet reports, on track for its weakest annual performance since 2013 as a stronger US dollar and higher Treasury yields weighed. Traders priced an 83.8% chance of a January Fed rate increase ahead of Wednesday's December meeting minutes, it reports.
 7. [Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels](https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html) — *Mint*, 2026-12-29T12:38:12Z
    MCX February gold rose Rs 1,098 to a day high of Rs 1,25,689 per 10 grams and March silver gained Rs 3,376 to Rs 1,51,990 per kg on Tuesday, Mint reports. A slight dollar retreat and a weaker rupee supported domestic prices, but traders stayed cautious ahead of Wednesday's Fed minutes, with markets pricing an 83% chance of a January rate increase, it reports.
-8. [Indian rupee poised for muted start; traders eye equity-linked, corporate flows](https://www.reuters.com/world/india/indian-rupee-poised-muted-start-traders-eye-equity-linked-corporate-flows-2026-12-30/) — *Reuters*, 2026-12-30T02:45:00Z
+8. [Gold vs Silver vs Copper price prediction 2027: Which metal's rate may outperform others on MCX? Experts forecast](https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-price-prediction-2027-which-metals-rate-may-outperform-others-on-mcx-experts-forecast-11798607636075.html) — *Mint*, 2026-12-30T06:33:13Z
+   MCX gold near Rs 1,24,000 per 10 grams sits about 8.5% below its end-2025 close and silver near Rs 1,48,000 per kg about 37% below, Mint reports. Anuj Gupta expects gold to end 2027 at Rs 1,45,000-1,50,000 per 10 grams and silver at Rs 1,90,000-2,00,000 per kg, while Amit Goel of PACE 360 warns returns could stay negative if stagflation widens, it reports.
+9. [Indian rupee poised for muted start; traders eye equity-linked, corporate flows](https://www.reuters.com/world/india/indian-rupee-poised-muted-start-traders-eye-equity-linked-corporate-flows-2026-12-30/) — *Reuters*, 2026-12-30T02:45:00Z
    The rupee was expected to open little changed on Wednesday in a 93.55 to 93.60 range after settling at 93.5675 per dollar on Tuesday, Reuters reports, as traders weighed foreign equity inflows against corporate dollar demand in thin year-end trade. The dollar index held near a 22-month high ahead of the Fed minutes, with traders pricing an 83.8% chance of a January rate increase, it reports.
-9. [Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report](https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens) — *Kitco*, 2026-12-29T22:37:55Z
+10. [Gold (XAUUSD) & Silver Price Forecast: ETFs Drew $40bn, Can Gold Hold $3,503?](https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275) — *FXEmpire*, 2026-12-30T06:46:51Z
+   Gold-backed ETFs took in $40 billion in the first 11 months of 2026, a 225-tonne rise in holdings led by Asia and Europe, FXEmpire reports citing World Gold Council data, yet spot gold traded near $3,570 on Wednesday ahead of the Fed minutes. Silver held above $41 an ounce as London vault stocks fell 3.1% in November to 27,992 tonnes, it reports citing LBMA data.
+11. [Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report](https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens) — *Kitco*, 2026-12-29T22:37:55Z
    Spot gold fell 1.41% to $3,542.20 an ounce and silver fell 1.70% to $41.07 in late US trade on Tuesday, Kitco reports, reversing morning gains as the dollar reached its highest level of the year and the 10-year Treasury yield stayed above 5%. Markets priced about an 85% chance of a January Fed rate increase ahead of Wednesday's minutes, it reports.
-10. [Gold-silver ratio jumps from 45 to 87 in 2026: Why it matters; how should investors interpret shift with 2027 forecast?](https://www.livemint.com/money/personal-finance/goldsilver-ratio-jumps-from-45-to-87-in-2026-why-it-matters-how-should-investors-interpret-shift-with-2027-forecast-11798597952484.html) — *Mint*, 2026-12-30T03:31:41Z
-   The gold-silver ratio ranged from 45.87 to 87.39 in 2026 as spot gold fell 17.8% and silver declined 43% from their January peaks, Mint reports, with gold near $3,554 an ounce and silver at $41.20 on Wednesday. The cited base case sees the ratio moderating to 82 by December 2027, it reports.
-11. [Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP](https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp) — *Kitco*, 2026-12-29T00:26:23Z
+12. [Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP](https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp) — *Kitco*, 2026-12-29T00:26:23Z
    MKS PAMP expects gold to average $4,300 an ounce in 2027, down 3% from the 2026 average through December 8, and silver to average $53, down 23%, Kitco reports. It sees gold trading between $3,300 and $5,000 and silver between $35 and $80 next year, with physical silver coin and bar demand rising 42% to about 305 million ounces, it reports.
-12. [Gold and silver: from record frenzy to plunge](https://www.finews.com/news/english-news/75208-precious-metals-gold-silver-surge-record-prices-ten-year-comparison-stock-market) — *finews*, 2026-12-30T05:00:06Z
+13. [Gold and silver: from record frenzy to plunge](https://www.finews.com/news/english-news/75208-precious-metals-gold-silver-surge-record-prices-ten-year-comparison-stock-market) — *finews*, 2026-12-30T05:00:06Z
    Gold and silver are down about 35% and 65% respectively from their January record highs near $5,600 and $122 an ounce, finews reports, as higher real interest rates and a stronger dollar weighed on both metals in 2026. Central banks still bought 675 tonnes of gold in the first nine months of the year, 6% more than a year earlier, it reports citing the World Gold Council.
-13. [MCX gold prices rise above ₹1.25 lakh; silver rebounds nearly 2% after latest fall](https://upstox.com/news/market-news/commodities/mcx-gold-prices-rise-above-1-25-lakh-silver-rebounds-nearly-2-after-latest-fall-how-are-jewellery-stocks-today/article-205749/) — *Upstox*, 2026-12-29T07:23:03Z
-   MCX February gold rose 0.84% to Rs 1,25,632 per 10 grams and March silver 1.8% to Rs 1,51,330 per kg by 12:40 pm IST on Tuesday, Upstox reports, as bargain-hunting followed Monday's fall. A dollar index above 106.4, US Treasury yields above 5% and rate-hike expectations capped the rebound ahead of Wednesday's Fed minutes, it reports.
 14. [Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise](https://www.fxempire.com/forecasts/article/silver-xag-forecast-bearish-outlook-holds-as-treasury-yields-rise-1656154) — *FXEmpire*, 2026-12-29T20:22:56Z
    Spot silver gave back its gains as the dollar strengthened and the 10-year US Treasury yield climbed above 5.10% ahead of the Fed minutes, FXEmpire reports. It says the main and minor trends are down, with silver trading below the $42.75 to $41.67 retracement zone and a minor bottom at $40.71.
 15. [Rupee slides 2 paise to settle at 93.60 against US dollar](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms) — *Economic Times*, 2026-12-29T10:46:52Z
