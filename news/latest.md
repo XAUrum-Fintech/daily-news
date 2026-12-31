@@ -1,29 +1,29 @@
-# Gold & Silver for Indian buyers · 2026-12-30T22:00Z
+# Gold & Silver for Indian buyers · 2026-12-31T00:00Z
 
-> Gold tests $3,500 as Fed minutes fuel 2027 hike bets
+> Gold near five-week low as Fed minutes back 2027 hikes
 
-Gold traded around $3,500 an ounce Wednesday, down 0.63% after the Fed minutes, FXStreet reports, with most officials seeing further hikes in 2027 and silver near $40.50. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the rupee closed at 93.6750 per dollar.
+Gold traded at $3,522 an ounce in late US trade Wednesday, down 0.57%, and silver fell 1.83% to $40.32 after the Fed minutes, Kitco reports. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the rupee closed at 93.6750 per dollar.
 
-- Gold traded around $3,500 an ounce Wednesday, down 0.63%, FXStreet reports, after the Fed minutes.
+- Spot gold traded at $3,522 an ounce Wednesday, down 0.57%, and silver fell 1.83% to $40.32, Kitco reports.
 - Most Fed officials saw a need for further rate hikes in 2027, Reuters reports via Mint.
-- Spot silver slipped 1.28% to $40.55 an ounce in early US trade Wednesday, Kitco reports.
+- The dollar index held near a 22-month high and the 10-year Treasury yield stayed above 5%, Kitco reports.
 - Deutsche Bank forecasts gold at $4,500 an ounce by end-2027, Kitco reports.
 - The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near a one-month low.
 
 ## Trending
-- **Fed minutes keep 2027 hikes in view**: Most Fed officials saw further rate hikes in 2027 and all backed December's quarter-point rise, keeping the dollar firm and gold testing $3,500. (stories 1, 2)
-- **Silver slips toward $40**: Spot silver slipped to $40.55 an ounce Wednesday as gold fell to a five-week low ahead of the Fed minutes, Kitco reports. (stories 3)
+- **Fed minutes keep 2027 hikes in view**: The December minutes showed broad support for further rate increases in 2027, keeping the dollar near a 22-month high and gold near a five-week low. (stories 1, 3)
+- **Silver slips toward $40**: Spot silver fell 1.83% to $40.32 an ounce in late US trade Wednesday as gold extended losses after the Fed minutes, Kitco reports. (stories 1)
 - **2027 views span $4,500 and a possible fall**: Deutsche Bank sees gold at $4,500 by end-2027, while the World Gold Council sees a 10-15% fall or 10-20% gain depending on rates and the dollar. (stories 8, 9)
 - **China buys, Australia sells**: China added about 149 tonnes of gold in 2026 to become the third-largest official holder, while Australia cut its holdings almost in half, BullionVault reports. (stories 10)
 - **Rupee near one-month low**: The rupee closed at 93.6750 per dollar Wednesday near its weakest in over a month as oil firms stepped up dollar purchases. (stories 6)
 
 ## Stories
-1. [Gold price tests $3,500 as Fed minutes fuel more rate hike bets](https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733) — *FXStreet*, 2026-12-30T17:33:18Z
+1. [Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles](https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude) — *Kitco*, 2026-12-30T21:43:48Z
+   Spot gold traded at $3,522.00 an ounce in late US trade on Wednesday, down 0.57% near a five-week low, and silver fell 1.83% to $40.32, Kitco reports, as the Fed minutes reinforced expectations for further rate increases in 2027. The dollar index held near a 22-month high and the 10-year Treasury yield stayed above 5%, it reports.
+2. [Gold price tests $3,500 as Fed minutes fuel more rate hike bets](https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733) — *FXStreet*, 2026-12-30T17:33:18Z
    Gold traded around $3,500 an ounce on Wednesday, down 0.63%, FXStreet reports, after the Fed minutes hinted at further tightening in 2027 and lifted Treasury yields, with the 10-year clearing 5%. Money markets priced an 85% chance of a quarter-point hike at the January 27 meeting.
-2. [World shares stay down after Fed minutes, oil drops as US inventories rise](https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html) — *Mint*, 2026-12-30T19:43:17Z
+3. [World shares stay down after Fed minutes, oil drops as US inventories rise](https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html) — *Mint*, 2026-12-30T19:43:17Z
    Most Federal Reserve officials saw a need for further rate hikes in 2027, Reuters reports via Mint, after the December meeting minutes were released on Wednesday. Spot gold was little changed near a one-month low after the minutes, while Wall Street indexes held losses of about 1%.
-3. [Gold falls to five-week low, silver approaches $40 as investors await Fed minutes](https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes) — *Kitco*, 2026-12-30T13:59:55Z
-   Spot gold fell to a five-week low at $3,528.40 an ounce, down 0.39%, and silver slipped 1.28% to $40.55 in early US trade on Wednesday, Kitco reports, ahead of the December Fed minutes. Markets priced about an 85% chance of another quarter-point Fed rate increase in January, it reports, after the December rise to 4.00-4.25%.
 4. [MCX gold prices near Rs 1.23 lakh, silver falls Rs 900/kg as investors await US Fed minutes today. Key levels to track](https://economictimes.indiatimes.com/markets/commodities/mcx-gold-prices-near-rs-1-23-lakh-silver-falls-rs-900/kg-as-investors-await-us-fed-minutes-today-key-levels-to-track/articleshow/137158047.cms) — *Economic Times*, 2026-12-30T04:18:38Z
    MCX February gold futures dipped marginally to Rs 1,23,320 per 10 grams and March silver futures fell Rs 900, or 0.60%, to Rs 1,46,450 per kg on Wednesday, Economic Times reports, as investors awaited the US Fed minutes. Spot gold was steady at $3,553.71 an ounce and spot silver rose 0.4% to $41.30, it reports, with traders pricing an 84% chance of a January rate increase.
 5. [Gold, silver prices edge higher on MCX before Fed minutes](https://www.newsbytesapp.com/news/business/gold-silver-prices-edge-higher-on-mcx-before-fed-minutes/tldr) — *NewsBytes*, 2026-12-30T07:53:03Z

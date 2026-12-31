@@ -1,18 +1,18 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2026-12-30T22:00Z",
-  "generated_at": "2026-12-30T22:01:48Z",
+  "edition_id": "2026-12-31T00:00Z",
+  "generated_at": "2026-12-31T00:00:05Z",
   "window": {
-    "from": "2026-12-30T20:00:00Z",
-    "to": "2026-12-30T22:00:00Z"
+    "from": "2026-12-30T22:00:00Z",
+    "to": "2026-12-31T00:00:00Z"
   },
   "insights": {
-    "headline": "Gold tests $3,500 as Fed minutes fuel 2027 hike bets",
-    "summary": "Gold traded around $3,500 an ounce Wednesday, down 0.63% after the Fed minutes, FXStreet reports, with most officials seeing further hikes in 2027 and silver near $40.50. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the rupee closed at 93.6750 per dollar.",
+    "headline": "Gold near five-week low as Fed minutes back 2027 hikes",
+    "summary": "Gold traded at $3,522 an ounce in late US trade Wednesday, down 0.57%, and silver fell 1.83% to $40.32 after the Fed minutes, Kitco reports. MCX gold neared Rs 1.23 lakh per 10 grams earlier, and the rupee closed at 93.6750 per dollar.",
     "points": [
-      "Gold traded around $3,500 an ounce Wednesday, down 0.63%, FXStreet reports, after the Fed minutes.",
+      "Spot gold traded at $3,522 an ounce Wednesday, down 0.57%, and silver fell 1.83% to $40.32, Kitco reports.",
       "Most Fed officials saw a need for further rate hikes in 2027, Reuters reports via Mint.",
-      "Spot silver slipped 1.28% to $40.55 an ounce in early US trade Wednesday, Kitco reports.",
+      "The dollar index held near a 22-month high and the 10-year Treasury yield stayed above 5%, Kitco reports.",
       "Deutsche Bank forecasts gold at $4,500 an ounce by end-2027, Kitco reports.",
       "The rupee closed at 93.6750 per dollar Wednesday, Economic Times reports, near a one-month low."
     ],
@@ -21,17 +21,17 @@
   "trending": [
     {
       "title": "Fed minutes keep 2027 hikes in view",
-      "summary": "Most Fed officials saw further rate hikes in 2027 and all backed December's quarter-point rise, keeping the dollar firm and gold testing $3,500.",
+      "summary": "The December minutes showed broad support for further rate increases in 2027, keeping the dollar near a 22-month high and gold near a five-week low.",
       "item_ids": [
-        "86b498579c3a1fc4",
+        "0a72d65bd3feccc0",
         "2e38f16664b92422"
       ]
     },
     {
       "title": "Silver slips toward $40",
-      "summary": "Spot silver slipped to $40.55 an ounce Wednesday as gold fell to a five-week low ahead of the Fed minutes, Kitco reports.",
+      "summary": "Spot silver fell 1.83% to $40.32 an ounce in late US trade Wednesday as gold extended losses after the Fed minutes, Kitco reports.",
       "item_ids": [
-        "b27aea2c673735a8"
+        "0a72d65bd3feccc0"
       ]
     },
     {
@@ -59,6 +59,32 @@
   ],
   "items": [
     {
+      "id": "0a72d65bd3feccc0",
+      "rank": 1,
+      "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles",
+      "summary": "Spot gold traded at $3,522.00 an ounce in late US trade on Wednesday, down 0.57% near a five-week low, and silver fell 1.83% to $40.32, Kitco reports, as the Fed minutes reinforced expectations for further rate increases in 2027. The dollar index held near a 22-month high and the 10-year Treasury yield stayed above 5%, it reports.",
+      "url": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
+      "source": "Kitco",
+      "source_domain": "kitco.com",
+      "publisher_id": "kitco",
+      "published_at": "2026-12-30T21:43:48Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/0a72d65bd3feccc0.jpg",
+      "image_kind": "photo",
+      "tags": [
+        "gold",
+        "silver",
+        "fed",
+        "global",
+        "comex"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
       "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
       "summary": "Gold traded around $3,500 an ounce on Wednesday, down 0.63%, FXStreet reports, after the Fed minutes hinted at further tightening in 2027 and lifted Treasury yields, with the 10-year clearing 5%. Money markets priced an 85% chance of a quarter-point hike at the January 27 meeting.",
       "url": "https://www.fxstreet.com/news/gold-price-faces-17-annual-loss-as-fed-minutes-come-into-focus-202612301733",
@@ -79,7 +105,7 @@
       ],
       "breaking": false,
       "id": "86b498579c3a1fc4",
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "2e38f16664b92422",
@@ -102,34 +128,6 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 2
-    },
-    {
-      "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes",
-      "summary": "Spot gold fell to a five-week low at $3,528.40 an ounce, down 0.39%, and silver slipped 1.28% to $40.55 in early US trade on Wednesday, Kitco reports, ahead of the December Fed minutes. Markets priced about an 85% chance of another quarter-point Fed rate increase in January, it reports, after the December rise to 4.00-4.25%.",
-      "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-30T13:59:55Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/b27aea2c673735a8.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.fxstreet.com/news/gold-struggles-near-monthly-lows-ahead-of-fed-meeting-minutes-202612301049"
-      ],
-      "id": "b27aea2c673735a8",
       "rank": 3
     },
     {
