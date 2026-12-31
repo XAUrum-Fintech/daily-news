@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2026-12-31T10:00Z
+# Gold & Silver for Indian buyers · 2026-12-31T11:00Z
 
 > Silver surges over 3% in final MCX session of 2026 as gold rebounds
 
-MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final session of 2026, CNBC-TV18 reports, on bargain hunting despite hawkish Fed minutes. Global gold traded above $3,570 an ounce and silver above $42, Financial Express reports. Gold remains down over 18% in 2026, Reuters reports.
+MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final session of 2026, CNBC-TV18 reports. Spot gold traded around $3,553 an ounce after a $3,509 low, FXStreet reports, with the dollar index at a 22-month high of 107.32. Gold remains down nearly 17% in 2026, FXStreet reports.
 
 - MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams Thursday, CNBC-TV18 reports.
-- Global gold traded above $3,570 an ounce and silver above $42 despite a dollar index above 107, Financial Express reports.
+- Spot gold traded around $3,553 an ounce after a $3,509 low, with the dollar index at a 22-month high of 107.32, FXStreet reports.
+- Traders priced about an 85% chance of a January Fed rate hike, FXStreet reports.
 - The World Gold Council sees gold possibly falling 10-15% or gaining 10-20% in 2027, ET Retail reports.
-- Gold is down over 18% in 2026 and heading for its biggest annual drop since 2013, Reuters reports.
 - The rupee slipped 14 paise to 93.85 per dollar in early trade Thursday, The Hindu BusinessLine reports.
 
 ## Today's brief
@@ -21,8 +21,8 @@ MCX gold rose Rs 1,547 to Rs 1,24,598 per 10 g and silver 3.17% to Rs 1,49,882 p
 - No major macro release is due today; watch whether silver holds above $40 into the year-end close, reports say.
 
 ## Trending
-- **MCX metals rebound in year's last session**: MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% in the final session of 2026, while global silver traded above $42, reports say. (stories 1, 2, 3, 5)
-- **Gold heads for worst year since 2013**: Spot gold is down over 18% in 2026 and about 37% from January's record, while silver has lost about 43% this year, Reuters and The Hindu BusinessLine report. (stories 7, 11, 10)
+- **MCX metals rebound in year's last session**: MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% in the final session of 2026, while global silver traded above $42, reports say. (stories 1, 2, 3, 6)
+- **Gold heads for worst year since 2013**: Spot gold is down over 18% in 2026 and about 37% from January's record, while silver has lost about 43% this year, Reuters and The Hindu BusinessLine report. (stories 5, 7, 11, 10)
 - **2027 views: WGC, SBI MF and Deutsche Bank**: The World Gold Council sees gold possibly falling 10-15% or gaining 10-20% in 2027, while SBI Funds Management expects about 15% returns, reports say. (stories 8, 12, 20)
 - **Correction strains gold loans and jewellers**: Falling prices are prompting partial-repayment calls on gold loans and the RBI flags NBFC LTV at 85.4%, while jewellery stocks fell Thursday, reports say. (stories 13, 14, 15)
 - **Weaker rupee cushions Indian prices**: The rupee slipped to 93.85 per dollar in early trade Thursday after settling at 93.6750, reports say, softening the pass-through of lower dollar gold prices. (stories 16, 17)
@@ -36,10 +36,10 @@ MCX gold rose Rs 1,547 to Rs 1,24,598 per 10 g and silver 3.17% to Rs 1,49,882 p
    MCX gold futures for February delivery climbed Rs 1,547, or 1.26%, to Rs 1,24,598 per 10 grams and March silver jumped Rs 4,599, or 3.17%, to Rs 1,49,882 per kg on Thursday, Deccan Chronicle reports, on fresh buying amid firm spot demand. Overseas, gold rose to $3,575.72 an ounce and silver to $42.11 in New York.
 4. [MCX Silver recovers nearly Rs 5,000 on 2026's last trading day; how is gold performing?](https://www.zeebiz.com/markets/commodities/news-mcx-silver-recovers-nearly-rs-5000-on-2026s-last-trading-day-how-is-gold-performing-407941) — *Zee Business*, 2026-12-31T07:33:00Z
    MCX March silver hit an intraday high of Rs 1,50,110 per kg on Thursday, up Rs 4,827 from the previous close, Zee Business reports, while February gold rose about 0.95% to Rs 1,24,219 per 10 grams by late morning after two to three down sessions. The recovery came despite a hawkish Fed outlook, a dollar index near 107 and US 10-year yields above 5%.
-5. [Gold, silver prices rebound despite dollar strength after sharp 2026 fall](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-stage-year-end-rebound-after-steep-annual-losses/4422942/) — *Financial Express*, 2026-12-31T08:15:49Z
+5. [Gold heads for worst year since 2013 amid hawkish Fed outlook](https://www.fxstreet.com/news/gold-gains-on-final-trading-day-of-2026-but-hawkish-fed-limits-upside-202612311034) — *FXStreet*, 2026-12-31T10:34:03Z
+   Gold attracted buyers on the final trading day of 2026, trading around $3,553 an ounce after an intraday low of $3,509, FXStreet reports, but remains on track for its biggest annual loss since 2013, down nearly 17% this year. The dollar index hit a fresh 22-month high of 107.32 and the US 10-year yield rose to 5.146%, it reports, while traders priced about an 85% chance of a January Fed rate hike.
+6. [Gold, silver prices rebound despite dollar strength after sharp 2026 fall](https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-stage-year-end-rebound-after-steep-annual-losses/4422942/) — *Financial Express*, 2026-12-31T08:15:49Z
    Global gold traded above $3,570 an ounce, up more than 1%, and silver above $42, up nearly 5%, on Thursday despite the dollar index rising above 107 to a 22-month high, Financial Express reports. MCX futures were up 0.86% for gold at Rs 1,24,115 per 10 grams and 3.00% for silver at Rs 1,49,749 per kg, it reports, while gold remained down about 17% in 2026 and silver about 40%.
-6. [Silver Price Forecast: XAG/USD recovery eyes break of descending channel hurdle at $42.50](https://www.fxstreet.com/news/silver-price-forecast-xag-usd-recovery-eyes-break-of-descending-channel-hurdle-at-4250-202612310807) — *FXStreet*, 2026-12-31T08:07:09Z
-   Silver rebounded above $42 an ounce on Thursday, up nearly 4.5% for the day after touching a one-month low near $40 earlier in the session, FXStreet reports, snapping a three-day losing streak. The recovery faces a descending-channel hurdle at $42.50 and the 200-period average near $43.46, while support sits around $41, the report says.
 7. [Gold heads for biggest annual drop since 2013 on hawkish Fed outlook](https://www.reuters.com/world/india/gold-heads-biggest-annual-drop-since-2013-hawkish-fed-outlook-2026-12-31/) — *Reuters*, 2026-12-31T00:36:08Z
    Spot gold eased 0.2% to $3,518.75 an ounce in early Asian trade on Thursday and silver fell 0.2% to $40.38, Reuters reports, with gold down over 18% in 2026 and over 37% from January's record $5,594.82. Nearly all Fed officials saw further rate hikes in 2027, the December minutes showed, and traders priced an 85% chance of a January increase.
 8. [Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067) — *ET Retail*, 2026-12-31T09:26:53Z
