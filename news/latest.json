@@ -1,53 +1,22 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2026-12-31T18:00Z",
- "generated_at": "2026-12-31T18:01:12Z",
+ "edition_id": "2026-12-31T20:00Z",
+ "generated_at": "2026-12-31T20:05:09Z",
  "window": {
-  "from": "2026-12-31T16:00:00Z",
-  "to": "2026-12-31T18:00:00Z"
+  "from": "2026-12-31T18:00:00Z",
+  "to": "2026-12-31T20:00:00Z"
  },
  "insights": {
-  "headline": "Silver surges in final MCX session as J.P. Morgan sees 2027 recovery",
-  "summary": "MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final session of 2026, CNBC-TV18 reports. Gold still ended 2026 down over 17% near $3,550 an ounce and silver down almost 42%, BullionVault reports, while J.P. Morgan expects gold to recover to $4,500 an ounce by late 2027, Kitco reports.",
+  "headline": "Silver leads final-day rebound as index funds line up January buying",
+  "summary": "MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final session of 2026, CNBC-TV18 reports. Gold still ended 2026 down over 17% near $3,550 an ounce and silver down almost 42%, BullionVault reports, while Goldman Sachs estimates commodity index funds will buy about $7 billion of gold and silver in January's rebalancing, InvestingLive reports.",
   "points": [
    "MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams Thursday, CNBC-TV18 reports.",
    "Indian gold demand stayed firm as prices near Rs 1,24,400 per 10 grams drew retail buyers, Reuters reports.",
    "Gold ended 2026 down over 17% near $3,550 an ounce and silver down almost 42%, its steepest fall since 1981, BullionVault reports.",
-   "J.P. Morgan expects gold at $4,500 an ounce by late 2027 and silver at $56, as inflation cools and the Fed pauses, Kitco reports.",
-   "Managed money was net short silver futures in the CFTC report for the period ending December 28, SchiffGold reports."
+   "Goldman Sachs estimates index funds will buy about $4 billion of gold and $3 billion of silver on January 8-15, InvestingLive reports.",
+   "J.P. Morgan expects gold at $4,500 an ounce by late 2027 and silver at $56, as inflation cools and the Fed pauses, Kitco reports."
   ],
-  "brief": {
-   "schema": "orob-brief.v1",
-   "brief_id": "2026-12-31-1832",
-   "date": "2026-12-31",
-   "slot": "evening",
-   "generated_at": "2026-12-31T13:02:52Z",
-   "expires_at": "2026-12-31T18:29:00Z",
-   "headline": "Metals rebound on final day, but 2026 losses stand",
-   "summary": "MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to Rs 1.23 lakh per 10 g on Thursday.",
-   "bullets": [
-    {
-     "text": "BullionVault says gold ended 2026 down over 17% and silver almost 42%, as hawkish Fed signals and a firm dollar weighed all year.",
-     "item_ids": [
-      "e7887812003147db",
-      "16dc0d6e4ca792ee"
-     ]
-    },
-    {
-     "text": "SEBI tightened storage norms for gold and silver ETFs, while the rupee ended 2026 about 4% lower, reports say.",
-     "item_ids": [
-      "71df89f8bcc43005",
-      "c92f6b234d493afa"
-     ]
-    },
-    {
-     "text": "No major macro release is due this week; the next US jobs report on January 8 could shift Fed rate expectations.",
-     "item_ids": [
-      "721797d0da827253"
-     ]
-    }
-   ]
-  }
+  "brief": null
  },
  "trending": [
   {
@@ -56,7 +25,6 @@
    "item_ids": [
     "ad424fcf277836b9",
     "68830f23a1859f3e",
-    "6f1f639d5614f4fb",
     "b9506d8b32baa29b",
     "b9f3b4dd33277126"
    ]
@@ -66,7 +34,8 @@
    "summary": "Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports.",
    "item_ids": [
     "55a04241edc93eb9",
-    "38c335267a3bc31c"
+    "38c335267a3bc31c",
+    "edde04b6ac19d9ed"
    ]
   },
   {
@@ -74,17 +43,16 @@
    "summary": "Gold ended 2026 down over 17% near $3,550 an ounce and silver down almost 42%, its steepest fall since 1981, with funds net short silver, reports say.",
    "item_ids": [
     "e7887812003147db",
-    "16dc0d6e4ca792ee",
     "2e87252d93c276d7"
    ]
   },
   {
    "title": "2027 views split on Fed and dollar",
-   "summary": "J.P. Morgan sees gold recovering to $4,500 an ounce by late 2027, while Reuters reports some investors expect dollar strength to persist on a hawkish Fed.",
+   "summary": "J.P. Morgan sees gold at $4,500 an ounce by late 2027 and index funds are set to buy about $7 billion of metals in January, reports say.",
    "item_ids": [
     "473b1f9c4456950c",
     "23870b036fb9ee17",
-    "721797d0da827253",
+    "34e54babb31ae210",
     "7ce881f38330af92",
     "58ce24b939422518"
    ]
@@ -123,7 +91,11 @@
     "silver",
     "gold"
    ],
-   "breaking": false
+   "breaking": false,
+   "related_urls": [
+    "https://www.deccanchronicle.com/business/economics/gold-jumps-rs-1547-silver-surges-317-in-futures-trade-2018860",
+    "https://www.zeebiz.com/markets/commodities/news-mcx-silver-recovers-nearly-rs-5000-on-2026s-last-trading-day-how-is-gold-performing-407941"
+   ]
   },
   {
    "id": "55a04241edc93eb9",
@@ -170,7 +142,10 @@
    "breaking": false,
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/e7887812003147db.jpg",
    "image_kind": "photo",
-   "rank": 3
+   "rank": 3,
+   "related_urls": [
+    "https://www.fxstreet.com/news/gold-gains-on-final-trading-day-of-2026-but-hawkish-fed-limits-upside-202612311034"
+   ]
   },
   {
    "id": "b9f3b4dd33277126",
@@ -223,59 +198,6 @@
    "breaking": false
   },
   {
-   "id": "6f1f639d5614f4fb",
-   "rank": 6,
-   "title": "Gold Jumps Rs 1,547, Silver Surges 3.17% in Futures Trade",
-   "summary": "MCX gold futures for February delivery climbed Rs 1,547, or 1.26%, to Rs 1,24,598 per 10 grams and March silver jumped Rs 4,599, or 3.17%, to Rs 1,49,882 per kg on Thursday, Deccan Chronicle reports, on fresh buying amid firm spot demand. Overseas, gold rose to $3,575.72 an ounce and silver to $42.11 in New York.",
-   "url": "https://www.deccanchronicle.com/business/economics/gold-jumps-rs-1547-silver-surges-317-in-futures-trade-2018860",
-   "source": "Deccan Chronicle",
-   "source_domain": "deccanchronicle.com",
-   "publisher_id": "deccan-chronicle",
-   "published_at": "2026-12-31T07:56:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "silver",
-    "mcx",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "breaking": false,
-   "related_urls": [
-    "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-rise-rs-1600/10g-silver-soars-rs-4500/kg-in-last-session-of-2026-whats-behind-this/articleshow/137187828.cms"
-   ]
-  },
-  {
-   "id": "a84a7b4b2026716d",
-   "rank": 7,
-   "title": "MCX Silver recovers nearly Rs 5,000 on 2026's last trading day; how is gold performing?",
-   "summary": "MCX March silver hit an intraday high of Rs 1,50,110 per kg on Thursday, up Rs 4,827 from the previous close, Zee Business reports, while February gold rose about 0.95% to Rs 1,24,219 per 10 grams by late morning after two to three down sessions. The recovery came despite a hawkish Fed outlook, a dollar index near 107 and US 10-year yields above 5%.",
-   "url": "https://www.zeebiz.com/markets/commodities/news-mcx-silver-recovers-nearly-rs-5000-on-2026s-last-trading-day-how-is-gold-performing-407941",
-   "source": "Zee Business",
-   "source_domain": "zeebiz.com",
-   "publisher_id": "zee-business",
-   "published_at": "2026-12-31T07:33:00Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "silver",
-    "gold",
-    "mcx",
-    "india"
-   ],
-   "category": "mcx",
-   "metals": [
-    "silver",
-    "gold"
-   ],
-   "breaking": false
-  },
-  {
    "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
    "summary": "Gold could climb beyond $4,500 an ounce in 2027 and silver may outperform if Fed rate expectations shift and the dollar weakens, Mint reports, citing Kitco. The view contrasts with the hawkish Fed signals that weighed on both metals through late 2026.",
    "url": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
@@ -298,30 +220,10 @@
    "breaking": false,
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/23870b036fb9ee17.jpg",
    "image_kind": "photo",
-   "rank": 8
-  },
-  {
-   "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
-   "summary": "The Federal Reserve's policy path is the main question for gold in 2027, Mint reports: expectations of more rate increases, persistent inflation and a stronger dollar could keep weighing on the non-yielding metal after its steep 2026 fall.",
-   "url": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
-   "source": "Mint",
-   "source_domain": "livemint.com",
-   "publisher_id": "mint",
-   "published_at": "2026-12-31T12:55:28Z",
-   "tags": [
-    "gold",
-    "fed",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "id": "721797d0da827253",
-   "breaking": false,
-   "image_url": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/gold_Bars_and_Federal_Reserve_1798720119969_CUFW_1798720120124_qGFD_9e6ecc52-8e83-4db6-b874-3e4f11889b0a_H7Lm.jpg",
-   "image_kind": "photo",
-   "rank": 9
+   "rank": 6,
+   "related_urls": [
+    "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html"
+   ]
   },
   {
    "id": "473b1f9c4456950c",
@@ -346,33 +248,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 10
-  },
-  {
-   "id": "16dc0d6e4ca792ee",
-   "rank": 11,
-   "title": "Gold heads for worst year since 2013 amid hawkish Fed outlook",
-   "summary": "Gold attracted buyers on the final trading day of 2026, trading around $3,553 an ounce after an intraday low of $3,509, FXStreet reports, but remains on track for its biggest annual loss since 2013, down nearly 17% this year. The dollar index hit a fresh 22-month high of 107.32 and the US 10-year yield rose to 5.146%, it reports, while traders priced about an 85% chance of a January Fed rate hike.",
-   "url": "https://www.fxstreet.com/news/gold-gains-on-final-trading-day-of-2026-but-hawkish-fed-limits-upside-202612311034",
-   "source": "FXStreet",
-   "source_domain": "fxstreet.com",
-   "publisher_id": "fxstreet",
-   "published_at": "2026-12-31T10:34:03Z",
-   "image_url": null,
-   "image_kind": "none",
-   "tags": [
-    "gold",
-    "global"
-   ],
-   "category": "global",
-   "metals": [
-    "gold"
-   ],
-   "breaking": false
+   "rank": 7
   },
   {
    "id": "2338843cc7614c5b",
-   "rank": 12,
+   "rank": 8,
    "title": "Silver (XAG) Forecast: Silver Rally Defies Stronger Dollar and Higher Yields",
    "summary": "Spot silver traded sharply higher on Thursday despite a stronger dollar and rising Treasury yields, FXEmpire reports, in thin year-end trading where position squaring may be amplifying the move. Oil rallied over 4% and the 10-year Treasury yield rose 8 basis points to 5.139%, it reports. A trade through $42.95 would turn the main trend up, while $40.14 was the day's low, FXEmpire reports.",
    "url": "https://beta.wp.fxempire.net/forecasts/silver-xag-forecast-silver-rally-defies-stronger-dollar-and-higher-yields-1535067/",
@@ -413,11 +293,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 13
+   "rank": 9
   },
   {
    "id": "b9506d8b32baa29b",
-   "rank": 14,
+   "rank": 10,
    "title": "Gold, silver prices rebound despite dollar strength after sharp 2026 fall",
    "summary": "Global gold traded above $3,570 an ounce, up more than 1%, and silver above $42, up nearly 5%, on Thursday despite the dollar index rising above 107 to a 22-month high, Financial Express reports. MCX futures were up 0.86% for gold at Rs 1,24,115 per 10 grams and 3.00% for silver at Rs 1,49,749 per kg, it reports, while gold remained down about 17% in 2026 and silver about 40%.",
    "url": "https://www.financialexpress.com/market/gold-pulse/gold-silver-prices-stage-year-end-rebound-after-steep-annual-losses/4422942/",
@@ -442,8 +322,32 @@
    "breaking": false
   },
   {
+   "id": "34e54babb31ae210",
+   "rank": 11,
+   "title": "Index funds may soon buy $7 billion of gold and silver. Why prices might not follow",
+   "summary": "Commodity index funds are expected to buy about $4 billion of gold and $3 billion of silver in January's annual rebalancing, Goldman Sachs estimates, with trading running January 8 to 15 across the Bloomberg Commodity Index and S&P GSCI. The buying equals about 36% of a normal day's silver trading, InvestingLive reports.",
+   "url": "https://investinglive.com/commodities/index-funds-may-buy-7-billion-of-gold-and-silver-why-prices-might-not-follow/",
+   "source": "InvestingLive",
+   "source_domain": "investinglive.com",
+   "publisher_id": "investinglive",
+   "published_at": "2026-12-30T23:17:09Z",
+   "image_url": "https://investinglive.com/cms/media/Processed/Categories/featured/index-funds-buy-gold-silver-sell-oil-january-2027-1200x900-featured-1798672221.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
    "id": "7ce881f38330af92",
-   "rank": 15,
+   "rank": 12,
    "title": "Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council",
    "summary": "The World Gold Council sees gold possibly declining 10-15% in 2027 if US interest rates stay persistently higher and the dollar strengthens, or gaining 10-20%, potentially more under pronounced stress, if the economy deteriorates and yields fall, ET Retail reports. Gold had declined 16% through November 2026, it reports.",
    "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067",
@@ -487,7 +391,7 @@
    "breaking": false,
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/71df89f8bcc43005.jpg",
    "image_kind": "photo",
-   "rank": 16
+   "rank": 13
   },
   {
    "id": "58ce24b939422518",
@@ -511,11 +415,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 17
+   "rank": 14
   },
   {
    "id": "45986cf72353de18",
-   "rank": 18,
+   "rank": 15,
    "title": "RBI Flags Rising Stress in Gold Loans as NBFC Delinquencies and LTV Ratios Increase",
    "summary": "The RBI's December Financial Stability Report flags rising delinquencies and loan-to-value ratios in gold loans, especially at NBFCs, Angel One reports. Average NBFC gold-loan LTV reached 85.4% in November against 74.3% for banks as falling gold prices eroded collateral cover, though the RBI sees no significant systemic risk for now.",
    "url": "https://www.angelone.in/news/economy/rbi-flags-rising-stress-in-gold-loans-as-nbfc-delinquencies-and-ltv-ratios-increase",
@@ -538,8 +442,31 @@
    "breaking": false
   },
   {
+   "id": "edde04b6ac19d9ed",
+   "rank": 16,
+   "title": "Indian Jewellery Retail: Resilient Growth in 2026, Strategic Transformation Ahead in 2027",
+   "summary": "India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to about Rs 3.62 lakh crore, World Gold Council figures cited by Orozone Jewel News show. CRISIL Ratings projects organised retailers' revenue to grow 21-23% in FY2027 despite a 4-6% volume contraction, it reports.",
+   "url": "https://www.orozonejewelnews.in/article/indian-jewellery-retail-resilient-growth-in-2026-strategic-transformation-ahead-in-2027",
+   "source": "Orozone Jewel News",
+   "source_domain": "orozonejewelnews.in",
+   "publisher_id": "orozone-jewel-news",
+   "published_at": "2026-12-31T10:03:29Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
    "id": "38c335267a3bc31c",
-   "rank": 19,
+   "rank": 17,
    "title": "Jewellery Stocks In Red: Kalyan Jewellers Slips 8%; Sky Gold, Titan, TBZ, Senco Among Top Losers",
    "summary": "Kalyan Jewellers fell over 8% on Thursday and Sky Gold, Titan, Senco Gold and TBZ also declined, NDTV Profit reports, amid the gold and silver correction and fears of further Fed hikes. Kalyan faced extra pressure after Emkay Global channel checks put its Q3FY27 revenue growth at about 23%, below earlier quarters.",
    "url": "https://www.ndtvprofit.com/markets/jewellery-stocks-in-red-kalyan-jewellers-slips-8-sky-gold-tbz-senco-among-top-losers-12533227",
@@ -585,14 +512,14 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 20,
+   "rank": 18,
    "related_urls": [
     "https://www.fxstreet.com/news/indian-rupee-tumbles-in-opening-on-final-day-of-2026-202612310552"
    ]
   },
   {
    "id": "79308920551918bf",
-   "rank": 21,
+   "rank": 19,
    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
    "summary": "The rupee was expected to open weaker at 93.80-93.85 per dollar on Thursday after settling at 93.6750 on Wednesday, Reuters reports, as the dollar index held near 107 and traders saw the RBI possibly limiting falls past 94.",
    "url": "https://www.reuters.com/world/india/hawkish-fed-minutes-higher-oil-prices-weigh-indian-rupee-2026-12-31/",
@@ -618,7 +545,7 @@
   },
   {
    "id": "c92f6b234d493afa",
-   "rank": 22,
+   "rank": 20,
    "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
    "summary": "The rupee ended 2026 about 4% lower against the dollar, its ninth straight annual fall, Economic Times reports, after record lows as oil prices and foreign outflows weighed. The Reserve Bank's mix of currency curbs, overseas funding and higher rates secured more than $140 billion, it reports, helping the rupee climb back from its lows when oil eased and foreign investors returned.",
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
