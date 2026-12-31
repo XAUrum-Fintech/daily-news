@@ -1,52 +1,8 @@
 {
   "schema": "macro-events.v1",
-  "generated_at": "2026-12-31T00:27:50Z",
-  "event_count": 49,
+  "generated_at": "2026-12-31T13:05:48Z",
+  "event_count": 48,
   "events": [
-    {
-      "id": "us-jobs-2026-10-02",
-      "kind": "us_jobs",
-      "title": "US jobs report",
-      "status": "released",
-      "scheduled_at": "2026-10-02T08:30:00-04:00",
-      "scheduled_tz": "America/New_York",
-      "metrics": [
-        {
-          "key": "nonfarm_payrolls",
-          "label": "Payrolls",
-          "unit": "thousand_jobs",
-          "actual": 29,
-          "forecast": null,
-          "previous": 133,
-          "previous_first_print": 162
-        },
-        {
-          "key": "unemployment_rate",
-          "label": "Unemployment",
-          "unit": "percent",
-          "actual": 4.2,
-          "forecast": null,
-          "previous": 4.1,
-          "previous_first_print": null
-        }
-      ],
-      "revisions": [
-        {
-          "label": "July",
-          "from": 21,
-          "to": -10
-        },
-        {
-          "label": "August",
-          "from": 162,
-          "to": 133
-        }
-      ],
-      "summary": "September payrolls rose 29,000; unemployment was 4.2 percent.",
-      "forecast_source": null,
-      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "published_at": "2026-10-04T17:59:13Z"
-    },
     {
       "id": "ism-services-2026-10-05",
       "kind": "ism_services_pmi",
