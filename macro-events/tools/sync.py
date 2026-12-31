@@ -208,14 +208,12 @@ VERIFIED_SCHEDULE = [
     ("us_core_pce", 2027, 12, 22, 8, 30, "-05:00",
      "https://www.bea.gov/news/schedule"),
     # ISM: Report Release Date Calendar on ismworld.org (verified 2026-11-19;
-    # Dec 2026 dates confirmed there). 2027 dates are rule-derived
-    # (Manufacturing 1st business day, Services 3rd business day) and
-    # PROVISIONAL until ISM publishes its 2027 calendar; roll corrections
-    # in place (same ids). Release 10:00 am ET. January exception, verified
-    # 2026-12-02 from ISM's own reports: in January Manufacturing is the
-    # 2nd business day (Nov 2026 Mfg report: next release Tue Jan 5, 2027)
-    # and Services the 4th business day (Oct 2026 Services report) — Jan 2027
-    # Services is Thu Jan 7. Feb-Dec 2027 remain rule-derived provisional.
+    # Dec 2026 dates confirmed there). 2027 calendar verified 2026-12-31
+    # against ISM's published 2027 release dates — all Jan-Dec 2027
+    # Manufacturing/Services dates below match it exactly (no corrections
+    # needed). Release 10:00 am ET. January exception: in January
+    # Manufacturing is the 2nd business day (Tue Jan 5, 2027, adjusted for
+    # the New Year's holiday) and Services Thu Jan 7, per ISM's calendar.
     ("ism_mfg_pmi", 2026, 11, 2, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2026, 12, 1, 10, 0, "-05:00",
