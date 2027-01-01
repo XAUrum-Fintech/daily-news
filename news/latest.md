@@ -1,16 +1,12 @@
-# Gold & Silver for Indian buyers · 2027-01-01T04:00Z
+# Gold & silver news — 2027-01-01T05:00Z
 
-> Silver leads final-day rebound; customs tariff values cut for 2027
+Generated 2027-01-01T05:05:25Z
 
-MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final session of 2026, CNBC-TV18 reports, while spot silver jumped 4.41% to $42.15 an ounce in late US trade. From January 1 the CBIC tariff value falls to $1,143 per 10 grams for gold and $1,336 per kg for silver, and the rupee settled at 93.46 per dollar, Reuters reports.
+## Rupee slides to 93.90 as oil surges; silver leads metals rebound
 
-- MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams Thursday, CNBC-TV18 reports.
-- Spot silver jumped 4.41% to $42.15 an ounce and gold rose 1.45% to $3,576.20 in late US trade Thursday, Kitco reports.
-- CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.
-- The US 10-year Treasury yield ended 2026 at 5.2%, its highest final-day level since 1999, Mint reports.
-- The rupee settled at 93.46 per dollar Thursday and is expected to open at 93.55-93.60 on Friday, Reuters reports.
+The rupee fell 44 paise to 93.90 per dollar on the first trading day of 2027 as Brent crude surged on Iran tensions, Economic Times reports, a weaker currency that lifts the rupee cost of imported gold and silver. MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams in 2026's final session, CNBC-TV18 reports.
 
-## Today's brief
+### Today's brief
 
 **Silver leads year-end rebound; gold ends 2026 down**
 
@@ -20,51 +16,104 @@ MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.
 - Reuters says the price dip kept Indian retail demand firm ahead of wedding-season buying, with domestic gold well below its January record.
 - No major macro release is due today; the next calendar event is US ISM manufacturing on Jan 5 at 8:30 pm IST.
 
-## Trending
-- **MCX metals rebound in year's last session**: MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% in the final session of 2026, while spot silver jumped 4.41% in late US trade, reports say. (stories 1, 6, 2)
-- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 3, 18, 17)
-- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 5, 7, 12)
-- **2027 outlooks hinge on the Fed**: The World Gold Council sees two-way risk for gold in 2027, while over half of retail traders in a Kitco survey expect silver gains of 50% or more, reports say. (stories 14, 10)
-- **Tariff base cut; yields and rupee in focus**: CBIC cut gold and silver tariff values from January 1, while the US 10-year yield ended 2026 at 5.2% and the rupee settled at 93.46 per dollar, reports say. (stories 4, 11, 20)
+### Points
 
-## Stories
-1. [Silver surges over 3%, gold rises in final MCX session of 2026](https://www.cnbctv18.com/market/commodities/silver-surges-over-3-pc-gold-rises-final-mcx-session-of-2026-20063544.htm) — *CNBC-TV18*, 2026-12-31T09:40:52Z
-   MCX silver futures rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final trading session of 2026, CNBC-TV18 reports, on bargain hunting and fresh buying after profit-booking. Internationally, gold futures rose 1.43% to $3,575.72 an ounce and silver futures gained 4.03% to $42.11, it reports, despite hawkish Fed December minutes.
-2. [Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets](https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and) — *Kitco*, 2026-12-31T22:31:00Z
-   Spot gold rose 1.45% to $3,576.20 an ounce and silver jumped 4.41% to $42.15 in late US trading on the final day of 2026, Kitco reports, as Middle East escalation concerns and a copper rally after new US import tariffs supported metals despite surging Treasury yields. Silver still ended the year down about 43%, it reports.
-3. [Gold price dip spurs buying in India and China](https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/) — *MINING.COM*, 2026-12-31T15:26:46Z
-   Gold demand in India stayed firm this week as the price correction encouraged retail buying, Reuters reports, with domestic prices around Rs 1,24,400 per 10 grams, over 30% below the January record. Jewellery demand has picked up ahead of the wedding season, the report says.
-4. [CBIC revises gold, silver import tariff values from January 1; check new rates](https://www.7globe.in/cbic-revises-gold-silver-import-tariff-values-from-january-1-check-new-rates/) — *7Globe*, 2027-01-01T03:00:26Z
-   The CBIC has cut the customs tariff value of gold to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, down from $1,185 and $1,398 since December 16, 7Globe reports. The values, notified on December 31, set the base for assessing duty on specified imports; the duty rates themselves are unchanged.
-5. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — *Mint*, 2026-12-31T19:02:02Z
-   Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.
-6. [Gold, silver stage year-end recovery: Can precious metals climb further in 2027? Expert decodes key levels](https://www.businesstoday.in/markets/stocks/story/gold-silver-stage-year-end-recovery-can-precious-metals-climb-further-in-2027-expert-decodes-key-levels-576577-2026-12-31) — *Business Today*, 2026-12-31T07:06:57Z
-   MCX gold traded around Rs 1,24,301 per 10 grams, up 1.02%, and silver climbed 2.63% to Rs 1,49,100 per kg on Thursday, Business Today reports, as West Asia tensions revived safe-haven demand and lifted crude, partly offset by a stronger dollar on hawkish Fed expectations.
-7. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — *BullionVault*, 2026-12-31T12:38:07Z
-   Gold fixed around $3,550 an ounce in London on the final day of 2026, down over 17% for the year and more than $2,000 below its end-January record, BullionVault reports. Silver traded below $42 at its last midday auction, down almost 42% in 2026, its steepest annual fall since 1981.
-8. [Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%](https://www.fxempire.com/forecasts/article/gold-news-gold-rally-defies-stronger-dollar-as-10-year-yield-tops-5-2-1657135) — *FXEmpire*, 2026-12-31T19:44:57Z
-   Spot gold rebounded from $3,509.15 an ounce on Thursday despite a stronger dollar and rising yields, with the 10-year US Treasury yield above 5.2%, FXEmpire reports. The recovery put a potential closing price reversal bottom in focus after a prolonged decline from December's main top at $3,854.38.
-9. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — *RBI*, 2026-12-31T13:00:00Z
-   The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
-10. [Over 50% of retail investors see silver prices above $60/oz in 2027, experts predict silver in top spot once rally resumes](https://www.kitco.com/news/article/2026-12-31/over-50-retail-investors-see-silver-prices-above-60oz-2027-experts-predict) — *Kitco*, 2026-12-31T22:02:15Z
-   More than half of retail traders in Kitco News' annual silver survey expect gains of 50% to 100% or more in 2027, Kitco reports, while analysts forecast a $35 to $75 an ounce range for the year. Heraeus sees silver potentially nearly doubling from recent lows, and ING forecasts a $49 average for 2027, rising to $54 in the fourth quarter.
-11. [US Treasury Benchmark Ends the Year at Highest Level Since 1999](https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html) — *Mint*, 2026-12-31T22:02:23Z
-   The US 10-year Treasury yield climbed to 5.2% on the final trading day of 2026, the highest closing level for a year's last day since 1999, Mint reports via Bloomberg. The two-year yield approached 5%, its highest since May 2024, as inflation concerns kept investors wary, it reports.
-12. [Oil top gainer among commodities in 2026, precious metals take a beating](https://www.mining.com/web/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/) — *MINING.COM*, 2026-12-31T19:25:00Z
-   Oil was 2026's biggest commodity gainer as the Iran war disrupted Strait of Hormuz flows, while precious metals suffered steep losses on higher rates and a stronger dollar, Reuters reports via MINING.COM. Gold fell about 37% from its January record of $5,594.82 for its biggest annual decline since 2013, and silver lost about 43%, it reports.
-13. [CFTC CoTs: Managed Money is Short Silver for the First Time Since Feb 2024](https://www.schiffgold.com/exploring-finance/cftc-cots-managed-money-is-short-silver-for-the-first-time-since-feb-2024) — *SchiffGold*, 2026-12-31T15:41:02Z
-   The CFTC Commitments of Traders report published on December 30 for the period ending December 28 shows managed money net short silver futures, SchiffGold reports, with open interest in the market having collapsed. It says fund positioning is again driving silver prices after a long stretch in which it had less control.
-14. [Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067) — *ET Retail*, 2026-12-31T09:26:53Z
-   The World Gold Council sees gold possibly declining 10-15% in 2027 if US interest rates stay persistently higher and the dollar strengthens, or gaining 10-20%, potentially more under pronounced stress, if the economy deteriorates and yields fall, ET Retail reports. Gold had declined 16% through November 2026, it reports.
-15. [SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms](https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms) — *Economic Times*, 2026-12-31T12:02:18Z
-   SEBI has notified stricter rules for the physical storage of gold and silver held by mutual fund ETFs, alongside an eight-year tenure cap for depository managing directors, Economic Times reports. The amendments were approved on December 22 and published in the Official Gazette on December 30.
-16. [RBI Flags Rising Stress in Gold Loans as NBFC Delinquencies and LTV Ratios Increase](https://www.angelone.in/news/economy/rbi-flags-rising-stress-in-gold-loans-as-nbfc-delinquencies-and-ltv-ratios-increase) — *Angel One*, 2026-12-31T07:56:09Z
-   The RBI's December Financial Stability Report flags rising delinquencies and loan-to-value ratios in gold loans, especially at NBFCs, Angel One reports. Average NBFC gold-loan LTV reached 85.4% in November against 74.3% for banks as falling gold prices eroded collateral cover, though the RBI sees no significant systemic risk for now.
-17. [Indian Jewellery Retail: Resilient Growth in 2026, Strategic Transformation Ahead in 2027](https://www.orozonejewelnews.in/article/indian-jewellery-retail-resilient-growth-in-2026-strategic-transformation-ahead-in-2027) — *Orozone Jewel News*, 2026-12-31T10:03:29Z
-   India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to about Rs 3.62 lakh crore, World Gold Council figures cited by Orozone Jewel News show. CRISIL Ratings projects organised retailers' revenue to grow 21-23% in FY2027 despite a 4-6% volume contraction, it reports.
-18. [Jewellery Stocks In Red: Kalyan Jewellers Slips 8%; Sky Gold, Titan, TBZ, Senco Among Top Losers](https://www.ndtvprofit.com/markets/jewellery-stocks-in-red-kalyan-jewellers-slips-8-sky-gold-tbz-senco-among-top-losers-12533227) — *NDTV Profit*, 2026-12-31T04:20:00Z
-   Kalyan Jewellers fell over 8% on Thursday and Sky Gold, Titan, Senco Gold and TBZ also declined, NDTV Profit reports, amid the gold and silver correction and fears of further Fed hikes. Kalyan faced extra pressure after Emkay Global channel checks put its Q3FY27 revenue growth at about 23%, below earlier quarters.
-19. [Rupee falls for ninth year as oil, outflows test RBI defences](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms) — *Economic Times*, 2026-12-31T10:56:15Z
-   The rupee ended 2026 about 4% lower against the dollar, its ninth straight annual fall, Economic Times reports, after record lows as oil prices and foreign outflows weighed. The Reserve Bank's mix of currency curbs, overseas funding and higher rates secured more than $140 billion, it reports, helping the rupee climb back from its lows when oil eased and foreign investors returned.
-20. [Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence](https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/) — *Reuters*, 2027-01-01T03:32:38Z
-   The rupee is expected to open marginally weaker at 93.55-93.60 per dollar on Friday after settling at 93.46 on Thursday, Reuters reports, with traders reckoning a slip towards 94 could draw central bank intervention. The currency ended 2026 down about 4% despite recovering from record lows.
+- The rupee fell 44 paise to 93.90 per dollar Friday as Brent crude surged on Iran tensions, Economic Times reports.
+- MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams Thursday, CNBC-TV18 reports.
+- Spot silver jumped 4.41% to $42.15 an ounce and gold rose 1.45% to $3,576.20 in late US trade Thursday, Kitco reports.
+- CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.
+- J.P. Morgan expects gold to average $4,100 an ounce in 2027 and silver $50.50, Kitco reports.
+
+### Trending
+
+**Rupee weakens as oil jumps on Iran fears** — The rupee fell 44 paise to 93.90 per dollar as Brent crude surged on possible strikes on Iran, raising India's import-bill and dollar-demand worries, Economic Times reports.
+
+**MCX metals rebound in year's last session** — MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% in the final session of 2026, while spot silver jumped 4.41% in late US trade, reports say.
+
+**Price dip draws Indian buyers back** — Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports.
+
+**2026: gold's worst year since 2013** — Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say.
+
+**2027 outlooks hinge on the Fed** — J.P. Morgan expects gold to average $4,100 an ounce in 2027 as inflation cools, while the World Gold Council sees two-way risk, reports say.
+
+### Stories
+
+1. [Silver surges over 3%, gold rises in final MCX session of 2026](https://www.cnbctv18.com/market/commodities/silver-surges-over-3-pc-gold-rises-final-mcx-session-of-2026-20063544.htm) — CNBC-TV18
+
+MCX silver futures rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final trading session of 2026, CNBC-TV18 reports, on bargain hunting and fresh buying after profit-booking. Internationally, gold futures rose 1.43% to $3,575.72 an ounce and silver futures gained 4.03% to $42.11, it reports, despite hawkish Fed December minutes.
+
+2. [Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms) — Economic Times
+
+The rupee weakened 44 paise to 93.90 per dollar on the first trading day of 2027 as Brent crude surged on reports of possible strikes on Iran, Economic Times reports. Worries over oil shipments through the Strait of Hormuz raised concerns over India's import bill and dollar demand, while the dollar index and Treasury yields climbed, it reports.
+
+3. [Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets](https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and) — Kitco
+
+Spot gold rose 1.45% to $3,576.20 an ounce and silver jumped 4.41% to $42.15 in late US trading on the final day of 2026, Kitco reports, as Middle East escalation concerns and a copper rally after new US import tariffs supported metals despite surging Treasury yields. Silver still ended the year down about 43%, it reports.
+
+4. [Gold price dip spurs buying in India and China](https://www.mining.com/web/gold-price-dip-spurs-buying-in-india-and-china/) — MINING.COM
+
+Gold demand in India stayed firm this week as the price correction encouraged retail buying, Reuters reports, with domestic prices around Rs 1,24,400 per 10 grams, over 30% below the January record. Jewellery demand has picked up ahead of the wedding season, the report says.
+
+5. [CBIC revises gold, silver import tariff values from January 1; check new rates](https://www.7globe.in/cbic-revises-gold-silver-import-tariff-values-from-january-1-check-new-rates/) — 7Globe
+
+The CBIC has cut the customs tariff value of gold to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, down from $1,185 and $1,398 since December 16, 7Globe reports. The values, notified on December 31, set the base for assessing duty on specified imports; the duty rates themselves are unchanged.
+
+6. [Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan](https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and) — Kitco
+
+J.P. Morgan strategists expect gold to recover to $4,500 an ounce by the fourth quarter of 2027, averaging $4,100 for the year, as oil prices ease, inflation cools and the Federal Reserve eventually pauses, Kitco reports. The firm sees silver reaching $56 an ounce by year-end and averaging $50.50, while warning near-term risks remain if rates keep rising, it reports.
+
+7. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — Mint
+
+Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.
+
+8. [Gold, silver stage year-end recovery: Can precious metals climb further in 2027? Expert decodes key levels](https://www.businesstoday.in/markets/stocks/story/gold-silver-stage-year-end-recovery-can-precious-metals-climb-further-in-2027-expert-decodes-key-levels-576577-2026-12-31) — Business Today
+
+MCX gold traded around Rs 1,24,301 per 10 grams, up 1.02%, and silver climbed 2.63% to Rs 1,49,100 per kg on Thursday, Business Today reports, as West Asia tensions revived safe-haven demand and lifted crude, partly offset by a stronger dollar on hawkish Fed expectations.
+
+9. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — BullionVault
+
+Gold fixed around $3,550 an ounce in London on the final day of 2026, down over 17% for the year and more than $2,000 below its end-January record, BullionVault reports. Silver traded below $42 at its last midday auction, down almost 42% in 2026, its steepest annual fall since 1981.
+
+10. [Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%](https://www.fxempire.com/forecasts/article/gold-news-gold-rally-defies-stronger-dollar-as-10-year-yield-tops-5-2-1657135) — FXEmpire
+
+Spot gold rebounded from $3,509.15 an ounce on Thursday despite a stronger dollar and rising yields, with the 10-year US Treasury yield above 5.2%, FXEmpire reports. The recovery put a potential closing price reversal bottom in focus after a prolonged decline from December's main top at $3,854.38.
+
+11. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — RBI
+
+The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
+
+12. [US Treasury Benchmark Ends the Year at Highest Level Since 1999](https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html) — Mint
+
+The US 10-year Treasury yield climbed to 5.2% on the final trading day of 2026, the highest closing level for a year's last day since 1999, Mint reports via Bloomberg. The two-year yield approached 5%, its highest since May 2024, as inflation concerns kept investors wary, it reports.
+
+13. [Oil top gainer among commodities in 2026, precious metals take a beating](https://www.mining.com/web/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/) — MINING.COM
+
+Oil was 2026's biggest commodity gainer as the Iran war disrupted Strait of Hormuz flows, while precious metals suffered steep losses on higher rates and a stronger dollar, Reuters reports via MINING.COM. Gold fell about 37% from its January record of $5,594.82 for its biggest annual decline since 2013, and silver lost about 43%, it reports.
+
+14. [CFTC CoTs: Managed Money is Short Silver for the First Time Since Feb 2024](https://www.schiffgold.com/exploring-finance/cftc-cots-managed-money-is-short-silver-for-the-first-time-since-feb-2024) — SchiffGold
+
+The CFTC Commitments of Traders report published on December 30 for the period ending December 28 shows managed money net short silver futures, SchiffGold reports, with open interest in the market having collapsed. It says fund positioning is again driving silver prices after a long stretch in which it had less control.
+
+15. [Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067) — ET Retail
+
+The World Gold Council sees gold possibly declining 10-15% in 2027 if US interest rates stay persistently higher and the dollar strengthens, or gaining 10-20%, potentially more under pronounced stress, if the economy deteriorates and yields fall, ET Retail reports. Gold had declined 16% through November 2026, it reports.
+
+16. [SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms](https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms) — Economic Times
+
+SEBI has notified stricter rules for the physical storage of gold and silver held by mutual fund ETFs, alongside an eight-year tenure cap for depository managing directors, Economic Times reports. The amendments were approved on December 22 and published in the Official Gazette on December 30.
+
+17. [RBI Flags Rising Stress in Gold Loans as NBFC Delinquencies and LTV Ratios Increase](https://www.angelone.in/news/economy/rbi-flags-rising-stress-in-gold-loans-as-nbfc-delinquencies-and-ltv-ratios-increase) — Angel One
+
+The RBI's December Financial Stability Report flags rising delinquencies and loan-to-value ratios in gold loans, especially at NBFCs, Angel One reports. Average NBFC gold-loan LTV reached 85.4% in November against 74.3% for banks as falling gold prices eroded collateral cover, though the RBI sees no significant systemic risk for now.
+
+18. [Indian Jewellery Retail: Resilient Growth in 2026, Strategic Transformation Ahead in 2027](https://www.orozonejewelnews.in/article/indian-jewellery-retail-resilient-growth-in-2026-strategic-transformation-ahead-in-2027) — Orozone Jewel News
+
+India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to about Rs 3.62 lakh crore, World Gold Council figures cited by Orozone Jewel News show. CRISIL Ratings projects organised retailers' revenue to grow 21-23% in FY2027 despite a 4-6% volume contraction, it reports.
+
+19. [Jewellery Stocks In Red: Kalyan Jewellers Slips 8%; Sky Gold, Titan, TBZ, Senco Among Top Losers](https://www.ndtvprofit.com/markets/jewellery-stocks-in-red-kalyan-jewellers-slips-8-sky-gold-tbz-senco-among-top-losers-12533227) — NDTV Profit
+
+Kalyan Jewellers fell over 8% on Thursday and Sky Gold, Titan, Senco Gold and TBZ also declined, NDTV Profit reports, amid the gold and silver correction and fears of further Fed hikes. Kalyan faced extra pressure after Emkay Global channel checks put its Q3FY27 revenue growth at about 23%, below earlier quarters.
+
+20. [Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence](https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/) — Reuters
+
+The rupee is expected to open marginally weaker at 93.55-93.60 per dollar on Friday after settling at 93.46 on Thursday, Reuters reports, with traders reckoning a slip towards 94 could draw central bank intervention. The currency ended 2026 down about 4% despite recovering from record lows.
