@@ -175,7 +175,8 @@ VERIFIED_SCHEDULE = [
     # 2026-12-11: pruned india_cpi 2026-09-14 ahead of its ~Dec 13 age-out;
     # 2026-12-28: pruned us_core_pce 2026-09-30 ahead of its ~Dec 29 age-out;
     # 2026-12-29: pruned ism_mfg_pmi 2026-10-01 ahead of its ~Dec 30 age-out;
-    # next: ism_services_pmi 2026-10-05 ~Jan 3)
+    # 2027-01-02: pruned ism_services_pmi 2026-10-05 ahead of its ~Jan 3
+    # age-out; next: india_cpi 2026-10-12 ~Jan 10, us_cpi 2026-10-14 ~Jan 12)
     # until step 2 gains a past cutoff.
     ("us_core_pce", 2026, 10, 29, 8, 30, "-04:00",
      "https://www.bea.gov/news/schedule"),
@@ -241,8 +242,6 @@ VERIFIED_SCHEDULE = [
     ("ism_mfg_pmi", 2027, 11, 1, 10, 0, "-04:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_mfg_pmi", 2027, 12, 1, 10, 0, "-05:00",
-     "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
-    ("ism_services_pmi", 2026, 10, 5, 10, 0, "-04:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
     ("ism_services_pmi", 2026, 11, 4, 10, 0, "-05:00",
      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"),
