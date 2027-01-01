@@ -1,4 +1,4 @@
-# Gold & silver news — 2027-01-01T08:00Z
+# Gold & silver news — 2027-01-01T10:00Z
 
 ## Today's brief
 
@@ -18,7 +18,7 @@ The rupee fell 44 paise to 93.90 per dollar on the first trading day of 2027 as 
 - MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.
 - FXEmpire's base case sees two quarter-point Fed hikes in 2027, lifting the target range to 4.50%-4.75% and supporting the dollar.
 - CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.
-- MCX silver rose 3.04% to about Rs 1.49 lakh per kg and gold 0.73% to about Rs 1.23 lakh per 10 grams Thursday, CNBC-TV18 reports.
+- The dollar index starts 2027 at 107.45 after a 9.32% gain in 2026, with 110.15 the next test, FXEmpire reports.
 
 ## Trending
 
@@ -63,17 +63,17 @@ J.P. Morgan expects gold to average $4,100 an ounce in 2027 as inflation cools, 
 8. [Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar](https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249) — FXEmpire, 2027-01-01T07:02:09Z
    FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.
 
-9. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — Mint, 2026-12-31T19:02:02Z
+9. [Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12](https://www.fxempire.com/forecasts/article/forex-forecast-2027-dxy-eyes-110-15-as-eur-usd-breaks-trendline-usd-jpy-tests-164-12-1657272) — FXEmpire, 2027-01-01T09:01:52Z
+   The US dollar index starts 2027 at 107.45 after its best year since 2015, gaining 9.32% in 2026, FXEmpire reports, and could stay firm in the first quarter while it holds above 101.65, with 110.15 the next test. A stronger dollar tends to weigh on gold and silver and lifts their rupee cost for Indian buyers; the Fed's first 2027 decision is due on January 27, it reports.
+
+10. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — Mint, 2026-12-31T19:02:02Z
    Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.
 
-10. [Gold, silver stage year-end recovery: Can precious metals climb further in 2027? Expert decodes key levels](https://www.businesstoday.in/markets/stocks/story/gold-silver-stage-year-end-recovery-can-precious-metals-climb-further-in-2027-expert-decodes-key-levels-576577-2026-12-31) — Business Today, 2026-12-31T07:06:57Z
+11. [Gold, silver stage year-end recovery: Can precious metals climb further in 2027? Expert decodes key levels](https://www.businesstoday.in/markets/stocks/story/gold-silver-stage-year-end-recovery-can-precious-metals-climb-further-in-2027-expert-decodes-key-levels-576577-2026-12-31) — Business Today, 2026-12-31T07:06:57Z
    MCX gold traded around Rs 1,24,301 per 10 grams, up 1.02%, and silver climbed 2.63% to Rs 1,49,100 per kg on Thursday, Business Today reports, as West Asia tensions revived safe-haven demand and lifted crude, partly offset by a stronger dollar on hawkish Fed expectations.
 
-11. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — BullionVault, 2026-12-31T12:38:07Z
+12. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — BullionVault, 2026-12-31T12:38:07Z
    Gold fixed around $3,550 an ounce in London on the final day of 2026, down over 17% for the year and more than $2,000 below its end-January record, BullionVault reports. Silver traded below $42 at its last midday auction, down almost 42% in 2026, its steepest annual fall since 1981.
-
-12. [Gold (XAU/USD) Price Forecast: Support Holds as Bearish Trend Persists](https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bearish-trend-persists-1657213) — FXEmpire, 2026-12-31T22:11:01Z
-   Gold found support near $3,509 an ounce on Thursday and rallied to a two-day high of $3,594, FXEmpire reports, but it says the broader technical picture remains bearish below the 10-day moving average near $3,601. It puts the November low of $3,426 as the next support zone if $3,509 does not hold.
 
 13. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — RBI, 2026-12-31T13:00:00Z
    The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
