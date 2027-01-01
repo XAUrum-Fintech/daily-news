@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2027-01-01T12:00Z",
-  "generated_at": "2027-01-01T12:03:49Z",
+  "edition_id": "2027-01-01T13:00Z",
+  "generated_at": "2027-01-01T13:02:11Z",
   "window": {
-    "from": "2027-01-01T11:00:00Z",
-    "to": "2027-01-01T12:00:00Z"
+    "from": "2027-01-01T12:00:00Z",
+    "to": "2027-01-01T13:00:00Z"
   },
   "insights": {
     "headline": "Rupee closes at 93.55 as oil jumps; MCX gold, silver flat",
@@ -14,33 +14,34 @@
       "MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.",
       "India's forex reserves rose $1.56 billion to $702.43 billion in the week to December 25, as gold reserves fell to $91.26 billion, Moneycontrol reports.",
       "CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.",
-      "FXEmpire's base case sees two quarter-point Fed hikes in 2027, lifting the target range to 4.50%-4.75% and supporting the dollar."
+      "India's benchmark bond yield climbed to 7.3418%, a two-month high, as a US Treasury selloff and higher oil weighed, Economic Times reports."
     ],
     "brief": {
       "schema": "orob-brief.v1",
-      "brief_id": "2027-01-01-1330",
+      "brief_id": "2027-01-01-1832",
       "date": "2027-01-01",
-      "generated_at": "2027-01-01T08:00:39Z",
-      "slot": "midday",
-      "expires_at": "2027-01-01T13:00:00Z",
-      "headline": "MCX gold, silver flat; rupee slides on oil",
-      "summary": "MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday as the rupee fell to 93.90.",
+      "generated_at": "2027-01-01T13:02:11Z",
+      "slot": "evening",
+      "expires_at": "2027-01-01T18:29:00Z",
+      "headline": "MCX metals flat as oil, yields pressure rupee",
+      "summary": "MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; the rupee closed at 93.55.",
       "bullets": [
         {
-          "text": "CNBC-TV18 links the quiet start to muted New Year trading after Thursday's rebound, with global cues awaited on Monday.",
+          "text": "CNBC-TV18 links the quiet session to muted New Year trading after Thursday's rebound, with global cues awaited on Monday.",
           "item_ids": [
-            "fb3a6a42a6f45cd6"
+            "fb3a6a42a6f45cd6",
+            "ad424fcf277836b9"
           ]
         },
         {
-          "text": "Economic Times says Brent crude surged on Iran tensions, lifting India's import-bill worries and the rupee cost of bullion.",
+          "text": "The Hindu BusinessLine says higher oil and a stronger dollar weighed on the rupee, keeping imported bullion costly in rupee terms.",
           "item_ids": [
-            "f434a442178ba1c1",
-            "6a1fc020bccf0dc0"
+            "a070a3a444487637",
+            "f729c64c46062dd2"
           ]
         },
         {
-          "text": "No major macro release is due today; the next calendar event is US ISM manufacturing on Jan 5 at 8:30 pm IST.",
+          "text": "Watch Monday's global reopen and Tuesday's ISM manufacturing PMI at 8:30 pm IST for the next cue on yields and the dollar.",
           "item_ids": []
         }
       ]
@@ -54,7 +55,7 @@
         "a070a3a444487637",
         "f434a442178ba1c1",
         "65fe18bd4183422a",
-        "6a1fc020bccf0dc0"
+        "f729c64c46062dd2"
       ]
     },
     {
@@ -501,16 +502,16 @@
       "breaking": false
     },
     {
-      "id": "ab2d8f4ddf396081",
+      "id": "f729c64c46062dd2",
       "rank": 17,
-      "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
-      "summary": "Indian government bonds fell on Friday as US Treasury yields climbed and oil prices rose, Economic Times reports, with the 2036 bond yield reaching 7.3376% ahead of a planned Rs 360 billion debt auction. Higher yields raise the opportunity cost of holding gold, which pays no interest.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "summary": "Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
       "source": "Economic Times",
       "source_domain": "economictimes.indiatimes.com",
       "publisher_id": "economic-times",
-      "published_at": "2027-01-01T04:39:46Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ab2d8f4ddf396081.jpg",
+      "published_at": "2027-01-01T12:27:41Z",
+      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/f729c64c46062dd2.jpg",
       "image_kind": "photo",
       "tags": [
         "gold",

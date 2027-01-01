@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2027-01-01T12:00Z
+# Gold & Silver for Indian buyers · 2027-01-01T13:00Z
 
 > Rupee closes at 93.55 as oil jumps; MCX gold, silver flat
 
@@ -8,20 +8,20 @@ The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on I
 - MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.
 - India's forex reserves rose $1.56 billion to $702.43 billion in the week to December 25, as gold reserves fell to $91.26 billion, Moneycontrol reports.
 - CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.
-- FXEmpire's base case sees two quarter-point Fed hikes in 2027, lifting the target range to 4.50%-4.75% and supporting the dollar.
+- India's benchmark bond yield climbed to 7.3418%, a two-month high, as a US Treasury selloff and higher oil weighed, Economic Times reports.
 
 ## Today's brief
 
-**MCX gold, silver flat; rupee slides on oil**
+**MCX metals flat as oil, yields pressure rupee**
 
-MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday as the rupee fell to 93.90.
+MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; the rupee closed at 93.55.
 
-- CNBC-TV18 links the quiet start to muted New Year trading after Thursday's rebound, with global cues awaited on Monday.
-- Economic Times says Brent crude surged on Iran tensions, lifting India's import-bill worries and the rupee cost of bullion.
-- No major macro release is due today; the next calendar event is US ISM manufacturing on Jan 5 at 8:30 pm IST.
+- CNBC-TV18 links the quiet session to muted New Year trading after Thursday's rebound, with global cues awaited on Monday.
+- The Hindu BusinessLine says higher oil and a stronger dollar weighed on the rupee, keeping imported bullion costly in rupee terms.
+- Watch Monday's global reopen and Tuesday's ISM manufacturing PMI at 8:30 pm IST for the next cue on yields and the dollar.
 
 ## Trending
-- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion despite a $2.03 billion fall in gold holdings, reports say. (stories 1, 2, 7, 24)
+- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion despite a $2.03 billion fall in gold holdings, reports say. (stories 1, 2, 7, 17)
 - **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after silver jumped 3.04% in 2026's final session, reports say. (stories 3, 4, 5)
 - **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 6, 23, 22)
 - **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 12, 14, 18)
@@ -60,8 +60,8 @@ MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Fri
    The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
 16. [US Treasury Benchmark Ends the Year at Highest Level Since 1999](https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html) — *Mint*, 2026-12-31T22:02:23Z
    The US 10-year Treasury yield climbed to 5.2% on the final trading day of 2026, the highest closing level for a year's last day since 1999, Mint reports via Bloomberg. The two-year yield approached 5%, its highest since May 2024, as inflation concerns kept investors wary, it reports.
-17. [India bonds extend losses into 2027, track US Treasury yields, debt auction](https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms) — *Economic Times*, 2027-01-01T04:39:46Z
-   Indian government bonds fell on Friday as US Treasury yields climbed and oil prices rose, Economic Times reports, with the 2036 bond yield reaching 7.3376% ahead of a planned Rs 360 billion debt auction. Higher yields raise the opportunity cost of holding gold, which pays no interest.
+17. [US Treasury selloff drags India bonds to 2-month low](https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms) — *Economic Times*, 2027-01-01T12:27:41Z
+   Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.
 18. [Oil top gainer among commodities in 2026, precious metals take a beating](https://www.mining.com/web/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/) — *MINING.COM*, 2026-12-31T19:25:00Z
    Oil was 2026's biggest commodity gainer as the Iran war disrupted Strait of Hormuz flows, while precious metals suffered steep losses on higher rates and a stronger dollar, Reuters reports via MINING.COM. Gold fell about 37% from its January record of $5,594.82 for its biggest annual decline since 2013, and silver lost about 43%, it reports.
 19. [CFTC CoTs: Managed Money is Short Silver for the First Time Since Feb 2024](https://www.schiffgold.com/exploring-finance/cftc-cots-managed-money-is-short-silver-for-the-first-time-since-feb-2024) — *SchiffGold*, 2026-12-31T15:41:02Z
