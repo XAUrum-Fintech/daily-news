@@ -1,16 +1,16 @@
 {
  "schema": "orob-news.v1",
- "edition_id": "2027-01-01T10:00Z",
- "generated_at": "2027-01-01T10:01:00Z",
+ "edition_id": "2027-01-01T11:00Z",
+ "generated_at": "2027-01-01T11:00:06Z",
  "window": {
-  "from": "2027-01-01T09:00:00Z",
-  "to": "2027-01-01T10:00:00Z"
+  "from": "2027-01-01T10:00:00Z",
+  "to": "2027-01-01T11:00:00Z"
  },
  "insights": {
-  "headline": "Rupee slides to 93.90 as oil surges; MCX gold flat, silver edges up",
-  "summary": "The rupee fell 44 paise to 93.90 per dollar on the first trading day of 2027 as Brent crude surged on Iran tensions, Economic Times reports, a weaker currency that lifts the rupee cost of imported gold and silver. MCX gold and silver traded nearly flat at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg on Friday, CNBC-TV18 reports.",
+  "headline": "Rupee closes at 93.55 as oil jumps; MCX gold, silver flat",
+  "summary": "The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on Iran-war worries and the dollar strengthened, The Hindu BusinessLine reports, keeping imported bullion costly in rupee terms. MCX gold and silver traded nearly flat at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, CNBC-TV18 reports.",
   "points": [
-   "The rupee fell 44 paise to 93.90 per dollar Friday as Brent crude surged on Iran tensions, Economic Times reports.",
+   "The rupee closed at 93.55 per dollar Friday, down 0.1%, as oil jumped 7% on Iran-war worries, The Hindu BusinessLine reports.",
    "MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.",
    "FXEmpire's base case sees two quarter-point Fed hikes in 2027, lifting the target range to 4.50%-4.75% and supporting the dollar.",
    "CBIC cut the gold tariff value to $1,143 per 10 grams and silver to $1,336 per kg from January 1, 2027, 7Globe reports.",
@@ -49,8 +49,9 @@
  "trending": [
   {
    "title": "Rupee weakens as oil jumps on Iran fears",
-   "summary": "The rupee fell 44 paise to 93.90 per dollar as Brent crude surged on possible strikes on Iran, raising India's import-bill and dollar-demand worries, Economic Times reports.",
+   "summary": "The rupee closed at 93.55 per dollar, down 0.1%, after oil jumped 7% on Iran-war worries, raising India's import-bill and dollar-demand concerns, reports say.",
    "item_ids": [
+    "a070a3a444487637",
     "f434a442178ba1c1",
     "6a1fc020bccf0dc0"
    ]
@@ -95,8 +96,32 @@
  ],
  "items": [
   {
-   "id": "f434a442178ba1c1",
+   "id": "a070a3a444487637",
    "rank": 1,
+   "title": "Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries",
+   "summary": "The rupee closed at 93.55 per dollar on Friday, down 0.1%, as higher oil prices and a stronger dollar weighed in thin holiday trade, The Hindu BusinessLine reports. Oil jumped 7% on Thursday after US officials met on next steps in the Iran war, and traders say a move near 94 could draw RBI intervention, it reports.",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2027-01-01T10:10:23Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a070a3a444487637.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "rupee",
+    "india",
+    "gold"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "f434a442178ba1c1",
+   "rank": 2,
    "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
    "summary": "The rupee weakened 44 paise to 93.90 per dollar on the first trading day of 2027 as Brent crude surged on reports of possible strikes on Iran, Economic Times reports. Worries over oil shipments through the Strait of Hormuz raised concerns over India's import bill and dollar demand, while the dollar index and Treasury yields climbed, it reports.",
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms",
@@ -120,7 +145,7 @@
   },
   {
    "id": "fb3a6a42a6f45cd6",
-   "rank": 2,
+   "rank": 3,
    "title": "Gold, silver prices trade flat on MCX on January 1; check latest futures rates",
    "summary": "MCX gold futures for February delivery traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver futures for March delivery at about Rs 1.50 lakh per kg, down 0.02%, on Friday, CNBC-TV18 reports, in muted New Year trading after Thursday's rebound. Gold fell nearly 17.5% in 2026 and silver around 41%, it reports.",
    "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm",
@@ -149,7 +174,7 @@
   },
   {
    "id": "ad424fcf277836b9",
-   "rank": 3,
+   "rank": 4,
    "title": "Silver surges over 3%, gold rises in final MCX session of 2026",
    "summary": "MCX silver futures rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final trading session of 2026, CNBC-TV18 reports, on bargain hunting and fresh buying after profit-booking. Internationally, gold futures rose 1.43% to $3,575.72 an ounce and silver futures gained 4.03% to $42.11, it reports, despite hawkish Fed December minutes.",
    "url": "https://www.cnbctv18.com/market/commodities/silver-surges-over-3-pc-gold-rises-final-mcx-session-of-2026-20063544.htm",
@@ -199,7 +224,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "55a04241edc93eb9",
@@ -222,7 +247,7 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 5
+   "rank": 6
   },
   {
    "id": "9f064397188b174b",
@@ -250,11 +275,11 @@
    "related_urls": [
     "https://gazettetracker.com/g/CG-DL-E-31122026-279220"
    ],
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "473b1f9c4456950c",
-   "rank": 7,
+   "rank": 8,
    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
    "summary": "J.P. Morgan strategists expect gold to recover to $4,500 an ounce by the fourth quarter of 2027, averaging $4,100 for the year, as oil prices ease, inflation cools and the Federal Reserve eventually pauses, Kitco reports. The firm sees silver reaching $56 an ounce by year-end and averaging $50.50, while warning near-term risks remain if rates keep rising, it reports.",
    "url": "https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and",
@@ -279,7 +304,7 @@
   },
   {
    "id": "9c6ff5db51a9fd10",
-   "rank": 8,
+   "rank": 9,
    "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar",
    "summary": "FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.",
    "url": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249",
@@ -304,7 +329,7 @@
   },
   {
    "id": "268f4d0ca5dbe508",
-   "rank": 9,
+   "rank": 10,
    "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12",
    "summary": "The US dollar index starts 2027 at 107.45 after its best year since 2015, gaining 9.32% in 2026, FXEmpire reports, and could stay firm in the first quarter while it holds above 101.65, with 110.15 the next test. A stronger dollar tends to weigh on gold and silver and lifts their rupee cost for Indian buyers; the Fed's first 2027 decision is due on January 27, it reports.",
    "url": "https://www.fxempire.com/forecasts/article/forex-forecast-2027-dxy-eyes-110-15-as-eur-usd-breaks-trendline-usd-jpy-tests-164-12-1657272",
@@ -329,7 +354,7 @@
   },
   {
    "id": "2319b2c66868a889",
-   "rank": 10,
+   "rank": 11,
    "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
    "summary": "Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.",
    "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
@@ -352,7 +377,7 @@
   },
   {
    "id": "68830f23a1859f3e",
-   "rank": 11,
+   "rank": 12,
    "title": "Gold, silver stage year-end recovery: Can precious metals climb further in 2027? Expert decodes key levels",
    "summary": "MCX gold traded around Rs 1,24,301 per 10 grams, up 1.02%, and silver climbed 2.63% to Rs 1,49,100 per kg on Thursday, Business Today reports, as West Asia tensions revived safe-haven demand and lifted crude, partly offset by a stronger dollar on hawkish Fed expectations.",
    "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-stage-year-end-recovery-can-precious-metals-climb-further-in-2027-expert-decodes-key-levels-576577-2026-12-31",
@@ -397,7 +422,7 @@
    "breaking": false,
    "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/e7887812003147db.jpg",
    "image_kind": "photo",
-   "rank": 12,
+   "rank": 13,
    "related_urls": [
     "https://www.fxstreet.com/news/gold-gains-on-final-trading-day-of-2026-but-hawkish-fed-limits-upside-202612311034"
    ]
@@ -423,11 +448,11 @@
     "gold"
    ],
    "breaking": false,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "f71c37ba0bfd095e",
-   "rank": 14,
+   "rank": 15,
    "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
    "summary": "The US 10-year Treasury yield climbed to 5.2% on the final trading day of 2026, the highest closing level for a year's last day since 1999, Mint reports via Bloomberg. The two-year yield approached 5%, its highest since May 2024, as inflation concerns kept investors wary, it reports.",
    "url": "https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html",
@@ -452,7 +477,7 @@
   },
   {
    "id": "ab2d8f4ddf396081",
-   "rank": 15,
+   "rank": 16,
    "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
    "summary": "Indian government bonds fell on Friday as US Treasury yields climbed and oil prices rose, Economic Times reports, with the 2036 bond yield reaching 7.3376% ahead of a planned Rs 360 billion debt auction. Higher yields raise the opportunity cost of holding gold, which pays no interest.",
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
@@ -495,7 +520,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "2e87252d93c276d7",
@@ -518,11 +543,11 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "7ce881f38330af92",
-   "rank": 18,
+   "rank": 19,
    "title": "Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council",
    "summary": "The World Gold Council sees gold possibly declining 10-15% in 2027 if US interest rates stay persistently higher and the dollar strengthens, or gaining 10-20%, potentially more under pronounced stress, if the economy deteriorates and yields fall, ET Retail reports. Gold had declined 16% through November 2026, it reports.",
    "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067",
@@ -546,7 +571,7 @@
   },
   {
    "id": "45986cf72353de18",
-   "rank": 19,
+   "rank": 20,
    "title": "RBI Flags Rising Stress in Gold Loans as NBFC Delinquencies and LTV Ratios Increase",
    "summary": "The RBI's December Financial Stability Report flags rising delinquencies and loan-to-value ratios in gold loans, especially at NBFCs, Angel One reports. Average NBFC gold-loan LTV reached 85.4% in November against 74.3% for banks as falling gold prices eroded collateral cover, though the RBI sees no significant systemic risk for now.",
    "url": "https://www.angelone.in/news/economy/rbi-flags-rising-stress-in-gold-loans-as-nbfc-delinquencies-and-ltv-ratios-increase",
@@ -570,7 +595,7 @@
   },
   {
    "id": "edde04b6ac19d9ed",
-   "rank": 20,
+   "rank": 21,
    "title": "Indian Jewellery Retail: Resilient Growth in 2026, Strategic Transformation Ahead in 2027",
    "summary": "India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to about Rs 3.62 lakh crore, World Gold Council figures cited by Orozone Jewel News show. CRISIL Ratings projects organised retailers' revenue to grow 21-23% in FY2027 despite a 4-6% volume contraction, it reports.",
    "url": "https://www.orozonejewelnews.in/article/indian-jewellery-retail-resilient-growth-in-2026-strategic-transformation-ahead-in-2027",
@@ -593,7 +618,7 @@
   },
   {
    "id": "38c335267a3bc31c",
-   "rank": 21,
+   "rank": 22,
    "title": "Jewellery Stocks In Red: Kalyan Jewellers Slips 8%; Sky Gold, Titan, TBZ, Senco Among Top Losers",
    "summary": "Kalyan Jewellers fell over 8% on Thursday and Sky Gold, Titan, Senco Gold and TBZ also declined, NDTV Profit reports, amid the gold and silver correction and fears of further Fed hikes. Kalyan faced extra pressure after Emkay Global channel checks put its Q3FY27 revenue growth at about 23%, below earlier quarters.",
    "url": "https://www.ndtvprofit.com/markets/jewellery-stocks-in-red-kalyan-jewellers-slips-8-sky-gold-tbz-senco-among-top-losers-12533227",
@@ -640,7 +665,7 @@
     "silver"
    ],
    "breaking": false,
-   "rank": 22
+   "rank": 23
   }
  ]
 }
