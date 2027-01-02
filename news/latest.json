@@ -1,16 +1,16 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2027-01-02T03:00Z",
-  "generated_at": "2027-01-02T03:03:19Z",
+  "edition_id": "2027-01-02T04:00Z",
+  "generated_at": "2027-01-02T04:01:02Z",
   "window": {
-    "from": "2027-01-02T02:00:00Z",
-    "to": "2027-01-02T03:00:00Z"
+    "from": "2027-01-02T03:00:00Z",
+    "to": "2027-01-02T04:00:00Z"
   },
   "insights": {
-    "headline": "Rupee closes at 93.55 as oil jumps; MCX gold, silver flat",
-    "summary": "The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on Iran-war worries, The Hindu BusinessLine reports, keeping imported bullion costly. MCX gold and silver traded nearly flat at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, CNBC-TV18 reports, while jewellers face a flat 2027 demand outlook if gold stays volatile, Fincept News reports.",
+    "headline": "US-Israel strikes on Iran lift oil; MCX shut for weekend",
+    "summary": "Oil rose over 6% to about $85 a barrel in offshore trading after US and Israeli strikes on Iran, Morningstar reports, with US futures shut for the holiday. The rupee closed Friday at 93.55 per dollar and MCX gold and silver traded nearly flat at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, reports say; MCX is shut for the weekend.",
     "points": [
-      "The rupee closed at 93.55 per dollar Friday, down 0.1%, as oil jumped 7% on Iran-war worries, The Hindu BusinessLine reports.",
+      "Oil rose over 6% to about $85 a barrel offshore after US and Israeli strikes on Iran Friday evening, Morningstar reports.",
       "MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.",
       "Deutsche Bank set a year-end 2027 gold forecast of $4,500 an ounce on US debt worries, TheStreet reports.",
       "Seven Sovereign Gold Bond tranches are due for early redemption in January 2027, with request windows closing January 4 to 11, Upstox reports.",
@@ -49,9 +49,10 @@
   },
   "trending": [
     {
-      "title": "Rupee weakens as oil jumps on Iran fears",
-      "summary": "The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion and RBI swap inflows reached $166.88 billion, reports say.",
+      "title": "Iran strikes lift oil, pressure rupee",
+      "summary": "Oil rose over 6% to about $85 a barrel offshore after US and Israeli strikes on Iran, while the rupee closed at 93.55 per dollar and forex reserves rebounded to $702.43 billion, reports say.",
       "item_ids": [
+        "a07244abf677415b",
         "a070a3a444487637",
         "65fe18bd4183422a",
         "f729c64c46062dd2",
@@ -125,8 +126,32 @@
       "breaking": false
     },
     {
-      "id": "fb3a6a42a6f45cd6",
+      "id": "a07244abf677415b",
       "rank": 2,
+      "title": "Oil jumps in offshore trading, bitcoin slides as US and Israel launch new strikes on Iran",
+      "summary": "Oil rose more than 6% to about $85 a barrel in offshore trading after the US and Israel launched a fresh wave of strikes on Iran on Friday evening, Morningstar reports, with US futures shut for New Year's Day. Higher oil and a possible Strait of Hormuz disruption could complicate the Federal Reserve's inflation fight, it reports, a backdrop Indian buyers face when MCX reopens on Monday.",
+      "url": "https://www.morningstar.com/news/marketwatch/20270101115/oil-jumps-in-offshore-trading-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran",
+      "source": "Morningstar",
+      "source_domain": "morningstar.com",
+      "publisher_id": "morningstar",
+      "published_at": "2027-01-02T02:26:00Z",
+      "image_url": null,
+      "image_kind": "none",
+      "tags": [
+        "global",
+        "india",
+        "rupee"
+      ],
+      "category": "global",
+      "metals": [
+        "gold",
+        "silver"
+      ],
+      "breaking": false
+    },
+    {
+      "id": "fb3a6a42a6f45cd6",
+      "rank": 3,
       "title": "Gold, silver prices trade flat on MCX on January 1; check latest futures rates",
       "summary": "MCX gold futures for February delivery traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver futures for March delivery at about Rs 1.50 lakh per kg, down 0.02%, on Friday, CNBC-TV18 reports, in muted New Year trading after Thursday's rebound. Gold fell nearly 17.5% in 2026 and silver around 41%, it reports.",
       "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm",
@@ -155,7 +180,7 @@
     },
     {
       "id": "ad424fcf277836b9",
-      "rank": 3,
+      "rank": 4,
       "title": "Silver surges over 3%, gold rises in final MCX session of 2026",
       "summary": "MCX silver futures rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final trading session of 2026, CNBC-TV18 reports, on bargain hunting and fresh buying after profit-booking. Internationally, gold futures rose 1.43% to $3,575.72 an ounce and silver futures gained 4.03% to $42.11, it reports, despite hawkish Fed December minutes.",
       "url": "https://www.cnbctv18.com/market/commodities/silver-surges-over-3-pc-gold-rises-final-mcx-session-of-2026-20063544.htm",
@@ -205,7 +230,7 @@
         "silver"
       ],
       "breaking": false,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "55a04241edc93eb9",
@@ -228,11 +253,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "65fe18bd4183422a",
-      "rank": 6,
+      "rank": 7,
       "title": "India's forex reserves rebound by $1.56 billion to $702.43 billion despite fall in gold holdings",
       "summary": "India's foreign exchange reserves rose by $1.56 billion to $702.43 billion in the week ended December 25, reversing the previous week's decline, Moneycontrol reports from RBI data. A $3.62 billion rise in foreign currency assets drove the gain, partly offset by a $2.03 billion fall in gold reserves to $91.26 billion, it reports.",
       "url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rebound-by-1-56-billion-to-702-43-billion-despite-fall-in-gold-holdings-14115060.html",
@@ -256,7 +281,7 @@
     },
     {
       "id": "2cfa38b0f8cdfc1c",
-      "rank": 7,
+      "rank": 8,
       "title": "RBI receives $166.88 billion under concessional foreign-exchange swap facility",
       "summary": "The RBI received $166.88 billion under its concessional forex swap facility by December 31, including $132.98 billion in FCNR deposits, The Hindu BusinessLine reports. The scheme, aimed at supporting the rupee after its May record low, also drew $22.43 billion via external commercial borrowings, it reports.",
       "url": "https://www.thehindubusinessline.com/markets/forex/rbi-receives-16688-billion-under-concessional-foreign-exchange-swap-facility/article71880046.ece",
@@ -281,7 +306,7 @@
     },
     {
       "id": "4674eba1698a0e6b",
-      "rank": 8,
+      "rank": 9,
       "title": "CBIC revises customs tariff values of gold and silver from 1 January 2027",
       "summary": "CBIC Notification No. 111/2026-Customs (N.T.) dated 31 December 2026 fixes the tariff value of specified gold imports at $1,143 per 10 grams and specified silver imports at $1,336 per kg from 1 January 2027, TaxGuru reports.",
       "url": "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-edible-oils-brass-scrap-gold-silver-1-january-2027.html",
@@ -309,7 +334,7 @@
     },
     {
       "id": "473b1f9c4456950c",
-      "rank": 9,
+      "rank": 10,
       "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
       "summary": "J.P. Morgan strategists expect gold to recover to $4,500 an ounce by the fourth quarter of 2027, averaging $4,100 for the year, as oil prices ease, inflation cools and the Federal Reserve eventually pauses, Kitco reports. The firm sees silver reaching $56 an ounce by year-end and averaging $50.50, while warning near-term risks remain if rates keep rising, it reports.",
       "url": "https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and",
@@ -334,7 +359,7 @@
     },
     {
       "id": "08c5f5f9aa235fb4",
-      "rank": 10,
+      "rank": 11,
       "title": "UBS maintains $5,000 gold price forecast for end-2027 and sees silver at $90",
       "summary": "UBS strategist Joni Teves expects gold to consolidate near term with support around $3,500 an ounce as Fed policy expectations and real rates weigh, before recovering to $5,000 by end-2027, with silver forecast at $90, ADVFN InvestorsHub reports.",
       "url": "https://investorshub.advfn.com/market-news/article/42246/ubs-maintains-5000-gold-price-target-for-end-2027-and-forecasts-silver-at-90-as-precious-metals-recovery-expected",
@@ -359,7 +384,7 @@
     },
     {
       "id": "ffa077c4ee241f63",
-      "rank": 11,
+      "rank": 12,
       "title": "Top bank resets gold price target for 2027",
       "summary": "Deutsche Bank strategists set a year-end 2027 gold forecast of $4,500 an ounce, TheStreet reports, arguing US debt worries and AI power demand could lift bullion even without Federal Reserve rate cuts. Spot gold hovered around $3,564 an ounce on December 31, it reports.",
       "url": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027",
@@ -382,7 +407,7 @@
     },
     {
       "id": "4e80740b87d29a0d",
-      "rank": 12,
+      "rank": 13,
       "title": "Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction",
       "summary": "Silver's 2026 correction was the first pullback after its long-term base breakout above the 2011 high of $49.81, FXEmpire reports, with December consolidation near support around the November low of $38.20 and the 50-month average near $38.92. It says a move above last week's high of $43.62 would be the next bullish signal, while resistance sits near $61-$62.",
       "url": "https://www.fxempire.com/forecasts/article/silver-xag-usd-2027-outlook-technical-structure-after-sharp-correction-1657281",
@@ -405,7 +430,7 @@
     },
     {
       "id": "9c6ff5db51a9fd10",
-      "rank": 13,
+      "rank": 14,
       "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar",
       "summary": "FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.",
       "url": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249",
@@ -430,7 +455,7 @@
     },
     {
       "id": "2319b2c66868a889",
-      "rank": 14,
+      "rank": 15,
       "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
       "summary": "Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.",
       "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
@@ -453,7 +478,7 @@
     },
     {
       "id": "1f23256cc44b14be",
-      "rank": 15,
+      "rank": 16,
       "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
       "summary": "Gold ended 2026 near $3,554 an ounce, about 34% below its January peak near $5,355 and about 18% lower for the year, its first annual fall since 2021, The Motley Fool reports. It says a stronger dollar and rising US rates weighed on the metal, while central-bank buying continued, and Wall Street analysts see a modest recovery in 2027 depending on the Fed and the dollar.",
       "url": "https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/",
@@ -477,7 +502,7 @@
     },
     {
       "id": "1fa72f1c0ef1bc3e",
-      "rank": 16,
+      "rank": 17,
       "title": "Volatile gold prices dampen 2027 outlook for jewellers",
       "summary": "Indian jewellery demand may stay at 2026 levels in 2027 if gold prices remain volatile, industry officials say; IBJA's Surendra Mehta notes high prices squeeze affordability after jewellery volume sales fell 20% in the first nine months of 2026, Fincept News reports.",
       "url": "https://www.fincept.news/news/volatile-gold-prices-dampen-2027-outlook-for-jewellers",
@@ -520,7 +545,7 @@
       "breaking": false,
       "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/e7887812003147db.jpg",
       "image_kind": "photo",
-      "rank": 17,
+      "rank": 18,
       "related_urls": [
         "https://www.fxstreet.com/news/gold-gains-on-final-trading-day-of-2026-but-hawkish-fed-limits-upside-202612311034"
       ]
@@ -546,11 +571,11 @@
         "gold"
       ],
       "breaking": false,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "80bb7de89ae6fedb",
-      "rank": 19,
+      "rank": 20,
       "title": "Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates",
       "summary": "Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.",
       "url": "https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/",
@@ -573,7 +598,7 @@
     },
     {
       "id": "3591278674d972ff",
-      "rank": 20,
+      "rank": 21,
       "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
       "summary": "Sebi has cleared IPOs worth a combined Rs 1,500 crore from gold jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project, Economic Times reports. Royal Chain plans to raise Rs 1,000 crore, mainly to repay borrowings, and both companies will list on the BSE and NSE.",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
@@ -599,7 +624,7 @@
     },
     {
       "id": "f729c64c46062dd2",
-      "rank": 21,
+      "rank": 22,
       "title": "US Treasury selloff drags India bonds to 2-month low",
       "summary": "Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.",
       "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
@@ -639,29 +664,6 @@
       "category": "global",
       "metals": [
         "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 22
-    },
-    {
-      "id": "2e87252d93c276d7",
-      "title": "CFTC CoTs: Managed Money is Short Silver for the First Time Since Feb 2024",
-      "summary": "The CFTC Commitments of Traders report published on December 30 for the period ending December 28 shows managed money net short silver futures, SchiffGold reports, with open interest in the market having collapsed. It says fund positioning is again driving silver prices after a long stretch in which it had less control.",
-      "url": "https://www.schiffgold.com/exploring-finance/cftc-cots-managed-money-is-short-silver-for-the-first-time-since-feb-2024",
-      "source": "SchiffGold",
-      "source_domain": "schiffgold.com",
-      "publisher_id": "schiffgold",
-      "published_at": "2026-12-31T15:41:02Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "comex",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
         "silver"
       ],
       "breaking": false,
