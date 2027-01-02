@@ -1,845 +1,794 @@
 {
-  "schema": "orob-news.v1",
-  "edition_id": "2027-01-02T16:00Z",
-  "generated_at": "2027-01-02T16:09:36Z",
-  "window": {
-    "from": "2027-01-02T14:00:00Z",
-    "to": "2027-01-02T16:00:00Z"
-  },
-  "insights": {
-    "headline": "Iran says Hormuz closed; oil risk rises as MCX stays shut",
-    "summary": "Iran's foreign minister says the Strait of Hormuz is now closed after fresh US and Israeli strikes, with Brent at $90.33 a barrel and shipping largely halted, reports say. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, the rupee closed at 93.56 per dollar, and India has oil supplies tied up for six to eight weeks.",
-    "points": [
-      "Iran's foreign minister told CNN the Strait of Hormuz is now closed, and shipping has largely stopped, NDTV Profit reports.",
-      "Gold fell a fourth straight week to $3,576 an ounce as US yields stayed high and GLD lost over $4.8 billion in 2026, Benzinga reports.",
-      "Speculators cut gold net longs to a three-week low just over 166,000 contracts in the week to December 28, FXStreet reports.",
-      "India has crude and fuel supplies tied up for six to eight weeks and sourcing diversified to 40 countries, The Hindu BusinessLine reports.",
-      "MCX gold traded at about Rs 1.24 lakh per 10 grams and silver at about Rs 1.50 lakh per kg Friday, CNBC-TV18 reports."
-    ],
-    "brief": {
-      "schema": "orob-brief.v1",
-      "brief_id": "2027-01-02-1831",
-      "date": "2027-01-02",
-      "generated_at": "2027-01-02T13:01:33Z",
-      "slot": "evening",
-      "expires_at": "2027-01-02T18:29:00Z",
-      "headline": "Hormuz risk lifts oil as MCX stays shut Saturday",
-      "summary": "MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; Hormuz risk lifted oil.",
-      "bullets": [
-        {
-          "text": "Reuters reports Hormuz transit security support was suspended and Iran threatened Gulf ports, lifting crude and safe-haven demand.",
-          "item_ids": [
-            "d4807b6aa7da5fad",
-            "9adddcf753127bd9",
-            "c6b632be719e70e1"
-          ]
-        },
-        {
-          "text": "The rupee closed weak on Friday, while India has oil supplies tied up for weeks, cushioning imported bullion costs, reports say.",
-          "item_ids": [
-            "a070a3a444487637",
-            "c2037376e0940f7a"
-          ]
-        },
-        {
-          "text": "No major macro release is due tonight; US factory data on January 5 and the jobs report on January 8 are the next tests.",
-          "item_ids": []
-        }
-      ]
-    }
-  },
-  "trending": [
-    {
-      "title": "Iran strikes lift oil, pressure rupee",
-      "summary": "Iran says Hormuz is now closed and transit support was suspended after fresh strikes; the rupee closed at 93.56 per dollar, while India has oil supplies tied up for weeks, reports say.",
-      "item_ids": [
-        "e630535564e4a6ec",
-        "d4807b6aa7da5fad",
-        "c6b632be719e70e1",
-        "bf899f6fc8a7353f",
-        "a07244abf677415b",
-        "a070a3a444487637",
-        "6ef2f0507638627a",
-        "65fe18bd4183422a",
-        "b9d510ab62d7f6f0",
-        "9adddcf753127bd9",
-        "6b472330e087eb2a",
-        "c2037376e0940f7a"
-      ]
-    },
-    {
-      "title": "MCX metals steady after year-end rebound",
-      "summary": "MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after precious metals rallied in 2026's final session, reports say.",
-      "item_ids": [
-        "fb3a6a42a6f45cd6",
-        "276f1047bcbdd019",
-        "5add0270a51969d7"
-      ]
-    },
-    {
-      "title": "Price dip draws Indian buyers back",
-      "summary": "Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports.",
-      "item_ids": [
-        "1c16710cb5be3f73",
-        "1fa72f1c0ef1bc3e"
-      ]
-    },
-    {
-      "title": "2026: gold's worst year since 2013",
-      "summary": "Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say.",
-      "item_ids": [
-        "2319b2c66868a889",
-        "276f1047bcbdd019"
-      ]
-    },
-    {
-      "title": "2027 outlooks hinge on the Fed",
-      "summary": "J.P. Morgan and Deutsche Bank see gold at $4,500 an ounce in late 2027 and UBS sees $5,000 by end-2027, while two Fed hikes could lift the dollar, reports say.",
-      "item_ids": [
-        "473b1f9c4456950c",
-        "ffa077c4ee241f63",
-        "9c6ff5db51a9fd10",
-        "4e80740b87d29a0d"
-      ]
-    }
+ "schema": "orob-news.v1",
+ "edition_id": "2027-01-02T18:00Z",
+ "generated_at": "2027-01-02T18:02:50Z",
+ "window": {
+  "from": "2027-01-02T16:00:00Z",
+  "to": "2027-01-02T18:00:00Z"
+ },
+ "insights": {
+  "headline": "Hormuz closed, oil perps jump; MCX shut for weekend",
+  "summary": "Iran's foreign minister says the Strait of Hormuz is now closed after fresh US and Israeli strikes, with weekend WTI crude perps up 8.93% to $87.85 and gold perps easing 0.6% to $3,556.70, reports say. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, and the rupee closed at 93.56 per dollar.",
+  "points": [
+   "Iran's foreign minister told CNN the Strait of Hormuz is now closed, and shipping has largely stopped, NDTV Profit reports.",
+   "Weekend WTI crude perps rose 8.93% to $87.85 and gold perps eased 0.6% to $3,556.70, FXStreet reports.",
+   "Gold fell a fourth straight week to $3,576 an ounce as US yields stayed high and GLD lost over $4.8 billion in 2026, Benzinga reports.",
+   "BIS rules from February 20 end refiners' independent certification of 995-fineness gold coins, IBJA says via Mint.",
+   "MCX gold traded at about Rs 1.24 lakh per 10 grams and silver at about Rs 1.50 lakh per kg Friday, CNBC-TV18 reports."
   ],
-  "items": [
+  "brief": {
+   "schema": "orob-brief.v1",
+   "brief_id": "2027-01-02-1831",
+   "date": "2027-01-02",
+   "generated_at": "2027-01-02T13:01:33Z",
+   "slot": "evening",
+   "expires_at": "2027-01-02T18:29:00Z",
+   "headline": "Hormuz risk lifts oil as MCX stays shut Saturday",
+   "summary": "MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; Hormuz risk lifted oil.",
+   "bullets": [
     {
-      "id": "e630535564e4a6ec",
-      "rank": 1,
-      "title": "Iran Says Hormuz Is Closed: What It Means For Oil Prices, India's Fuel And Gulf Shipping",
-      "summary": "Iran's foreign minister Abbas Araghchi told CNN the Strait of Hormuz is now closed after fresh US and Israeli strikes, NDTV Profit reports, with shipping largely halted after the US suspended transit security support. The strait carries about a fifth of world oil, and India imports over 85% of its crude, so a sustained spike would pressure the rupee and bullion costs when MCX reopens Monday.",
-      "url": "https://www.ndtvprofit.com/economy/iran-says-hormuz-is-closed-what-it-means-for-oil-prices-indias-fuel-and-gulf-shipping-12543014",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2027-01-02T15:02:23Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "global",
-        "india",
-        "rupee",
-        "gold",
-        "silver"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
+     "text": "Reuters reports Hormuz transit security support was suspended and Iran threatened Gulf ports, lifting crude and safe-haven demand.",
+     "item_ids": [
+      "d4807b6aa7da5fad",
+      "9adddcf753127bd9",
+      "c6b632be719e70e1"
+     ]
     },
     {
-      "id": "d4807b6aa7da5fad",
-      "rank": 2,
-      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-      "summary": "The US military told shipping companies on Saturday it had suspended security support for vessels crossing the Strait of Hormuz after fresh US airstrikes on Iran, Bloomberg News reported via Reuters, advising against transit and saying it could not guarantee crew safety. A Hormuz disruption would lift oil and pressure the rupee, a backdrop for Indian bullion when MCX reopens Monday.",
-      "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2027-01-02T08:30:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "global",
-        "india",
-        "rupee",
-        "gold"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
+     "text": "The rupee closed weak on Friday, while India has oil supplies tied up for weeks, cushioning imported bullion costs, reports say.",
+     "item_ids": [
+      "a070a3a444487637",
+      "c2037376e0940f7a"
+     ]
     },
     {
-      "title": "Iran Threatens Gulf Ports, Oil Terminals and Undersea Cables",
-      "summary": "Iran will strike regional ports, oil terminals and undersea cables if attacks on it continue, a senior Iranian official told Reuters, and Tehran has revised its military list. QatarEnergy suspended operations at Ras Laffan and Mesaieed ports and tankers were barred from Gulf terminals from 5 p.m. Tehran time, reports say, a backdrop for oil, the rupee and Indian bullion when MCX reopens Monday.",
-      "source": "Clash Report",
-      "source_domain": "clashreport.com",
-      "publisher_id": "clash-report",
-      "published_at": "2027-01-02T10:25:53Z",
-      "image_url": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/e5ca6758-58c9-4789-aee8-ac10312fa20b.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "india"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "9adddcf753127bd9",
-      "url": "https://clashreport.com/world/articles/iran-threatens-gulf-ports-and-undersea-cables-if-attacks-continue-q3k604pt66s",
-      "rank": 3
-    },
-    {
-      "id": "c6b632be719e70e1",
-      "rank": 4,
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-      "summary": "US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, Reuters reports, with West Texas Intermediate crude jumping nearly 8% in weekend trading on IG's platform. Brent had already risen 7.1% to $90.33 a barrel on Thursday, and analysts cited by Reuters say the scale of Iran's retaliation will shape Monday's open, a backdrop for Indian bullion when MCX reopens.",
-      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-      "source": "Reuters",
-      "source_domain": "reuters.com",
-      "publisher_id": "reuters",
-      "published_at": "2027-01-02T04:39:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "global",
-        "india",
-        "rupee",
-        "gold"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bfd2f2093591bc3a",
-      "rank": 5,
-      "title": "Gold Price Recovery Stalls as Rising Treasury Yields and Oil Bite and GLD Loses $4.8 Billion",
-      "summary": "Gold fell for a fourth straight week to $3,576 an ounce as high US Treasury yields and rising oil weighed, Benzinga reports, with the 10-year yield ending the year at 5.20% and traders pricing a possible January Fed hike. The SPDR Gold Shares ETF lost over $4.8 billion to outflows in 2026, it reports, while central banks bought at least 321 tonnes.",
-      "url": "https://www.benzinga.com/markets/commodities/26/01/64549276/gold-price-recovery-stalls-as-rising-treasury-yields-and-oil-bite-and-gld-loses-4-8-billion",
-      "source": "Benzinga",
-      "source_domain": "benzinga.com",
-      "publisher_id": "benzinga",
-      "published_at": "2027-01-02T14:30:06Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "a07244abf677415b",
-      "rank": 6,
-      "title": "Oil jumps in offshore trading, bitcoin slides as US and Israel launch new strikes on Iran",
-      "summary": "Oil rose more than 6% to about $85 a barrel in offshore trading after the US and Israel launched a fresh wave of strikes on Iran on Friday evening, Morningstar reports, with US futures shut for New Year's Day. Higher oil and a possible Strait of Hormuz disruption could complicate the Federal Reserve's inflation fight, it reports, a backdrop Indian buyers face when MCX reopens on Monday.",
-      "url": "https://www.morningstar.com/news/marketwatch/20270101115/oil-jumps-in-offshore-trading-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran",
-      "source": "Morningstar",
-      "source_domain": "morningstar.com",
-      "publisher_id": "morningstar",
-      "published_at": "2027-01-02T02:26:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "global",
-        "india",
-        "rupee"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "bf899f6fc8a7353f",
-      "rank": 7,
-      "title": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation",
-      "summary": "Brent crude had already jumped 7.1% to $90.33 a barrel on December 31 before the fresh US-Israeli strikes on Iran, NDTV Profit reports, with banks' escalation cases putting Brent above $100. The rupee closed at 93.56 per dollar and bank forecasts cluster around 94-95, it reports, a weaker currency raising the rupee cost of imported gold and silver when MCX reopens.",
-      "url": "https://www.ndtvprofit.com/markets/us-iran-war-what-the-renewed-conflict-means-for-brent-crude-petrol-prices-indian-rupee-and-inflation-12540615",
-      "source": "NDTV Profit",
-      "source_domain": "ndtvprofit.com",
-      "publisher_id": "ndtv-profit",
-      "published_at": "2027-01-02T04:16:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "rupee",
-        "india",
-        "global",
-        "gold"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "b9d510ab62d7f6f0",
-      "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens",
-      "summary": "Kotak Neo says safe-haven demand, a weaker rupee and higher crude could raise the rupee cost of imported gold in India, with the rupee closing at 93.56 per dollar on Friday. It cites pre-strike bank views of $5,250 an ounce from Morgan Stanley for late 2027 and $5,000 from UBS, while high US rates remain a headwind.",
-      "url": "https://www.kotakneo.com/news/commodities/us-iran-war-why-gold-in-india-could-become-more-expensive-as-global-prices-rise-and-the-rupee-weakens/",
-      "source": "Kotak Neo",
-      "source_domain": "kotakneo.com",
-      "publisher_id": "kotak-neo",
-      "published_at": "2027-01-02T07:16:00Z",
-      "image_url": "https://www.kotakneo.com/uploads/us_iran_tensions_gold_prices_india_b3ec8e2fbb.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "rupee",
-        "global"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 8
-    },
-    {
-      "id": "c2037376e0940f7a",
-      "title": "India better prepared for fresh Gulf flare-up with oil stocks and higher domestic LPG output",
-      "summary": "India has crude oil and fuel supplies tied up for six to eight weeks and has diversified sourcing to 40 countries, The Hindu BusinessLine reports, with domestic LPG output now meeting about half of daily needs. The buffers may cushion the rupee and imported bullion costs if Gulf supply is disrupted.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/india-better-prepared-for-fresh-gulf-flare-up-with-oil-stocks-and-higher-domestic-lpg-output/article71883338.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2027-01-02T11:37:02Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/c2037376e0940f7a.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "india",
-        "rupee",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 9
-    },
-    {
-      "id": "a070a3a444487637",
-      "rank": 10,
-      "title": "Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries",
-      "summary": "The rupee closed at 93.55 per dollar on Friday, down 0.1%, as higher oil prices and a stronger dollar weighed in thin holiday trade, The Hindu BusinessLine reports. Oil jumped 7% on Thursday after US officials met on next steps in the Iran war, and traders say a move near 94 could draw RBI intervention, it reports.",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece",
-      "source": "The Hindu BusinessLine",
-      "source_domain": "thehindubusinessline.com",
-      "publisher_id": "hindu-businessline",
-      "published_at": "2027-01-01T10:10:23Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a070a3a444487637.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "rupee",
-        "india",
-        "gold"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "94de215771029fee",
-      "rank": 11,
-      "title": "CFTC Report: Speculators cut Yen, Gold and WTI longs",
-      "summary": "Speculators cut gold net long positions to a three-week low of just over 166,000 contracts in the week to December 28 as gold slipped back below $3,600 an ounce, FXStreet reports from CFTC data. Gross shorts also fell, but the reduction in longs was larger, it says.",
-      "url": "https://www.fxstreet.com/analysis/cftc-report-speculators-cut-yen-gold-and-wti-longs-202701021510",
-      "source": "FXStreet",
-      "source_domain": "fxstreet.com",
-      "publisher_id": "fxstreet",
-      "published_at": "2027-01-02T15:10:26Z",
-      "image_url": "https://editorial.fxsstatic.com/images/i/Discover-f-24.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "global",
-        "comex"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "03b2eaae9289dc80",
-      "title": "Buying gold coins? New BIS hallmarking rules from February 20 trigger industry concerns",
-      "summary": "New BIS hallmarking rules from February 20 have drawn industry pushback, Business Today reports. IBJA questioned why gold coins from government mints, LBMA-approved MMTC-PAMP and other BIS-approved refiners must undergo extra purity checks at separate hallmarking centres.",
-      "url": "https://www.businesstoday.in/personal-finance/story/buying-gold-coins-new-bis-hallmarking-rules-from-february-20-trigger-industry-concerns-576819-2027-01-02",
-      "source": "Business Today",
-      "source_domain": "businesstoday.in",
-      "publisher_id": "business-today",
-      "published_at": "2027-01-02T09:44:26Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "rank": 12
-    },
-    {
-      "title": "Indian Rupee Weekly Update: Dollar Near 107",
-      "summary": "The rupee closed the first trading session of 2027 at 93.56 per dollar on Friday, down 10 paise and about 0.68% weaker on the week, HDFCSky reports, as Brent crude surged 7.13% to $90.33 a barrel and the dollar index held near 107.44 after hawkish Fed minutes. A weaker rupee raises the rupee cost of imported gold and silver for Indian buyers.",
-      "source": "HDFCSky",
-      "source_domain": "hdfcsky.com",
-      "publisher_id": "hdfc-sky",
-      "published_at": "2027-01-02T09:04:58Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "rupee",
-        "india",
-        "gold",
-        "silver",
-        "fed"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "id": "6b472330e087eb2a",
-      "url": "https://hdfcsky.com/news/rupee-ends-week-at-93-56-as-oil-surge-and-hawkish-fed-lift-dollar-demand",
-      "rank": 13
-    },
-    {
-      "id": "6ef2f0507638627a",
-      "rank": 14,
-      "title": "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel",
-      "summary": "Indian Oil, BPCL and HPCL face pressure when markets reopen on Monday after renewed US-Israeli strikes on Iran, with Brent crude at $90.33 a barrel, Mint reports. Debris from an air-defence interception in Dubai's Nad Al Sheba area reportedly killed one Indian national, it reports, keeping Hormuz shipping and fuel-margin risks in focus.",
-      "url": "https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2027-01-02T09:33:24Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/6ef2f0507638627a.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "india",
-        "rupee",
-        "global"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "fb3a6a42a6f45cd6",
-      "rank": 15,
-      "title": "Gold, silver prices trade flat on MCX on January 1; check latest futures rates",
-      "summary": "MCX gold futures for February delivery traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver futures for March delivery at about Rs 1.50 lakh per kg, down 0.02%, on Friday, CNBC-TV18 reports, in muted New Year trading after Thursday's rebound. Gold fell nearly 17.5% in 2026 and silver around 41%, it reports.",
-      "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm",
-      "source": "CNBC-TV18",
-      "source_domain": "cnbctv18.com",
-      "publisher_id": "cnbc-tv18",
-      "published_at": "2027-01-01T06:49:07Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/fb3a6a42a6f45cd6.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "mcx",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.angelone.in/news/commodities/check-mcx-gold-and-silver-prices-today-across-new-delhi-mumbai-and-chennai-on-january-1-2027",
-        "https://economictimes.indiatimes.com/markets/commodities/news/new-year-new-start-mcx-gold-prices-rise-rs-1200/10-grams-silver-soars-rs-5000/kg-in-2-days-key-levels-to-track/articleshow/137216828.cms"
-      ]
-    },
-    {
-      "id": "ac070c41fc0a791f",
-      "title": "Gold, silver start 2027 on firm note amid renewed buying",
-      "summary": "Gold rose Rs 600 to Rs 1,28,200 per 10 grams in Delhi on Friday and silver rallied Rs 5,000 to Rs 1.56 lakh per kg as jewellers and retailers stepped up buying at lower levels, PTI reports via ET Retail. Spot gold closed 2026 at $3,577.63 an ounce and silver at $42.26, it reports.",
-      "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying/137238230",
-      "source": "ET Retail",
-      "source_domain": "retail.economictimes.indiatimes.com",
-      "publisher_id": "et-retail",
-      "published_at": "2027-01-02T03:31:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ac070c41fc0a791f.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 16
-    },
-    {
-      "id": "276f1047bcbdd019",
-      "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
-      "summary": "Spot gold rose 1.45% to $3,576.20 an ounce and silver jumped 4.41% to $42.15 in late US trading on the final day of 2026, Kitco reports, as Middle East escalation concerns and a copper rally after new US import tariffs supported metals despite surging Treasury yields. Silver still ended the year down about 43%, it reports.",
-      "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-31T22:31:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/276f1047bcbdd019.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 17
-    },
-    {
-      "id": "5add0270a51969d7",
-      "title": "Silver Price Weekly Update: MCX, COMEX Rates Fall",
-      "summary": "HDFCSky reports spot silver closed the holiday-shortened week at $42.62 an ounce on December 31, down 0.65% on the week, after a sharp final-day rebound. MCX March silver ended at ₹1,49,340 per kg, up ₹4,057 on the day, as hawkish Fed minutes and a dollar index near 107 kept pressure on the metal.",
-      "url": "https://hdfcsky.com/news/silver-slides-0-65percent-weekly-to-42-62-as-fed-minutes-keep-january-hike-odds-at-85percent",
-      "source": "HDFCSky",
-      "source_domain": "hdfcsky.com",
-      "publisher_id": "hdfc-sky",
-      "published_at": "2027-01-02T10:35:04Z",
-      "image_url": "https://static.hdfcsky.com/wp-content/uploads/2027/01/Silver-Price-Weekly-Review-1-1.webp",
-      "image_kind": "photo",
-      "tags": [
-        "silver",
-        "mcx",
-        "comex",
-        "fed",
-        "india"
-      ],
-      "category": "mcx",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false,
-      "rank": 18
-    },
-    {
-      "id": "65fe18bd4183422a",
-      "rank": 19,
-      "title": "India's forex reserves rebound by $1.56 billion to $702.43 billion despite fall in gold holdings",
-      "summary": "India's foreign exchange reserves rose by $1.56 billion to $702.43 billion in the week ended December 25, reversing the previous week's decline, Moneycontrol reports from RBI data. A $3.62 billion rise in foreign currency assets drove the gain, partly offset by a $2.03 billion fall in gold reserves to $91.26 billion, it reports.",
-      "url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rebound-by-1-56-billion-to-702-43-billion-despite-fall-in-gold-holdings-14115060.html",
-      "source": "Moneycontrol",
-      "source_domain": "moneycontrol.com",
-      "publisher_id": "moneycontrol",
-      "published_at": "2027-01-01T11:42:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/65fe18bd4183422a.jpg",
-      "image_kind": "photo",
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "tags": [
-        "gold",
-        "rbi",
-        "india",
-        "rupee"
-      ]
-    },
-    {
-      "id": "4674eba1698a0e6b",
-      "rank": 20,
-      "title": "CBIC revises customs tariff values of gold and silver from 1 January 2027",
-      "summary": "CBIC Notification No. 111/2026-Customs (N.T.) dated 31 December 2026 fixes the tariff value of specified gold imports at $1,143 per 10 grams and specified silver imports at $1,336 per kg from 1 January 2027, TaxGuru reports.",
-      "url": "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-edible-oils-brass-scrap-gold-silver-1-january-2027.html",
-      "source": "TaxGuru",
-      "source_domain": "taxguru.in",
-      "publisher_id": "taxguru",
-      "published_at": "2027-01-01T09:51:19Z",
-      "image_url": "https://taxguru.in/wp-content/uploads/tg-share/1066138-1788206606.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "import-duty",
-        "india"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.7globe.in/cbic-revises-gold-silver-import-tariff-values-from-january-1-check-new-rates/"
-      ]
-    },
-    {
-      "id": "473b1f9c4456950c",
-      "rank": 21,
-      "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
-      "summary": "J.P. Morgan strategists expect gold to recover to $4,500 an ounce by the fourth quarter of 2027, averaging $4,100 for the year, as oil prices ease, inflation cools and the Federal Reserve eventually pauses, Kitco reports. The firm sees silver reaching $56 an ounce by year-end and averaging $50.50, while warning near-term risks remain if rates keep rising, it reports.",
-      "url": "https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and",
-      "source": "Kitco",
-      "source_domain": "kitco.com",
-      "publisher_id": "kitco",
-      "published_at": "2026-12-31T17:10:57Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/473b1f9c4456950c.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "silver",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "ffa077c4ee241f63",
-      "rank": 22,
-      "title": "Top bank resets gold price target for 2027",
-      "summary": "Deutsche Bank strategists set a year-end 2027 gold forecast of $4,500 an ounce, TheStreet reports, arguing US debt worries and AI power demand could lift bullion even without Federal Reserve rate cuts. Spot gold hovered around $3,564 an ounce on December 31, it reports.",
-      "url": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027",
-      "source": "TheStreet",
-      "source_domain": "thestreet.com",
-      "publisher_id": "thestreet",
-      "published_at": "2027-01-02T00:33:00Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "global",
-        "fed"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "4e80740b87d29a0d",
-      "rank": 23,
-      "title": "Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction",
-      "summary": "Silver's 2026 correction was the first pullback after its long-term base breakout above the 2011 high of $49.81, FXEmpire reports, with December consolidation near support around the November low of $38.20 and the 50-month average near $38.92. It says a move above last week's high of $43.62 would be the next bullish signal, while resistance sits near $61-$62.",
-      "url": "https://www.fxempire.com/forecasts/article/silver-xag-usd-2027-outlook-technical-structure-after-sharp-correction-1657281",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2027-01-01T14:52:27Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "silver",
-        "global",
-        "comex"
-      ],
-      "category": "global",
-      "metals": [
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "9c6ff5db51a9fd10",
-      "rank": 24,
-      "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar",
-      "summary": "FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.",
-      "url": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249",
-      "source": "FXEmpire",
-      "source_domain": "fxempire.com",
-      "publisher_id": "fxempire",
-      "published_at": "2027-01-01T07:02:09Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "fed",
-        "global",
-        "gold",
-        "silver"
-      ],
-      "category": "global",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "2319b2c66868a889",
-      "rank": 25,
-      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-      "summary": "Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.",
-      "url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
-      "source": "Mint",
-      "source_domain": "livemint.com",
-      "publisher_id": "mint",
-      "published_at": "2026-12-31T19:02:02Z",
-      "image_url": null,
-      "image_kind": "none",
-      "tags": [
-        "gold",
-        "fed",
-        "global"
-      ],
-      "category": "global",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1fa72f1c0ef1bc3e",
-      "rank": 26,
-      "title": "Volatile gold prices dampen 2027 outlook for jewellers",
-      "summary": "Indian jewellery demand may stay at 2026 levels in 2027 if gold prices remain volatile, industry officials say; IBJA's Surendra Mehta notes high prices squeeze affordability after jewellery volume sales fell 20% in the first nine months of 2026, Fincept News reports.",
-      "url": "https://www.fincept.news/news/volatile-gold-prices-dampen-2027-outlook-for-jewellers",
-      "source": "Fincept News",
-      "source_domain": "fincept.news",
-      "publisher_id": "fincept-news",
-      "published_at": "2027-01-01T01:35:00Z",
-      "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-112052,resizemode-75,msid-137213599/industry/cons-products/fashion-/-cosmetics-/-jewellery/volatile-gold-prices-dampen-2027-outlook-for-jewellers.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "mcx",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "59eec25eeca3deaf",
-      "rank": 27,
-      "title": "Lower Gold Prices Set To Unlock A Volume Revival For India's Jewellery Industry",
-      "summary": "Khazanchi Jewellers chairman Rajesh Mehta writes in Outlook Business that gold well below its January peak could revive jewellery volumes through the wedding months, after India jewellery demand fell 20% by weight in July-September even as its value rose 16%. He cites central banks buying an estimated 321 tonnes in July-September and the RBI holding 880 tonnes.",
-      "url": "https://www.outlookbusiness.com/spotlight/news-wire/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry",
-      "source": "Outlook Business",
-      "source_domain": "outlookbusiness.com",
-      "publisher_id": "outlook-business",
-      "published_at": "2027-01-02T07:28:00Z",
-      "image_url": "https://media.assettype.com/outlookbusiness/2027-01-02/5lhgmb1o/By-Mr-Rajesh-Mehta-Chairman-Joint-Managing-Director-Khazanchi-Jewellers-Limited.jpg?w=1200",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "jewellery"
-      ],
-      "category": "festive",
-      "metals": [
-        "gold",
-        "silver"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "1c16710cb5be3f73",
-      "rank": 28,
-      "title": "RBI caution, price fall slow bank gold loans",
-      "summary": "Growth in bank loans against gold jewellery slowed to 63% year on year from 124.5% a year earlier, with Rs 5.85 lakh crore outstanding at end-November, The New Indian Express reports, as lenders slowed sanctions amid falling gold prices and RBI caution. About 40% of SBI gold-loan customers received margin calls, it reports.",
-      "url": "https://www.newindianexpress.com/business/2027/Jan/02/rbi-caution-price-fall-slow-bank-gold-loans",
-      "source": "The New Indian Express",
-      "source_domain": "newindianexpress.com",
-      "publisher_id": "new-indian-express",
-      "published_at": "2027-01-02T04:22:00Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/1c16710cb5be3f73.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "rbi",
-        "jewellery"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "80bb7de89ae6fedb",
-      "rank": 29,
-      "title": "Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates",
-      "summary": "Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.",
-      "url": "https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/",
-      "source": "Upstox",
-      "source_domain": "upstox.com",
-      "publisher_id": "upstox",
-      "published_at": "2027-01-01T03:41:09Z",
-      "image_url": "https://assets.upstox.com/content/assets/images/news/sgb-january-2027.webp",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "india",
-        "rbi"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false
-    },
-    {
-      "id": "3591278674d972ff",
-      "rank": 30,
-      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
-      "summary": "Sebi has cleared IPOs worth a combined Rs 1,500 crore from gold jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project, Economic Times reports. Royal Chain plans to raise Rs 1,000 crore, mainly to repay borrowings, and both companies will list on the BSE and NSE.",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
-      "source": "Economic Times",
-      "source_domain": "economictimes.indiatimes.com",
-      "publisher_id": "economic-times",
-      "published_at": "2027-01-01T15:14:25Z",
-      "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/3591278674d972ff.jpg",
-      "image_kind": "photo",
-      "tags": [
-        "gold",
-        "jewellery",
-        "india"
-      ],
-      "category": "policy",
-      "metals": [
-        "gold"
-      ],
-      "breaking": false,
-      "related_urls": [
-        "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html"
-      ]
+     "text": "No major macro release is due tonight; US factory data on January 5 and the jobs report on January 8 are the next tests.",
+     "item_ids": []
     }
-  ]
+   ]
+  }
+ },
+ "trending": [
+  {
+   "title": "Iran strikes lift oil, pressure rupee",
+   "summary": "Iran says Hormuz is now closed and transit support was suspended after fresh strikes; the rupee closed at 93.56 per dollar, while India has oil supplies tied up for weeks, reports say.",
+   "item_ids": [
+    "e630535564e4a6ec",
+    "d4807b6aa7da5fad",
+    "c6b632be719e70e1",
+    "b5b0557a8baccd66",
+    "bf899f6fc8a7353f",
+    "a07244abf677415b",
+    "a070a3a444487637",
+    "65fe18bd4183422a",
+    "b9d510ab62d7f6f0",
+    "9adddcf753127bd9",
+    "6b472330e087eb2a",
+    "c2037376e0940f7a"
+   ]
+  },
+  {
+   "title": "MCX metals steady after year-end rebound",
+   "summary": "MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after precious metals rallied in 2026's final session, reports say.",
+   "item_ids": [
+    "fb3a6a42a6f45cd6",
+    "276f1047bcbdd019",
+    "5add0270a51969d7"
+   ]
+  },
+  {
+   "title": "Price dip draws Indian buyers back",
+   "summary": "Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports.",
+   "item_ids": [
+    "1c16710cb5be3f73",
+    "1fa72f1c0ef1bc3e"
+   ]
+  },
+  {
+   "title": "2026: gold's worst year since 2013",
+   "summary": "Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say.",
+   "item_ids": [
+    "276f1047bcbdd019"
+   ]
+  },
+  {
+   "title": "2027 outlooks hinge on the Fed",
+   "summary": "A top bank reset its 2027 gold outlook while two Fed hikes could lift the dollar and pressure bullion, reports say.",
+   "item_ids": [
+    "ffa077c4ee241f63",
+    "9c6ff5db51a9fd10",
+    "4e80740b87d29a0d"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "e630535564e4a6ec",
+   "rank": 1,
+   "title": "Iran Says Hormuz Is Closed: What It Means For Oil Prices, India's Fuel And Gulf Shipping",
+   "summary": "Iran's foreign minister Abbas Araghchi told CNN the Strait of Hormuz is now closed after fresh US and Israeli strikes, NDTV Profit reports, with shipping largely halted after the US suspended transit security support. The strait carries about a fifth of world oil, and India imports over 85% of its crude, so a sustained spike would pressure the rupee and bullion costs when MCX reopens Monday.",
+   "url": "https://www.ndtvprofit.com/economy/iran-says-hormuz-is-closed-what-it-means-for-oil-prices-indias-fuel-and-gulf-shipping-12543014",
+   "source": "NDTV Profit",
+   "source_domain": "ndtvprofit.com",
+   "publisher_id": "ndtv-profit",
+   "published_at": "2027-01-02T15:02:23Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "global",
+    "india",
+    "rupee",
+    "gold",
+    "silver"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "d4807b6aa7da5fad",
+   "rank": 2,
+   "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+   "summary": "The US military told shipping companies on Saturday it had suspended security support for vessels crossing the Strait of Hormuz after fresh US airstrikes on Iran, Bloomberg News reported via Reuters, advising against transit and saying it could not guarantee crew safety. A Hormuz disruption would lift oil and pressure the rupee, a backdrop for Indian bullion when MCX reopens Monday.",
+   "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
+   "source": "Reuters",
+   "source_domain": "reuters.com",
+   "publisher_id": "reuters",
+   "published_at": "2027-01-02T08:30:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "global",
+    "india",
+    "rupee",
+    "gold"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "title": "Iran Threatens Gulf Ports, Oil Terminals and Undersea Cables",
+   "summary": "Iran will strike regional ports, oil terminals and undersea cables if attacks on it continue, a senior Iranian official told Reuters, and Tehran has revised its military list. QatarEnergy suspended operations at Ras Laffan and Mesaieed ports and tankers were barred from Gulf terminals from 5 p.m. Tehran time, reports say, a backdrop for oil, the rupee and Indian bullion when MCX reopens Monday.",
+   "source": "Clash Report",
+   "source_domain": "clashreport.com",
+   "publisher_id": "clash-report",
+   "published_at": "2027-01-02T10:25:53Z",
+   "image_url": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/e5ca6758-58c9-4789-aee8-ac10312fa20b.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "global",
+    "india"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "9adddcf753127bd9",
+   "url": "https://clashreport.com/world/articles/iran-threatens-gulf-ports-and-undersea-cables-if-attacks-continue-q3k604pt66s",
+   "rank": 3
+  },
+  {
+   "id": "c6b632be719e70e1",
+   "rank": 4,
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, Reuters reports, with West Texas Intermediate crude jumping nearly 8% in weekend trading on IG's platform. Brent had already risen 7.1% to $90.33 a barrel on Thursday, and analysts cited by Reuters say the scale of Iran's retaliation will shape Monday's open, a backdrop for Indian bullion when MCX reopens.",
+   "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+   "source": "Reuters",
+   "source_domain": "reuters.com",
+   "publisher_id": "reuters",
+   "published_at": "2027-01-02T04:39:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "global",
+    "india",
+    "rupee",
+    "gold"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "b5b0557a8baccd66",
+   "rank": 5,
+   "title": "Breaking: US, Israel launch new attacks against Iran, Crude Oil perps rally more than 8%",
+   "summary": "Weekend crude perpetual futures rallied after fresh US and Israeli attacks on Iran, FXStreet reports, with WTI perps up 8.93% to $87.85 and Brent perps up about 8% near $97 while formal markets stayed shut. Gold perps eased 0.6% to $3,556.70, it reports, a backdrop for MCX when it reopens Monday.",
+   "url": "https://www.fxstreet.com/news/breaking-us-israel-launch-new-attacks-against-iran-crude-oil-perps-rally-more-than-8-202701020957",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2027-01-02T09:57:08Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/Breaking-news.png",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global",
+    "comex"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "bfd2f2093591bc3a",
+   "rank": 6,
+   "title": "Gold Price Recovery Stalls as Rising Treasury Yields and Oil Bite and GLD Loses $4.8 Billion",
+   "summary": "Gold fell for a fourth straight week to $3,576 an ounce as high US Treasury yields and rising oil weighed, Benzinga reports, with the 10-year yield ending the year at 5.20% and traders pricing a possible January Fed hike. The SPDR Gold Shares ETF lost over $4.8 billion to outflows in 2026, it reports, while central banks bought at least 321 tonnes.",
+   "url": "https://www.benzinga.com/markets/commodities/26/01/64549276/gold-price-recovery-stalls-as-rising-treasury-yields-and-oil-bite-and-gld-loses-4-8-billion",
+   "source": "Benzinga",
+   "source_domain": "benzinga.com",
+   "publisher_id": "benzinga",
+   "published_at": "2027-01-02T14:30:06Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "global",
+    "fed"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "a07244abf677415b",
+   "rank": 7,
+   "title": "Oil jumps in offshore trading, bitcoin slides as US and Israel launch new strikes on Iran",
+   "summary": "Oil rose more than 6% to about $85 a barrel in offshore trading after the US and Israel launched a fresh wave of strikes on Iran on Friday evening, Morningstar reports, with US futures shut for New Year's Day. Higher oil and a possible Strait of Hormuz disruption could complicate the Federal Reserve's inflation fight, it reports, a backdrop Indian buyers face when MCX reopens on Monday.",
+   "url": "https://www.morningstar.com/news/marketwatch/20270101115/oil-jumps-in-offshore-trading-bitcoin-slides-as-us-and-israel-launch-new-strikes-on-iran",
+   "source": "Morningstar",
+   "source_domain": "morningstar.com",
+   "publisher_id": "morningstar",
+   "published_at": "2027-01-02T02:26:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "global",
+    "india",
+    "rupee"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "bf899f6fc8a7353f",
+   "rank": 8,
+   "title": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation",
+   "summary": "Brent crude had already jumped 7.1% to $90.33 a barrel on December 31 before the fresh US-Israeli strikes on Iran, NDTV Profit reports, with banks' escalation cases putting Brent above $100. The rupee closed at 93.56 per dollar and bank forecasts cluster around 94-95, it reports, a weaker currency raising the rupee cost of imported gold and silver when MCX reopens.",
+   "url": "https://www.ndtvprofit.com/markets/us-iran-war-what-the-renewed-conflict-means-for-brent-crude-petrol-prices-indian-rupee-and-inflation-12540615",
+   "source": "NDTV Profit",
+   "source_domain": "ndtvprofit.com",
+   "publisher_id": "ndtv-profit",
+   "published_at": "2027-01-02T04:16:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "rupee",
+    "india",
+    "global",
+    "gold"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "b9d510ab62d7f6f0",
+   "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens",
+   "summary": "Kotak Neo says safe-haven demand, a weaker rupee and higher crude could raise the rupee cost of imported gold in India, with the rupee closing at 93.56 per dollar on Friday. It cites pre-strike bank views of $5,250 an ounce from Morgan Stanley for late 2027 and $5,000 from UBS, while high US rates remain a headwind.",
+   "url": "https://www.kotakneo.com/news/commodities/us-iran-war-why-gold-in-india-could-become-more-expensive-as-global-prices-rise-and-the-rupee-weakens/",
+   "source": "Kotak Neo",
+   "source_domain": "kotakneo.com",
+   "publisher_id": "kotak-neo",
+   "published_at": "2027-01-02T07:16:00Z",
+   "image_url": "https://www.kotakneo.com/uploads/us_iran_tensions_gold_prices_india_b3ec8e2fbb.webp",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "rupee",
+    "global"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "rank": 9
+  },
+  {
+   "id": "c2037376e0940f7a",
+   "title": "India better prepared for fresh Gulf flare-up with oil stocks and higher domestic LPG output",
+   "summary": "India has crude oil and fuel supplies tied up for six to eight weeks and has diversified sourcing to 40 countries, The Hindu BusinessLine reports, with domestic LPG output now meeting about half of daily needs. The buffers may cushion the rupee and imported bullion costs if Gulf supply is disrupted.",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/india-better-prepared-for-fresh-gulf-flare-up-with-oil-stocks-and-higher-domestic-lpg-output/article71883338.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2027-01-02T11:37:02Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/c2037376e0940f7a.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "india",
+    "rupee",
+    "global"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 10
+  },
+  {
+   "id": "a070a3a444487637",
+   "rank": 11,
+   "title": "Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries",
+   "summary": "The rupee closed at 93.55 per dollar on Friday, down 0.1%, as higher oil prices and a stronger dollar weighed in thin holiday trade, The Hindu BusinessLine reports. Oil jumped 7% on Thursday after US officials met on next steps in the Iran war, and traders say a move near 94 could draw RBI intervention, it reports.",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece",
+   "source": "The Hindu BusinessLine",
+   "source_domain": "thehindubusinessline.com",
+   "publisher_id": "hindu-businessline",
+   "published_at": "2027-01-01T10:10:23Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/a070a3a444487637.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "rupee",
+    "india",
+    "gold"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "94de215771029fee",
+   "rank": 12,
+   "title": "CFTC Report: Speculators cut Yen, Gold and WTI longs",
+   "summary": "Speculators cut gold net long positions to a three-week low of just over 166,000 contracts in the week to December 28 as gold slipped back below $3,600 an ounce, FXStreet reports from CFTC data. Gross shorts also fell, but the reduction in longs was larger, it says.",
+   "url": "https://www.fxstreet.com/analysis/cftc-report-speculators-cut-yen-gold-and-wti-longs-202701021510",
+   "source": "FXStreet",
+   "source_domain": "fxstreet.com",
+   "publisher_id": "fxstreet",
+   "published_at": "2027-01-02T15:10:26Z",
+   "image_url": "https://editorial.fxsstatic.com/images/i/Discover-f-24.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "global",
+    "comex"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "e76218fa97a08c1a",
+   "rank": 13,
+   "title": "Gold coin buyers alert: BIS new hallmarking rules from February 20 prompt bullion industry body to raise questions",
+   "summary": "BIS guidelines issued on December 31 remove the ability of BIS-approved refiners and mints to independently certify gold coins of up to 995 fineness, or 99.5% purity, IBJA says via Mint. The bullion industry body has raised questions over the new hallmarking rules taking effect from February 20.",
+   "url": "https://www.livemint.com/market/commodities/gold-coin-buyers-alert-bis-new-hallmarking-rules-from-february-20-prompt-bullion-industry-body-to-raise-questions-11798911438014.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2027-01-02T17:52:40Z",
+   "image_url": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/Gold_Coin_Buyers_Alert__BIS_Rules_1798911823676_gJng_1798911823847_qM2o_c4e9023d-40b2-4fae-b603-6f7b78a3845a_o3MK.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.businesstoday.in/personal-finance/story/buying-gold-coins-new-bis-hallmarking-rules-from-february-20-trigger-industry-concerns-576819-2027-01-02"
+   ]
+  },
+  {
+   "title": "Indian Rupee Weekly Update: Dollar Near 107",
+   "summary": "The rupee closed the first trading session of 2027 at 93.56 per dollar on Friday, down 10 paise and about 0.68% weaker on the week, HDFCSky reports, as Brent crude surged 7.13% to $90.33 a barrel and the dollar index held near 107.44 after hawkish Fed minutes. A weaker rupee raises the rupee cost of imported gold and silver for Indian buyers.",
+   "source": "HDFCSky",
+   "source_domain": "hdfcsky.com",
+   "publisher_id": "hdfc-sky",
+   "published_at": "2027-01-02T09:04:58Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "rupee",
+    "india",
+    "gold",
+    "silver",
+    "fed"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "id": "6b472330e087eb2a",
+   "url": "https://hdfcsky.com/news/rupee-ends-week-at-93-56-as-oil-surge-and-hawkish-fed-lift-dollar-demand",
+   "rank": 14
+  },
+  {
+   "id": "fb3a6a42a6f45cd6",
+   "rank": 15,
+   "title": "Gold, silver prices trade flat on MCX on January 1; check latest futures rates",
+   "summary": "MCX gold futures for February delivery traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver futures for March delivery at about Rs 1.50 lakh per kg, down 0.02%, on Friday, CNBC-TV18 reports, in muted New Year trading after Thursday's rebound. Gold fell nearly 17.5% in 2026 and silver around 41%, it reports.",
+   "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm",
+   "source": "CNBC-TV18",
+   "source_domain": "cnbctv18.com",
+   "publisher_id": "cnbc-tv18",
+   "published_at": "2027-01-01T06:49:07Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/fb3a6a42a6f45cd6.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "mcx",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.angelone.in/news/commodities/check-mcx-gold-and-silver-prices-today-across-new-delhi-mumbai-and-chennai-on-january-1-2027",
+    "https://economictimes.indiatimes.com/markets/commodities/news/new-year-new-start-mcx-gold-prices-rise-rs-1200/10-grams-silver-soars-rs-5000/kg-in-2-days-key-levels-to-track/articleshow/137216828.cms"
+   ]
+  },
+  {
+   "id": "ac070c41fc0a791f",
+   "title": "Gold, silver start 2027 on firm note amid renewed buying",
+   "summary": "Gold rose Rs 600 to Rs 1,28,200 per 10 grams in Delhi on Friday and silver rallied Rs 5,000 to Rs 1.56 lakh per kg as jewellers and retailers stepped up buying at lower levels, PTI reports via ET Retail. Spot gold closed 2026 at $3,577.63 an ounce and silver at $42.26, it reports.",
+   "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-silver-start-2027-on-firm-note-amid-renewed-buying/137238230",
+   "source": "ET Retail",
+   "source_domain": "retail.economictimes.indiatimes.com",
+   "publisher_id": "et-retail",
+   "published_at": "2027-01-02T03:31:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/ac070c41fc0a791f.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 16
+  },
+  {
+   "id": "276f1047bcbdd019",
+   "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
+   "summary": "Spot gold rose 1.45% to $3,576.20 an ounce and silver jumped 4.41% to $42.15 in late US trading on the final day of 2026, Kitco reports, as Middle East escalation concerns and a copper rally after new US import tariffs supported metals despite surging Treasury yields. Silver still ended the year down about 43%, it reports.",
+   "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+   "source": "Kitco",
+   "source_domain": "kitco.com",
+   "publisher_id": "kitco",
+   "published_at": "2026-12-31T22:31:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/276f1047bcbdd019.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "global",
+    "fed"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 17
+  },
+  {
+   "id": "5add0270a51969d7",
+   "title": "Silver Price Weekly Update: MCX, COMEX Rates Fall",
+   "summary": "HDFCSky reports spot silver closed the holiday-shortened week at $42.62 an ounce on December 31, down 0.65% on the week, after a sharp final-day rebound. MCX March silver ended at ₹1,49,340 per kg, up ₹4,057 on the day, as hawkish Fed minutes and a dollar index near 107 kept pressure on the metal.",
+   "url": "https://hdfcsky.com/news/silver-slides-0-65percent-weekly-to-42-62-as-fed-minutes-keep-january-hike-odds-at-85percent",
+   "source": "HDFCSky",
+   "source_domain": "hdfcsky.com",
+   "publisher_id": "hdfc-sky",
+   "published_at": "2027-01-02T10:35:04Z",
+   "image_url": "https://static.hdfcsky.com/wp-content/uploads/2027/01/Silver-Price-Weekly-Review-1-1.webp",
+   "image_kind": "photo",
+   "tags": [
+    "silver",
+    "mcx",
+    "comex",
+    "fed",
+    "india"
+   ],
+   "category": "mcx",
+   "metals": [
+    "silver"
+   ],
+   "breaking": false,
+   "rank": 18
+  },
+  {
+   "id": "65fe18bd4183422a",
+   "rank": 19,
+   "title": "India's forex reserves rebound by $1.56 billion to $702.43 billion despite fall in gold holdings",
+   "summary": "India's foreign exchange reserves rose by $1.56 billion to $702.43 billion in the week ended December 25, reversing the previous week's decline, Moneycontrol reports from RBI data. A $3.62 billion rise in foreign currency assets drove the gain, partly offset by a $2.03 billion fall in gold reserves to $91.26 billion, it reports.",
+   "url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rebound-by-1-56-billion-to-702-43-billion-despite-fall-in-gold-holdings-14115060.html",
+   "source": "Moneycontrol",
+   "source_domain": "moneycontrol.com",
+   "publisher_id": "moneycontrol",
+   "published_at": "2027-01-01T11:42:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/65fe18bd4183422a.jpg",
+   "image_kind": "photo",
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false,
+   "tags": [
+    "gold",
+    "rbi",
+    "india",
+    "rupee"
+   ]
+  },
+  {
+   "id": "4674eba1698a0e6b",
+   "rank": 20,
+   "title": "CBIC revises customs tariff values of gold and silver from 1 January 2027",
+   "summary": "CBIC Notification No. 111/2026-Customs (N.T.) dated 31 December 2026 fixes the tariff value of specified gold imports at $1,143 per 10 grams and specified silver imports at $1,336 per kg from 1 January 2027, TaxGuru reports.",
+   "url": "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-edible-oils-brass-scrap-gold-silver-1-january-2027.html",
+   "source": "TaxGuru",
+   "source_domain": "taxguru.in",
+   "publisher_id": "taxguru",
+   "published_at": "2027-01-01T09:51:19Z",
+   "image_url": "https://taxguru.in/wp-content/uploads/tg-share/1066138-1788206606.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "silver",
+    "import-duty",
+    "india"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false,
+   "related_urls": [
+    "https://www.7globe.in/cbic-revises-gold-silver-import-tariff-values-from-january-1-check-new-rates/"
+   ]
+  },
+  {
+   "id": "ffa077c4ee241f63",
+   "rank": 21,
+   "title": "Top bank resets gold price target for 2027",
+   "summary": "Deutsche Bank strategists set a year-end 2027 gold forecast of $4,500 an ounce, TheStreet reports, arguing US debt worries and AI power demand could lift bullion even without Federal Reserve rate cuts. Spot gold hovered around $3,564 an ounce on December 31, it reports.",
+   "url": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027",
+   "source": "TheStreet",
+   "source_domain": "thestreet.com",
+   "publisher_id": "thestreet",
+   "published_at": "2027-01-02T00:33:00Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "gold",
+    "global",
+    "fed"
+   ],
+   "category": "global",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "4e80740b87d29a0d",
+   "rank": 22,
+   "title": "Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction",
+   "summary": "Silver's 2026 correction was the first pullback after its long-term base breakout above the 2011 high of $49.81, FXEmpire reports, with December consolidation near support around the November low of $38.20 and the 50-month average near $38.92. It says a move above last week's high of $43.62 would be the next bullish signal, while resistance sits near $61-$62.",
+   "url": "https://www.fxempire.com/forecasts/article/silver-xag-usd-2027-outlook-technical-structure-after-sharp-correction-1657281",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2027-01-01T14:52:27Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "silver",
+    "global",
+    "comex"
+   ],
+   "category": "global",
+   "metals": [
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "9c6ff5db51a9fd10",
+   "rank": 23,
+   "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar",
+   "summary": "FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.",
+   "url": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249",
+   "source": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "publisher_id": "fxempire",
+   "published_at": "2027-01-01T07:02:09Z",
+   "image_url": null,
+   "image_kind": "none",
+   "tags": [
+    "fed",
+    "global",
+    "gold",
+    "silver"
+   ],
+   "category": "global",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "1fa72f1c0ef1bc3e",
+   "rank": 24,
+   "title": "Volatile gold prices dampen 2027 outlook for jewellers",
+   "summary": "Indian jewellery demand may stay at 2026 levels in 2027 if gold prices remain volatile, industry officials say; IBJA's Surendra Mehta notes high prices squeeze affordability after jewellery volume sales fell 20% in the first nine months of 2026, Fincept News reports.",
+   "url": "https://www.fincept.news/news/volatile-gold-prices-dampen-2027-outlook-for-jewellers",
+   "source": "Fincept News",
+   "source_domain": "fincept.news",
+   "publisher_id": "fincept-news",
+   "published_at": "2027-01-01T01:35:00Z",
+   "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-112052,resizemode-75,msid-137213599/industry/cons-products/fashion-/-cosmetics-/-jewellery/volatile-gold-prices-dampen-2027-outlook-for-jewellers.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "59eec25eeca3deaf",
+   "rank": 25,
+   "title": "Lower Gold Prices Set To Unlock A Volume Revival For India's Jewellery Industry",
+   "summary": "Khazanchi Jewellers chairman Rajesh Mehta writes in Outlook Business that gold well below its January peak could revive jewellery volumes through the wedding months, after India jewellery demand fell 20% by weight in July-September even as its value rose 16%. He cites central banks buying an estimated 321 tonnes in July-September and the RBI holding 880 tonnes.",
+   "url": "https://www.outlookbusiness.com/spotlight/news-wire/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry",
+   "source": "Outlook Business",
+   "source_domain": "outlookbusiness.com",
+   "publisher_id": "outlook-business",
+   "published_at": "2027-01-02T07:28:00Z",
+   "image_url": "https://media.assettype.com/outlookbusiness/2027-01-02/5lhgmb1o/By-Mr-Rajesh-Mehta-Chairman-Joint-Managing-Director-Khazanchi-Jewellers-Limited.jpg?w=1200",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "festive",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "aa12004d5da33a6a",
+   "rank": 26,
+   "title": "PC Jeweller shares: How ₹468 crore fundraising may impact jewellery stock? Experts' decode, target price, stop-loss",
+   "summary": "PC Jeweller closed a ₹468 crore qualified institutional placement on January 1, allotting 36.73 crore shares at ₹12.74 each to fund business expansion, Mint reports. The jewellery retailer's shares will be in focus when Indian markets reopen on Monday, it reports.",
+   "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-how-rs-468-crore-fundraising-may-impact-jewellery-stock-experts-decode-target-price-stoploss-11798886546743.html",
+   "source": "Mint",
+   "source_domain": "livemint.com",
+   "publisher_id": "mint",
+   "published_at": "2027-01-02T14:54:45Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/aa12004d5da33a6a.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "jewellery"
+   ],
+   "category": "mcx",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "1c16710cb5be3f73",
+   "rank": 27,
+   "title": "RBI caution, price fall slow bank gold loans",
+   "summary": "Growth in bank loans against gold jewellery slowed to 63% year on year from 124.5% a year earlier, with Rs 5.85 lakh crore outstanding at end-November, The New Indian Express reports, as lenders slowed sanctions amid falling gold prices and RBI caution. About 40% of SBI gold-loan customers received margin calls, it reports.",
+   "url": "https://www.newindianexpress.com/business/2027/Jan/02/rbi-caution-price-fall-slow-bank-gold-loans",
+   "source": "The New Indian Express",
+   "source_domain": "newindianexpress.com",
+   "publisher_id": "new-indian-express",
+   "published_at": "2027-01-02T04:22:00Z",
+   "image_url": "https://raw.githubusercontent.com/XAUrum-Fintech/daily-news/main/assets/news/1c16710cb5be3f73.jpg",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "rbi",
+    "jewellery"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  },
+  {
+   "id": "80bb7de89ae6fedb",
+   "rank": 28,
+   "title": "Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates",
+   "summary": "Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.",
+   "url": "https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/",
+   "source": "Upstox",
+   "source_domain": "upstox.com",
+   "publisher_id": "upstox",
+   "published_at": "2027-01-01T03:41:09Z",
+   "image_url": "https://assets.upstox.com/content/assets/images/news/sgb-january-2027.webp",
+   "image_kind": "photo",
+   "tags": [
+    "gold",
+    "india",
+    "rbi"
+   ],
+   "category": "policy",
+   "metals": [
+    "gold"
+   ],
+   "breaking": false
+  }
+ ]
 }
