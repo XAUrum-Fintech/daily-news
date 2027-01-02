@@ -1,4 +1,13 @@
-# Gold & Silver for Indian buyers · 2027-01-01T22:00Z
+# Gold & Silver for Indian buyers · 2027-01-02T02:00Z
+
+## Today's brief
+**Gold, silver steady as rupee slips on oil jump**
+
+MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday as the rupee closed at 93.55.
+
+- Kitco reports metals rebounded on the final day of 2026 on Middle East tensions and copper tariffs, despite higher US yields.
+- The Hindu BusinessLine reports a weaker rupee keeps imported bullion costly, while Reuters reports the dip drew Indian retail demand.
+- No major macro release is due today; the next tests are US factory data on January 5 and the US jobs report on January 8.
 
 > Rupee closes at 93.55 as oil jumps; MCX gold, silver flat
 
@@ -11,11 +20,11 @@ The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on I
 - CBIC fixed the gold tariff value at $1,143 per 10 grams and silver at $1,336 per kg from January 1, 2027, TaxGuru reports.
 
 ## Trending
-- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion and RBI swap inflows reached $166.88 billion, reports say. (stories 1, 6, 21, 7)
+- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion and RBI swap inflows reached $166.88 billion, reports say. (stories 1, 6, 7, 21)
 - **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after silver jumped 3.04% in 2026's final session, reports say. (stories 2, 3, 4)
-- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 5, 26, 15)
-- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 13, 16, 22, 14)
-- **2027 outlooks hinge on the Fed**: J.P. Morgan expects gold to average $4,100 an ounce in 2027, UBS sees $5,000 by end-2027, and the World Gold Council sees two-way risk, reports say. (stories 9, 24, 12, 11, 10)
+- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 5, 15, 26)
+- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 13, 14, 16, 22)
+- **2027 outlooks hinge on the Fed**: J.P. Morgan expects gold to average $4,100 an ounce in 2027, UBS sees $5,000 by end-2027, and the World Gold Council sees two-way risk, reports say. (stories 9, 10, 11, 12, 24)
 
 ## Stories
 1. [Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries](https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece) — *The Hindu BusinessLine*, 2027-01-01T10:10:23Z
