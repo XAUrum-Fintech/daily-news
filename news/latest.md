@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2027-01-02T18:00Z
+# Gold & Silver for Indian buyers · 2027-01-02T20:00Z
 
 > Hormuz closed, oil perps jump; MCX shut for weekend
 
@@ -9,16 +9,6 @@ Iran's foreign minister says the Strait of Hormuz is now closed after fresh US a
 - Gold fell a fourth straight week to $3,576 an ounce as US yields stayed high and GLD lost over $4.8 billion in 2026, Benzinga reports.
 - BIS rules from February 20 end refiners' independent certification of 995-fineness gold coins, IBJA says via Mint.
 - MCX gold traded at about Rs 1.24 lakh per 10 grams and silver at about Rs 1.50 lakh per kg Friday, CNBC-TV18 reports.
-
-## Today's brief
-
-**Hormuz risk lifts oil as MCX stays shut Saturday**
-
-MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; Hormuz risk lifted oil.
-
-- Reuters reports Hormuz transit security support was suspended and Iran threatened Gulf ports, lifting crude and safe-haven demand.
-- The rupee closed weak on Friday, while India has oil supplies tied up for weeks, cushioning imported bullion costs, reports say.
-- No major macro release is due tonight; US factory data on January 5 and the jobs report on January 8 are the next tests.
 
 ## Trending
 - **Iran strikes lift oil, pressure rupee**: Iran says Hormuz is now closed and transit support was suspended after fresh strikes; the rupee closed at 93.56 per dollar, while India has oil supplies tied up for weeks, reports say. (stories 1, 2, 4, 5, 8, 7, 11, 19, 9, 3, 14, 10)
@@ -78,9 +68,5 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
    Indian jewellery demand may stay at 2026 levels in 2027 if gold prices remain volatile, industry officials say; IBJA's Surendra Mehta notes high prices squeeze affordability after jewellery volume sales fell 20% in the first nine months of 2026, Fincept News reports.
 25. [Lower Gold Prices Set To Unlock A Volume Revival For India's Jewellery Industry](https://www.outlookbusiness.com/spotlight/news-wire/lower-gold-prices-set-to-unlock-a-volume-revival-for-indias-jewellery-industry) — *Outlook Business*, 2027-01-02T07:28:00Z
    Khazanchi Jewellers chairman Rajesh Mehta writes in Outlook Business that gold well below its January peak could revive jewellery volumes through the wedding months, after India jewellery demand fell 20% by weight in July-September even as its value rose 16%. He cites central banks buying an estimated 321 tonnes in July-September and the RBI holding 880 tonnes.
-26. [PC Jeweller shares: How ₹468 crore fundraising may impact jewellery stock? Experts' decode, target price, stop-loss](https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-how-rs-468-crore-fundraising-may-impact-jewellery-stock-experts-decode-target-price-stoploss-11798886546743.html) — *Mint*, 2027-01-02T14:54:45Z
-   PC Jeweller closed a ₹468 crore qualified institutional placement on January 1, allotting 36.73 crore shares at ₹12.74 each to fund business expansion, Mint reports. The jewellery retailer's shares will be in focus when Indian markets reopen on Monday, it reports.
-27. [RBI caution, price fall slow bank gold loans](https://www.newindianexpress.com/business/2027/Jan/02/rbi-caution-price-fall-slow-bank-gold-loans) — *The New Indian Express*, 2027-01-02T04:22:00Z
-   Growth in bank loans against gold jewellery slowed to 63% year on year from 124.5% a year earlier, with Rs 5.85 lakh crore outstanding at end-November, The New Indian Express reports, as lenders slowed sanctions amid falling gold prices and RBI caution. About 40% of SBI gold-loan customers received margin calls, it reports.
-28. [Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates](https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/) — *Upstox*, 2027-01-01T03:41:09Z
-   Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.
+26. [PC Jeweller raises ₹988 crore through two QIPs, plans expansion of 250 stores](https://www.livemint.com/market/pc-jeweller-raises-988-crore-through-two-qips-plans-expansion-of-250-stores-11798912331762.html) — *Mint*, 2027-01-02T18:12:05Z
+   PC Jeweller has raised ₹988 crore in total through two qualified institutional placements, including the latest ₹468 crore issue that closed on January 1 with 36.73 crore shares allotted at ₹12.74 each, Mint reports. The jewellery retailer plans to use the funds for expansion, aiming to open 250 stores in India, it reports.
