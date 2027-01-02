@@ -1,4 +1,4 @@
-# Gold & Silver for Indian buyers · 2027-01-02T02:00Z
+# Gold & Silver for Indian buyers · 2027-01-02T03:00Z
 
 ## Today's brief
 **Gold, silver steady as rupee slips on oil jump**
@@ -15,16 +15,16 @@ The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on I
 
 - The rupee closed at 93.55 per dollar Friday, down 0.1%, as oil jumped 7% on Iran-war worries, The Hindu BusinessLine reports.
 - MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.
-- Gold ended 2026 about 18% lower near $3,554 an ounce, about 34% below its January peak, The Motley Fool reports.
+- Deutsche Bank set a year-end 2027 gold forecast of $4,500 an ounce on US debt worries, TheStreet reports.
 - Seven Sovereign Gold Bond tranches are due for early redemption in January 2027, with request windows closing January 4 to 11, Upstox reports.
 - CBIC fixed the gold tariff value at $1,143 per 10 grams and silver at $1,336 per kg from January 1, 2027, TaxGuru reports.
 
 ## Trending
-- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion and RBI swap inflows reached $166.88 billion, reports say. (stories 1, 6, 7, 21)
+- **Rupee weakens as oil jumps on Iran fears**: The rupee closed at 93.55 per dollar after oil jumped 7% on Iran-war worries, while forex reserves rebounded to $702.43 billion and RBI swap inflows reached $166.88 billion, reports say. (stories 1, 6, 21, 7)
 - **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after silver jumped 3.04% in 2026's final session, reports say. (stories 2, 3, 4)
-- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 5, 15, 26)
-- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 13, 14, 16, 22)
-- **2027 outlooks hinge on the Fed**: J.P. Morgan expects gold to average $4,100 an ounce in 2027, UBS sees $5,000 by end-2027, and the World Gold Council sees two-way risk, reports say. (stories 9, 10, 11, 12, 24)
+- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 5, 26, 16)
+- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 14, 17, 22, 15)
+- **2027 outlooks hinge on the Fed**: J.P. Morgan and Deutsche Bank see gold at $4,500 an ounce in late 2027, UBS sees $5,000 by end-2027, and the World Gold Council sees two-way risk, reports say. (stories 9, 24, 11, 13, 12, 10)
 
 ## Stories
 1. [Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries](https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece) — *The Hindu BusinessLine*, 2027-01-01T10:10:23Z
@@ -47,26 +47,26 @@ The rupee closed at 93.55 per dollar on Friday, down 0.1%, as oil jumped 7% on I
    J.P. Morgan strategists expect gold to recover to $4,500 an ounce by the fourth quarter of 2027, averaging $4,100 for the year, as oil prices ease, inflation cools and the Federal Reserve eventually pauses, Kitco reports. The firm sees silver reaching $56 an ounce by year-end and averaging $50.50, while warning near-term risks remain if rates keep rising, it reports.
 10. [UBS maintains $5,000 gold price forecast for end-2027 and sees silver at $90](https://investorshub.advfn.com/market-news/article/42246/ubs-maintains-5000-gold-price-target-for-end-2027-and-forecasts-silver-at-90-as-precious-metals-recovery-expected) — *ADVFN InvestorsHub*, 2027-01-01T11:02:32Z
    UBS strategist Joni Teves expects gold to consolidate near term with support around $3,500 an ounce as Fed policy expectations and real rates weigh, before recovering to $5,000 by end-2027, with silver forecast at $90, ADVFN InvestorsHub reports.
-11. [Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction](https://www.fxempire.com/forecasts/article/silver-xag-usd-2027-outlook-technical-structure-after-sharp-correction-1657281) — *FXEmpire*, 2027-01-01T14:52:27Z
+11. [Top bank resets gold price target for 2027](https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027) — *TheStreet*, 2027-01-02T00:33:00Z
+   Deutsche Bank strategists set a year-end 2027 gold forecast of $4,500 an ounce, TheStreet reports, arguing US debt worries and AI power demand could lift bullion even without Federal Reserve rate cuts. Spot gold hovered around $3,564 an ounce on December 31, it reports.
+12. [Silver (XAG/USD) 2027 Outlook: Technical Structure After Sharp Correction](https://www.fxempire.com/forecasts/article/silver-xag-usd-2027-outlook-technical-structure-after-sharp-correction-1657281) — *FXEmpire*, 2027-01-01T14:52:27Z
    Silver's 2026 correction was the first pullback after its long-term base breakout above the 2011 high of $49.81, FXEmpire reports, with December consolidation near support around the November low of $38.20 and the 50-month average near $38.92. It says a move above last week's high of $43.62 would be the next bullish signal, while resistance sits near $61-$62.
-12. [Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar](https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249) — *FXEmpire*, 2027-01-01T07:02:09Z
+13. [Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar](https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249) — *FXEmpire*, 2027-01-01T07:02:09Z
    FXEmpire's base case sees the Federal Reserve raising rates twice by a quarter point in 2027, lifting its target range to 4.50%-4.75% and supporting the US dollar, a backdrop that has weighed on gold and silver. The first Fed policy meeting of 2027 is scheduled for January 26-27, it reports.
-13. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — *Mint*, 2026-12-31T19:02:02Z
+14. [Fed rate hike fears drag gold towards worst annual loss since 2013](https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html) — *Mint*, 2026-12-31T19:02:02Z
    Spot gold rose 1.6% to $3,579.68 an ounce on Thursday but was set for its worst annual loss since 2013, down about 17% in 2026 and roughly 36% from its January record, Mint reports via Reuters. War-fuelled inflation, higher interest rates and a stronger dollar weighed on bullion, it reports.
-14. [Gold Had a Terrible 2026. Can It Rebound in the New Year?](https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/) — *The Motley Fool*, 2027-01-01T19:15:02Z
+15. [Gold Had a Terrible 2026. Can It Rebound in the New Year?](https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/) — *The Motley Fool*, 2027-01-01T19:15:02Z
    Gold ended 2026 near $3,554 an ounce, about 34% below its January peak near $5,355 and about 18% lower for the year, its first annual fall since 2021, The Motley Fool reports. It says a stronger dollar and rising US rates weighed on the metal, while central-bank buying continued, and Wall Street analysts see a modest recovery in 2027 depending on the Fed and the dollar.
-15. [Volatile gold prices dampen 2027 outlook for jewellers](https://www.fincept.news/news/volatile-gold-prices-dampen-2027-outlook-for-jewellers) — *Fincept News*, 2027-01-01T01:35:00Z
+16. [Volatile gold prices dampen 2027 outlook for jewellers](https://www.fincept.news/news/volatile-gold-prices-dampen-2027-outlook-for-jewellers) — *Fincept News*, 2027-01-01T01:35:00Z
    Indian jewellery demand may stay at 2026 levels in 2027 if gold prices remain volatile, industry officials say; IBJA's Surendra Mehta notes high prices squeeze affordability after jewellery volume sales fell 20% in the first nine months of 2026, Fincept News reports.
-16. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — *BullionVault*, 2026-12-31T12:38:07Z
+17. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — *BullionVault*, 2026-12-31T12:38:07Z
    Gold fixed around $3,550 an ounce in London on the final day of 2026, down over 17% for the year and more than $2,000 below its end-January record, BullionVault reports. Silver traded below $42 at its last midday auction, down almost 42% in 2026, its steepest annual fall since 1981.
-17. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — *RBI*, 2026-12-31T13:00:00Z
+18. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — *RBI*, 2026-12-31T13:00:00Z
    The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
-18. [Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates](https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/) — *Upstox*, 2027-01-01T03:41:09Z
+19. [Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates](https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/) — *Upstox*, 2027-01-01T03:41:09Z
    Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.
-19. [Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project](https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms) — *Economic Times*, 2027-01-01T15:14:25Z
+20. [Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project](https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms) — *Economic Times*, 2027-01-01T15:14:25Z
    Sebi has cleared IPOs worth a combined Rs 1,500 crore from gold jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project, Economic Times reports. Royal Chain plans to raise Rs 1,000 crore, mainly to repay borrowings, and both companies will list on the BSE and NSE.
-20. [US Treasury Benchmark Ends the Year at Highest Level Since 1999](https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html) — *Mint*, 2026-12-31T22:02:23Z
-   The US 10-year Treasury yield climbed to 5.2% on the final trading day of 2026, the highest closing level for a year's last day since 1999, Mint reports via Bloomberg. The two-year yield approached 5%, its highest since May 2024, as inflation concerns kept investors wary, it reports.
 21. [US Treasury selloff drags India bonds to 2-month low](https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms) — *Economic Times*, 2027-01-01T12:27:41Z
    Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.
 22. [Oil top gainer among commodities in 2026, precious metals take a beating](https://www.mining.com/web/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/) — *MINING.COM*, 2026-12-31T19:25:00Z
