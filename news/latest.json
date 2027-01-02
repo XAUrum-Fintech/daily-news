@@ -1,10 +1,10 @@
 {
   "schema": "orob-news.v1",
-  "edition_id": "2027-01-01T22:00Z",
-  "generated_at": "2027-01-01T22:00:54Z",
+  "edition_id": "2027-01-02T02:00Z",
+  "generated_at": "2027-01-02T02:00:35Z",
   "window": {
-    "from": "2027-01-01T20:00:00Z",
-    "to": "2027-01-01T22:00:00Z"
+    "from": "2027-01-02T00:00:00Z",
+    "to": "2027-01-02T02:00:00Z"
   },
   "insights": {
     "headline": "Rupee closes at 93.55 as oil jumps; MCX gold, silver flat",
@@ -16,7 +16,36 @@
       "Seven Sovereign Gold Bond tranches are due for early redemption in January 2027, with request windows closing January 4 to 11, Upstox reports.",
       "CBIC fixed the gold tariff value at $1,143 per 10 grams and silver at $1,336 per kg from January 1, 2027, TaxGuru reports."
     ],
-    "brief": null
+    "brief": {
+      "schema": "orob-brief.v1",
+      "brief_id": "2027-01-02-0730",
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02T02:00:35Z",
+      "slot": "morning",
+      "expires_at": "2027-01-02T08:00:00Z",
+      "headline": "Gold, silver steady as rupee slips on oil jump",
+      "summary": "MCX gold held near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday as the rupee closed at 93.55.",
+      "bullets": [
+        {
+          "text": "Kitco reports metals rebounded on the final day of 2026 on Middle East tensions and copper tariffs, despite higher US yields.",
+          "item_ids": [
+            "276f1047bcbdd019",
+            "ad424fcf277836b9"
+          ]
+        },
+        {
+          "text": "The Hindu BusinessLine reports a weaker rupee keeps imported bullion costly, while Reuters reports the dip drew Indian retail demand.",
+          "item_ids": [
+            "a070a3a444487637",
+            "55a04241edc93eb9"
+          ]
+        },
+        {
+          "text": "No major macro release is due today; the next tests are US factory data on January 5 and the US jobs report on January 8.",
+          "item_ids": []
+        }
+      ]
+    }
   },
   "trending": [
     {
