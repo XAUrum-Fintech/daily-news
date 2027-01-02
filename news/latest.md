@@ -1,33 +1,37 @@
-# Gold & Silver for Indian buyers · 2027-01-02T12:00Z
+# Gold & Silver for Indian buyers · 2027-01-02T13:00Z
 
-> Iran threatens Gulf oil terminals; MCX shut till Monday
+> Hormuz risk lifts oil; MCX shut till Monday, India cushioned
 
-Iran will target Gulf ports and oil terminals if attacks continue, a senior official told Reuters, after the US suspended Hormuz transit security support, with Brent at $90.33 a barrel. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, with the rupee at 93.56 per dollar, reports say.
-
-- Iran will strike regional ports, oil terminals and undersea cables if attacks continue, a senior Iranian official told Reuters.
-- The US military suspended Hormuz transit security support and advised shipping against crossing the strait, Bloomberg News reported via Reuters.
-- The rupee closed Friday at 93.56 per dollar, down about 0.68% on the week as Brent rose 7.13% to $90.33, HDFCSky reports.
-- MCX gold traded at about Rs 1.24 lakh per 10 grams and silver at about Rs 1.50 lakh per kg Friday, CNBC-TV18 reports.
-- Spot silver closed the week at $42.62 an ounce, down 0.65%, while MCX March silver ended at Rs 1,49,340 per kg, HDFCSky reports.
+The US suspended Hormuz transit security support and Iran threatened Gulf ports and oil terminals, with Brent at $90.33 a barrel, reports say. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, the rupee closed at 93.56 per dollar, and India has oil supplies tied up for six to eight weeks.
 
 ## Today's brief
 
-**Hormuz shipping support suspended as oil jumps**
+**Hormuz risk lifts oil as MCX stays shut Saturday**
 
-MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; MCX shut Saturday as oil jumped.
+MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; Hormuz risk lifted oil.
 
-- Reuters reports Hormuz transit security support was suspended after fresh strikes on Iran, lifting weekend crude and safe-haven demand.
-- The Hindu BusinessLine reports the rupee closed at 93.55 per dollar, keeping imported bullion costly for Indian buyers.
-- No major macro release is due today; US factory data on January 5 and the jobs report on January 8 are the next tests.
+- Reuters reports Hormuz transit security support was suspended and Iran threatened Gulf ports, lifting crude and safe-haven demand.
+- The rupee closed weak on Friday, while India has oil supplies tied up for weeks, cushioning imported bullion costs, reports say.
+- No major macro release is due tonight; US factory data on January 5 and the jobs report on January 8 are the next tests.
+
+## Points
+
+- Iran will strike regional ports, oil terminals and undersea cables if attacks continue, a senior Iranian official told Reuters.
+- The US military suspended Hormuz transit security support and advised shipping against crossing the strait, Bloomberg News reported via Reuters.
+- India has crude and fuel supplies tied up for six to eight weeks and sourcing diversified to 40 countries, The Hindu BusinessLine reports.
+- MCX gold traded at about Rs 1.24 lakh per 10 grams and silver at about Rs 1.50 lakh per kg Friday, CNBC-TV18 reports.
+- The rupee closed Friday at 93.56 per dollar, down about 0.68% on the week as Brent rose 7.13% to $90.33, HDFCSky reports.
 
 ## Trending
-- **Iran strikes lift oil, pressure rupee**: Hormuz transit security support was suspended and Iran threatened Gulf ports and oil terminals after fresh US-Israeli strikes, while the rupee closed at 93.56 per dollar, reports say. (stories 2, 4, 6, 5, 1, 10, 16, 30, 7, 9, 3, 8)
+
+- **Iran strikes lift oil, pressure rupee**: Hormuz transit support was suspended and Iran threatened Gulf ports after fresh strikes; the rupee closed at 93.56 per dollar, while India has oil supplies tied up for weeks, reports say. (stories 2, 4, 6, 5, 1, 10, 16, 28, 7, 3, 9, 8)
 - **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after precious metals rallied in 2026's final session, reports say. (stories 11, 12, 13)
 - **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 15, 25, 23)
-- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 22, 26)
+- **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 22, 12)
 - **2027 outlooks hinge on the Fed**: J.P. Morgan and Deutsche Bank see gold at $4,500 an ounce in late 2027 and UBS sees $5,000 by end-2027, while two Fed hikes could lift the dollar, reports say. (stories 18, 19, 21, 20)
 
 ## Stories
+
 1. [Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries](https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece) — *The Hindu BusinessLine*, 2027-01-01T10:10:23Z
    The rupee closed at 93.55 per dollar on Friday, down 0.1%, as higher oil prices and a stronger dollar weighed in thin holiday trade, The Hindu BusinessLine reports. Oil jumped 7% on Thursday after US officials met on next steps in the Iran war, and traders say a move near 94 could draw RBI intervention, it reports.
 2. [US military suspends Hormuz transit support for shipping companies, Bloomberg News reports](https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/) — *Reuters*, 2027-01-02T08:30:00Z
@@ -42,10 +46,10 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
    Brent crude had already jumped 7.1% to $90.33 a barrel on December 31 before the fresh US-Israeli strikes on Iran, NDTV Profit reports, with banks' escalation cases putting Brent above $100. The rupee closed at 93.56 per dollar and bank forecasts cluster around 94-95, it reports, a weaker currency raising the rupee cost of imported gold and silver when MCX reopens.
 7. [US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens](https://www.kotakneo.com/news/commodities/us-iran-war-why-gold-in-india-could-become-more-expensive-as-global-prices-rise-and-the-rupee-weakens/) — *Kotak Neo*, 2027-01-02T07:16:00Z
    Kotak Neo says safe-haven demand, a weaker rupee and higher crude could raise the rupee cost of imported gold in India, with the rupee closing at 93.56 per dollar on Friday. It cites pre-strike bank views of $5,250 an ounce from Morgan Stanley for late 2027 and $5,000 from UBS, while high US rates remain a headwind.
-8. [Indian Rupee Weekly Update: Dollar Near 107](https://hdfcsky.com/news/rupee-ends-week-at-93-56-as-oil-surge-and-hawkish-fed-lift-dollar-demand) — *HDFCSky*, 2027-01-02T09:04:58Z
+8. [India better prepared for fresh Gulf flare-up with oil stocks and higher domestic LPG output](https://www.thehindubusinessline.com/markets/commodities/india-better-prepared-for-fresh-gulf-flare-up-with-oil-stocks-and-higher-domestic-lpg-output/article71883338.ece) — *The Hindu BusinessLine*, 2027-01-02T11:37:02Z
+   India has crude oil and fuel supplies tied up for six to eight weeks and has diversified sourcing to 40 countries, The Hindu BusinessLine reports, with domestic LPG output now meeting about half of daily needs. The buffers may cushion the rupee and imported bullion costs if Gulf supply is disrupted.
+9. [Indian Rupee Weekly Update: Dollar Near 107](https://hdfcsky.com/news/rupee-ends-week-at-93-56-as-oil-surge-and-hawkish-fed-lift-dollar-demand) — *HDFCSky*, 2027-01-02T09:04:58Z
    The rupee closed the first trading session of 2027 at 93.56 per dollar on Friday, down 10 paise and about 0.68% weaker on the week, HDFCSky reports, as Brent crude surged 7.13% to $90.33 a barrel and the dollar index held near 107.44 after hawkish Fed minutes. A weaker rupee raises the rupee cost of imported gold and silver for Indian buyers.
-9. [Supply disruption in West Asia may see India lean towards Russia, Venezuela](https://www.thehindubusinessline.com/markets/commodities/supply-disruption-in-west-asia-may-see-india-lean-towards-russia-venezuela/article71882945.ece) — *The Hindu BusinessLine*, 2027-01-02T08:32:17Z
-   The Hindu BusinessLine reports the renewed US-Israeli offensive on Iran has pushed Brent to $90 a barrel and may force Indian refiners to seek crude from Russia and Venezuela. Kpler estimates every sustained $10 a barrel rise could add about $18 billion to India’s annual crude import bill, pressuring the rupee.
 10. [US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel](https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html) — *Mint*, 2027-01-02T09:33:24Z
    Indian Oil, BPCL and HPCL face pressure when markets reopen on Monday after renewed US-Israeli strikes on Iran, with Brent crude at $90.33 a barrel, Mint reports. Debris from an air-defence interception in Dubai's Nad Al Sheba area reportedly killed one Indian national, it reports, keeping Hormuz shipping and fuel-margin risks in focus.
 11. [Gold, silver prices trade flat on MCX on January 1; check latest futures rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm) — *CNBC-TV18*, 2027-01-01T06:49:07Z
@@ -78,13 +82,9 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
    Khazanchi Jewellers chairman Rajesh Mehta writes in Outlook Business that gold well below its January peak could revive jewellery volumes through the wedding months, after India jewellery demand fell 20% by weight in July-September even as its value rose 16%. He cites central banks buying an estimated 321 tonnes in July-September and the RBI holding 880 tonnes.
 25. [RBI caution, price fall slow bank gold loans](https://www.newindianexpress.com/business/2027/Jan/02/rbi-caution-price-fall-slow-bank-gold-loans) — *The New Indian Express*, 2027-01-02T04:22:00Z
    Growth in bank loans against gold jewellery slowed to 63% year on year from 124.5% a year earlier, with Rs 5.85 lakh crore outstanding at end-November, The New Indian Express reports, as lenders slowed sanctions amid falling gold prices and RBI caution. About 40% of SBI gold-loan customers received margin calls, it reports.
-26. [Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981](https://www.bullionvault.co.uk/gold-news/gold-price-news/gold-silver-price-2026-123120261) — *BullionVault*, 2026-12-31T12:38:07Z
-   Gold fixed around $3,550 an ounce in London on the final day of 2026, down over 17% for the year and more than $2,000 below its end-January record, BullionVault reports. Silver traded below $42 at its last midday auction, down almost 42% in 2026, its steepest annual fall since 1981.
-27. [Final redemption under Sovereign Gold Bond Scheme: SGB 2018-19 Series-IV due on January 01, 2027](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305) — *RBI*, 2026-12-31T13:00:00Z
-   The Reserve Bank of India has set the final redemption price for Sovereign Gold Bond 2018-19 Series-IV at Rs 12,354 per unit, payable on January 1, 2027 at the end of its eight-year term. The price is the simple average of IBJA closing prices for 999-purity gold over December 29, 30 and 31, 2026, the RBI said.
-28. [Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates](https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/) — *Upstox*, 2027-01-01T03:41:09Z
+26. [Sovereign Gold Bonds: 7 SGB tranches due for early redemption in January 2027; check dates](https://upstox.com/news/personal-finance/investing/sovereign-gold-bonds-7-sgb-tranches-due-for-early-redemption-in-january-2027-check-dates/article-205924/) — *Upstox*, 2027-01-01T03:41:09Z
    Seven Sovereign Gold Bond tranches are due for premature redemption in January 2027, between January 5 and January 21, under the RBI calendar, Upstox reports. Early redemption is allowed after five years from issue on an interest payment date, and request windows for the remaining tranches close between January 4 and January 11, it reports.
-29. [Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project](https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms) — *Economic Times*, 2027-01-01T15:14:25Z
+27. [Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project](https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms) — *Economic Times*, 2027-01-01T15:14:25Z
    Sebi has cleared IPOs worth a combined Rs 1,500 crore from gold jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project, Economic Times reports. Royal Chain plans to raise Rs 1,000 crore, mainly to repay borrowings, and both companies will list on the BSE and NSE.
-30. [US Treasury selloff drags India bonds to 2-month low](https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms) — *Economic Times*, 2027-01-01T12:27:41Z
+28. [US Treasury selloff drags India bonds to 2-month low](https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms) — *Economic Times*, 2027-01-01T12:27:41Z
    Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.
