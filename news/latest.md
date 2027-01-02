@@ -1,13 +1,13 @@
-# Gold & Silver for Indian buyers · 2027-01-02T09:00Z
+# Gold & Silver for Indian buyers · 2027-01-02T10:00Z
 
-> Hormuz transit support suspended; gold awaits Monday reopen
+> Hormuz support suspended, crude at $90; MCX shut till Monday
 
-The US military suspended security support for Hormuz shipping after fresh strikes on Iran, Bloomberg News reported via Reuters, as weekend crude jumped nearly 8%. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, with MCX shut Saturday and the rupee at 93.55 per dollar.
+The US military suspended Hormuz transit security support after fresh strikes on Iran, Bloomberg News reported via Reuters, with Brent at $90.33 a barrel and Indian oil stocks in focus for Monday, Mint reports. MCX gold and silver traded nearly flat Friday at about Rs 1.24 lakh per 10 grams and Rs 1.50 lakh per kg, with the rupee at 93.55 per dollar.
 
 - The US military suspended Hormuz transit security support and advised shipping against crossing the strait, Bloomberg News reported via Reuters.
+- Indian Oil, BPCL and HPCL are in focus for Monday as Brent crude hit $90.33 a barrel after fresh strikes on Iran, Mint reports.
 - MCX gold traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver at about Rs 1.50 lakh per kg, down 0.02%, Friday, CNBC-TV18 reports.
 - The rupee closed at 93.55 per dollar on Friday as oil and dollar worries weighed, The Hindu BusinessLine reports.
-- Bank gold-loan growth slowed to 63% year on year from 124.5%, with Rs 5.85 lakh crore outstanding, The New Indian Express reports.
 - Seven Sovereign Gold Bond tranches are due for early redemption in January 2027, with request windows closing January 4 to 11, Upstox reports.
 
 ## Today's brief
@@ -20,11 +20,11 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
 - No major macro release is due today; US factory data on January 5 and the jobs report on January 8 are the next tests.
 
 ## Trending
-- **Iran strikes lift oil, pressure rupee**: Hormuz transit security support was suspended after fresh US-Israeli strikes on Iran, WTI rose nearly 8% in weekend trade, and the rupee closed at 93.55 per dollar, reports say. (stories 1, 2, 3, 4, 5, 11, 26)
-- **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after silver jumped 3.04% in 2026's final session, reports say. (stories 6, 7, 8)
-- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 10, 19, 21, 28)
+- **Iran strikes lift oil, pressure rupee**: Hormuz transit security support was suspended after fresh US-Israeli strikes on Iran, WTI rose nearly 8% in weekend trade, and the rupee closed at 93.55 per dollar, reports say. (stories 2, 3, 5, 4, 1, 6, 11, 26)
+- **MCX metals steady after year-end rebound**: MCX gold eased 0.08% to about Rs 1.24 lakh per 10 grams and silver 0.02% to about Rs 1.50 lakh per kg on Friday, after precious metals rallied in 2026's final session, reports say. (stories 7, 8)
+- **Price dip draws Indian buyers back**: Indian gold demand stayed firm near Rs 1,24,400 per 10 grams as retail and jewellery buying picked up ahead of the wedding season, Reuters reports. (stories 10, 21, 19)
 - **2026: gold's worst year since 2013**: Gold ended 2026 down about 17% and silver almost 42% as war-fuelled inflation, higher rates and a stronger dollar weighed, reports say. (stories 18, 22)
-- **2027 outlooks hinge on the Fed**: J.P. Morgan and Deutsche Bank see gold at $4,500 an ounce in late 2027, UBS sees $5,000 by end-2027, and the World Gold Council sees two-way risk, reports say. (stories 14, 15, 16, 17, 27)
+- **2027 outlooks hinge on the Fed**: J.P. Morgan and Deutsche Bank see gold at $4,500 an ounce in late 2027 and UBS sees $5,000 by end-2027, while two Fed hikes could lift the dollar, reports say. (stories 14, 15, 17, 16)
 
 ## Stories
 1. [Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries](https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece) — *The Hindu BusinessLine*, 2027-01-01T10:10:23Z
@@ -37,10 +37,10 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
    Oil rose more than 6% to about $85 a barrel in offshore trading after the US and Israel launched a fresh wave of strikes on Iran on Friday evening, Morningstar reports, with US futures shut for New Year's Day. Higher oil and a possible Strait of Hormuz disruption could complicate the Federal Reserve's inflation fight, it reports, a backdrop Indian buyers face when MCX reopens on Monday.
 5. [US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation](https://www.ndtvprofit.com/markets/us-iran-war-what-the-renewed-conflict-means-for-brent-crude-petrol-prices-indian-rupee-and-inflation-12540615) — *NDTV Profit*, 2027-01-02T04:16:00Z
    Brent crude had already jumped 7.1% to $90.33 a barrel on December 31 before the fresh US-Israeli strikes on Iran, NDTV Profit reports, with banks' escalation cases putting Brent above $100. The rupee closed at 93.56 per dollar and bank forecasts cluster around 94-95, it reports, a weaker currency raising the rupee cost of imported gold and silver when MCX reopens.
-6. [Gold, silver prices trade flat on MCX on January 1; check latest futures rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm) — *CNBC-TV18*, 2027-01-01T06:49:07Z
+6. [US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel](https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html) — *Mint*, 2027-01-02T09:33:24Z
+   Indian Oil, BPCL and HPCL face pressure when markets reopen on Monday after renewed US-Israeli strikes on Iran, with Brent crude at $90.33 a barrel, Mint reports. Debris from an air-defence interception in Dubai's Nad Al Sheba area reportedly killed one Indian national, it reports, keeping Hormuz shipping and fuel-margin risks in focus.
+7. [Gold, silver prices trade flat on MCX on January 1; check latest futures rates](https://www.cnbctv18.com/market/commodities/gold-silver-prices-flat-mcx-january-1-check-latest-futures-rates-20064004.htm) — *CNBC-TV18*, 2027-01-01T06:49:07Z
    MCX gold futures for February delivery traded at about Rs 1.24 lakh per 10 grams, down 0.08%, and silver futures for March delivery at about Rs 1.50 lakh per kg, down 0.02%, on Friday, CNBC-TV18 reports, in muted New Year trading after Thursday's rebound. Gold fell nearly 17.5% in 2026 and silver around 41%, it reports.
-7. [Silver surges over 3%, gold rises in final MCX session of 2026](https://www.cnbctv18.com/market/commodities/silver-surges-over-3-pc-gold-rises-final-mcx-session-of-2026-20063544.htm) — *CNBC-TV18*, 2026-12-31T09:40:52Z
-   MCX silver futures rose 3.04% to about Rs 1.49 lakh per kg and gold gained 0.73% to about Rs 1.23 lakh per 10 grams in the final trading session of 2026, CNBC-TV18 reports, on bargain hunting and fresh buying after profit-booking. Internationally, gold futures rose 1.43% to $3,575.72 an ounce and silver futures gained 4.03% to $42.11, it reports, despite hawkish Fed December minutes.
 8. [Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets](https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and) — *Kitco*, 2026-12-31T22:31:00Z
    Spot gold rose 1.45% to $3,576.20 an ounce and silver jumped 4.41% to $42.15 in late US trading on the final day of 2026, Kitco reports, as Middle East escalation concerns and a copper rally after new US import tariffs supported metals despite surging Treasury yields. Silver still ended the year down about 43%, it reports.
 9. [Gold Price Today $3,579: Iran Strikes Before Sunday Open](https://financefeeds.com/gold-price-today-3579-saturday-week-ahead-iran-strikes-before-sunday-open-bull-3802-bear-3515/) — *FinanceFeeds*, 2027-01-02T06:53:29Z
@@ -79,7 +79,3 @@ MCX gold near Rs 1.24 lakh per 10 g and silver near Rs 1.50 lakh per kg Friday; 
    Sebi has cleared IPOs worth a combined Rs 1,500 crore from gold jewellery maker Royal Chain and infrastructure firm Shreejikrupa Project, Economic Times reports. Royal Chain plans to raise Rs 1,000 crore, mainly to repay borrowings, and both companies will list on the BSE and NSE.
 26. [US Treasury selloff drags India bonds to 2-month low](https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms) — *Economic Times*, 2027-01-01T12:27:41Z
    Indian government bonds fell on the first trading day of 2027 as a US Treasury selloff and higher oil prices weighed on sentiment, Economic Times reports, with the benchmark 2036 yield climbing to 7.3418%, a two-month high. Higher yields raise the opportunity cost of holding gold, which pays no interest.
-27. [Gold faces two-way risk in 2027, could decline 15 pc or gain 20 pc: World Gold Council](https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-pc-or-gain-20-pc-world-gold-council/137186067) — *ET Retail*, 2026-12-31T09:26:53Z
-   The World Gold Council sees gold possibly declining 10-15% in 2027 if US interest rates stay persistently higher and the dollar strengthens, or gaining 10-20%, potentially more under pronounced stress, if the economy deteriorates and yields fall, ET Retail reports. Gold had declined 16% through November 2026, it reports.
-28. [Indian Jewellery Retail: Resilient Growth in 2026, Strategic Transformation Ahead in 2027](https://www.orozonejewelnews.in/article/indian-jewellery-retail-resilient-growth-in-2026-strategic-transformation-ahead-in-2027) — *Orozone Jewel News*, 2026-12-31T10:03:29Z
-   India's gold jewellery demand fell 18% year on year to 241 tonnes in the first nine months of 2026 while spending rose 29% to about Rs 3.62 lakh crore, World Gold Council figures cited by Orozone Jewel News show. CRISIL Ratings projects organised retailers' revenue to grow 21-23% in FY2027 despite a 4-6% volume contraction, it reports.
